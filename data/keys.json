@@ -2557,8 +2557,7 @@
     "deal",
     "condition",
     "agreement",
-    "terms",
-    "never radiant"
+    "terms"
    ]
   },
   {
@@ -8059,11 +8058,12 @@
   {
    "w": 3,
    "any": [
-    "atium",
-    "leftover atium",
-    "traces",
-    "splits apart",
+    "lerasium",
+    "preservation",
+    "splits off",
+    "split off",
     "comes apart",
+    "come apart",
     "separate again"
    ]
   },
@@ -8353,11 +8353,11 @@
   {
    "w": 1,
    "any": [
-    "marasi",
-    "meets",
     "out of sight",
     "hidden leader",
-    "identity"
+    "identity",
+    "secretly",
+    "stayed hidden"
    ]
   }
  ],
@@ -8369,23 +8369,6 @@
     "shay-i",
     "shay i",
     "forger"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "elantrian",
-    "elantris",
-    "elantrians",
-    "glowing",
-    "glowing magic"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "dor",
-    "jar of power"
    ]
   },
   {
@@ -8429,6 +8412,17 @@
     "moonlight",
     "emperors soul",
     "emperor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "works here",
+    "works on another world",
+    "still works",
+    "art",
+    "same magic",
+    "magic travels"
    ]
   }
  ],
@@ -11294,25 +11288,13 @@
  ],
  "f0563": [
   {
-   "w": 3,
-   "any": [
-    "invested",
-    "investiture",
-    "highly invested",
-    "so invested",
-    "full of magic",
-    "powerful soul"
-   ]
-  },
-  {
    "w": 2,
    "any": [
     "body",
     "flesh",
     "her body",
     "his body",
-    "nikaros body",
-    "flesh and"
+    "nikaros body"
    ]
   },
   {
@@ -11321,30 +11303,32 @@
     "changes",
     "changed shape",
     "reshapes",
-    "looks like her",
-    "look like",
-    "looks like",
     "transform",
-    "appearance",
-    "takes her shape",
     "changes shape",
     "changes to match",
-    "rewrite"
+    "appearance"
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
-    "soul",
-    "spirit",
-    "strong soul"
+    "looks like her",
+    "looks like yumi",
+    "takes her shape",
+    "turns into her",
+    "becomes her",
+    "yumis shape"
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
-    "hungry",
-    "tired"
+    "vanished",
+    "disappeared",
+    "gone missing",
+    "missing",
+    "not there",
+    "disappear"
    ]
   },
   {
@@ -11353,7 +11337,9 @@
     "body swap",
     "possessing",
     "inside nikaro",
-    "in his body"
+    "in his body",
+    "borrowed body",
+    "borrowing"
    ]
   }
  ],
@@ -12371,17 +12357,6 @@
     "bridgefour",
     "bridge crew",
     "bridgemen"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "apprentice",
-    "hoid",
-    "wit",
-    "hoyd",
-    "trained by hoid",
-    "student"
    ]
   },
   {
@@ -13462,11 +13437,14 @@
   {
    "w": 2,
    "any": [
+    "discolored",
+    "discolours",
+    "changes color",
     "black sand",
     "turns black",
-    "black after",
     "goes black",
-    "used sand"
+    "used sand",
+    "stains"
    ]
   },
   {
@@ -13482,8 +13460,13 @@
   {
    "w": 2,
    "any": [
+    "physical price",
     "magic cost",
-    "power cost"
+    "power cost",
+    "toll on body",
+    "wears out",
+    "weakens",
+    "exhausted"
    ]
   }
  ],
