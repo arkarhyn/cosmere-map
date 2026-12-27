@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0342",
+   "ok": true,
+   "reason": "Points to where to look without revealing what was done; answer is clear."
+  },
+  {
+   "id": "f0468",
+   "ok": true,
+   "reason": "Concrete scene pointer; answer explains its terms."
+  },
+  {
+   "id": "f0375",
+   "ok": true,
+   "reason": "Specific observation prompt without the mechanism; answer explains it."
+  },
+  {
+   "id": "f0626",
+   "ok": true,
+   "reason": "Specific puzzle that withholds the reason; answer is clear."
+  },
+  {
+   "id": "f0701",
+   "ok": true,
+   "reason": "Points to the passage and asks without telling; answer is short and clear."
+  },
+  {
+   "id": "f0414",
+   "ok": true,
+   "reason": "Concrete scene and open question; answer explains the term."
+  },
+  {
+   "id": "f0341",
+   "ok": false,
+   "reason": "Hint names the very thing the answer says is put to use after the clash, so it largely implies the answer."
+  },
+  {
+   "id": "f0641",
+   "ok": true,
+   "reason": "Points to an object without revealing it; answer is clear."
+  },
+  {
+   "id": "f0350",
+   "ok": true,
+   "reason": "Points to a moment without the outcome; answer is clear."
+  },
+  {
+   "id": "f0348",
+   "ok": true,
+   "reason": "Points to a detail without saying what it is; answer explains its terms."
+  },
+  {
+   "id": "f0582",
+   "ok": true,
+   "reason": "Specific action pointer; answer is understandable."
+  },
+  {
+   "id": "f0517",
+   "ok": true,
+   "reason": "Points to the puzzle without the means; answer explains its terms."
+  },
+  {
+   "id": "f0385",
+   "ok": true,
+   "reason": "Points to the exchange without the reply; answer is under limit and explains terms."
+  },
+  {
+   "id": "f0457",
+   "ok": true,
+   "reason": "Specific pointer that does not reveal identity; answer is clear."
+  },
+  {
+   "id": "f0585",
+   "ok": true,
+   "reason": "Specific moment with an open question; answer is clear."
+  },
+  {
+   "id": "f0379",
+   "ok": true,
+   "reason": "Specific scene with the details withheld; answer explains them."
+  },
+  {
+   "id": "f0102",
+   "ok": true,
+   "reason": "Points to the passage without naming the writer; answer explains terms."
+  },
+  {
+   "id": "f0347",
+   "ok": true,
+   "reason": "Points to an overheard scene without the motive; answer is clear."
+  },
+  {
+   "id": "f0572",
+   "ok": true,
+   "reason": "Specific enough and withholds what the picture does; answer is clear."
+  },
+  {
+   "id": "f0731",
+   "ok": true,
+   "reason": "Open question about a specific guest; answer is clear and sourced in tone."
+  },
+  {
+   "id": "f0580",
+   "ok": true,
+   "reason": "Specific scene without naming the link; answer explains the term."
+  },
+  {
+   "id": "f0391",
+   "ok": true,
+   "reason": "Points to the report without the discrepancy; answer explains spikes."
+  },
+  {
+   "id": "f0202",
+   "ok": true,
+   "reason": "Suggests a comparison without giving its result; answer is clear."
+  },
+  {
+   "id": "f0336",
+   "ok": false,
+   "reason": "Hint states as a premise part of what the answer reveals, leaving little beyond the motive to recall."
+  },
+  {
+   "id": "f0313",
+   "ok": true,
+   "reason": "Points to the moment without the larger point; answer is clear."
+  },
+  {
+   "id": "f0237",
+   "ok": true,
+   "reason": "Specific pointer without identities; answer is clear."
+  },
+  {
+   "id": "f0511",
+   "ok": false,
+   "reason": "Hint mostly restates the title as a question and names another book; it gives no specific place or thing to think about, below the sample."
+  },
+  {
+   "id": "f0540",
+   "ok": true,
+   "reason": "Concrete place to look with open question; answer is clear."
+  },
+  {
+   "id": "f0186",
+   "ok": true,
+   "reason": "Points to remarks without stating them; answer explains the term."
+  },
+  {
+   "id": "f0122",
+   "ok": true,
+   "reason": "Specific scene without the secret; answer is clear."
+  },
+  {
+   "id": "f0153",
+   "ok": true,
+   "reason": "Specific scene with open question; answer explains terms."
+  },
+  {
+   "id": "f0377",
+   "ok": true,
+   "reason": "Points to a puzzle without the property; answer is clear."
+  },
+  {
+   "id": "f0801",
+   "ok": true,
+   "reason": "Specific moment without what is made; answer explains terms."
+  },
+  {
+   "id": "f0472",
+   "ok": true,
+   "reason": "Specific routine without its purpose; answer explains terms."
+  },
+  {
+   "id": "f0415",
+   "ok": true,
+   "reason": "Points to a telling without its content; answer explains the term."
+  },
+  {
+   "id": "f0732",
+   "ok": true,
+   "reason": "Specific scene, points without telling; answer is clear."
+  },
+  {
+   "id": "f0104",
+   "ok": true,
+   "reason": "Specific passenger and prompt without the secret; answer explains the term."
+  },
+  {
+   "id": "f0114",
+   "ok": true,
+   "reason": "Points to an object without its effect; answer is clear."
+  },
+  {
+   "id": "f0412",
+   "ok": true,
+   "reason": "Specific moment without the motive or identity; answer is clear and hedged."
+  },
+  {
+   "id": "f0680",
+   "ok": true,
+   "reason": "Points to a tone without naming anyone; answer marks itself as theory."
+  }
+ ]
+}

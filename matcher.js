@@ -104,8 +104,9 @@ export function match(cards, input, max = 3) {
     all.forEach((w, i) => { if (w.length < 3 || STOP.has(w)) return; length++; if (heard.has(i) || entry.has(stem(w))) { covered++; if (!plain(w)) rare++; } else if (!plain(w)) odd++; });
     // a bare name, or a few words that are all explained but for one everyday word
     if ((strong || raw >= 3) && (covered === length || (length < 5 && covered === length - 1 && !odd))) return 1;
-    // three words or more (four if all are everyday words), every one of them explained by this card and at least one of its own ideas among them
-    if (covered === length && length >= (strong || rare ? 3 : 4) && ideas >= 1 && score >= 8) return 1;
+    // a short phrase this card explains fully: four words or more, three with a name or a rare word, or three out of its own title
+    const title = new Set(clean((c.about || [])[0] || '').split(' ').map(stem)), titled = all.every(w => w.length < 3 || STOP.has(w) || title.has(stem(w)));
+    if (length >= 3 && score >= 8 && (titled || (covered === length && ideas >= 1 && (strong || rare || length >= 4)))) return 1;
     const plainWords = shared.filter(everydayStem).length, T = TOPIC;
     return T.base + (strong ? T.strong : 0) + T.raw * Math.min(raw, 9) / 3 + T.part * covered / Math.max(length, 3) + T.rare * Math.min(rare, 4) / 2 + T.covered * Math.min(covered, 6) / 3 +
       T.ideas * ideas / 3 + T.rareWords * (shared.length - plainWords) / 2 + T.plainWords * plainWords / 2 + T.length * Math.min(length, 12) / 6;

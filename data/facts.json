@@ -5197,7 +5197,7 @@
   "subject": "e0305",
   "kind": "shard",
   "title": "Two gods struck a bargain",
-  "hint": "Around chapter fifty-seven of The Hero of Ages, ask why Ruin, bent on destruction, would ever have helped to create anything.",
+  "hint": "Around chapter fifty-seven of The Hero of Ages, think about how matters stood between this world's two gods before any people lived.",
   "nudge": "Watch what Vin comes to understand about the time before any people lived, and what each god wanted then.",
   "answer": "Preservation and Ruin, the two gods of this world, struck a bargain. Ruin agreed to work with Preservation to create life, and in return Preservation promised that Ruin could one day destroy what they made. So even gods bargain, and their terms can set the rules a whole world lives under.",
   "class": "book",
@@ -5348,7 +5348,7 @@
   "subject": "e0336",
   "kind": "shard",
   "title": "Knowledge guides a god",
-  "hint": "After the last clash in The Hero of Ages, think again about all those religions Sazed studied for so long.",
+  "hint": "Near the close of The Hero of Ages, look past what Sazed is able to do, and ask how Sazed knows what to do.",
   "nudge": "Sazed picks up what is left. Notice what Sazed turns to when deciding what to do with it.",
   "answer": "Sazed takes up two godly powers and remakes the world using the faiths and facts stored over a lifetime as a Keeper, a Terris guardian of lost knowledge. Raw divine power is not enough on its own. What its holder knows and believes shapes what the power builds.",
   "class": "book",
@@ -9819,7 +9819,7 @@
   "subject": "e0501",
   "kind": "magic",
   "title": "Where the demons may come from",
-  "hint": "Where could the demons in The Fires of December have come from? Something in Wind and Truth may help.",
+  "hint": "Why should the demons in The Fires of December hold so much magic? Look far off, to a past recalled in Wind and Truth.",
   "nudge": "Think about the magic these creatures carry, and recall what Wind and Truth tells of Odium's past.",
   "answer": "Wind and Truth tells how Odium, the god of hatred, long ago destroyed Ambition, a Shard (a piece of godhood). The demons that supply magic in The Fires of December appear to be beings set loose by that death. So an old war between gods, remembered on Roshar, still shapes daily life on another world.",
   "class": "book",
@@ -10299,7 +10299,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Vasher"
+   "url": "https://faq.brandonsanderson.com/knowledge-base/characters/"
   }
  },
  {
@@ -11291,14 +11291,9 @@
   "title": "A people who choose new members",
   "hint": "Jak ends up living among koloss. Notice what they offer, and why the Survivor's Treasure matters to them.",
   "nudge": "Look at what is inside the chest, what the koloss can do with it, and what they invite Jak to become.",
-  "answer": "In Jak's boastful account, a tribe of koloss, huge brutes made with metal spikes, captures Jak and means to make Jak one of them. They prize the Survivor's Treasure, a chest of the spikes that create more koloss. The Lord Ruler, who once ruled the empire, no longer commands them. So a people first made as weapons now choose who joins them and want the means to carry on.",
+  "answer": "In Jak's boastful account, a tribe of koloss, huge brutes made with metal spikes, captures Jak and means to make Jak one of them. They are eager for the spikes in a chest called the Survivor's Treasure, which can add to their numbers. The Lord Ruler, who once ruled the empire, no longer commands them. So a people first made as weapons now choose who joins them and want the means to carry on.",
   "class": "book",
   "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Allomancer_Jak_and_the_Pits_of_Eltania",
-    "via": "search",
-    "names_chapter": false
-   },
    {
     "url": "https://www.adyxax.org/books/mistborn/allomancer-jak/",
     "via": "fetched",
@@ -11311,7 +11306,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://theoryland.com/intvsresults.php?kwt=%27koloss%27"
+   "url": "https://coppermind.net/wiki/Allomancer_Jak_and_the_Pits_of_Eltania"
   }
  },
  {

@@ -1,0 +1,187 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0455",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: parapith Elantris summary, brandonsanderson.com annotation, manatoast article"
+  },
+  {
+   "id": "f0009",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: readingseconds and whathappened.fyi chapter pages; search excerpt of coppermind.net on the Stormfather account"
+  },
+  {
+   "id": "f0510",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: insta.page and booksofbrilliance ending explainers"
+  },
+  {
+   "id": "f0671",
+   "claim": null,
+   "too_early": false,
+   "support": "fetched: theoryland.com interview search; WebSearch excerpts of wiki pages",
+   "note": "could not confirm the part saying the maker did not know how the copied thing was made; the rest is confirmed"
+  },
+  {
+   "id": "f0247",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: goodreads quote page, recaptains review; WebSearch excerpts of coppermind.net"
+  },
+  {
+   "id": "f0548",
+   "claim": true,
+   "too_early": false,
+   "support": "WebSearch excerpt of coppermind.net book summary; fetched: wikipedia, mattbramer notes"
+  },
+  {
+   "id": "f0609",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: summaryhive summary; WebSearch excerpt of coppermind.net"
+  },
+  {
+   "id": "f0439",
+   "claim": true,
+   "too_early": false,
+   "support": "WebSearch excerpts of goodreads reader highlight and coppermind.net"
+  },
+  {
+   "id": "f0521",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: storytellingdb world article"
+  },
+  {
+   "id": "f0339",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: goodreads highlights; WebSearch excerpt of coppermind.net"
+  },
+  {
+   "id": "f0145",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: whathappened.fyi chapter summary (site counting)"
+  },
+  {
+   "id": "f0457",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: brandonsanderson.com annotation; WebSearch excerpts of coppermind.net and a blog-reread result"
+  },
+  {
+   "id": "f0841",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: parapith summary, theoryland.com"
+  },
+  {
+   "id": "f0605",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: goodreads highlights, summaryhive summary"
+  },
+  {
+   "id": "f0252",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: brandonsanderson.com Ars Arcanum; WebSearch excerpts on the epilogue"
+  },
+  {
+   "id": "f0862",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: brandonsanderson.com prelude, winteriscoming article, wikipedia; WebSearch excerpt"
+  },
+  {
+   "id": "f0584",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: goodreads highlights; WebSearch excerpt of coppermind.net"
+  },
+  {
+   "id": "f0003",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: brandonsanderson.com prologue, whathappened.fyi chapter summaries"
+  },
+  {
+   "id": "f0690",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: whathappened.fyi chapter summary; WebSearch excerpts of coppermind.net"
+  },
+  {
+   "id": "f0760",
+   "claim": null,
+   "too_early": false,
+   "support": "fetched: adyxax review; WebSearch excerpts of coppermind.net",
+   "note": "could not confirm that the group in the story prizes the object or wants it for the stated purpose; other parts confirmed"
+  },
+  {
+   "id": "f0460",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: manatoast article, storytellingdb, dalinar.com, wikipedia"
+  },
+  {
+   "id": "f0739",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: whathappened.fyi chapter summary; WebSearch excerpts including a reread result"
+  },
+  {
+   "id": "f0315",
+   "claim": true,
+   "too_early": false,
+   "support": "WebSearch excerpts of coppermind.net and book recaps"
+  },
+  {
+   "id": "f0701",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: watchgameread discussion; WebSearch excerpt of coppermind.net"
+  },
+  {
+   "id": "f0184",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: wikipedia, investedinthecosmere article, winteriscoming article"
+  },
+  {
+   "id": "f0190",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: whathappened.fyi chapter summary"
+  },
+  {
+   "id": "f0342",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: goodreads highlights"
+  },
+  {
+   "id": "f0347",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: parapith summary, beerrantsandbooks review; WebSearch excerpt of coppermind.net"
+  },
+  {
+   "id": "f0238",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: dalinar.com ending explainer, wikipedia, readingseconds"
+  },
+  {
+   "id": "f0679",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched: dalinar.com article, summaryhive; WebSearch excerpts of coppermind.net and 17thshard.com"
+  }
+ ]
+}

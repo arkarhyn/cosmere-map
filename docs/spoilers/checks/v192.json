@@ -1,0 +1,65 @@
+[
+ {
+  "id": "f0671",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=%27nightblood%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wob.coppermind.net/adv_search/?query=nightblood+shardblade",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://faq.brandonsanderson.com/knowledge-base/characters/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://faq.brandonsanderson.com/knowledge-base/characters/"
+   }
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "answer": "In Jak's boastful account, a tribe of koloss, huge brutes made with metal spikes, captures Jak and means to make Jak one of them. They are eager for the spikes in a chest called the Survivor's Treasure, which can add to their numbers. The Lord Ruler, who once ruled the empire, no longer commands them. So a people first made as weapons now choose who joins them and want the means to carry on.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Allomancer_Jak_and_the_Pits_of_Eltania"
+   }
+  }
+ },
+ {
+  "id": "f0341",
+  "keep": true,
+  "set": {
+   "hint": "Near the close of The Hero of Ages, look past what Sazed is able to do, and ask how Sazed knows what to do."
+  }
+ },
+ {
+  "id": "f0336",
+  "keep": true,
+  "set": {
+   "hint": "Around chapter fifty-seven of The Hero of Ages, think about how matters stood between this world's two gods before any people lived."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "hint": "Why should the demons in The Fires of December hold so much magic? Look far off, to a past recalled in Wind and Truth."
+  }
+ }
+]

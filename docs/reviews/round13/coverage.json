@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0121",
+   "ok": true,
+   "reason": "Teaches that the fuel source of Roshar's magic has exceptions"
+  },
+  {
+   "id": "f0672",
+   "ok": true,
+   "reason": "Teaches that one world's magical fuel can stand in for another's"
+  },
+  {
+   "id": "f0015",
+   "ok": true,
+   "reason": "Teaches that a person and their power can carry over between two books' worlds"
+  },
+  {
+   "id": "f0512",
+   "ok": true,
+   "reason": "Flagged theory linking a character across books and widening where that traveller has been"
+  },
+  {
+   "id": "f0312",
+   "ok": true,
+   "reason": "Teaches about a non-human people and their ability, which matters when they appear elsewhere"
+  },
+  {
+   "id": "f0353",
+   "ok": true,
+   "reason": "Teaches world history behind a god-figure and that the metal magic can show a past"
+  },
+  {
+   "id": "f0610",
+   "ok": true,
+   "reason": "Teaches that a dead god's leftover power can be shaped by belief"
+  },
+  {
+   "id": "f0565",
+   "ok": true,
+   "reason": "Teaches that Connection is a real, adjustable part of the magic"
+  },
+  {
+   "id": "f0701",
+   "ok": true,
+   "reason": "Teaches the Shards' agreement to stay apart and that it was often broken"
+  },
+  {
+   "id": "f0332",
+   "ok": true,
+   "reason": "Teaches that this metal magic is powered by a Shard"
+  },
+  {
+   "id": "f0809",
+   "ok": true,
+   "reason": "Teaches that oaths to a dead god still bind and control passage between realms"
+  },
+  {
+   "id": "f0114",
+   "ok": true,
+   "reason": "Teaches that even ancient returning champions can be ended by a made tool"
+  },
+  {
+   "id": "f0821",
+   "ok": true,
+   "reason": "Teaches that the narrator's world knows far more than the story's kingdom, so other societies exist"
+  },
+  {
+   "id": "f0458",
+   "ok": true,
+   "reason": "Teaches that the strength of a magic depends on location"
+  },
+  {
+   "id": "f0450",
+   "ok": true,
+   "reason": "Teaches that a magic can be tied to one land and its people"
+  },
+  {
+   "id": "f0452",
+   "ok": true,
+   "reason": "Teaches what seons are and that they are tied to a person's soul"
+  },
+  {
+   "id": "f0319",
+   "ok": true,
+   "reason": "Teaches a shared weakness of beings made by spike magic, usable by a Shard"
+  },
+  {
+   "id": "f0141",
+   "ok": false,
+   "reason": "duplicate of f0803: the lesson is that living beings are trapped and used as tools, with no cross-world point stated"
+  },
+  {
+   "id": "f0026",
+   "ok": true,
+   "reason": "Teaches that godhood on this world runs on a continuing magical supply"
+  },
+  {
+   "id": "f0768",
+   "ok": true,
+   "reason": "Teaches that spoken Commands, a magic idea seen elsewhere, work on this world and are preserved in scripture"
+  },
+  {
+   "id": "f0445",
+   "ok": false,
+   "reason": "duplicate of f0344: only lesson stated is that people can cross into the realm beside the physical one; the stamp is left unexplained"
+  },
+  {
+   "id": "f0683",
+   "ok": true,
+   "reason": "Flagged theory comparing how two worlds' magics react to opposing powers"
+  },
+  {
+   "id": "f0009",
+   "ok": true,
+   "reason": "Teaches Roshar's history and the origin of its relic weapons"
+  },
+  {
+   "id": "f0024",
+   "ok": true,
+   "reason": "Teaches how this magic works: fuel, cost and worded Commands"
+  },
+  {
+   "id": "f0603",
+   "ok": true,
+   "reason": "Teaches that a people from one book operate between worlds"
+  },
+  {
+   "id": "f0343",
+   "ok": true,
+   "reason": "Teaches what happens after death and that a soul can delay"
+  },
+  {
+   "id": "f0012",
+   "ok": true,
+   "reason": "Teaches that a god can be killed and names the killer"
+  },
+  {
+   "id": "f0341",
+   "ok": true,
+   "reason": "Teaches that a Shard holder's knowledge shapes what the power does"
+  },
+  {
+   "id": "f0195",
+   "ok": true,
+   "reason": "Teaches that Shards can combine into a new power"
+  },
+  {
+   "id": "f0569",
+   "ok": true,
+   "reason": "Teaches that a world's magical power may carry people between planets"
+  },
+  {
+   "id": "f0324",
+   "ok": true,
+   "reason": "Teaches that a godlike being can alter writing, so records cannot be trusted"
+  },
+  {
+   "id": "f0338",
+   "ok": true,
+   "reason": "Teaches that a piece of Shard power lives in people and underlies their ability"
+  },
+  {
+   "id": "f0370",
+   "ok": true,
+   "reason": "Teaches that two metal arts can combine in one person through inheritance"
+  },
+  {
+   "id": "f0542",
+   "ok": true,
+   "reason": "Teaches that travellers from other worlds trade and leave devices behind"
+  },
+  {
+   "id": "f0122",
+   "ok": true,
+   "reason": "Teaches what the Sleepless are and that they have watched since the old orders"
+  },
+  {
+   "id": "f0522",
+   "ok": true,
+   "reason": "Teaches that a sun and a planet's rotation govern where a magic is supplied"
+  },
+  {
+   "id": "f0500",
+   "ok": true,
+   "reason": "Teaches that the storyteller is present in the tale and addresses listeners beyond that world"
+  },
+  {
+   "id": "f0670",
+   "ok": true,
+   "reason": "Teaches that a soldier from one series travels to another's world as part of a group"
+  },
+  {
+   "id": "f0468",
+   "ok": true,
+   "reason": "Teaches that this magic can rewrite a soul and is matched to the individual"
+  },
+  {
+   "id": "f0870",
+   "ok": true,
+   "reason": "Teaches that a magic can be part of its users' bodies, so damage and repair carry over"
+  }
+ ]
+}
