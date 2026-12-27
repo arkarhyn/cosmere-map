@@ -1,0 +1,32 @@
+[
+ {
+  "id": "f0249",
+  "keep": true,
+  "set": {
+   "hint": "Shallan follows a lead into a hidden room full of keepsakes. Look past the comforts: what kind of things does its owner like to keep?",
+   "answer": "Mraize, of the Ghostbloods (a secret society), keeps trophies, among them a vial of pale sand. Later a green bird, called a chicken on Roshar, rides on his shoulder. These scenes do not name its kind, but readers of Sixth of the Dusk may wonder if it is an Aviar, a bird with powers of the mind. If so, living creatures are being carried between worlds.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Ghostbloods"
+   }
+  }
+ },
+ {
+  "id": "t0333",
+  "keep": true,
+  "set": {
+   "title": "From one island to a collector",
+   "hint": "One island has a secret, and one collector has a companion. What might they share?",
+   "answer": "Aviar, the birds of Patji, gain their powers of the mind from a tiny worm they take in. Mraize, on Roshar, keeps a green bird whose kind goes unsaid when it appears. If it is an Aviar, a gift that starts on one island has reached another world."
+  }
+ },
+ {
+  "id": "t0502",
+  "keep": true,
+  "set": {
+   "answer": "Mraize, keeper of the green bird, belongs to the Ghostbloods. On the Mistborn world, Kelsier, a hero long dead, leads a secret society of that name, which deals with many worlds. So a man who died in one series may well stand behind a collector in another."
+  }
+ }
+]

@@ -851,9 +851,9 @@
    "w05": "end",
    "w06": "end"
   },
-  "title": "From a small island to a collector",
-  "hint": "One small island has a secret, and one collector has a companion. What might they share?",
-  "answer": "Aviar, the birds of Patji, gain their powers of the mind from a tiny worm they take in. Mraize, on Roshar, keeps a green bird of a kind left unnamed. If it is an Aviar, a gift that starts on one small island has reached another world.",
+  "title": "From one island to a collector",
+  "hint": "One island has a secret, and one collector has a companion. What might they share?",
+  "answer": "Aviar, the birds of Patji, gain their powers of the mind from a tiny worm they take in. Mraize, on Roshar, keeps a green bird whose kind goes unsaid when it appears. If it is an Aviar, a gift that starts on one island has reached another world.",
   "class": "book",
   "sources": [
    {
@@ -2031,7 +2031,7 @@
   },
   "title": "One society, two worlds",
   "hint": "Think about which group the bird keeper belongs to, and who leads a group so named.",
-  "answer": "Mraize, keeper of the green bird, belongs to the Ghostbloods. On the Mistborn world, Kelsier, a hero long dead, leads that secret society, which deals with many worlds. So a man who died in one series may well stand behind a collector in another.",
+  "answer": "Mraize, keeper of the green bird, belongs to the Ghostbloods. On the Mistborn world, Kelsier, a hero long dead, leads a secret society of that name, which deals with many worlds. So a man who died in one series may well stand behind a collector in another.",
   "class": "book",
   "sources": [
    {
