@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0767",
+   "ok": false,
+   "reason": "plot and why: a moment of personal help between two characters; the only wider point, Wit's storytelling magic on Roshar, is already carried by f0202"
+  },
+  {
+   "id": "f0020",
+   "ok": true,
+   "reason": "An object made by one world's magic turns up on another, so things travel between worlds too"
+  },
+  {
+   "id": "f0843",
+   "ok": true,
+   "reason": "A rule of Taldain's magic: its limit can be stretched by strain, at a risk"
+  },
+  {
+   "id": "f0146",
+   "ok": true,
+   "reason": "Powers of rival Shards can be combined, not only opposed"
+  },
+  {
+   "id": "f0153",
+   "ok": true,
+   "reason": "The border between the Cognitive and Physical realms can be forced"
+  },
+  {
+   "id": "f0643",
+   "ok": true,
+   "reason": "Names the shared universe in-world and says Shadesmar links all its worlds"
+  },
+  {
+   "id": "f0701",
+   "ok": true,
+   "reason": "History of the Shards: a pact of non-interference and a warning about two sharing a world"
+  },
+  {
+   "id": "f0370",
+   "ok": true,
+   "reason": "How metal arts mix through inheritance, giving one person two of them"
+  },
+  {
+   "id": "f0104",
+   "ok": true,
+   "reason": "A bodily cost of using Roshar's transforming magic over a long time"
+  },
+  {
+   "id": "f0762",
+   "ok": true,
+   "reason": "History: ties a tune to how humans crossed to Roshar"
+  },
+  {
+   "id": "f0029",
+   "ok": true,
+   "reason": "Adds to how the Returned work: the single great Breath and the purpose behind their return"
+  },
+  {
+   "id": "f0682",
+   "ok": true,
+   "reason": "Raises where a holder of two opposed Shards may be heading"
+  },
+  {
+   "id": "f0842",
+   "ok": true,
+   "reason": "Hemalurgy can supply a mind itself, a deeper rule than the spike facts about control"
+  },
+  {
+   "id": "f0514",
+   "ok": true,
+   "reason": "The physical price of Taldain's magic, a base rule of that world's system"
+  },
+  {
+   "id": "f0193",
+   "ok": true,
+   "reason": "A Shard has a will of its own and can turn away its holder"
+  },
+  {
+   "id": "f0412",
+   "ok": true,
+   "reason": "Scholars from other worlds visit in person to test how local magic works"
+  },
+  {
+   "id": "f0509",
+   "ok": true,
+   "reason": "A power the traveller Hoid carries, shown on another world"
+  },
+  {
+   "id": "f0015",
+   "ok": true,
+   "reason": "A person and their abilities have crossed from Warbreaker's world to Roshar"
+  },
+  {
+   "id": "f0416",
+   "ok": true,
+   "reason": "Distant cultures remember the same two Shards under other names"
+  },
+  {
+   "id": "f0547",
+   "ok": true,
+   "reason": "A people from the Mistborn world now lives and works on a different one"
+  },
+  {
+   "id": "f0600",
+   "ok": true,
+   "reason": "How dragons, a people found across the Cosmere, are raised"
+  },
+  {
+   "id": "f0004",
+   "ok": true,
+   "reason": "First sign of a traveller being pursued across worlds"
+  },
+  {
+   "id": "f0307",
+   "ok": true,
+   "reason": "Allomancy can be fuelled by something other than swallowed metal"
+  },
+  {
+   "id": "f0349",
+   "ok": true,
+   "reason": "Access to a Shard depends on Connection, which can be engineered"
+  },
+  {
+   "id": "f0437",
+   "ok": true,
+   "reason": "Everyday goods cross between worlds, hinting at ordinary travel"
+  },
+  {
+   "id": "f0102",
+   "ok": true,
+   "reason": "Holders of Shards from separate series can communicate"
+  },
+  {
+   "id": "f0840",
+   "ok": true,
+   "reason": "How the inborn gift of Allomancy is awakened"
+  },
+  {
+   "id": "f0803",
+   "ok": true,
+   "reason": "Roshar's technology depends on captive living beings, a basic rule of fabrials"
+  },
+  {
+   "id": "f0564",
+   "ok": true,
+   "reason": "A spren from Roshar lives openly on another world"
+  },
+  {
+   "id": "f0571",
+   "ok": true,
+   "reason": "Warbreaker's Commands are used on another world, with the danger that brings"
+  },
+  {
+   "id": "f0453",
+   "ok": true,
+   "reason": "The basic working of Sel's drawn magic"
+  },
+  {
+   "id": "f0375",
+   "ok": true,
+   "reason": "Two metal arts combine to multiply power, a key interaction of the systems"
+  },
+  {
+   "id": "f0014",
+   "ok": true,
+   "reason": "Spren bonds are a general rule of Roshar, not only a knightly one"
+  },
+  {
+   "id": "f0005",
+   "ok": true,
+   "reason": "An early clue about the count of sixteen and past rulers, which bears on the history of the Shards"
+  },
+  {
+   "id": "f0111",
+   "ok": true,
+   "reason": "The Cognitive realm has its own societies and serves as a travel route"
+  },
+  {
+   "id": "f0461",
+   "ok": true,
+   "reason": "Two broken Shards are the source of Sel's magic"
+  },
+  {
+   "id": "f0550",
+   "ok": true,
+   "reason": "Links the traveller Hoid to the people who broke the original god"
+  },
+  {
+   "id": "f0030",
+   "ok": true,
+   "reason": "Shows a figure who bears on other books is centuries old and a founder of Breath lore"
+  },
+  {
+   "id": "f0195",
+   "ok": true,
+   "reason": "Shards can merge into a new power with its own nature, a threat beyond one world"
+  },
+  {
+   "id": "f0800",
+   "ok": true,
+   "reason": "A Shard can break itself apart, and the remains affect a world"
+  }
+ ]
+}

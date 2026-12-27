@@ -1,0 +1,188 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0319",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-fifty-four (author annotation, fetched); https://en.wikipedia.org/wiki/Mistborn:_The_Hero_of_Ages (encyclopedia)"
+  },
+  {
+   "id": "f0111",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.whathappened.fyi/books/oathbringer/chapter-114-summary and chapter-111-summary (chapter summaries, fetched)"
+  },
+  {
+   "id": "f0004",
+   "claim": true,
+   "too_early": false,
+   "support": "https://readingseconds.com/the-way-of-kings-chapter-summary/ and https://parapith.weebly.com/book-summaries/the-way-of-kings (chapter summaries, fetched)"
+  },
+  {
+   "id": "f0238",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.dalinar.com/oathbringer-ending-explained/ (fan article); https://en.wikipedia.org/wiki/Oathbringer (encyclopedia); readingseconds chapter summary"
+  },
+  {
+   "id": "f0029",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-fifty-eight (author site, fetched); https://en.wikipedia.org/wiki/Warbreaker"
+  },
+  {
+   "id": "f0250",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt of coppermind.net chapter 44 summary; brandonsanderson.com Warbreaker chapter 22 and prologue annotation (fetched)"
+  },
+  {
+   "id": "f0469",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.chakeira.com/the-emperors-soul/ (review with quotations); parapith summary; search excerpts naming the day; https://www.whathappened.fyi/books/oathbringer/ending-explained"
+  },
+  {
+   "id": "f0453",
+   "claim": true,
+   "too_early": false,
+   "support": "https://jayangeline.com/elantris-reod-magic-loss/ (article); brandonsanderson.com Elantris chapter 19 annotation"
+  },
+  {
+   "id": "f0680",
+   "claim": true,
+   "too_early": false,
+   "support": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/ (fan discussion, supports it as a theory)"
+  },
+  {
+   "id": "f0350",
+   "claim": null,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories; https://bookishgoblin.com/mistborn-secret-history-review-and-recap/; meta.audiosilo.app recap; several searches",
+   "note": "Could not confirm the attempt as worded or the stated reason for its failure: readable recaps give less, and one gives a different reason."
+  },
+  {
+   "id": "f0638",
+   "claim": true,
+   "too_early": null,
+   "support": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett (book highlights); review blog; search excerpts",
+   "note": "Facts confirmed; could not tell whether a book at this gate itself makes the identification of the planet, or it rests on inference or author statements."
+  },
+  {
+   "id": "f0149",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-126-summary (chapter summary; its count converts to the gate chapter)"
+  },
+  {
+   "id": "f0572",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt of coppermind.net page (only source found)"
+  },
+  {
+   "id": "f0802",
+   "claim": true,
+   "too_early": false,
+   "support": "https://en.wikipedia.org/wiki/Oathbringer; https://www.whathappened.fyi/books/oathbringer/chapter-109-summary and chapter-114-summary"
+  },
+  {
+   "id": "f0630",
+   "claim": true,
+   "too_early": null,
+   "support": "beerrantsandbooks review; storytellingdb.com/taldain/; search excerpts incl. faq.brandonsanderson.com",
+   "note": "Attribution confirmed by reviews and author-side pages; could not confirm that the books at this gate name the writer."
+  },
+  {
+   "id": "f0330",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb (book highlights, fetched)"
+  },
+  {
+   "id": "f0018",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/words-of-radiance; https://en.wikipedia.org/wiki/Words_of_Radiance; search excerpt of chapter 86 summary"
+  },
+  {
+   "id": "f0030",
+   "claim": true,
+   "too_early": false,
+   "support": "https://en.wikipedia.org/wiki/Warbreaker; brandonsanderson.com Warbreaker epilogue"
+  },
+  {
+   "id": "f0384",
+   "claim": true,
+   "too_early": false,
+   "support": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/ (chapter notes, fetched); audiosilo recap"
+  },
+  {
+   "id": "f0472",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/the-emperors-soul (summary, fetched)"
+  },
+  {
+   "id": "f0549",
+   "claim": true,
+   "too_early": false,
+   "support": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea; mattbramer.com chapter-by-chapter notes"
+  },
+  {
+   "id": "f0444",
+   "claim": true,
+   "too_early": false,
+   "support": "https://krenzcreative.org/cosmere/kelsier (fan companion, fetched); search excerpt of coppermind.net"
+  },
+  {
+   "id": "f0514",
+   "claim": true,
+   "too_early": false,
+   "support": "https://storytellingdb.com/taldain/ (fan article, fetched)"
+  },
+  {
+   "id": "f0003",
+   "claim": true,
+   "too_early": false,
+   "support": "brandonsanderson.com prologue text page; https://www.whathappened.fyi/books/words-of-radiance/chapter-104-summary and rhythm-of-war/chapters/chapter-94-summary; https://parapith.weebly.com/book-summaries/words-of-radiance"
+  },
+  {
+   "id": "f0332",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2 (book highlights, fetched)"
+  },
+  {
+   "id": "f0605",
+   "claim": true,
+   "too_early": false,
+   "support": "https://summaryhive.com/isles-of-the-emberdark-summary/ (summary); goodreads highlights (fetched)"
+  },
+  {
+   "id": "f0411",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning; recaptains.co.uk; manatoastmedia.com (summaries and article, fetched)"
+  },
+  {
+   "id": "f0195",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.dalinar.com/odium-and-retribution-explained/ and https://www.whathappened.fyi/books/wind-and-truth (fetched)"
+  },
+  {
+   "id": "f0517",
+   "claim": true,
+   "too_early": false,
+   "support": "https://storytellingdb.com/taldain/ (fan article, fetched)"
+  },
+  {
+   "id": "f0385",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/shadows-of-self; marloyonocruz.com chapter notes; search excerpt of coppermind.net summary for the later stage"
+  }
+ ]
+}

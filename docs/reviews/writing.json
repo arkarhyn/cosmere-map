@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0765",
+   "ok": true,
+   "reason": "Points at one scene without naming who is there; answer clear."
+  },
+  {
+   "id": "f0370",
+   "ok": true,
+   "reason": "Points at a specific scene; both terms explained."
+  },
+  {
+   "id": "f0571",
+   "ok": true,
+   "reason": "Specific pointer that does not name the mechanism; terms explained."
+  },
+  {
+   "id": "f0810",
+   "ok": true,
+   "reason": "Points at a name without saying what it matches; answer clear."
+  },
+  {
+   "id": "f0110",
+   "ok": true,
+   "reason": "Specific pointer that keeps the identity back; answer clear."
+  },
+  {
+   "id": "f0602",
+   "ok": true,
+   "reason": "Specific moment, asks without telling; term explained."
+  },
+  {
+   "id": "f0439",
+   "ok": true,
+   "reason": "Leaves the extent for the reader to recall; answer understandable."
+  },
+  {
+   "id": "f0458",
+   "ok": true,
+   "reason": "Points at a comparison without stating its outcome."
+  },
+  {
+   "id": "f0465",
+   "ok": true,
+   "reason": "Concrete detail to think about; terms explained."
+  },
+  {
+   "id": "f0520",
+   "ok": true,
+   "reason": "Points at the essay without naming the power or its act."
+  },
+  {
+   "id": "f0567",
+   "ok": true,
+   "reason": "Specific scene, result withheld; term explained."
+  },
+  {
+   "id": "f0623",
+   "ok": false,
+   "reason": "Answer uses 'shades' without explaining the term."
+  },
+  {
+   "id": "f0605",
+   "ok": false,
+   "reason": "Hint's unmapped setting and 'what would someone need to cross' imply the answer (a way of steering where there are no landmarks)."
+  },
+  {
+   "id": "f0522",
+   "ok": true,
+   "reason": "Specific detail, mechanism withheld; answer clear."
+  },
+  {
+   "id": "f0240",
+   "ok": true,
+   "reason": "Sample-level pointer; terms explained."
+  },
+  {
+   "id": "f0451",
+   "ok": false,
+   "reason": "Answer never gives the link that identifies the traveller with the speech habit the hint points to, so the conclusion is unclear."
+  },
+  {
+   "id": "f0421",
+   "ok": true,
+   "reason": "Points at the vision without naming anyone."
+  },
+  {
+   "id": "f0625",
+   "ok": true,
+   "reason": "Asks about the source without hinting at it; answer clear."
+  },
+  {
+   "id": "f0111",
+   "ok": true,
+   "reason": "Specific situation, means withheld; answer clear."
+  },
+  {
+   "id": "f0509",
+   "ok": true,
+   "reason": "Specific pointer; answer followable if slightly roundabout."
+  },
+  {
+   "id": "f0199",
+   "ok": true,
+   "reason": "Specific scene, errand withheld; terms explained."
+  },
+  {
+   "id": "f0732",
+   "ok": true,
+   "reason": "Points at absences without naming them; answer clear."
+  },
+  {
+   "id": "f0468",
+   "ok": true,
+   "reason": "Concrete object to think about; terms explained."
+  },
+  {
+   "id": "f0153",
+   "ok": true,
+   "reason": "Specific scene, discovery withheld; terms explained."
+  },
+  {
+   "id": "f0456",
+   "ok": true,
+   "reason": "Asks for the cause without suggesting it; answer clear."
+  },
+  {
+   "id": "f0469",
+   "ok": true,
+   "reason": "Specific lesson scene, content withheld."
+  },
+  {
+   "id": "f0301",
+   "ok": true,
+   "reason": "Points at one lesson without stating the limit."
+  },
+  {
+   "id": "f0342",
+   "ok": false,
+   "reason": "Hint already states the point: a holder of the power blunders and patches things up."
+  },
+  {
+   "id": "f0232",
+   "ok": true,
+   "reason": "Sample-level pointer; answer explains its terms."
+  },
+  {
+   "id": "f0452",
+   "ok": false,
+   "reason": "Hint asks why two named lights differ; the answer names neither and leaves the reader to work out which case is which."
+  },
+  {
+   "id": "f0444",
+   "ok": true,
+   "reason": "Asks why without suggesting the reason; term explained."
+  },
+  {
+   "id": "f0550",
+   "ok": true,
+   "reason": "Specific moment, words withheld; answer clear."
+  },
+  {
+   "id": "f0317",
+   "ok": true,
+   "reason": "Specific conversation, secret withheld; terms explained."
+  },
+  {
+   "id": "f0610",
+   "ok": true,
+   "reason": "Names the creature, not its origin; answer clear."
+  },
+  {
+   "id": "f0613",
+   "ok": true,
+   "reason": "Specific observation, motive withheld."
+  },
+  {
+   "id": "f0683",
+   "ok": true,
+   "reason": "Theory is marked, hint leaves the parallel open, answer clear."
+  },
+  {
+   "id": "f0542",
+   "ok": true,
+   "reason": "Specific character and object, origin withheld."
+  },
+  {
+   "id": "f0334",
+   "ok": false,
+   "reason": "The 'think like an accountant' cue implies the answer's balance-of-gain-and-loss point."
+  },
+  {
+   "id": "f0679",
+   "ok": true,
+   "reason": "Asks for the recipient without suggesting one; answer clear."
+  },
+  {
+   "id": "f0641",
+   "ok": true,
+   "reason": "Specific object, contents withheld; answer clear."
+  }
+ ]
+}
