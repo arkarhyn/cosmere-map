@@ -2552,67 +2552,67 @@
      "gate": {
       "w14": "prologue"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w01": "prelude"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w03": "prologue"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w24": "prologue"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w26": "2"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w28": "1"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w29": "1"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w30": "1"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w31": "prologue"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w27": "3"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     },
     {
      "gate": {
       "w32": "3"
      },
-     "text": "Gods and higher powers"
+     "text": "Powers and mysteries"
     }
    ]
   },
@@ -2961,6 +2961,30 @@
    "names": [
     {
      "gate": {
+      "w32": "3"
+     },
+     "text": "The storyteller"
+    },
+    {
+     "gate": {
+      "w32": "3"
+     },
+     "text": "The storyteller"
+    },
+    {
+     "gate": {
+      "w32": "3"
+     },
+     "text": "The storyteller"
+    },
+    {
+     "gate": {
+      "w32": "3"
+     },
+     "text": "The storyteller"
+    },
+    {
+     "gate": {
       "w01": "I-1"
      },
      "text": "Hoid"
@@ -2986,13 +3010,7 @@
     },
     {
      "gate": {
-      "w32": "12"
-     },
-     "text": "Hoid"
-    },
-    {
-     "gate": {
-      "w32": "3"
+      "w32": "end"
      },
      "text": "Hoid"
     }

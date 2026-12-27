@@ -1,0 +1,86 @@
+{
+ "facts": [
+  {
+   "id": "f0870",
+   "gate": {
+    "w24": "end",
+    "w25": "1"
+   },
+   "at": {
+    "work": "w25",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0450",
+   "kind": "magic",
+   "title": "A broken magic still has power",
+   "hint": "Early in The Hope of Elantris, people keep practising characters that do nothing. Notice what Matisse senses as they draw.",
+   "nudge": "Matisse is minding the children at night. Compare what the lines drawn in the air achieve with how they feel.",
+   "answer": "When a magic fails, its power need not be gone. While Aons (magic characters drawn in the air) are not working, Matisse can still feel a force raging behind their lines of light. So the fault can lie in the way through, with the power still pressing to get out.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0870": [
+   {
+    "w": 3,
+    "any": [
+     "matisse",
+     "matise",
+     "mattise"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "power behind",
+     "force behind",
+     "raging behind",
+     "behind the lines",
+     "power is still there",
+     "still has power"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "aon",
+     "aons",
+     "aondor",
+     "drawing characters",
+     "drawn symbols",
+     "lines of light"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "broken magic",
+     "not working",
+     "dont work",
+     "do nothing",
+     "failed magic",
+     "fails"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "feel",
+     "sense",
+     "practise",
+     "practice",
+     "children"
+    ]
+   }
+  ]
+ }
+}

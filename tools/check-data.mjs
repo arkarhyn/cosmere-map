@@ -12,6 +12,7 @@ const byId = (l, name) => { const m = new Map(); for (const o of l) { if (m.has(
 const works = byId(world.works, 'works'), places = byId(world.places, 'places'), sections = byId(world.sections, 'sections'),
   subjects = byId(world.subjects, 'subjects'), F = byId(facts, 'facts');
 byId(threads, 'threads');
+const order = world.works.map(w => w.id);
 const pos = (w, ch) => ch === 'end' ? Infinity : works.get(w).chapters.indexOf(ch);
 function gateOk(id, g, f = 'gate') {
   if (!g || !Object.keys(g).length) { err(id, `${f} missing`); return false; }
@@ -59,6 +60,9 @@ for (const f of facts) {
   if (f.status && words(f.status) > 8) err(f.id, 'status too long');
   for (const r of f.revisions || []) { revs++; if (rev.has(r.id)) err(r.id, 'duplicate id'); rev.add(r.id); if (gateOk(r.id, r.gate) && g && (!covers(r.gate, f.gate) || covers(f.gate, r.gate))) err(r.id, 'gate not later than its fact'); text(r.id, r, 'status', 8); text(r.id, r, 'text', 60); sourced(r.id, { class: f.class, ...r }); if (Object.values(r.gate || {}).some(c => c !== 'end') && !r.sources?.some(s => s.names_chapter)) err(r.id, 'chapter gate without a source naming the chapter'); }
   if (f.revisions?.length && !f.status) err(f.id, 'revised but no first status');
+  // the app shows the last stage met as the present one, so stages must stand in reading order
+  const rank = g => Object.entries(g || {}).filter(([w]) => works.has(w)).map(([w, ch]) => [order.indexOf(w), pos(w, ch)]).sort((a, b) => b[0] - a[0] || b[1] - a[1])[0] || [0, 0];
+  (f.revisions || []).forEach((r, i, l) => { if (!i) return; const [a, b] = [rank(l[i - 1].gate), rank(r.gate)]; if (b[0] < a[0] || (b[0] === a[0] && b[1] < a[1])) err(r.id, 'stage out of reading order'); });
   sourced(f.id, f);
   const h = norm(f.hint || ''); if (hints.has(h)) err(f.id, `same hint as ${hints.get(h)}`); hints.set(h, f.id);
   const k = keys[f.id]; if (!k || k.length < 3 || k.length > 7) err(f.id, 'needs 3 to 7 key groups'); else for (const x of k) if (![1, 2, 3].includes(x.w) || !x.any?.length) err(f.id, 'key group bad');

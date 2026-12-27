@@ -44,6 +44,28 @@
   "status": "Gave up their pact",
   "revisions": [
    {
+    "id": "r0100",
+    "gate": {
+     "w01": "end",
+     "w04": "20"
+    },
+    "status": "One is still acting",
+    "text": "Nale, a Herald, is active in the present, hunting new Radiants to prevent the return he feared. In the Everstorm he sees that his killings failed to stop it.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/edgedancer-reread-chapters-19-and-20/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://www.dalinar.com/edgedancer-novella-explained/"
+    }
+   },
+   {
     "id": "r0180",
     "gate": {
      "w01": "end",
@@ -68,28 +90,6 @@
      "claim": true,
      "gate": true,
      "url": "https://www.whathappened.fyi/books/wind-and-truth"
-    }
-   },
-   {
-    "id": "r0100",
-    "gate": {
-     "w01": "end",
-     "w04": "20"
-    },
-    "status": "One is still acting",
-    "text": "Nale, a Herald, is active in the present, hunting new Radiants to prevent the return he feared. In the Everstorm he sees that his killings failed to stop it.",
-    "sources": [
-     {
-      "url": "https://reactormag.com/edgedancer-reread-chapters-19-and-20/",
-      "via": "search",
-      "names_chapter": true
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://www.dalinar.com/edgedancer-novella-explained/"
     }
    }
   ],
@@ -525,33 +525,6 @@
   "status": "Abandoned their oaths, reason unknown",
   "revisions": [
    {
-    "id": "r0181",
-    "gate": {
-     "w01": "end",
-     "w08": "87"
-    },
-    "status": "The reason comes to light",
-    "text": "A vision shows what broke the knights. Imprisoning an ancient spren, Ba-Ado-Mishram, did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a future where Radiants destroy Roshar.",
-    "sources": [
-     {
-      "url": "https://reactormag.com/wind-and-truth-reread-chapters-86-and-87-interludes-13-and-14/",
-      "via": "search",
-      "names_chapter": true
-     },
-     {
-      "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
-      "via": "fetched",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
-    }
-   },
-   {
     "id": "r0101",
     "gate": {
      "w01": "end",
@@ -571,6 +544,33 @@
      "claim": true,
      "gate": true,
      "url": "https://www.sparknotesai.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/2be66295-f042-46dc-a051-260967db1888"
+    }
+   },
+   {
+    "id": "r0181",
+    "gate": {
+     "w01": "end",
+     "w08": "87"
+    },
+    "status": "The fuller reason comes to light",
+    "text": "A vision shows more of what broke the knights. Imprisoning an ancient spren, Ba-Ado-Mishram, did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a future where Radiants destroy Roshar.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/wind-and-truth-reread-chapters-86-and-87-interludes-13-and-14/",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+      "via": "fetched",
+      "names_chapter": false
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
     }
    }
   ],
@@ -1708,7 +1708,7 @@
   "title": "A plan to export Stormlight",
   "hint": "In Rhythm of War, Mraize lets Shallan see the long game of the Ghostbloods. What do they want that they cannot do?",
   "nudge": "Think about what Mraize wants from Shallan in the long run, and where the Ghostbloods' interests lie.",
-  "answer": "The Ghostbloods, a secret society, are searching for ways to carry Stormlight, a magical power kept in gems, away from Roshar. So one world's magic could matter far beyond it, and moving that power is a problem a secret society thinks worth solving.",
+  "answer": "The Ghostbloods, a secret society, are searching for ways to carry Stormlight, a magical power kept in gems, away from Roshar to other worlds. So one world's magic could matter far beyond it, and moving that power is a problem a secret society thinks worth solving.",
   "class": "book",
   "sources": [
    {
@@ -3302,8 +3302,8 @@
   "kind": "person",
   "title": "A blade that ends the deathless",
   "hint": "Near the end of Oathbringer, Moash is given an unusual golden knife. Look at it carefully before and after it is used.",
-  "nudge": "Follow Moash near the end. What is Moash handed, and whom does it lead to in the gardens?",
-  "answer": "Moash stabs Jezrien, now living as a beggar, with a golden knife set with a sapphire. Jezrien is a Herald, one of the champions who came back after earlier deaths, but this death appears to be final. So even the deathless can be ended, and someone has made a tool for doing it.",
+  "nudge": "Follow Moash near the end. What is Moash handed, whom does it lead to in the gardens, and what does the gem do?",
+  "answer": "Moash stabs Jezrien, now living as a beggar, with a golden knife set with a sapphire, and the sapphire takes on a glow, as if it has drawn something in. Jezrien is a Herald, one of the champions who came back after earlier deaths, but this death appears to be final. So even the deathless can be ended, and someone has made a tool for doing it.",
   "class": "book",
   "sources": [
    {
@@ -3495,10 +3495,10 @@
   "place": "p01",
   "subject": "e06",
   "kind": "person",
-  "title": "A god's servants are still around",
-  "hint": "The prelude of The Way of Kings follows one Herald walking away from a meeting place. Keep that Herald's name in mind.",
-  "nudge": "Think about the one whose eyes you see through in the prelude, and what thousands more years might bring.",
-  "answer": "Ancient servants of a god are still alive. Kalak, one of the ten immortal Heralds, has been living under the name Restares, and a secret society is hunting for Restares. So this world's ancient history has living witnesses, and some people very much want to find them.",
+  "title": "Another shares a Herald's trouble",
+  "hint": "The prelude of The Way of Kings follows one Herald walking away. Keep that name in mind, far into Rhythm of War.",
+  "nudge": "Listen to what Mraize says when handing Shallan a way to deal with Restares. Who else is in a similar state?",
+  "answer": "A Herald's strange condition is not unique. Restares is really Kalak, one of the ten immortal Heralds. Mraize, of a secret society called the Ghostbloods, explains that the society's leader is in a similar state and wants to learn from Kalak how to avoid Kalak's fate. So what binds an immortal here may bind others too.",
   "revisions": [],
   "sources": [
    {
@@ -3510,6 +3510,11 @@
     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "via": "fetched",
+    "names_chapter": true
    }
   ],
   "class": "book",
@@ -3518,7 +3523,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/"
+   "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+   "only": true
   },
   "x": -3
  },
@@ -3934,7 +3940,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://preservationandruin.tumblr.com/post/159753490902/words-of-radiance-part-2"
+   "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_18"
   },
   "x": 328
  },
@@ -4102,7 +4108,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.tor.com/2015/06/25/words-of-radiance-reread-chapter-44/"
+   "url": "https://17thshard.com/forums/topic/56204-zahel-playing-a-game",
+   "only": true
   },
   "x": 484
  },
@@ -4254,7 +4261,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://warrioreowynofrohan.tumblr.com/post/630731965495148545/stormlight-archive-epigraphs-6-the-diagram"
+   "url": "https://www.coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_85"
   },
   "x": -408
  },
@@ -4411,7 +4418,7 @@
   "title": "A God Beyond Harmony",
   "hint": "Around the time Wayne's old guilt comes out, listen to how Wayne talks about matters of faith.",
   "nudge": "Wayne knows the local religions well. Listen closely for which god Wayne turns to.",
-  "answer": "Some people believe in a power above the known gods. Wayne speaks of a God Beyond, a greater god of everything, above Harmony, who is the god of Wayne's world. So whether anything stands above the known gods, and what lies past death, are open questions.",
+  "answer": "Some people believe in a power above the known gods. Wayne speaks of a God Beyond, a greater god of everything, above Harmony, who is the god of Wayne's world. So even on a world whose god is known, whether anything stands above that god is an open question.",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-ten",
@@ -4438,7 +4445,7 @@
      "w33": "end"
     },
     "status": "Named on another world",
-    "text": "People in the haunted forests of another world also speak of a God Beyond who plans even disasters. So the same idea of a higher god appears on planets far apart.",
+    "text": "People in the haunted forests of another world also speak of a God Beyond. So the same idea of a higher god appears on planets far apart.",
     "sources": [
      {
       "url": "https://coppermind.net/wiki/Threnody",
@@ -4991,7 +4998,7 @@
   "gate": {
    "w14": "end",
    "w15": "end",
-   "w16": "15"
+   "w16": "end"
   },
   "at": {
    "work": "w16",
@@ -5002,7 +5009,7 @@
   "subject": "e0307",
   "kind": "magic",
   "title": "Power that teaches its holder",
-  "hint": "Read the headings about Rashek at the Well around chapter ten of The Hero of Ages. How ready was Rashek for what happened there?",
+  "hint": "Read the headings in The Hero of Ages about Rashek at the Well. How ready was Rashek for what happened there? The place is approximate.",
   "nudge": "Rashek had no training for this. Ask where the know-how came from, and who else might have been talking.",
   "answer": "When Rashek, the man who became the Lord Ruler, took up the power at the Well of Ascension, Rashek suddenly knew things nobody had taught, such as how the metal magics work. Some of this came with the power itself. Some was whispered by Ruin, the god of destruction. So a god's power can bring knowledge along, and not every source of it is a friend.",
   "class": "book",
@@ -5027,18 +5034,18 @@
   "id": "f0332",
   "gate": {
    "w14": "end",
-   "w16": "32"
+   "w16": "end"
   },
   "at": {
    "work": "w16",
    "ch": "32"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e0300",
   "kind": "magic",
   "title": "Magic fuelled by a god",
-  "hint": "In The Hero of Ages, read the heading above Elend's ball in a hostile city. It comments on one metal art.",
+  "hint": "In The Hero of Ages, one chapter heading comments on what a metal art takes in and gives out. The place is approximate.",
   "nudge": "Compare what goes into Allomancy with what comes out, and ask what could make up any difference.",
   "answer": "Some magic is powered by a god, not by the person using it. Allomancy, the art of burning swallowed metals, gives more than the user puts in, and the extra comes from Preservation, a god of this world. So this power draws on someone else’s strength.",
   "class": "book",
@@ -5193,20 +5200,20 @@
   "id": "f0336",
   "gate": {
    "w14": "end",
-   "w16": "53"
+   "w16": "57"
   },
   "at": {
    "work": "w16",
-   "ch": "53"
+   "ch": "57"
   },
   "approx": false,
   "place": "p20",
   "subject": "e0305",
   "kind": "shard",
   "title": "Two gods struck a bargain",
-  "hint": "Near chapter fifty-three of The Hero of Ages, the headings look far back at how matters once stood between Preservation and Ruin.",
-  "nudge": "Ask what limited each of the two powers, and where those limits came from.",
-  "answer": "Preservation and Ruin, the two gods of this world, made a pact. Preservation could not keep things perfect and unchanging, and Ruin could not destroy them completely. So even gods bargain, and a deal between gods can set the rules that a whole world lives under.",
+  "hint": "Around chapter fifty-seven of The Hero of Ages, watch what Vin learns about how matters once stood between Preservation and Ruin.",
+  "nudge": "Ask what each of the two gods gave the other, and what was promised in return.",
+  "answer": "Preservation and Ruin, the two gods of this world, struck a bargain. Ruin agreed to work with Preservation to create life, and in return Preservation promised that Ruin could one day destroy it all. So even gods make deals, and a deal between gods can set the rules a whole world lives under.",
   "class": "book",
   "sources": [
    {
@@ -5225,7 +5232,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+   "url": "https://readingseconds.com/the-hero-of-ages-chapter-summary/",
+   "only": true
   },
   "x": -273,
   "revisions": [
@@ -5233,7 +5241,7 @@
     "id": "r0954",
     "gate": {
      "w14": "end",
-     "w16": "55"
+     "w16": "end"
     },
     "status": "The bargain was broken",
     "text": "Preservation broke the pact, giving up most of its own mind to build a prison for Ruin. So one god can cheat another, and a god can give away part of itself.",
@@ -5258,18 +5266,18 @@
   "id": "f0338",
   "gate": {
    "w14": "end",
-   "w16": "60"
+   "w16": "end"
   },
   "at": {
    "work": "w16",
-   "ch": "54"
+   "ch": "end"
   },
   "approx": true,
   "place": "p20",
   "subject": "e0305",
   "kind": "shard",
   "title": "A trace of god in everyone",
-  "hint": "A heading past the middle of The Hero of Ages concerns how people were made. Compare what each maker put in.",
+  "hint": "A heading in The Hero of Ages concerns how people were made. Compare what each maker put in. The place is approximate.",
   "nudge": "Read the headings after the middle of the book, and ask what gives a person awareness, and where it came from.",
   "answer": "A trace of Preservation's own soul is what gives people awareness. Preservation and Ruin, the two gods of this world, both had a hand in making mankind. So a piece of a god lives in ordinary people, which helps explain why some of them can use power at all.",
   "class": "book",
@@ -5479,7 +5487,7 @@
   "title": "A traveller crosses the pool",
   "hint": "Early in the second part of Secret History, a newcomer reaches the Well in a strange craft. Watch what the newcomer does.",
   "nudge": "Kelsier gets into a scuffle with the visitor. Note what the visitor takes, and follow which way the visitor goes next.",
-  "answer": "Pools of power are doorways between the two sides of reality, and Hoid knows how to use one. Hoid arrives at the Well of Ascension, a pool of godly power, beats Kelsier in a scuffle, steps into the pool, crosses into the living world and takes a bead of metal. Some travellers clearly know these routes well.",
+  "answer": "A pool of power can be a doorway between the two sides of reality, and Hoid knows how to use this one. Hoid arrives at the Well of Ascension, a pool of godly power, beats Kelsier in a scuffle, steps into the pool, crosses into the living world and takes a bead of metal. At least one traveller clearly knows this route.",
   "class": "book",
   "sources": [
    {
@@ -5703,20 +5711,20 @@
   "id": "f0350",
   "gate": {
    "w14": "end",
-   "w22": "6-4",
+   "w22": "end",
    "w15": "end",
    "w16": "end"
   },
   "at": {
    "work": "w22",
-   "ch": "6-4"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e0305",
   "kind": "shard",
   "title": "The power will not destroy",
-  "hint": "In the last part of Secret History, watch Kelsier's first move once he holds what he was saving for someone else.",
+  "hint": "Late in Secret History, watch Kelsier's first move once he holds what he was saving for someone else. The place is approximate.",
   "nudge": "Kelsier swings at his old enemy with vast new strength. Notice what his new hands will not do.",
   "answer": "The power of Preservation will not destroy, even in angry hands. Holding that power, Kelsier at once tries to destroy Ruin, the god of destruction, and cannot. Each godly power like this has its own nature, which limits whoever holds it, however clever or angry they are.",
   "class": "book",
@@ -6848,10 +6856,10 @@
   "place": "p20",
   "subject": "e0311",
   "kind": "shard",
-  "title": "A forgotten god of many eyes",
-  "hint": "When Vin hears about old religions from Sazed, catch the one suited to someone who likes the night.",
+  "title": "An old god with a thousand eyes",
+  "hint": "When Sazed offers Vin a faith to suit someone who likes the night, listen for how its god was pictured.",
   "nudge": "Note the name of that faith's god, and how that god was pictured.",
-  "answer": "This world once held faiths that are now lost. Sazed, who collects them, tells Vin of one whose god had a thousand eyes. That god was called Trell.",
+  "answer": "Religions older than the Lord Ruler's empire have not been wholly forgotten. Sazed, who collects lost beliefs, tells Vin about one that honoured a god called Trell, pictured with a thousand eyes. So this world's past held other ideas about its gods, and those old names are worth remembering.",
   "class": "book",
   "sources": [
    {
@@ -7268,7 +7276,7 @@
   "place": "p20",
   "subject": "e0316",
   "kind": "open",
-  "title": "A god can be locked up",
+  "title": "The Well held a prisoner",
   "hint": "At the Well, Vin gives up the power. Listen to what comes immediately after.",
   "nudge": "Pay attention to the words Vin hears, and what they say about the speaker's situation until now.",
   "answer": "Something held at the Well of Ascension escapes when Vin releases the power, crying that it is free. The Well, a pool of liquid power, was connected to the captive's prison. So a being far greater than any ruler can be locked away, and can get out again.",
@@ -9594,7 +9602,7 @@
   "title": "Who is telling this story",
   "hint": "Think about the voice telling this tale. Who might be speaking, and how would they know it all?",
   "nudge": "Think back to the people December noticed early on. Watch how the voice telling the tale speaks of one of them.",
-  "answer": "The oddly dressed stranger December noticed at the inn is Hoid, who is telling this tale. Hoid is a storyteller who turns up across the Cosmere, the shared universe of these books. So this fairy tale belongs to that universe, and its narrator appears in it.",
+  "answer": "The oddly dressed stranger December noticed at the inn is the very person telling this tale. The teller also speaks to listeners far beyond December's world. So this fairy tale has a narrator who walks around inside it, and who carries it to an audience somewhere else.",
   "class": "book",
   "sources": [
    {
@@ -9632,10 +9640,10 @@
   "place": "p40",
   "subject": "e0502",
   "kind": "magic",
-  "title": "A sword that held living magic captive",
-  "hint": "Inside the giant demon, December finds a famous blade. What job has it been doing? The place is approximate.",
+  "title": "A sword that works as a lock",
+  "hint": "Inside the giant demon, December sees a famous blade. Think about its name, and about what it is doing there. The place is approximate.",
   "nudge": "Look at where the Ever-Slaying Sword is fixed, and ask why nobody has taken it away.",
-  "answer": "A made object can hold living magic captive. December sees the Ever-Slaying Sword, a blade fixed in the heart of the giant demon (a creature of magical power) called Megalith. It is more than a relic of an old victory: it is what held that vast being bound for centuries.",
+  "answer": "A weapon can be a prison. The Ever-Slaying Sword is fixed in the heart of Megalith, a giant demon (a creature of magical power). It is more than a relic of an old victory: it has held that vast being down for centuries. So on this world, a made object can keep living magic captive.",
   "class": "book",
   "sources": [
    {
@@ -11293,7 +11301,7 @@
   "title": "A song that led people across worlds",
   "hint": "A flute tune in Wind and Truth goes with this sailor's tale. Hear what its rhythm once did. The place is approximate.",
   "nudge": "Kaladin practises the tune early in Wind and Truth. Listen to Wit explain who followed its rhythm long ago, and where to.",
-  "answer": "In Wind and Truth, Kaladin plays a flute melody and then tells the tale of Derethil. Wit says the rhythm behind that tune once guided humans across the void, from their old world to Roshar. So a song on Roshar can reach back to a crossing between planets, and music can carry a people's memory of where they came from.",
+  "answer": "In Wind and Truth, Wit teaches Kaladin the flute, and Kaladin plays the first line of the Wandersail tune. Wit says this rhythm once guided humans across the void to Roshar. So a tune played on Roshar reaches back to a crossing between worlds, and music there is tied to how humans arrived.",
   "class": "book",
   "sources": [
    {
@@ -11305,6 +11313,11 @@
     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-4-summary",
+    "via": "fetched",
+    "names_chapter": true
    }
   ],
   "x": 300,
@@ -11313,7 +11326,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://reactormag.com/wind-and-truth-reread-chapters-109-112/"
+   "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-4-summary",
+   "only": true
   }
  },
  {
@@ -11507,10 +11521,10 @@
   "place": "p20",
   "subject": "e100",
   "kind": "shard",
-  "title": "A god who waits for consent",
-  "hint": "Consider what this world's own god might do about Miles, and why that does not happen.",
+  "title": "A god who will not force anyone",
+  "hint": "Miles carries something a god could use. Ask what this world's own god chooses not to do.",
   "nudge": "Miles wears metal that pierces the body. Think about what Sazed would have to be willing to do to someone, and what Sazed believes.",
-  "answer": "The author says Harmony, this world's god, does not take direct control of people unless they have given themselves to Harmony, as most kandra (a shapeshifting people) have. Even then, Harmony usually only nudges. So a god's own beliefs can limit what it does.",
+  "answer": "A god can choose to hold back. The author says the metal spikes in Miles would let Harmony, this world's god, influence Miles directly. Harmony believes free will is needed, and takes direct control only of those who have given themselves to Harmony, as most kandra (a shapeshifting people) have. Even then, Harmony usually just nudges.",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
@@ -11609,41 +11623,6 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Preservers"
-  }
- },
- {
-  "id": "f0735",
-  "class": "book",
-  "gate": {
-   "w24": "end",
-   "w25": "1"
-  },
-  "at": {
-   "work": "w25",
-   "ch": "1"
-  },
-  "approx": false,
-  "place": "p30",
-  "subject": "e0450",
-  "kind": "magic",
-  "title": "Mend the magic, mend the people",
-  "hint": "As the night ends, watch closely what happens to old cuts and to someone who cannot rise.",
-  "nudge": "Look at Matisse's cheek and at Dashe, at the moment the light returns around the city.",
-  "answer": "When the magic of Elantris is restored, old wounds close at once. Dashe, left in endless pain with a sword through the chest, rises healed. So damage to a magic was damage to the people bound to it, and repairing it repaired them. What looked like a permanent curse was a fault that could be fixed.",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "x": -1140,
-  "y": -35,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris"
   }
  },
  {
@@ -12679,5 +12658,41 @@
    "url": "https://parapith.weebly.com/book-summaries/white-sand",
    "only": true
   }
+ },
+ {
+  "id": "f0870",
+  "gate": {
+   "w24": "end",
+   "w25": "1"
+  },
+  "at": {
+   "work": "w25",
+   "ch": "1"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0450",
+  "kind": "magic",
+  "title": "A broken magic still has power",
+  "hint": "Early in The Hope of Elantris, people keep practising characters that do nothing. Notice what Matisse senses as they draw.",
+  "nudge": "Matisse is minding the children at night. Compare what the lines drawn in the air achieve with how they feel.",
+  "answer": "When a magic fails, its power need not be gone. While Aons (magic characters drawn in the air) are not working, Matisse can still feel a force raging behind their lines of light. So the fault can lie in the way through, with the power still pressing to get out.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+   "only": true
+  },
+  "x": -1140,
+  "y": -35
  }
 ]

@@ -15765,76 +15765,6 @@
    ]
   }
  ],
- "f0735": [
-  {
-   "w": 3,
-   "any": [
-    "dashe",
-    "dash",
-    "daash"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "matisse",
-    "sword in chest",
-    "stabbed",
-    "through the chest",
-    "hoed",
-    "endless pain",
-    "suffering"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "heal",
-    "healed",
-    "healing",
-    "heals",
-    "wounds",
-    "cured",
-    "cure",
-    "mend",
-    "mended",
-    "get better"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "restored",
-    "restoration",
-    "magic returns",
-    "light returns",
-    "elantris fixed",
-    "fixed",
-    "repaired",
-    "magic came back",
-    "fixing the magic"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "elantrians",
-    "elantris",
-    "shaod",
-    "people bound"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "curse",
-    "broken magic",
-    "damage",
-    "permanent",
-    "fault"
-   ]
-  }
- ],
  "f0736": [
   {
    "w": 3,
@@ -17524,6 +17454,59 @@
     "powerful",
     "talent",
     "gift"
+   ]
+  }
+ ],
+ "f0870": [
+  {
+   "w": 3,
+   "any": [
+    "matisse",
+    "matise",
+    "mattise"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "power behind",
+    "force behind",
+    "raging behind",
+    "behind the lines",
+    "power is still there",
+    "still has power"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "aon",
+    "aons",
+    "aondor",
+    "drawing characters",
+    "drawn symbols",
+    "lines of light"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "broken magic",
+    "not working",
+    "dont work",
+    "do nothing",
+    "failed magic",
+    "fails"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "feel",
+    "sense",
+    "practise",
+    "practice",
+    "children"
    ]
   }
  ]

@@ -1,0 +1,580 @@
+[
+ {
+  "id": "f0762",
+  "keep": true,
+  "set": {
+   "answer": "In Wind and Truth, Wit teaches Kaladin the flute, and Kaladin plays the first line of the Wandersail tune. Wit says this rhythm once guided humans across the void to Roshar. So a tune played on Roshar reaches back to a crossing between worlds, and music there is tied to how humans arrived.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-chapters-3-and-4/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-4-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-4-summary",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_18",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_18"
+   }
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://17thshard.com/forums/topic/56204-zahel-playing-a-game",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.tor.com/2016/06/16/words-of-radiance-reread-chapter-85/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_85",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Words_of_Radiance",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_85"
+   }
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "answer": "The Ghostbloods, a secret society, are searching for ways to carry Stormlight, a magical power kept in gems, away from Roshar to other worlds. So one world's magic could matter far beyond it, and moving that power is a problem a secret society thinks worth solving."
+  }
+ },
+ {
+  "id": "f0114",
+  "keep": true,
+  "set": {
+   "answer": "Moash stabs Jezrien, now living as a beggar, with a golden knife set with a sapphire, and the sapphire takes on a glow, as if it has drawn something in. Jezrien is a Herald, one of the champions who came back after earlier deaths, but this death appears to be final. So even the deathless can be ended, and someone has made a tool for doing it.",
+   "nudge": "Follow Moash near the end. What is Moash handed, whom does it lead to in the gardens, and what does the gem do?"
+  }
+ },
+ {
+  "id": "f0330",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "10"
+   },
+   "approx": true,
+   "hint": "Read the headings in The Hero of Ages about Rashek at the Well. How ready was Rashek for what happened there? The place is approximate."
+  }
+ },
+ {
+  "id": "f0332",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "32"
+   },
+   "approx": true,
+   "hint": "In The Hero of Ages, one chapter heading comments on what a metal art takes in and gives out. The place is approximate."
+  }
+ },
+ {
+  "id": "f0338",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "A heading in The Hero of Ages concerns how people were made. Compare what each maker put in. The place is approximate."
+  }
+ },
+ {
+  "id": "f0350",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "Late in Secret History, watch Kelsier's first move once he holds what he was saving for someone else. The place is approximate."
+  }
+ },
+ {
+  "id": "f0336",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "57"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "57"
+   },
+   "approx": false,
+   "hint": "Around chapter fifty-seven of The Hero of Ages, watch what Vin learns about how matters once stood between Preservation and Ruin.",
+   "nudge": "Ask what each of the two gods gave the other, and what was promised in return.",
+   "answer": "Preservation and Ruin, the two gods of this world, struck a bargain. Ruin agreed to work with Preservation to create life, and in return Preservation promised that Ruin could one day destroy it all. So even gods make deals, and a deal between gods can set the rules a whole world lives under.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://readingseconds.com/the-hero-of-ages-chapter-summary/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0954",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end"
+   }
+  }
+ },
+ {
+  "id": "f0322",
+  "keep": true,
+  "set": {
+   "title": "The Well held a prisoner"
+  }
+ },
+ {
+  "id": "f0344",
+  "keep": true,
+  "set": {
+   "answer": "A pool of power can be a doorway between the two sides of reality, and Hoid knows how to use this one. Hoid arrives at the Well of Ascension, a pool of godly power, beats Kelsier in a scuffle, steps into the pool, crosses into the living world and takes a bead of metal. At least one traveller clearly knows this route."
+  }
+ },
+ {
+  "id": "f0374",
+  "keep": true,
+  "set": {
+   "answer": "Some people believe in a power above the known gods. Wayne speaks of a God Beyond, a greater god of everything, above Harmony, who is the god of Wayne's world. So even on a world whose god is known, whether anything stands above that god is an open question."
+  }
+ },
+ {
+  "id": "r0972",
+  "keep": true,
+  "set": {
+   "text": "People in the haunted forests of another world also speak of a God Beyond. So the same idea of a higher god appears on planets far apart."
+  }
+ },
+ {
+  "id": "f0500",
+  "keep": true,
+  "set": {
+   "answer": "The oddly dressed stranger December noticed at the inn is the very person telling this tale. The teller also speaks to listeners far beyond December's world. So this fairy tale has a narrator who walks around inside it, and who carries it to an audience somewhere else."
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "title": "Another shares a Herald's trouble",
+   "at": {
+    "work": "w01",
+    "ch": "prelude"
+   },
+   "approx": false,
+   "hint": "The prelude of The Way of Kings follows one Herald walking away. Keep that name in mind, far into Rhythm of War.",
+   "nudge": "Listen to what Mraize says when handing Shallan a way to deal with Restares. Who else is in a similar state?",
+   "answer": "A Herald's strange condition is not unique. Restares is really Kalak, one of the ten immortal Heralds. Mraize, of a secret society called the Ghostbloods, explains that the society's leader is in a similar state and wants to learn from Kalak how to avoid Kalak's fate. So what binds an immortal here may bind others too.",
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0302",
+  "keep": true,
+  "set": {
+   "title": "An old god with a thousand eyes",
+   "hint": "When Sazed offers Vin a faith to suit someone who likes the night, listen for how its god was pictured.",
+   "answer": "Religions older than the Lord Ruler's empire have not been wholly forgotten. Sazed, who collects lost beliefs, tells Vin about one that honoured a god called Trell, pictured with a thousand eyes. So this world's past held other ideas about its gods, and those old names are worth remembering."
+  }
+ },
+ {
+  "id": "f0505",
+  "keep": true,
+  "set": {
+   "title": "A sword that works as a lock",
+   "hint": "Inside the giant demon, December sees a famous blade. Think about its name, and about what it is doing there. The place is approximate.",
+   "answer": "A weapon can be a prison. The Ever-Slaying Sword is fixed in the heart of Megalith, a giant demon (a creature of magical power). It is more than a relic of an old victory: it has held that vast being down for centuries. So on this world, a made object can keep living magic captive."
+  }
+ },
+ {
+  "id": "f0730",
+  "keep": true,
+  "set": {
+   "title": "A god who will not force anyone",
+   "hint": "Miles carries something a god could use. Ask what this world's own god chooses not to do.",
+   "answer": "A god can choose to hold back. The author says the metal spikes in Miles would let Harmony, this world's god, influence Miles directly. Harmony believes free will is needed, and takes direct control only of those who have given themselves to Harmony, as most kandra (a shapeshifting people) have. Even then, Harmony usually just nudges."
+  }
+ },
+ {
+  "id": "r0181",
+  "keep": true,
+  "set": {
+   "status": "The fuller reason comes to light",
+   "text": "A vision shows more of what broke the knights. Imprisoning an ancient spren, Ba-Ado-Mishram, did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a future where Radiants destroy Roshar."
+  }
+ },
+ {
+  "id": "f0735",
+  "drop": true
+ },
+ {
+  "id": "f0870",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+  "only": true
+ },
+ {
+  "id": "t0510",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "125",
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end"
+   }
+  }
+ },
+ {
+  "id": "t0001",
+  "keep": true,
+  "set": {
+   "answer": "The man the foreigners were seeking around a lake shares his name with a master storyteller in another book. If it is one man, he can somehow get from one world to another."
+  }
+ },
+ {
+  "id": "t0003",
+  "keep": true,
+  "set": {
+   "answer": "The weapon handed to Szeth matches the talking sword of Warbreaker. Someone or something carried it between worlds, along with all its dangers."
+  }
+ },
+ {
+  "id": "t0004",
+  "keep": true,
+  "set": {
+   "answer": "Shardblades sever the soul, and Nightblood has a mind and a voice. Each story has an early sword that is far more than sharp steel, a hint that weapons in these tales can reach past the body."
+  }
+ },
+ {
+  "id": "t0007",
+  "keep": true,
+  "set": {
+   "title": "More than mortal, at a price",
+   "answer": "Heralds are deathless champions, bound by a pact that most of them gave up. The Returned die, come back to be worshipped, and need a Breath each week. In both books, being more than mortal carries a burden."
+  }
+ },
+ {
+  "id": "t0008",
+  "keep": true,
+  "set": {
+   "answer": "Most of the Heralds left their pact, and much later the knights left their oaths. Both were guardians who walked away. The history of this world is shaped by promises that failed."
+  }
+ },
+ {
+  "id": "t0102",
+  "keep": true,
+  "set": {
+   "title": "Two from one world",
+   "answer": "The sword teacher Zahel and the guard captain Azure both seem to come from Warbreaker, and their sword training is linked. Two travellers from one world have turned up on Roshar."
+  }
+ },
+ {
+  "id": "t0103",
+  "keep": true,
+  "set": {
+   "title": "More than one writer",
+   "answer": "The reply in Words of Radiance was not the only letter from far off. A later letter in Oathbringer appears to come from Sazed, who holds two great powers. More than one knowing figure is writing across worlds."
+  }
+ },
+ {
+  "id": "t0124",
+  "keep": true,
+  "set": {
+   "answer": "The Stormfather who bonds Dalinar carries part of Tanavast, who once held Honor. That remnant went into the Stormfather when the power turned away from Tanavast. So part of a dead god lives on in a spren, a living idea."
+  }
+ },
+ {
+  "id": "t0130",
+  "keep": true,
+  "set": {
+   "hint": "An old walk away and a much later errand have something in common.",
+   "answer": "Kalak was one of those who walked away from the Oathpact, the pact binding the Heralds. Ages later, as Restares, that same Herald interests a secret society. So a figure from the very start of the story still matters now."
+  }
+ },
+ {
+  "id": "t0311",
+  "keep": true,
+  "set": {
+   "answer": "A dying voice on one world speaks of a few rulers out of sixteen, and on another the mists strike down exactly sixteen in a hundred. So the number seems built into things that reach beyond either world."
+  }
+ },
+ {
+  "id": "t0332",
+  "keep": true,
+  "set": {
+   "answer": "A god's power can gather as a liquid, as at the Well of Ascension. The glowing pool under Bilming is a doorway, held open by power that can be burned away. On this world, a pool of power is worth watching."
+  }
+ },
+ {
+  "id": "t0334",
+  "drop": true
+ },
+ {
+  "id": "t0400",
+  "keep": true,
+  "set": {
+   "hint": "Think about a speaking cube, then remember Ashe and what Ashe can do.",
+   "answer": "The living light inside the speaking cube is what Wit calls a seon, the same kind of thinking light that serves people in Elantris. Someone has carried seons to Roshar and uses them to pass messages."
+  }
+ },
+ {
+  "id": "t0420",
+  "keep": true,
+  "set": {
+   "answer": "The black sand that turns white near Stormlight, Roshar's magical light, behaves like the sand of this desert world, which changes color when its power is spent. The sand appears to have been carried from one world to another and used as a meter."
+  }
+ },
+ {
+  "id": "t0423",
+  "keep": true,
+  "set": {
+   "answer": "Ambition, a Shard (a piece of the original god) that Odium did away with, appears to be the source of the demons here. Its death set loose magical creatures, and this kingdom has built its life around some of that power."
+  }
+ },
+ {
+  "id": "t0424",
+  "keep": true,
+  "set": {
+   "answer": "Valor, which Hoid hunts, is one of the sixteen pieces of the original god that a knowledgeable traveller describes in the Mistborn books. So the trail leads to a peer of the great powers Ruin and Preservation."
+  }
+ },
+ {
+  "id": "t0425",
+  "keep": true,
+  "set": {
+   "answer": "December's visions happen in the Spiritual Realm, a third realm beside the physical world and the realm of thought, where Honor's power waits and the past can be learned. Possible futures can be lived there too."
+  }
+ },
+ {
+  "id": "t0443",
+  "keep": true,
+  "set": {
+   "answer": "Xisis, who trades favours for servants under the Crimson Sea, is the same kind of being as the one who holds Cultivation's divine power. Both are dragons. One strikes local bargains while the other wields a god's power, so dragons live at very different heights."
+  }
+ },
+ {
+  "id": "t0468",
+  "keep": true,
+  "set": {
+   "answer": "Nazh, who signed notes on drawings in Words of Radiance, appears much later aboard the ship Dynamic as a shade, a lingering spirit. So a familiar name can outlast a lifetime, and even death."
+  }
+ },
+ {
+  "id": "t0469",
+  "keep": true,
+  "set": {
+   "answer": "The one who holds Cultivation is a dragon from another world. Dragons grow up in human form, spending decades as people first to learn empathy. A dragon who takes a Shard, a piece of godhood, may carry that upbringing along."
+  }
+ },
+ {
+  "id": "t0472",
+  "keep": true,
+  "set": {
+   "title": "The same living magic, industrialised",
+   "answer": "TwinSoul bonds a bud of an aether, a living thing older than the breaking of the original god. The Dynamic, a later spaceship, gets its thrust from aether spores. A rare personal bond has a much later echo in space travel."
+  }
+ },
+ {
+  "id": "t0473",
+  "drop": true
+ },
+ {
+  "id": "t0484",
+  "keep": true,
+  "set": {
+   "title": "The dead, feared and employed",
+   "answer": "Shades, lingering spirits of the dead, are deadly in the Forests of Hell. On Nomad's planet there are shades too, kept sealed and put to work by the people of Beacon. What one group survives by fearing, another has learned to use."
+  }
+ },
+ {
+  "id": "t0502",
+  "keep": true,
+  "set": {
+   "answer": "The masked woman on Roshar works for the Ghostbloods, a secret society that Kelsier leads. The same group operates on the Mistborn world. So a man who died in one series gives orders that reach into another."
+  }
+ },
+ {
+  "id": "t0503",
+  "keep": true,
+  "set": {
+   "answer": "The Ghostbloods are still looking for ways to move Stormlight off Roshar. Moonlight carries bottled Dor, the power from the world of Elantris, far from its source. What the society wants for one power has already been done with another."
+  }
+ },
+ {
+  "id": "t0508",
+  "drop": true
+ },
+ {
+  "id": "t0511",
+  "keep": true,
+  "set": {
+   "answer": "Rayse says he has eliminated Ambition, another Shard (piece of the original god). Odium and Ambition fought in the star system of Threnody. The settlers in The Sunlit Man come from a culture of that place. One god's attack scarred the world their culture comes from."
+  }
+ },
+ {
+  "id": "t0513",
+  "keep": true,
+  "set": {
+   "answer": "TwinSoul carries a bud of an aether, a living thing older than the Shattering (the breaking of the original god). Midnight spores, from a spore sea, are a rogue form of aether. Both are the same kind of living magic: one a partner, one run wild."
+  }
+ },
+ {
+  "id": "t0530",
+  "keep": true,
+  "set": {
+   "hint": "Consider who gathers field notes among demons, and who appears in Jasnah's own short story.",
+   "answer": "Tyvneri, who coaxes a demon into talking about itself, is also the historian who appears in Jasnah's short story. One traveller links two very distant tales."
+  }
+ },
+ {
+  "id": "t0540",
+  "keep": true,
+  "set": {
+   "answer": "The word Wit once asked Dalinar about, Adonalsium, names the original godlike power. Dawnshard reveals that primal Commands were used to undo it. So Wit was asking a highprince about the being whose end lies behind the Shards, the pieces of godhood."
+  }
+ },
+ {
+  "id": "t0541",
+  "keep": true,
+  "set": {
+   "answer": "Khriss says sixteen people killed the god Adonalsium and each took a piece, called a Shard. Dawnshard adds that primal Commands, also called Dawnshards, were used to undo that god. One account tells who did it, the other what tool was used."
+  }
+ },
+ {
+  "id": "t0552",
+  "keep": true,
+  "set": {
+   "title": "Doors held by power",
+   "answer": "On Roshar and in the Mistborn books alike, there are fixed doorways that travellers from elsewhere use. One in the mountains is tied to a god, and one in Bilming lasts only while its power does. Such doors depend on what feeds them."
+  }
+ }
+]
