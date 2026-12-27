@@ -1,0 +1,189 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0545",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: parapith.weebly.com Tress summary (fan book summary), ch. 31"
+  },
+  {
+   "id": "f0251",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: 17thshard.com forum thread on the Middlefest scene; cached theoryland.com author Q&A page"
+  },
+  {
+   "id": "f0561",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: parapith.weebly.com Yumi summary; brandonsanderson.com Yumi chapter 4 excerpt"
+  },
+  {
+   "id": "f0154",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: reactormag.com ch. 112 reread as quoted on a fan forum; cached parapith Rhythm of War summary"
+  },
+  {
+   "id": "f0602",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: summaryhive.com Isles summary; goodreads.com highlights page"
+  },
+  {
+   "id": "f0626",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: madscientistbooks review; summaryhive.com Isles summary"
+  },
+  {
+   "id": "f0254",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: tor.com ch. 85 reread and 17thshard.com threads on the epigraph; cached en.wikipedia.org",
+   "note": "Confirmed only through paraphrasing excerpts; the exact wording of the passage was not seen."
+  },
+  {
+   "id": "f0471",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: brandonsanderson.com excerpt and deleted prologue; manatoastmedia.com article"
+  },
+  {
+   "id": "f0701",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: watchgameread.wordpress.com discussion of the epigraph letters"
+  },
+  {
+   "id": "f0453",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: brandonsanderson.com annotation ch. 19; jayangeline.com article"
+  },
+  {
+   "id": "f0247",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: parapith Oathbringer summary, recaptains review, theoryland author Q&A; search excerpt: coppermind.net and 17thshard on Zahel idiom"
+  },
+  {
+   "id": "f0620",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: newbookrecommendation.com summary and towerofstory review"
+  },
+  {
+   "id": "f0550",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: parapith.weebly.com Tress summary section 56; cached en.wikipedia.org Cosmere"
+  },
+  {
+   "id": "f0315",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: brandonsanderson.com annotation, Well of Ascension ch. 5"
+  },
+  {
+   "id": "f0437",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: parapith Lost Metal summary; search excerpt: coppermind.net Chouta"
+  },
+  {
+   "id": "f0149",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: parapith.weebly.com Rhythm of War summary ch. 113"
+  },
+  {
+   "id": "f0199",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: en.wikipedia.org Wind and Truth; dalinar.com article"
+  },
+  {
+   "id": "f0458",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: brandonsanderson.com annotation ch. 62"
+  },
+  {
+   "id": "f0460",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: manatoastmedia.com article; parapith and en.wikipedia.org Tress pages"
+  },
+  {
+   "id": "f0349",
+   "claim": null,
+   "too_early": false,
+   "support": "fetched/cached: bookishgoblin.com review, en.wikipedia.org; search excerpt: coppermind.net Ire orb",
+   "note": "One verb in the first sentence, about where the object came from, is not supported by any page or excerpt seen; the rest is confirmed."
+  },
+  {
+   "id": "f0505",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: insta.page summary, booksofbrilliance.com ending article, zachlaengert review"
+  },
+  {
+   "id": "f0250",
+   "claim": null,
+   "too_early": null,
+   "support": "fetched/cached: brandonsanderson.com Warbreaker ch. 22; searches for the Words of Radiance ch. 44 detail showed nothing on it",
+   "note": "The Stormlight-side detail the theory starts from was not seen on any permitted page or excerpt; the Warbreaker side is confirmed."
+  },
+  {
+   "id": "f0635",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: beerrantsandbooks review of Arcanum Unbounded; cached fan pages on how perpendicularities form"
+  },
+  {
+   "id": "f0468",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: brandonsanderson.com excerpt and Elantris glossary"
+  },
+  {
+   "id": "f0625",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: coppermind.net Sixth of the Dusk summary; cached goral.net.pl and summaryhive.com"
+  },
+  {
+   "id": "f0511",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: whathappened.fyi Wind and Truth summary; zachlaengert review"
+  },
+  {
+   "id": "f0416",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: parapith.weebly.com Bands of Mourning summary"
+  },
+  {
+   "id": "f0252",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: brandonsanderson.com Warbreaker Ars Arcanum, theoryland author Q&A, parapith Rhythm of War summary"
+  },
+  {
+   "id": "f0025",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched/cached: brandonsanderson.com Warbreaker prologue"
+  },
+  {
+   "id": "f0451",
+   "claim": null,
+   "too_early": null,
+   "support": "fetched/cached: brandonsanderson.com annotation ch. 4, theoryland author Q&A, parapith Way of Kings summary",
+   "note": "The sentence about how one of the foreigners talks (and the payment detail) was not seen; the identification itself and the Elantris habit are confirmed."
+  }
+ ]
+}

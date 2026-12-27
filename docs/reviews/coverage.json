@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0554",
+   "ok": true,
+   "reason": "Teaches that machines can cross between planets without any magic doorway."
+  },
+  {
+   "id": "f0681",
+   "ok": true,
+   "reason": "Labelled theory linking an island on one world to a Shard and its avatars, a cross-book connection."
+  },
+  {
+   "id": "f0230",
+   "ok": true,
+   "reason": "Cosmere history: an immortal Herald was still steering events long after the pact."
+  },
+  {
+   "id": "f0019",
+   "ok": true,
+   "reason": "Magic rule: there is a second route to the powers that needs no spren or oath."
+  },
+  {
+   "id": "f0520",
+   "ok": true,
+   "reason": "Shard behaviour: one Shard can close off a star system to outsiders."
+  },
+  {
+   "id": "f0114",
+   "ok": true,
+   "reason": "Magic rule: even a being that returns from death can be ended with the right tool."
+  },
+  {
+   "id": "f0351",
+   "ok": true,
+   "reason": "Cognitive Realm mechanics on another world: ordinary things have inner selves that respond to persuasion."
+  },
+  {
+   "id": "f0582",
+   "ok": true,
+   "reason": "Magic rule: Investiture can be drawn from a source and repurposed."
+  },
+  {
+   "id": "f0458",
+   "ok": true,
+   "reason": "Magic rule: the strength of an art can depend on distance from its focus."
+  },
+  {
+   "id": "f0196",
+   "ok": true,
+   "reason": "Sets the wider timeline: one world now passes time far more slowly than the rest."
+  },
+  {
+   "id": "f0370",
+   "ok": true,
+   "reason": "Magic system development: inherited metal arts combine in one person over generations."
+  },
+  {
+   "id": "f0324",
+   "ok": true,
+   "reason": "Shard power: an imprisoned god can alter writing and so steer belief."
+  },
+  {
+   "id": "f0510",
+   "ok": true,
+   "reason": "Shard and traveller lore: Valor's defences and a trail toward dragon worlds."
+  },
+  {
+   "id": "f0350",
+   "ok": true,
+   "reason": "Shard nature: a power's intent limits what its holder can do."
+  },
+  {
+   "id": "f0584",
+   "ok": true,
+   "reason": "Worlds and history: Scadrians have built outposts on other planets."
+  },
+  {
+   "id": "f0841",
+   "ok": true,
+   "reason": "Magic rule: power stored in an object makes it resist outside magic."
+  },
+  {
+   "id": "f0255",
+   "ok": true,
+   "reason": "Shows that an off-world scholar is collecting observations on many worlds, including this one."
+  },
+  {
+   "id": "f0626",
+   "ok": true,
+   "reason": "Interplanetary history: a local power becomes something outside worlds want."
+  },
+  {
+   "id": "f0315",
+   "ok": false,
+   "reason": "plot: only says one crew had not heard of one metal; it does not say what the metal does or connect it to anything in the wider Cosmere."
+  },
+  {
+   "id": "f0412",
+   "ok": true,
+   "reason": "Travellers: people study other worlds' magic in person (marked as a reader identification)."
+  },
+  {
+   "id": "f0103",
+   "ok": true,
+   "reason": "Shard history: three Shards bear on one world at once."
+  },
+  {
+   "id": "f0018",
+   "ok": true,
+   "reason": "Magic rule: a bonded spren can serve as a weapon, which reframes the old Blades."
+  },
+  {
+   "id": "f0521",
+   "ok": true,
+   "reason": "Magic mechanism: living plants store a Shard's power and release it with water."
+  },
+  {
+   "id": "f0701",
+   "ok": true,
+   "reason": "Shard history: the Shards agreed to stay apart and mostly did not."
+  },
+  {
+   "id": "f0700",
+   "ok": true,
+   "reason": "Magic rule: a mundane metal can block an Invested weapon."
+  },
+  {
+   "id": "f0587",
+   "ok": true,
+   "reason": "Magic rule: a person's Investiture can be harvested and burned as fuel."
+  },
+  {
+   "id": "f0416",
+   "ok": true,
+   "reason": "History and culture: separate peoples remember the same Shards under other names."
+  },
+  {
+   "id": "f0014",
+   "ok": true,
+   "reason": "Magic rule: spren bonds shape a whole people, not only knights."
+  },
+  {
+   "id": "f0768",
+   "ok": true,
+   "reason": "Carries the idea of Commands to another world, preserved inside scripture."
+  },
+  {
+   "id": "f0671",
+   "ok": true,
+   "reason": "Cross-book link: a weapon on one world came from imitating another world's magic."
+  },
+  {
+   "id": "f0514",
+   "ok": true,
+   "reason": "Magic rule: this world's art is paid for with bodily water."
+  },
+  {
+   "id": "f0183",
+   "ok": true,
+   "reason": "Realms: the third realm can be entered, holds a Shard's power and gives access to the past."
+  },
+  {
+   "id": "f0765",
+   "ok": true,
+   "reason": "Cross-series link: a traveller and a god from the books are in contact."
+  },
+  {
+   "id": "f0333",
+   "ok": true,
+   "reason": "Magic and Shards: an art carries the character of the god behind it."
+  },
+  {
+   "id": "f0439",
+   "ok": true,
+   "reason": "Cosmere history: some magic predates the Shattering."
+  },
+  {
+   "id": "f0169",
+   "ok": true,
+   "reason": "Cosmere origins: the Dawnshards, their part in creation and in undoing Adonalsium."
+  },
+  {
+   "id": "f0155",
+   "ok": false,
+   "reason": "duplicate of f0145, which already says Honor and Cultivation made the Sibling."
+  },
+  {
+   "id": "f0803",
+   "ok": true,
+   "reason": "Magic rule: fabrials work by holding spren captive."
+  },
+  {
+   "id": "f0024",
+   "ok": true,
+   "reason": "Magic mechanics: Awakening needs Breath, a Command and drained color."
+  },
+  {
+   "id": "f0021",
+   "ok": true,
+   "reason": "Shard remnants: a fragment of a dead god can still bond and give power."
+  }
+ ]
+}
