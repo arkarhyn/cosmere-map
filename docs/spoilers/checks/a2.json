@@ -1,250 +1,30 @@
 [
  {
-  "id": "f0201",
+  "id": "f0764",
   "keep": true,
   "set": {
-   "subject": "e0234",
-   "hint": "A girl in a tale climbs to see what her elders shut out. The teller may mean more than he says."
+   "answer": "Harmony, the god who rebuilt this world, admits to Wax that he made life there too easy for people. Even a god's kindness can have a cost. When a god remakes a world, the comfort built into it can shape how its people turn out."
   }
  },
  {
-  "id": "f0233",
+  "id": "f0626",
   "keep": true,
   "set": {
-   "nudge": "Szeth moves in impossible ways with no companion spren. Ask where that power comes from, if not from him."
+   "answer": "A small island's powers can draw the eyes of other planets. One of Dusk's Aviar, birds with powers of the mind, hides thoughts from predators that hunt by sensing them. The Ones Above, people from another planet, want what Aviar can give. So a local trick for survival becomes a prize in dealings between worlds."
   }
  },
  {
-  "id": "f0247",
+  "id": "f0736",
   "keep": true,
   "set": {
-   "gate": {
-    "w01": "end",
-    "w02": "I-6",
-    "w03": "end"
-   }
+   "answer": "Many names in this land are built from Aons, the written characters that also work magic. Each carries a meaning: Aeo, for one, is bravery, and a person can have an Aon of their own. So the script of a magic runs through everyday life. On other worlds too, watch names for traces of how power is understood."
   }
  },
  {
-  "id": "f0250",
+  "id": "f0737",
   "keep": true,
   "set": {
-   "answer": "Zahel passes the time tossing colored stones into a circle. Color is the fuel of magic on Nalthis, the world of Warbreaker. Travellers between worlds can settle into humble jobs for years while keeping old habits, so ordinary teachers deserve a second look."
+   "answer": "A demon here is magical power in the shape of a pigeon. The more Tyvneri talks with it, the more it acts like a person with its own wishes, and it accepts a name. So living power can seem to grow a self through contact with people. That is worth remembering wherever magic seems to think."
   }
- },
- {
-  "id": "f0253",
-  "keep": true,
-  "set": {
-   "answer": "Zahel says the Purelake, a vast shallow lake on Roshar, reminds him of home. His habits of speech point to Nalthis, the world of Warbreaker. Worldhoppers, people who cross between worlds, can miss the places they left."
-  }
- },
- {
-  "id": "f0305",
-  "keep": true,
-  "set": {
-   "answer": "Kelsier buys rumours from a street informant named Hoid. That is the name of a man wanted by travellers on Roshar, in The Stormlight Archive. If it is one man, he can move between worlds, playing small parts that are easy to miss."
-  }
- },
- {
-  "id": "f0314",
-  "keep": true,
-  "set": {
-   "answer": "People are being harmed by the mists: some die, some have fits and recover. For ages they seemed harmless. Why a power would strike some and spare others is an open question worth holding, because these mists may be far more than weather."
-  }
- },
- {
-  "id": "f0315",
-  "keep": true,
-  "set": {
-   "answer": "Vin learns of duralumin, an Allomantic metal unknown to the crew: it makes whatever else she is burning go off in one huge burst. That it stayed unknown so long suggests knowledge of magic here was tightly held. Magic charts in these books can grow."
-  }
- },
- {
-  "id": "f0320",
-  "keep": true,
-  "set": {
-   "gate": {
-    "w14": "end",
-    "w15": "27",
-    "w16": "end"
-   },
-   "answer": "Zane hears a voice he calls God, and pain makes it weaker. The Hero of Ages shows that Ruin, the god of destruction, can whisper to people pierced by metal spikes, which suggests Zane's voice was no delusion. Treat any voice claiming to be divine with care.",
-   "sources": [
-    {
-     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-twenty-seven/",
-     "via": "fetched",
-     "names_chapter": true
-    },
-    {
-     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-3-chapter-forty-one",
-     "via": "search",
-     "names_chapter": false
-    }
-   ],
-   "keys": [
-    {
-     "w": 3,
-     "any": [
-      "voice in his head",
-      "zane voice",
-      "hears a voice"
-     ]
-    },
-    {
-     "w": 2,
-     "any": [
-      "zane"
-     ]
-    },
-    {
-     "w": 2,
-     "any": [
-      "cutting",
-      "pain",
-      "cuts himself"
-     ]
-    },
-    {
-     "w": 1,
-     "any": [
-      "god",
-      "mad",
-      "madness"
-     ]
-    },
-    {
-     "w": 2,
-     "any": [
-      "ruin",
-      "spike",
-      "spiked"
-     ]
-    }
-   ]
-  }
- },
- {
-  "id": "f0321",
-  "keep": true,
-  "set": {
-   "answer": "The Well of Ascension, a pool of liquid power, lies beneath the capital: the Lord Ruler built over it. Power on this world can gather in one physical spot, so watch for other places where it pools."
-  }
- },
- {
-  "id": "f0322",
-  "keep": true,
-  "set": {
-   "gate": {
-    "w14": "end",
-    "w15": "epilogue"
-   }
-  }
- },
- {
-  "id": "f0323",
-  "keep": true,
-  "set": {
-   "gate": {
-    "w14": "end",
-    "w15": "epilogue"
-   },
-   "answer": "A bead of metal from the chamber turns Elend, who had no powers, into a Mistborn, someone who can burn every Allomantic metal. So power can be handed to a person in solid form, which raises the question of where else such metal exists."
-  }
- },
- {
-  "id": "f0330",
-  "keep": true,
-  "set": {
-   "subject": "e0317"
-  }
- },
- {
-  "id": "f0338",
-  "keep": true,
-  "set": {
-   "answer": "Both gods had a hand in making mankind, but a trace of Preservation's own soul is what gives people awareness. A piece of a god lives in ordinary people, which helps explain why some of them can use power at all.",
-   "keys": [
-    {
-     "w": 3,
-     "any": [
-      "soul",
-      "sliver",
-      "piece",
-      "trace"
-     ]
-    },
-    {
-     "w": 3,
-     "any": [
-      "people",
-      "mankind",
-      "humans"
-     ]
-    },
-    {
-     "w": 2,
-     "any": [
-      "preservation"
-     ]
-    },
-    {
-     "w": 2,
-     "any": [
-      "created",
-      "made",
-      "creation"
-     ]
-    },
-    {
-     "w": 1,
-     "any": [
-      "sentience",
-      "awareness"
-     ]
-    }
-   ]
-  }
- },
- {
-  "id": "f0341",
-  "keep": true,
-  "set": {
-   "hint": "Near the very end, a lifetime of collected study is suddenly put to practical use."
-  }
- },
- {
-  "id": "f0352",
-  "keep": true,
-  "set": {
-   "answer": "Gemmel, who taught Kelsier, knows things about him and about a secret metal that he could hardly have learned on his own. Ruin, the god of destruction, seems to have been steering him. A god can guide events through a damaged person, long before anyone knows it exists."
-  }
- },
- {
-  "id": "f0375",
-  "keep": true,
-  "set": {
-   "nudge": "Besides being a thug with a gun, what is Miles? Ask how his healing can outlast anything he could have stored up.",
-   "answer": "Miles can burn gold and store health in gold. Burning his own charged metal multiplies what was stored, called compounding, so he heals almost any wound. The trick that made the Lord Ruler seem immortal can now come by birth to an ordinary lawbreaker."
-  }
- },
- {
-  "id": "t0300",
-  "keep": true,
-  "set": {
-   "answer": "Hoid is wanted by foreigners on Roshar, and a Hoid sells rumours to Kelsier on the Mistborn world. These are separate planets, so if it is one man, he has a way to travel between them."
-  }
- },
- {
-  "id": "f0318",
-  "drop": true
- },
- {
-  "id": "f0326",
-  "drop": true
- },
- {
-  "id": "t0302",
-  "drop": true
  }
 ]

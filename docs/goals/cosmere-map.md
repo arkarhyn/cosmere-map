@@ -121,7 +121,7 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - Fewer facts: King Lopen the First of Alethkar (0). Two agents looked separately and found nothing sourced that teaches about the wider Cosmere.
 - Fewer facts: The Girl Who Looked Up (1). Two agents looked separately; a second one would be padding.
 - Fewer facts: The Dog and the Dragon (1). Several agents looked; the second fact had no page that supports it and was dropped.
-- Early days: The Fires of December (12 facts, 2 chapters). Few pages we may read name its chapters: the publisher site forbids automated
+- Early days: The Fires of December (9 facts, 2 chapters). Few pages we may read name its chapters: the publisher site forbids automated
   reading and the press extract refused us, so those were not used, nor copies of them. The other facts wait for the end of the book.
 - Map: "1x" is one map unit per pixel, "2x" is two. Stars closer than a fingertip are gathered into a numbered cluster of what is
   already visible to the reader. With more than 12 threads drawn, only the picked star's threads stay bright.
