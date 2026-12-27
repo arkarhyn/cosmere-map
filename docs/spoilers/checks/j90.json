@@ -1,0 +1,225 @@
+[
+ {
+  "id": "f0110",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/oathbringer"
+ },
+ {
+  "id": "f0154",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/93576-odium-wont-just-let-szeth-keep-it/page/2/"
+ },
+ {
+  "id": "f0180",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/203608754-wind-and-truth/58660892-austin-castorino/f4bf1e24-74a5-41ef-89ca-496e495367fb"
+ },
+ {
+  "id": "f0230",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
+  "set": {
+   "answer": "Restares, who led a secret society, turns out to be Kalak, one of the ten immortal Heralds who walked away from their pact. That society wanted an ancient enemy to return. So the Heralds did not simply leave history: one was still steering people's plans thousands of years later."
+  }
+ },
+ {
+  "id": "f0247",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/words-of-radiance-reread-chapter-18/",
+  "only": true
+ },
+ {
+  "id": "f0250",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://17thshard.com/forums/topic/56204-zahel-playing-a-game",
+  "only": true
+ },
+ {
+  "id": "f0251",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27"
+ },
+ {
+  "id": "f0300",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/mistborn-the-final-empire"
+ },
+ {
+  "id": "f0311",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Terrisman",
+  "set": {
+   "gate": {
+    "w14": "end"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "Watch how Sazed behaves as a steward. Ask why a Terrisman is so practised at it. The place is approximate.",
+   "answer": "The Lord Ruler's empire shaped people as well as land. Sazed, a steward from Terris, belongs to a people who were deliberately bred to be docile servants, and it was the Lord Ruler who directed that breeding. So a ruler with godlike power can remake a whole people to suit an empire.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-ten-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sazed?oldid=5977",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-sixteen-part-two",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0385",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+ },
+ {
+  "id": "f0411",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+ },
+ {
+  "id": "f0455",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/elantris",
+  "set": {
+   "title": "A pool that brings release",
+   "answer": "The drawn magic of Elantris has failed, yet on the mountain above the city lies a strange pool. An Elantrian lost to endless pain is put into it, dissolves and is released. So the drawn symbols are not the only wonder on this world: even someone who seemed unable to die can be freed."
+  }
+ },
+ {
+  "id": "f0468",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/16131932-the-emperor-s-soul/86935885-raghad"
+ },
+ {
+  "id": "f0510",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+  "set": {
+   "answer": "Hoid, the narrator, is hunting for Valor, a Shard (a piece of godhood). He learns that Valor's forbidden temple, which he walked into, set him on fire and burned him to death, though he came back. The temple's artwork narrows the hunt to three worlds once ruled by dragons, ancient and powerful beings. So a Shard's defences can bring down even Hoid."
+  }
+ },
+ {
+  "id": "f0511",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever"
+ },
+ {
+  "id": "f0547",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+  "set": {
+   "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve buyers. Hoid remarks that Sazed, the god also called Harmony, released all of Ulaam's kind. So a great change for a whole Mistborn people is mentioned here, on a quite different world."
+  }
+ },
+ {
+  "id": "f0583",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+  "set": {
+   "answer": "The settlers are an offshoot of a culture from another world, one that Nomad knows. Names that sound like virtues are one of its customs. Nomad recalls that its people can rise after death as shades, restless spirits without memories, and wonders about these settlers. So peoples of the Cosmere move between worlds and take their customs along."
+  }
+ },
+ {
+  "id": "f0589",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+ },
+ {
+  "id": "f0600",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/"
+ },
+ {
+  "id": "f0606",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+  "only": true
+ },
+ {
+  "id": "f0732",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap"
+ },
+ {
+  "id": "f0804",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+  "set": {
+   "answer": "Ba-Ado-Mishram, one of the Unmade (ancient, mighty spren, or living ideas), was Connected, tied in spirit, to the singers, the native people of Roshar, and gave them powerful forms. When humans captured Mishram, the singers lost part of themselves. So a spiritual tie can reach a whole people, and cutting it can damage them deeply."
+  }
+ },
+ {
+  "id": "f0806",
+  "keep": true,
+  "set": {
+   "answer": "Nomad measures Investiture, the power behind magic, in BEUs, or Breath Equivalent Units. Breath is the life force that people trade in Warbreaker. So travellers have a common scale for comparing power from any world, which suggests that these magics are forms of one substance that can be counted."
+  }
+ },
+ {
+  "id": "r0540",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w28": "15",
+    "w03": "end",
+    "w30": "end"
+   }
+  }
+ }
+]

@@ -2077,7 +2077,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   "url": "https://www.17thshard.com/forums/topic/93576-odium-wont-just-let-szeth-keep-it/page/2/"
   },
   "x": 345
  },
@@ -2266,7 +2266,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.whathappened.fyi/books/wind-and-truth/chapter-2-summary"
+   "url": "https://www.goodreads.com/notes/203608754-wind-and-truth/58660892-austin-castorino/f4bf1e24-74a5-41ef-89ca-496e495367fb"
   },
   "x": -365
  },
@@ -3280,7 +3280,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Vivenna"
+   "url": "https://parapith.weebly.com/book-summaries/oathbringer"
   },
   "x": 104
  },
@@ -3531,7 +3531,7 @@
   "title": "A Herald behind a secret society",
   "hint": "The prelude of The Way of Kings follows one Herald walking away. Keep that name in mind, far into Rhythm of War.",
   "nudge": "Shallan is sent after a man called Restares. Think about which society he led, and who he turns out to be.",
-  "answer": "Restares, who led the secret Sons of Honor, turns out to be Kalak, one of the ten immortal Heralds who walked away from their pact. That society wanted the return of the Voidbringers, an ancient enemy. So the Heralds did not simply leave history: one was still steering people's plans thousands of years later.",
+  "answer": "Restares, who led a secret society, turns out to be Kalak, one of the ten immortal Heralds who walked away from their pact. That society wanted an ancient enemy to return. So the Heralds did not simply leave history: one was still steering people's plans thousands of years later.",
   "revisions": [],
   "sources": [
    {
@@ -3556,8 +3556,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
-   "only": true
+   "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/"
   },
   "x": -3
  },
@@ -3973,7 +3972,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_18"
+   "url": "https://reactormag.com/words-of-radiance-reread-chapter-18/",
+   "only": true
   },
   "x": 328
  },
@@ -5997,7 +5997,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning"
+   "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
   },
   "x": 466
  },
@@ -6848,7 +6848,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-eight-part-two"
+   "url": "https://parapith.weebly.com/book-summaries/mistborn-the-final-empire"
   },
   "x": 109
  },
@@ -7066,26 +7066,36 @@
  {
   "id": "f0311",
   "gate": {
-   "w14": "10"
+   "w14": "end"
   },
   "at": {
    "work": "w14",
-   "ch": "10"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e0312",
   "kind": "place",
   "title": "A people bred to serve",
-  "hint": "Watch how Sazed behaves as a steward. Ask why a Terrisman is so practised at it.",
+  "hint": "Watch how Sazed behaves as a steward. Ask why a Terrisman is so practised at it. The place is approximate.",
   "nudge": "Think about how Terris stewards are produced, and who decided that they should serve.",
-  "answer": "The Lord Ruler's empire shaped people as well as land. Sazed, a steward from Terris, belongs to a servant people who were deliberately bred to be humble and obedient, and it was the Lord Ruler who directed that breeding. So a ruler with godlike power can remake a whole people to suit an empire.",
+  "answer": "The Lord Ruler's empire shaped people as well as land. Sazed, a steward from Terris, belongs to a people who were deliberately bred to be docile servants, and it was the Lord Ruler who directed that breeding. So a ruler with godlike power can remake a whole people to suit an empire.",
   "class": "book",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-ten-part-two/",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Sazed?oldid=5977",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-sixteen-part-two",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -1532,
@@ -7093,7 +7103,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-ten-part-two"
+   "url": "https://coppermind.net/wiki/Terrisman"
   },
   "x": 213
  },
@@ -7664,10 +7674,10 @@
   "place": "p30",
   "subject": "e0454",
   "kind": "place",
-  "title": "A power that did not fail",
+  "title": "A pool that brings release",
   "hint": "Follow Raoden, Galladon and Karata up out of the city. What waits where the path ends?",
   "nudge": "Watch what happens to the suffering person who is lowered into the still liquid.",
-  "answer": "The drawn magic of Elantris has failed, yet a pool above the city still has power. A suffering Elantrian, lost to endless pain, is lowered into its strange liquid, dissolves and is released. So this world holds another source of magic that did not break with the first, and it can free someone who seemed unable to die.",
+  "answer": "The drawn magic of Elantris has failed, yet on the mountain above the city lies a strange pool. An Elantrian lost to endless pain is put into it, dissolves and is released. So the drawn symbols are not the only wonder on this world: even someone who seemed unable to die can be freed.",
   "class": "book",
   "sources": [
    {
@@ -8098,8 +8108,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
-   "only": true
+   "url": "https://www.goodreads.com/notes/16131932-the-emperor-s-soul/86935885-raghad"
   },
   "x": -1399
  },
@@ -8388,7 +8397,8 @@
     "id": "r0540",
     "gate": {
      "w28": "15",
-     "w03": "end"
+     "w03": "end",
+     "w30": "end"
     },
     "status": "The wizard came from Nalthis",
     "text": "The narrator says the wizard was an off-worlder from Nalthis. So a visitor from a world by that name has traded a device to a sailor on this one.",
@@ -8502,7 +8512,7 @@
   "title": "A kandra far from home",
   "hint": "While Hoid tries to draw a map, he remarks on the past of the ship surgeon's people. Whose name comes up?",
   "nudge": "Talk of curses drifts to Ulaam's relatives. Listen for a name from the Mistborn books.",
-  "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve buyers. Hoid remarks that Sazed, the god also called Harmony, released all of Ulaam's kind. So a kandra is now free to live and work on another world.",
+  "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve buyers. Hoid remarks that Sazed, the god also called Harmony, released all of Ulaam's kind. So a great change for a whole Mistborn people is mentioned here, on a quite different world.",
   "class": "book",
   "sources": [
    {
@@ -9048,7 +9058,7 @@
   "title": "Settlers whose dead may linger",
   "hint": "Zeal, Rebeke and their neighbours carry names that sound like virtues. Why does that custom feel familiar to Nomad?",
   "nudge": "As Nomad and Aux fly toward the second city, listen to their talk of names, clothes and the dead.",
-  "answer": "The settlers are Threnodites, an offshoot of a culture from the world Threnody. Names that sound like virtues are a Threnodite custom, so Nomad has met the style before. Under the right conditions their dead can also rise as shades, restless spirits without memories. So a people can carry its customs, and the strange fate of its dead, to a new planet.",
+  "answer": "The settlers are an offshoot of a culture from another world, one that Nomad knows. Names that sound like virtues are one of its customs. Nomad recalls that its people can rise after death as shades, restless spirits without memories, and wonders about these settlers. So peoples of the Cosmere move between worlds and take their customs along.",
   "class": "book",
   "sources": [
    {
@@ -9280,8 +9290,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-   "only": true
+   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
   },
   "x": 1464
  },
@@ -9360,7 +9369,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha"
+   "url": "https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/"
   },
   "x": 1062
  },
@@ -9824,7 +9833,7 @@
   "title": "A trail toward dragon worlds",
   "hint": "In the epilogue, the narrator works out what happened at a doorway. Where does the hunt go next?",
   "nudge": "Follow what Hoid learns about the temple's defenses, and what the artwork on the temple gives away.",
-  "answer": "Hoid, the narrator, is hunting for Valor, a Shard (a piece of godhood). He learns that he died by walking into Valor's forbidden temple, whose protections set him on fire, and then rebuilt himself. The temple's artwork narrows the hunt to three worlds once ruled by dragons, ancient and powerful beings. So a Shard's defences can bring down even Hoid.",
+  "answer": "Hoid, the narrator, is hunting for Valor, a Shard (a piece of godhood). He learns that Valor's forbidden temple, which he walked into, set him on fire and burned him to death, though he came back. The temple's artwork narrows the hunt to three worlds once ruled by dragons, ancient and powerful beings. So a Shard's defences can bring down even Hoid.",
   "class": "book",
   "sources": [
    {
@@ -9890,7 +9899,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+   "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever"
   },
   "x": 33
  },
@@ -11681,7 +11690,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Preservers"
+   "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap"
   }
  },
  {
@@ -12164,7 +12173,7 @@
   "title": "One prisoner, a whole people dimmed",
   "hint": "In a memory from years ago, a young scholar hears an old account of what happened when one great enemy was taken.",
   "nudge": "Follow Venli's past. Which of the Unmade is the account about, and what followed for the singers?",
-  "answer": "Ba-Ado-Mishram, one of the Unmade (ancient, mighty spren, or living ideas), was Connected, tied in spirit, to all the singers, the native people of Roshar, and gave them powerful forms. When humans captured Mishram, the singers lost part of themselves. So a spiritual tie can reach a whole people, and cutting it can damage them deeply.",
+  "answer": "Ba-Ado-Mishram, one of the Unmade (ancient, mighty spren, or living ideas), was Connected, tied in spirit, to the singers, the native people of Roshar, and gave them powerful forms. When humans captured Mishram, the singers lost part of themselves. So a spiritual tie can reach a whole people, and cutting it can damage them deeply.",
   "class": "book",
   "sources": [
    {
@@ -12204,7 +12213,7 @@
   "title": "Power counted in Breaths",
   "hint": "The traveller keeps a running total of what he has left. Look at the name of the unit he counts in. The place is approximate.",
   "nudge": "When Nomad reckons up stored power and the sunhearts, what are the letters in BEU short for, and where have you met that first word?",
-  "answer": "Nomad measures Investiture, the power behind magic, in BEUs, or Breath Equivalent Units. Breath is the life force people trade on Nalthis, the world of Warbreaker. So travellers have a common scale for comparing power from any world, which suggests that these magics are forms of one substance that can be counted.",
+  "answer": "Nomad measures Investiture, the power behind magic, in BEUs, or Breath Equivalent Units. Breath is the life force that people trade in Warbreaker. So travellers have a common scale for comparing power from any world, which suggests that these magics are forms of one substance that can be counted.",
   "class": "book",
   "sources": [
    {
