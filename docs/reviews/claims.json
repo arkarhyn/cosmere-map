@@ -7,7 +7,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://theoryland.com/intvmain.php?i=1120",
-   "note": "Author statements: Vasher had been to Roshar before making Nightblood; the imitation of a Shardblade with another magic system was intentional."
+   "note": "Author statements: Vasher had been to Roshar before making Nightblood; the imitation of a Shardblade with another magic system was intentional.",
+   "rejudged": true
   },
   {
    "id": "f0243",
@@ -47,7 +48,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://storytellingdb.com/sel-cosmere/",
-   "note": "Danger of Sel's Cognitive Realm and the Dor as cause confirmed by this guide and by an author statement on Theoryland. The wording of the Arcanum Unbounded essay itself was not seen."
+   "note": "Danger of Sel's Cognitive Realm and the Dor as cause confirmed by this guide and by an author statement on Theoryland. The wording of the Arcanum Unbounded essay itself was not seen.",
+   "rejudged": true
   },
   {
    "id": "f0006",
@@ -71,7 +73,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
-   "note": "Summary: the two Oathgate spren say Honor ordered no travel to or from Shadesmar."
+   "note": "Summary: during the final battle Shallan approaches the two Oathgate spren, who say Honor ordered no travel to or from Shadesmar.",
+   "rejudged": true
   },
   {
    "id": "f0567",
@@ -79,7 +82,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-   "note": "Chapter 32: the spiritweb reading finds a wound suggesting excised memories. The general statement that memory is part of the soul is implied there, not quoted."
+   "note": "Chapter 32: the spiritweb reading finds a wound suggesting excised memories. The general statement that memory is part of the soul is implied there, not quoted.",
+   "rejudged": true
   },
   {
    "id": "f0012",
@@ -103,7 +107,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://storytellingdb.com/preservation-ruin-harmony/",
-   "note": "Readers hold the Discord theory. A Lost Metal review (storeysofstories.com) reports references to Discord in that book."
+   "note": "Readers hold the Discord theory. A Lost Metal review (storeysofstories.com) reports references to Discord in that book.",
+   "rejudged": true
   },
   {
    "id": "f0104",
@@ -111,7 +116,8 @@
    "too_early": false,
    "support": "excerpt",
    "url": "https://reactormag.com/oathbringer-reread-interlude-four-kaza/",
-   "note": "Search excerpt: the device slowly turns its user to smoke, and Aimians were the source of Soulcasters. Summary on parapith confirms the interlude."
+   "note": "Search excerpt: the device slowly turns its user to smoke, and Aimians were the source of Soulcasters. Summary on parapith confirms the interlude.",
+   "rejudged": true
   },
   {
    "id": "f0641",
@@ -127,15 +133,17 @@
    "too_early": false,
    "support": "page",
    "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
-   "note": "Epilogue: bonds Design, the Cryptic about to bond Elhokar, becoming a Lightweaver."
+   "note": "Epilogue: bonds Design, the Cryptic about to bond Elhokar, becoming a Lightweaver.",
+   "rejudged": true
   },
   {
    "id": "f0191",
-   "claim": null,
+   "claim": true,
    "too_early": false,
-   "support": "page",
-   "url": "https://www.whathappened.fyi/books/wind-and-truth",
-   "note": "Chapter 104 is listed as the flashback where Rayse kills Ambition. Could not confirm that Rayse TELLS Honor this (the answer's wording), so claim left null. Check that sentence against the text."
+   "support": "excerpt",
+   "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+   "note": "Search excerpt of the reread: in the chapter 104 flashback Rayse tells Tanavast (Honor) that he eliminated Ambition. Attacks predating the Roshar wars follows from that.",
+   "rejudged": true
   },
   {
    "id": "f0232",
@@ -167,7 +175,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://parapith.weebly.com/book-summaries/white-sand",
-   "note": "Chapter 10: assassin greased in terken oil negates the sand; terken carapace origin given in chapter 8."
+   "note": "Chapter 10: assassin greased in terken oil negates the sand; terken carapace origin given in chapter 8.",
+   "rejudged": true
   },
   {
    "id": "f0545",
@@ -175,7 +184,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-   "note": "Chapter 31: Luhel bond, water exchanged, Midnight Essence controlled; how true aethers are supposed to work."
+   "note": "Chapter 31: Luhel bond, water exchanged, Midnight Essence controlled; how true aethers are supposed to work.",
+   "rejudged": true
   },
   {
    "id": "f0582",
@@ -191,7 +201,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
-   "note": "Khriss: sixteen shards, sixteen people killed Adonalsium."
+   "note": "Khriss: sixteen shards, sixteen people killed Adonalsium.",
+   "rejudged": true
   },
   {
    "id": "f0569",
@@ -223,7 +234,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://booksofbrilliance.com/2026/11/24/the-well-of-ascension-recap/",
-   "note": "Epilogue: the copy differs from the steel inscription. The author annotation for the epilogue confirms an imprisoned being hijacked the prophecies."
+   "note": "Epilogue: the copy differs from the steel inscription. The author annotation for the epilogue confirms an imprisoned being hijacked the prophecies.",
+   "rejudged": true
   },
   {
    "id": "f0305",
@@ -239,7 +251,8 @@
    "too_early": false,
    "support": "page",
    "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
-   "note": "Author (Oct 2015): in Alloy the visit was only for a wedding, not much interest. The guest appears in chapter 4 (publisher excerpt on hachette.co.uk)."
+   "note": "Author (Oct 2015): in Alloy the visit was only for a wedding, not much interest. The guest appears in chapter 4 (publisher excerpt on hachette.co.uk).",
+   "rejudged": true
   }
  ]
 }

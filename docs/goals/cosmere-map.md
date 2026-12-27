@@ -131,7 +131,23 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - Whole map laid out again once before release, tall rather than wide, so every world can be named on a phone.
 
 - Typing: the first held-out set was opened after a freeze (commit ac084ec) and failed: 78/100, 1 of 30 off-topic. It is now practice material
-  (tests/phrases.opened1.json). Clue words are being widened, the matcher frozen again, and a new agent writes a new held-out set, opened once.
+  (tests/phrases.opened1.json). Clue words are being widened, the matcher frozen again, and a new agent writes a new held-out set, opened once.- Typing, second and third held-out sets: the second scored 92/100 with 0 of 30 off-topic, but content changed afterwards (facts replaced), so it was
+  retired to practice (tests/phrases.opened2.json). Keywords of changed facts were widened on new practice phrases, everything frozen again, and a third set
+  by a new blind writer was scored once: 90/100, 0 of 30 off-topic. That is the set in tests/phrases.heldout.json. About 24,000 everyday words count as weak evidence.
+- Review rounds, all kept in docs/reviews/: round 1 failed on all three samples; round 2 failed on coverage (4 of 40), and one claim had been recorded true without
+  confirmation, so "could not confirm" counts as a failure since then; round 3 failed on writing (4 real faults of 40, plus 31 from a mistake in the brief).
+  Each time the whole set was gone through for the same faults before a new sample was drawn.
+- Spoilers: besides 16 screens searched for locked terms, tools/minleak.mjs shows every text at the smallest progress that unlocks it (now part of criterion 3), and
+  every text was read once as its earliest possible reader. That found about 100 texts with a forward-looking clause no word list can catch; all reworded.
+- Four facts of the approved sample (f0002, f0005, f0027, f0030) were reworded in a few words for the same reason.
+- Guided Tour: 34 of 38 lines map to a fact confirmed in the books, 1 is unidentified, 3 (lines 40, 48, 76) rest only on the author's word or a reader theory. Those three are
+  in the "Outside the books" layer and marked not canon after an independent ruling. The data checker rejects a tour line served only by such a fact.
+- Sources: a machine-written encyclopedia, a repost of a refused article and a page copying book text are blocked in tools/fetch.mjs, and nothing cites them. The publisher's
+  shop site forbids automated reading in its terms; four facts cite pages of it opened before that was noticed, none since.
+- Tabs: Reread, Find and Save share the Chronicle panel. The "Outside the books" switch sits on the Books screen. A place label names at most two books.
+- Not yet possible: ticking only Arcanum Unbounded or only A Demon Ethnography lights nothing, since their facts need another book; the app says so.
+- Before the first push the unpublished history is rewritten once so that the public repo carries no real name or private email.
+
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
 - Checks: `node --test tests/*.test.mjs` 14 of 14, `node tools/uibot.mjs` all pass at 1366x768 and 390x844.
