@@ -2541,7 +2541,7 @@
   "title": "Two Commands pull at each other",
   "hint": "In Wind and Truth, Rysn sits in on a meeting. Pay attention to how she feels when someone walks in.",
   "nudge": "Keep in mind what Rysn brought home from Akinah, then watch the meeting closely.",
-  "answer": "One primal Command can draw another. A Dawnshard is one of four such Commands, very basic orders that helped create all things and were used to break apart the god Adonalsium. Hoid and Rysn each hold one, and the two pull together when near. They nearly join, which is meant never to happen.",
+  "answer": "One primal Command can draw another. A Dawnshard is one of four such Commands, very basic orders that helped create all things and were used to break apart the god Adonalsium. Hoid and Rysn each hold one, and the two pull together when near, nearly joining.",
   "class": "book",
   "sources": [
    {
@@ -3519,7 +3519,7 @@
   "title": "A Herald judges the spren",
   "hint": "In Lasting Integrity, Adolin asks for help from a figure of legend. What office does that figure hold there?",
   "nudge": "Look at who runs the trial in the spren fortress, and what Adolin had expected of such a being.",
-  "answer": "Kalak, one of the ten deathless Heralds, serves as High Judge in a fortress of spren (living ideas) in the realm of thought. So an ancient human champion can live among spirits and hold office there, while doubting every cause.",
+  "answer": "Kalak, one of the ten deathless Heralds, serves as High Judge in a fortress of spren (living ideas) in the realm of thought. So an ancient human champion can live among spirits and hold office there.",
   "revisions": [],
   "sources": [
    {
@@ -4020,7 +4020,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Gereh%27s_Aviar"
+   "url": "https://coppermind.net/wiki/Mraize"
   },
   "x": 563
  },
@@ -4220,7 +4220,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/"
+   "url": "https://www.coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_85"
   },
   "x": -408
  },
@@ -5615,10 +5615,10 @@
   "place": "p20",
   "subject": "e0338",
   "kind": "place",
-  "title": "A fortress built from souls",
+  "title": "Building with the spirits of things",
   "hint": "As Kelsier sneaks up to the Ire fortress, notice what its walls are made of. The place is approximate.",
   "nudge": "These are not ordinary stones, and Kelsier cannot pass through them. Look at what runs through the walls, and what grows inside.",
-  "answer": "People can build in the Cognitive Realm, the side of reality shaped by thought. The fortress of a group called the Ire has walls made from the spirits of stones, laced with power. Its guards doubt that a Threnodite, someone from the world Threnody, could reach them. So the realm of thought holds strongholds, not just open country.",
+  "answer": "People can build in the Cognitive Realm, the side of reality shaped by thought. The fortress of a group called the Ire has walls made from the spirits of stones, laced with power. Its guards doubt that a Threnodite, someone from a place called Threnody, could reach them. So the realm of thought holds strongholds, not just open country.",
   "class": "book",
   "sources": [
    {
@@ -5637,8 +5637,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
-   "only": true
+   "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History"
   },
   "x": 383
  },
@@ -7092,13 +7091,14 @@
   "id": "f0313",
   "gate": {
    "w14": "end",
-   "w15": "59"
+   "w15": "59",
+   "w16": "end"
   },
   "at": {
    "work": "w15",
    "ch": "59"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e0317",
   "kind": "magic",
@@ -11297,7 +11297,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.coppermind.net/wiki/Jak"
+   "url": "https://theoryland.com/intvsresults.php?kwt=%27koloss%27"
   }
  },
  {
@@ -11883,10 +11883,10 @@
   "place": "p40",
   "subject": "e11",
   "kind": "person",
-  "title": "Some have learned far more",
+  "title": "Science beyond the kingdom",
   "hint": "Listen to the storyteller's asides. How much are the listeners expected to know about science?",
   "nudge": "Catch the remark that leans on the genetic code, and ask whether anyone in December's town could follow it.",
-  "answer": "The storyteller's asides expect listeners who know far more than December's people do, even the letters of the genetic code (the chemical alphabet of inheritance). So the tale seems aimed well beyond these townsfolk.",
+  "answer": "The storyteller's asides take for granted knowledge that December's people lack, even the letters of the genetic code (the chemical alphabet of inheritance). So somewhere in this universe there are people with advanced science, far beyond the level of this fairy-tale kingdom.",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",

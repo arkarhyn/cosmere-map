@@ -1,0 +1,21 @@
+[
+ {
+  "id": "f0821",
+  "keep": true,
+  "set": {
+   "title": "Science beyond the kingdom",
+   "hint": "Listen to the storyteller's asides. How much are the listeners expected to know about science?",
+   "nudge": "Catch the remark that leans on the genetic code, and ask whether anyone in December's town could follow it.",
+   "answer": "The storyteller's asides take for granted knowledge that December's people lack, even the letters of the genetic code (the chemical alphabet of inheritance). So somewhere in this universe there are people with advanced science, far beyond the level of this fairy-tale kingdom."
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "title": "Building with the spirits of things",
+   "hint": "As Kelsier sneaks up to the Ire fortress, notice what its walls are made of. The place is approximate.",
+   "nudge": "These are not ordinary stones, and Kelsier cannot pass through them. Look at what runs through the walls, and what grows inside."
+  }
+ }
+]
