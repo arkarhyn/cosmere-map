@@ -20,6 +20,7 @@ A lore problem goes into `docs/spoilers/notes.md` (append) and the reply says on
   If it refuses or fails, use another source. Never work around it, never use curl, a browser or another fetcher.
 - WebSearch (load with ToolSearch `select:WebSearch`) excerpts count. Search with the chapter: "<book> chapter 32 reread", "<book> chapter 32 summary annotations".
   Good ones: brandonsanderson.com annotations (by chapter), Wikipedia, search excerpts of Reactor/Tor.com rereads (by chapter), Goodreads, study guides, reviews.
+- Never open or use an unauthorised copy of a book (PDF hosts, "read online free" sites, text dumps). If a result looks like one, skip it.
 - What you remember is a lead, not a source. A fact no source supports is left out.
 - A chapter gate needs a source that names that chapter (`names_chapter: true`). Otherwise use `"end"` for that work, `at.ch: "end"`, `approx: true`.
 - When unsure how early something is known, gate it later. A cross-book fact gates on every work it needs (all must be met).
@@ -41,9 +42,11 @@ A lore problem goes into `docs/spoilers/notes.md` (append) and the reply says on
 ## Draft file
 `docs/spoilers/drafts/<batch>.json`:
 `{ works: [...], systems: [...], places: [...], sections: [...], subjects: [...], facts: [...], keys: {...}, threads: [...], addRevisions: { "<factId>": [...] }, addNames: { "<id>": [{ gate, text }] } }`
+`tour: { "<line>": "<factId>" }` ties Guided Tour lines (see `docs/spoilers/tour-map.json`: the line's work and chapter) to facts; use `null` only for one you truly cannot identify.
+A tour line names its chapter, so a fact tied to it through `tour` needs no other source naming that chapter. It still needs a real source link for the claim itself.
 Leave out what you do not use. No x, y, hue. No `second`. Use only ids from your range. Existing works need no entry.
 Afterwards run `node tools/merge.mjs draft <batch>`, `node tools/layout.mjs`, `node tools/check-data.mjs --draft`, and fix every FAIL that belongs to your ids.
-Fix by editing your draft and merging again. Never edit someone else's items, tools, tests or app code. Never commit.
+Fix by editing your draft and merging again. Never merge another batch's draft: it would undo later corrections. Before adding a subject, look for an existing one about the same thing. Never edit someone else's items, tools, tests or app code. Never commit.
 
 ## Check file (second agent)
 You did not write these. For each fact, revision and thread, look for the claim and its earliest work and chapter yourself, in a source other than the

@@ -1,0 +1,317 @@
+[
+ {
+  "id": "f0230",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.coppermind.net/wiki/Kelek"
+ },
+ {
+  "id": "f0231",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.coppermind.net/wiki/Ghostblood",
+  "set": {
+   "subject": "e0149"
+  }
+ },
+ {
+  "id": "f0232",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://tor.com/read-rhythm-of-war-by-brandon-sanderson-chapter-sixteen"
+ },
+ {
+  "id": "f0233",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-four/"
+ },
+ {
+  "id": "f0234",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Talenel",
+  "set": {
+   "hint": "Someone arrives at the city gates carrying a weapon. Take a careful look at it before moving on.",
+   "nudge": "At the gates of Kholinar a ragged man collapses. Note how the sword that falls beside him is described."
+  }
+ },
+ {
+  "id": "f0235",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net:443/wiki/Expulsion",
+  "set": {
+   "answer": "Shinovar is where humans were first allowed to settle after fleeing another world, which they had ruined. Its soft soil and still grass differ from the rest of Roshar. Humanity here is an arrival from elsewhere, and the land shows it.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "another world",
+      "another planet",
+      "came from elsewhere"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "shinovar",
+      "shin"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "grass",
+      "soil",
+      "plants"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "humans",
+      "humanity",
+      "settled",
+      "arrived"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0236",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-chapters-72-and-73/",
+  "set": {
+   "hint": "A scholar states with confidence who an ancient enemy was. Hold on to that claim.",
+   "nudge": "Jasnah shows Shallan who she believes the Voidbringers were. Notice whom she names, and how old her evidence must be."
+  }
+ },
+ {
+  "id": "f0237",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/162-identity-of-baxis-mistress/page/2/"
+ },
+ {
+  "id": "f0238",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://tor.com/2013/06/13/the-way-of-kings-reread-chapter-15",
+  "set": {
+   "subject": "e105"
+  }
+ },
+ {
+  "id": "f0239",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/The_Sibling",
+  "set": {
+   "subject": "e0148"
+  }
+ },
+ {
+  "id": "f0240",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-chapter-45/",
+  "set": {
+   "nudge": "Look at what turns up in Shallan's sketches of the great cavern. They are not there to harm her."
+  }
+ },
+ {
+  "id": "f0241",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-chapter-58/"
+ },
+ {
+  "id": "f0242",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-chapter-56/",
+  "set": {
+   "subject": "e103"
+  }
+ },
+ {
+  "id": "f0243",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/everything-we-know-about-the-unmade/",
+  "set": {
+   "subject": "e103"
+  }
+ },
+ {
+  "id": "f0244",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46"
+ },
+ {
+  "id": "f0245",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_65",
+  "set": {
+   "nudge": "At the Tower, Dalinar stands among fallen Parshendi who have not gone quiet. Ask what the music is for."
+  }
+ },
+ {
+  "id": "f0246",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Special:MobileDiff/166093"
+ },
+ {
+  "id": "f0247",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/"
+ },
+ {
+  "id": "f0248",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Haunted_Man",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "31",
+    "w22": "end"
+   }
+  }
+ },
+ {
+  "id": "f0249",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/topic/52551-worldhopping-character-from-scadrial-bands-spoilers/",
+  "set": {
+   "subject": "e0149",
+   "title": "A mask from far away",
+   "answer": "Iyatil wears a mask like those of the masked people of southern Scadrial, the world of the Mistborn books. Someone from that planet is at work on Roshar, inside a secret society that collects rare curiosities. The Ghostbloods' reach crosses worlds."
+  }
+ },
+ {
+  "id": "f0250",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/20343865-words-of-radiance/168867354-kai-chevannes/598ca9a7-253c-42bd-86eb-d4ec81daf95e"
+ },
+ {
+  "id": "f0251",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/208033371-words-of-radiance/101890379-cj/e6e022e5-d6d6-47e5-9d6a-050b90505b91",
+  "set": {
+   "answer": "The powder Wit swallows is almost surely metal, the fuel of Allomancy, the magic of the Mistborn books, where swallowed metals grant powers such as nudging emotions. Hoid carries abilities from other worlds and uses them quietly here."
+  }
+ },
+ {
+  "id": "f0252",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/File:WoR_Ch59.jpg"
+ },
+ {
+  "id": "f0253",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_81",
+  "only": true,
+  "set": {
+   "hint": "Before a desperate day, an injured man goes looking for someone and gets a stray personal remark instead."
+  }
+ },
+ {
+  "id": "f0254",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_85",
+  "set": {
+   "nudge": "Among the headings taken from the Diagram in the last part, find the one that asks about a person, and read its note."
+  }
+ },
+ {
+  "id": "f0255",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nazrilof",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w22": "end"
+   }
+  }
+ },
+ {
+  "id": "t0130",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.coppermind.net/wiki/Kelek"
+ },
+ {
+  "id": "t0131",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-four/"
+ },
+ {
+  "id": "t0132",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.coppermind.net/wiki/Ghostblood",
+  "set": {
+   "answer": "The master named by the dying king leads the Ghostbloods, a society whose ranks include people from other worlds. An off stage power has a hand on Roshar."
+  }
+ },
+ {
+  "id": "t0133",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-chapter-58/"
+ },
+ {
+  "id": "t0134",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/"
+ }
+]

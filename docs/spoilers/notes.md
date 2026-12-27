@@ -34,3 +34,88 @@ Points for the second-agent check, by id.
 - t0009: removed the "what still echoes" phrase, which pointed at the w02 reveal. t0004, t0001 hints made distinct.
 - Excused Hoid, Adonalsium, Tanavast, Investiture: the term list gates them later than the chapters that say them.
 - Excused title words apply to every profile, so the scan no longer checks "Stormlight" or "cosmere" at all.
+
+## Batch s2 (writer, 2026-12-27): points for the second-agent check
+- All reactormag sources are search excerpts only (direct fetch refused). Several are reread commentary, so check claim wording against a second source.
+- Chapter lists: w06 part starts (20, 44, 73, 98) from an audiobook track index (audiobooks4soul, fetched); interludes between parts from a search excerpt; w07 (19 chapters) from a Coppermind search excerpt. Another excerpt implied fewer chapters for w07.
+- f0140: the source names ch 20 as the start of the letter; gate 43 (end of Part Two) for the signature is my inference. No revision tying the signature to the Mistborn holder was written (no source searched).
+- f0141: the Elantris link is in the answer only as the word Wit uses; no w24 revision was written. Check whether that word needs a w24 gate.
+- f0142: weakest sourcing (wiki excerpt plus a reader highlight), end of work.
+- f0143 / r0140: ch 84 for the sand being lent; ch 61 discussion may justify an earlier gate.
+- f0149, t0111: check the black sword naming at this gate; t0111 names the sword's home world, gate includes w03 end.
+- f0168: source names ch 16 for the mural; gate set to ch 19.
+- f0169, f0171: end of work; chapters not pinned.
+- Term list may gate some words used here later than the chapters that say them (the spren of the tower, the letter's signature). Not edited.
+- Subjects: e0153 (mine) and e183 (another batch) are the same thing under two entries; f0189 and f0194 could move to e0153. Check e0145 and e0149 for similar doubles.
+- Existing revisions r0001 and r0002 fail the current checker (no source); they are like that in the last commit and were not touched.
+- f0009 has no status, so no later status could be added to it.
+
+## Batch s3
+- Chapter list w08: interlude placement and count come from Reactor reread titles (search excerpts) and afterword.to; no publisher table of contents seen.
+- w09 to w13 use a single position "1"; w09 has four unnumbered sections. Missing: w09 1, w10 2, w11 2, w12 1 (only a theory-class fact, no book fact), w13 1.
+- f0201 is theory class. f0200 rests on coppermind/grokipedia excerpts only.
+- f0185: sources differ on who places the spikes; answer does not say. f0190: nature of the Wind rests on a reread and a wiki excerpt.
+- f0198, f0199: no chapter found, end of work. r0185 rests on one article.
+- f0180, f0181: confirm against text (single excerpt each).
+
+## Batch s1 (w04, w05), writer notes for the check
+- f0110: identification rests only on fan posts (no chapter-naming source); gate is end of w05, at ch 70 marked approx.
+- f0121: chapter not sourced; gate end of w04. Sources are wiki excerpts only.
+- f0114: who the gem holds is an inference in the sources; answer says "appears".
+- f0100, f0101, f0102: writer identities come from fan/reread attribution. The Endowment and Autonomy writers are not named (no in-series gate).
+- f0112: p10 has no system link, because w05 alone does not establish that the old world shares the star system.
+- y01: second name "The Rosharan system" gated w35 end; p10 name "Ashyn" also w35 end (coppermind search excerpt).
+- r0103: the thunderclast scene's chapter is unclear (116 to 122), so the gate is end of w05.
+- First `status` added to f0001, f0009, f0014, f0020 (needed for their new revisions).
+- Chapter lists: w05 interlude placement from search excerpts (Part Two 33-57, Three 58-87, Four 88-113, then I-12..I-14). w04: prologue plus 1-20.
+- Tour line 86 (w04 ch 12) left unidentified: rereads of ch 11-12 show no such person. The tour list has no lines for w05.
+- terms.json not edited.
+
+## Batch s4 (reread layer, w01 and w02), writer notes for the check
+- coppermind, fandom and reactormag were used only as search excerpts.
+- f0233: which book names the sword's owner was not found; gated at end of w05.
+- f0231: no excerpt names the book that shows who the name belongs to; gated at end of w06.
+- f0237: the identification rests on wiki and forum excerpts.
+- f0243: at ch end (no excerpt tied the headings to a single chapter).
+- f0248: chapter 31 placement rests on one forum post; the identification is wiki and fan level.
+- f0249: the other-world items are partly author-said or theory on the wiki; only the mask link is firm.
+- f0252, f0254: class theory (reader inference).
+- f0253, f0250: single wiki or reread excerpts each.
+- Way of Kings candidate left out: a link between the ch 19 vision creatures and a later-named being; no source found.
+- Possible later revision for f0009 (why the knights quit, w05): not added, sources were too thin.
+- r0002: the wording it claims was seen in a ch 82 reread excerpt; a ch 89 search excerpt described it differently. Gate kept at ch 89 (later). Please verify.
+
+## Check s1
+- e100 renamed: "Sazed" at the f0102 gate, "Harmony" only with w18 end. The letters in w05 do not name the writer.
+- For the other checkers: f0140 (w06) and f0195 (w08) use that name; check whether their gates are enough for it.
+- f0100 moved to ch 42 (second reply), since its answer speaks of several writers. f0101 to ch 55, f0102 to ch 57, f0111 to ch 102.
+- f0005, f0010, f0022, f0105, f0121, r0002, r0102, r0103: no independent source confirmed (only: true).
+- y01 name at w01 ch 46 (used through p01): not verified by this check.
+
+## Batch s2, second-agent check (2026-12-27)
+- Chapter lists: w06 (prologue, 117 chapters, 12 interludes after 19, 43, 72, 97, epilogue) and w07 (prologue, 1-19, epilogue) agree with sources; unchanged.
+- f0140: no source shows the letter signed with a name; the name was removed from title, answer and keys.
+- f0147: the weapon with the new Light could not be placed at ch 84; gate moved to ch 97.
+- f0145: only the writer's source for the tone claims. f0142: the Connection part rests on the writer's source only.
+- f0155: removed the blend-of-Lights sentence (not shown by ch 42).
+- r0140, t0111: removed two world names not sure to be said by those gates.
+- Duplicate subjects merged: Odium (e101), Ghostbloods (e0149, matching s4), Sleepless (e109), Dawnshards (e0153, includes f0189 and f0194 from s3). Later name gates added on e0151 and e109.
+- r0141 had lost its chapter source in data; restored.
+- Draft files s2.json and s3.json still name the removed subject entries; do not re-merge them as they are.
+- Still open, other batches: e105 and e0238, e103 and e0235 look like doubles.
+
+## Batch s3, second check
+- Chapter list w08 agrees (168 positions; interlude placement matches the Afterword chapter index and two other excerpts).
+- p19 was the same world as p10 under its older name (spelled Alaswha). f0191 moved to p10 (gate now also needs w05 ch 111), p10 given that name at w08 ch 104, orphan p19 removed from data/world.json by hand. drafts/s3.json still holds p19: re-merging the s3 draft would bring it back and undo the check's text fixes.
+- p18 name: no source found that Wind and Truth names Yolen; name now needs w08, w30 and w35 end.
+- r0186: gate now also needs w18 (the joined-god name may not appear in w16). The same question applies to any other use of that name gated on w16 only.
+- f0183: the warning scene is placed at ch 25, gate left at 26. f0190: "at" moved to ch 4, where Wit first explains it; gate left at 51 (an earlier gate could be justified).
+- f0180 and f0200 marked only: no second source found for the decisive detail.
+- f0181 / f0182: a third-party index says interlude I-1 already exposes the soldier; f0182 at ch 25 is later, so safe.
+
+## Short works leads
+- w09 Elsecaller: a traveller explains that the Cognitive Realm links inhabited worlds and uses the word for the whole set of them; his home world has corrupted Investiture; his young companion sees possible futures; someone waiting at the end admits to knowing of other worlds. https://coppermind.net/wiki/Elsecaller_(short_story) and https://nadsbooknook.wordpress.com/2026/02/25/elsecaller-king-lopen-king-lopen-the-first-of-alethkar-brandon-sanderson-dan-wells-isaac-stewart/ (the second confirms only the setting).
+- w10 King Lopen: no wider-Cosmere material found.
+- w11 Wandersail: the tale is the one told in The Way of Kings; the island people and their Emperor, and the search for where the Voidbringers came from. No source found for what it mirrors. https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection
+- w12 The Girl Who Looked Up: (a) a forum report that the author said the teller heard it from someone and did not invent it (author class); (b) two endings on Roshar, one where the wall contains rather than protects. https://www.17thshard.com/forums/topic/61819-ob-the-girl-who-looked-up/ and https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/the-girl-who-looked-up-hoids-storybook-collection
+- w13 The Dog and the Dragon: (a) the signs of a dragon given in the tale match the wiki's account of real Cosmere dragons, and another dragon stayed on Hoid's home world (needs a book gate for that); (b) a reread says the chapter touches on non-human Shard holders. https://coppermind.net/wiki/Dragon_(cosmere) and https://tor.com/2022/05/26/rhythm-of-war-reread-chapter-eighty

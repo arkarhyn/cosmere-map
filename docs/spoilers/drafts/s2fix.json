@@ -1,0 +1,64 @@
+{
+ "facts": [
+  {
+   "id": "f0149",
+   "subject": "e101"
+  },
+  {
+   "id": "f0157",
+   "subject": "e0149"
+  },
+  {
+   "id": "f0167",
+   "subject": "e109"
+  },
+  {
+   "id": "f0189",
+   "subject": "e0153"
+  },
+  {
+   "id": "f0194",
+   "subject": "e0153"
+  }
+ ],
+ "addNames": {
+  "e0151": [
+   {
+    "gate": {
+     "w01": "end",
+     "w06": "I-8"
+    },
+    "text": "Larkin"
+   }
+  ],
+  "e109": [
+   {
+    "gate": {
+     "w07": "end"
+    },
+    "text": "The Sleepless"
+   }
+  ]
+ },
+ "addRevisions": {
+  "f0003": [
+   {
+    "id": "r0141",
+    "gate": {
+     "w01": "end",
+     "w02": "end",
+     "w06": "94"
+    },
+    "status": "Some spren chose this risk",
+    "text": "At a trial, the deadeyed spren Maya speaks for herself: the spren chose to take part when the knights broke their oaths. They were not only victims of human betrayal. The history that drives the spren's distrust is wrong.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-four/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ }
+}

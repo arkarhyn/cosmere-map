@@ -1,0 +1,26 @@
+{
+ "subjects": [
+  {
+   "id": "e100",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "57",
+      "w16": "end"
+     },
+     "text": "Sazed"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "57",
+      "w16": "end",
+      "w18": "end"
+     },
+     "text": "Harmony"
+    }
+   ]
+  }
+ ]
+}

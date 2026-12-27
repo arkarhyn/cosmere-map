@@ -1,0 +1,336 @@
+[
+ {
+  "id": "f0004",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-interludes-1-2-3/"
+ },
+ {
+  "id": "f0005",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+  "only": true
+ },
+ {
+  "id": "f0010",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-chapters-53-and-54/",
+  "only": true
+ },
+ {
+  "id": "f0022",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Epilogue",
+  "only": true
+ },
+ {
+  "id": "t0001",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-interludes-1-2-3/"
+ },
+ {
+  "id": "r0001",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/WordsOfRadiance"
+ },
+ {
+  "id": "r0002",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/words-of-radiance-reread-chapter-89/",
+  "only": true
+ },
+ {
+  "id": "f0100",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "42"
+   }
+  }
+ },
+ {
+  "id": "f0101",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Letters",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "55"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "55"
+   }
+  }
+ },
+ {
+  "id": "f0102",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Letters",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "57",
+    "w16": "end"
+   },
+   "hint": "One correspondent sounds unsure of much, and may be a voice you have heard before.",
+   "answer": "The third writer appears to be Sazed from the Mistborn books, who now holds both Ruin and Preservation. He is corresponding about events on other worlds, so the great powers of separate series know of one another.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "sazed"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "mistborn",
+      "scadrial",
+      "hero of ages"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "letter",
+      "epigraph",
+      "reply"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0103",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/011987e9-85bb-4b79-bf19-c80ae3499cff"
+ },
+ {
+  "id": "f0104",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/eda90fac-a9df-480a-b0f7-f71c2879a48d"
+ },
+ {
+  "id": "f0105",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://tor.com/2018/07/05/oathbringer-reread-chapters-twenty-nine-and-thirty",
+  "only": true
+ },
+ {
+  "id": "f0106",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://preservationandruin.tumblr.com/post/168448636197/oathbringer-liveblog-part-five-chapters-119-120"
+ },
+ {
+  "id": "f0107",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.whathappened.fyi/books/oathbringer/ending-explained"
+ },
+ {
+  "id": "f0108",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.supersummary.com/oathbringer/part-5-epilogue-summary"
+ },
+ {
+  "id": "f0109",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Oathbringer"
+ },
+ {
+  "id": "f0110",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://preservationandruin.tumblr.com/post/168413674862/oathbringer-liveblog-part-four-chapters-108-111",
+  "set": {
+   "nudge": "Watch how Azure talks about colors and about learning the sword, and what Azure says brought them to this world.",
+   "answer": "Azure appears to be Vivenna from Warbreaker, who has come to this world chasing a man and a weapon he brought. Her color sayings and sword training give it away. People from that world are moving about here, so crossing between worlds is not a one-off."
+  }
+ },
+ {
+  "id": "f0111",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-eight/",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "102"
+   }
+  }
+ },
+ {
+  "id": "f0112",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Eila_Stele"
+ },
+ {
+  "id": "f0114",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/The_Knife"
+ },
+ {
+  "id": "f0115",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "f0116",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/62936-ob-weve-seen-this-spren-before/"
+ },
+ {
+  "id": "f0120",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Lift"
+ },
+ {
+  "id": "f0121",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Lift",
+  "only": true
+ },
+ {
+  "id": "f0122",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Sleepless"
+ },
+ {
+  "id": "f0123",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_19"
+ },
+ {
+  "id": "r0100",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_19"
+ },
+ {
+  "id": "r0101",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.sparknotesai.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/2be66295-f042-46dc-a051-260967db1888"
+ },
+ {
+  "id": "r0102",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.supersummary.com/oathbringer/part-2-interlude-6-summary/",
+  "only": true
+ },
+ {
+  "id": "r0103",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-seventeen/",
+  "only": true
+ },
+ {
+  "id": "t0100",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Letters"
+ },
+ {
+  "id": "t0101",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "t0102",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://preservationandruin.tumblr.com/post/168413674862/oathbringer-liveblog-part-four-chapters-108-111",
+  "set": {
+   "title": "Teacher and student, far from home",
+   "answer": "The sword teacher in the warcamp and the guard captain both seem to come from Warbreaker, where one taught the other. Their story did not end with that book."
+  }
+ },
+ {
+  "id": "t0103",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Letters",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w05": "55"
+   },
+   "hint": "Compare the small headings you have collected across more than one book."
+  }
+ },
+ {
+  "id": "t0104",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/The_Knife",
+  "set": {
+   "hint": "Two things that happen close together near the end rhyme with each other."
+  }
+ }
+]

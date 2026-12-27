@@ -1,0 +1,50 @@
+{
+ "places": [
+  {
+   "id": "p10",
+   "works": [
+    "w05",
+    "w08"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111"
+     },
+     "text": "The world humans left"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111",
+      "w08": "104"
+     },
+     "text": "Alaswha"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111",
+      "w35": "end"
+     },
+     "text": "Ashyn"
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "end",
+      "w30": "end",
+      "w35": "end"
+     },
+     "text": "Yolen"
+    }
+   ]
+  }
+ ]
+}

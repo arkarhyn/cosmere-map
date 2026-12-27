@@ -1,0 +1,308 @@
+[
+ {
+  "id": "f0180",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-preface-and-prologue/",
+  "only": true
+ },
+ {
+  "id": "f0181",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://medium.com/@alifewellread/cosmere-connections-in-wind-and-truth-5349057a0b3a"
+ },
+ {
+  "id": "f0182",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth",
+  "set": {
+   "hint": "A familiar, quiet soldier has a longer history than his post would suggest."
+  }
+ },
+ {
+  "id": "f0183",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://beyondhogwarts.com/cosmere/books/wind-and-truth-chapters-25-26-discussion-and-analysis/",
+  "set": {
+   "at": {
+    "work": "w08",
+    "ch": "25"
+   },
+   "hint": "A destination is described mostly by how badly a trip there could go."
+  }
+ },
+ {
+  "id": "f0184",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
+ },
+ {
+  "id": "f0185",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Hemalurgy"
+ },
+ {
+  "id": "f0186",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Cultivation"
+ },
+ {
+  "id": "f0187",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/918e5baf-8f30-46b6-9e4d-0de45c0d6443"
+ },
+ {
+  "id": "f0188",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/7d1ddbca-708e-468b-af23-fca9f16bd82e"
+ },
+ {
+  "id": "f0189",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth",
+  "set": {
+   "answer": "Hoid holds a Dawnshard, one of the primal Commands tied to the breaking of the god Adonalsium, and Rysn holds another. Brought close, the two pull toward each other and nearly join, something that is meant never to happen. These relics are separate, rare, and still moving through the worlds."
+  }
+ },
+ {
+  "id": "f0190",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://es.coppermind.net/wiki/Resumen:Viento_y_verdad",
+  "set": {
+   "at": {
+    "work": "w08",
+    "ch": "4"
+   },
+   "nudge": "Kaladin gets a flute lesson before he leaves. Listen to what Wit says about what was echoing the tune."
+  }
+ },
+ {
+  "id": "f0191",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
+  "set": {
+   "place": "p10",
+   "gate": {
+    "w01": "end",
+    "w05": "111",
+    "w08": "104"
+   },
+   "x": null,
+   "y": null,
+   "hint": "In a very old memory, a boast is made about a rival who will trouble no one.",
+   "nudge": "Honor goes to call on Rayse. Listen to what Rayse says they have already done."
+  }
+ },
+ {
+  "id": "f0192",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Shattering"
+ },
+ {
+  "id": "f0193",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://screenrant.com/stormlight-archive-wind-truth-book-tragic-story-tanavast-unexpected-op-ed/",
+  "set": {
+   "hint": "In one old memory, pay close attention to who leaves whom.",
+   "nudge": "In the last of Honor's memories, watch Tanavast's own power, and where a piece of him ends up."
+  }
+ },
+ {
+  "id": "f0194",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+ },
+ {
+  "id": "f0195",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/odium-and-retribution-explained/"
+ },
+ {
+  "id": "f0196",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Wind_and_Truth"
+ },
+ {
+  "id": "f0197",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever",
+  "set": {
+   "hint": "A conversation should not be possible, given what was just done to one of the speakers.",
+   "answer": "Hoid was destroyed on Roshar, but Ulaam, a shapeshifting kandra from the Mistborn world, had kept a sample of his flesh and grew him again from it there. Hoid prepares for death across worlds, with help waiting far from where he falls."
+  }
+ },
+ {
+  "id": "f0198",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Venli"
+ },
+ {
+  "id": "f0199",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
+ },
+ {
+  "id": "f0200",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+  "only": true,
+  "set": {
+   "nudge": "Jasnah and Ivory are on the run. Look at whose boat takes them in, and ask where its owner is from.",
+   "answer": "Jasnah is helped by Tyvneri, a very old historian who has come from another world, Rellam. Shadesmar, the realm Jasnah is crossing, is a road between worlds, and people from other planets can be met travelling it."
+  }
+ },
+ {
+  "id": "f0201",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/61819-ob-the-girl-who-looked-up/",
+  "set": {
+   "hint": "A story told to children may be remembering more than it lets on.",
+   "answer": "One reading: the tale is an old memory of how humans, who Oathbringer reveals are not native to Roshar, first arrived and met its storms. The wall stands for what sheltered or confined them. This is interpretation, not something the story states."
+  }
+ },
+ {
+  "id": "f0202",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Dragon_(cosmere)"
+ },
+ {
+  "id": "t0120",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://medium.com/@alifewellread/cosmere-connections-in-wind-and-truth-5349057a0b3a"
+ },
+ {
+  "id": "t0121",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+ },
+ {
+  "id": "t0122",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
+ },
+ {
+  "id": "t0123",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Shattering"
+ },
+ {
+  "id": "t0124",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://screenrant.com/stormlight-archive-wind-truth-book-tragic-story-tanavast-unexpected-op-ed/"
+ },
+ {
+  "id": "r0180",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+  "set": {
+   "text": "The broken pact is replaced by a new and better one. Kaladin takes Jezrien's place as a Herald, and rather than suffer torture, the Heralds can rest their minds in a peaceful vision."
+  }
+ },
+ {
+  "id": "r0181",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
+ },
+ {
+  "id": "r0182",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://screenrant.com/stormlight-archive-wind-truth-book-tragic-story-tanavast-unexpected-op-ed/"
+ },
+ {
+  "id": "r0183",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
+ },
+ {
+  "id": "r0184",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
+ },
+ {
+  "id": "r0185",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/The_Sunlit_Man"
+ },
+ {
+  "id": "r0186",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/odium-and-retribution-explained/",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w16": "end",
+    "w18": "end",
+    "w08": "147"
+   }
+  }
+ }
+]

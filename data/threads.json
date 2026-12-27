@@ -27,7 +27,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two"
+   "url": "https://reactormag.com/the-way-of-kings-reread-interludes-1-2-3/"
   },
   "third": {
    "ok": true,
@@ -383,6 +383,597 @@
   "third": {
    "ok": true,
    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Epigraphs"
+  }
+ },
+ {
+  "id": "t0110",
+  "a": "f0023",
+  "b": "f0150",
+  "gate": {
+   "w01": "end",
+   "w03": "end",
+   "w06": "epilogue"
+  },
+  "title": "A gift that travelled",
+  "hint": "Something ordinary in one city turns out to be useful to a visitor elsewhere.",
+  "answer": "The Breaths that people hand over in Hallandren are the same thing Wit uses on Roshar to hold memories. A power from one world works on another, and can serve purposes its home never advertised.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/rhythm-of-war-reread-epilogue/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+  }
+ },
+ {
+  "id": "t0111",
+  "a": "f0020",
+  "b": "f0149",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w03": "end",
+   "w06": "113"
+  },
+  "title": "The visiting blade and the god",
+  "hint": "An object that arrived from elsewhere proves to matter enormously.",
+  "answer": "The black sword that came from the world of Warbreaker is what kills the holder of Odium. A thing made with one world's magic can end a god on another.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-thirteen/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/"
+  }
+ },
+ {
+  "id": "t0112",
+  "a": "f0012",
+  "b": "f0149",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w06": "113"
+  },
+  "title": "Gods can be killed, twice over",
+  "hint": "A warning from early on has an echo.",
+  "answer": "The Almighty was killed by Odium. Now the holder of Odium has been killed as well. No Shard holder is safe, though the power itself outlives the person.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-thirteen/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
+  }
+ },
+ {
+  "id": "t0113",
+  "a": "f0001",
+  "b": "f0152",
+  "gate": {
+   "w01": "end",
+   "w06": "78"
+  },
+  "title": "One who walked away",
+  "hint": "An ancient departure has a present address.",
+  "answer": "Kalak was among the Heralds who gave up the Oathpact at the very start. Here is where one of them ended up: judging others and running schemes under a false name.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-seventy-eight/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.supersummary.com/rhythm-of-war/part-4-summary"
+  }
+ },
+ {
+  "id": "t0114",
+  "a": "f0010",
+  "b": "f0168",
+  "gate": {
+   "w01": "end",
+   "w07": "19"
+  },
+  "title": "The jester's old word",
+  "hint": "A question nobody could answer gets a picture.",
+  "answer": "The word Wit once asked Dalinar about, Adonalsium, names the power whose breaking is shown under Akinah. Wit was asking about the origin of the Shards.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Dawnshard",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Shattering_of_Adonalsium"
+  }
+ },
+ {
+  "id": "t0120",
+  "a": "f0181",
+  "b": "f0024",
+  "gate": {
+   "w01": "end",
+   "w03": "end",
+   "w08": "I-1"
+  },
+  "title": "Orders given far from home",
+  "hint": "Two scenes of lifeless things doing as they are told.",
+  "answer": "Both are Awakening: Breath plus a spoken Command. The craft learned on the world of Warbreaker is being used on Roshar.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/wind-and-truth-read-along-discussion-chapters-14-and-15-2/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://medium.com/@alifewellread/cosmere-connections-in-wind-and-truth-5349057a0b3a"
+  }
+ },
+ {
+  "id": "t0121",
+  "a": "f0189",
+  "b": "f0194",
+  "gate": {
+   "w01": "end",
+   "w07": "end",
+   "w08": "146"
+  },
+  "title": "One Command, then a new bearer",
+  "hint": "What one finding felt, another gives away.",
+  "answer": "The Dawnshard that pulled at Rysn is the one Hoid later hands to Sigzil, so it leaves with a new carrier while Rysn keeps her own.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/wind-and-truth-reread-chapters-144-146/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+  }
+ },
+ {
+  "id": "t0122",
+  "a": "f0184",
+  "b": "f0006",
+  "gate": {
+   "w01": "end",
+   "w08": "I-4"
+  },
+  "title": "Gods who stand aside",
+  "hint": "A plea and a view from above share a complaint.",
+  "answer": "The old letter urged someone to stop standing aside. Cultivation shows that the other Shards are still mostly leaving Roshar alone.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/wind-and-truth-read-along-discussion-interludes-3-and-4/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
+  }
+ },
+ {
+  "id": "t0123",
+  "a": "f0190",
+  "b": "f0192",
+  "gate": {
+   "w01": "end",
+   "w08": "123"
+  },
+  "title": "What the breaking left behind",
+  "hint": "A voice on the breeze and an old regret.",
+  "answer": "Both lead back to Adonalsium: one god was broken into the Shards, and traces of it remain in the Wind.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/wind-and-truth-reread-chapters-117-120-2/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Shattering"
+  }
+ },
+ {
+  "id": "t0124",
+  "a": "f0193",
+  "b": "f0021",
+  "gate": {
+   "w01": "end",
+   "w02": "89",
+   "w08": "125"
+  },
+  "title": "Where the remnant came from",
+  "hint": "One finding explains the origin of a partner.",
+  "answer": "The Stormfather who bonds Dalinar holds what the power of Honor took from Tanavast. That is why a dead god's memories live in a spren.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/wind-and-truth-reread-chapters-124-125-interludes-17-and-18/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://screenrant.com/stormlight-archive-wind-truth-book-tragic-story-tanavast-unexpected-op-ed/"
+  }
+ },
+ {
+  "id": "t0100",
+  "a": "f0006",
+  "b": "f0103",
+  "gate": {
+   "w01": "end",
+   "w05": "57"
+  },
+  "title": "The warning gets a face",
+  "hint": "A plea you pieced together long ago, and a conversation in a vision.",
+  "answer": "The old letter warned about Rayse and the dreadful power he holds. In the vision that power, Odium, speaks for himself, politely. The warning was about someone who can be reasonable to talk to.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-seven/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Letters"
+  }
+ },
+ {
+  "id": "t0101",
+  "a": "f0024",
+  "b": "f0115",
+  "gate": {
+   "w01": "end",
+   "w03": "end",
+   "w05": "epilogue"
+  },
+  "title": "The same craft, another city",
+  "hint": "Something done in one book happens again where you would not expect it.",
+  "answer": "The doll in the fallen city is moved by the same method that wakes objects in Hallandren: a Command, Breath and drained color. The whole craft works far from home.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/oathbringer-reread-epilogue-and-ars-arcanum/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+  }
+ },
+ {
+  "id": "t0102",
+  "a": "f0015",
+  "b": "f0110",
+  "gate": {
+   "w01": "end",
+   "w02": "I-6",
+   "w03": "end",
+   "w05": "end"
+  },
+  "title": "Teacher and student, far from home",
+  "hint": "Two swordfighters in different books share a habit.",
+  "answer": "The sword teacher in the warcamp and the guard captain both seem to come from Warbreaker, where one taught the other. Their story did not end with that book.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://medium.com/@alifewellread/cosmere-connections-in-oathbringer-7b321b82ca18",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://preservationandruin.tumblr.com/post/168413674862/oathbringer-liveblog-part-four-chapters-108-111"
+  }
+ },
+ {
+  "id": "t0103",
+  "a": "f0016",
+  "b": "f0101",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w05": "55"
+  },
+  "title": "The mailbag keeps filling",
+  "hint": "Compare the small headings you have collected across more than one book.",
+  "answer": "The reply in the earlier book was not the only one. More answers arrive, each from a different writer. The sender has been asking several great beings for help.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Epigraphs",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Letters"
+  }
+ },
+ {
+  "id": "t0104",
+  "a": "f0106",
+  "b": "f0114",
+  "gate": {
+   "w01": "end",
+   "w05": "121"
+  },
+  "title": "Prisons you can hold",
+  "hint": "Two things that happen close together near the end rhyme with each other.",
+  "answer": "One stone takes in an ancient spirit, another appears to take a Herald. In the same few chapters both sides learn that a gem can jail something that was thought beyond reach.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://summaryer.com/story/oathbringer/oathbringer-121-ideals/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/The_Knife"
+  }
+ },
+ {
+  "id": "t0130",
+  "a": "f0230",
+  "b": "f0001",
+  "gate": {
+   "w01": "prelude",
+   "w06": "end"
+  },
+  "title": "What an oath breaker did next",
+  "hint": "An old decision and a much later manhunt share a person.",
+  "answer": "One of those who walked away from the Oathpact, the pact binding the Heralds, spends the ages after in hiding, until people come looking.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "class": "book",
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.coppermind.net/wiki/Kelek"
+  }
+ },
+ {
+  "id": "t0131",
+  "a": "f0233",
+  "b": "f0019",
+  "gate": {
+   "w01": "end",
+   "w02": "87",
+   "w05": "end"
+  },
+  "title": "Borrowed power has an owner",
+  "hint": "One weapon connects a palace murder with a duel in the sky.",
+  "answer": "The sword that gives powers without any spren is an Honorblade, and this one belonged to the Herald Jezrien.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_87",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Szeth-son-son-Vallano",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "class": "book",
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-four/"
+  }
+ },
+ {
+  "id": "t0132",
+  "a": "f0231",
+  "b": "f0249",
+  "gate": {
+   "w01": "end",
+   "w02": "43",
+   "w06": "end",
+   "w21": "end"
+  },
+  "title": "The society with long arms",
+  "hint": "A dying message and a private collection lead to the same circle.",
+  "answer": "The master named by the dying king leads the Ghostbloods, a society whose ranks include people from other worlds. An off stage power has a hand on Roshar.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Ghostbloods",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Iyatil",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "class": "book",
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.coppermind.net/wiki/Ghostblood"
+  }
+ },
+ {
+  "id": "t0133",
+  "a": "f0240",
+  "b": "f0241",
+  "gate": {
+   "w01": "58",
+   "w02": "end",
+   "w05": "end"
+  },
+  "title": "Two people, one kind of watcher",
+  "hint": "An artist and a nervous ruler describe much the same thing.",
+  "answer": "Both were being approached by Cryptics, the spren of illusion. More than one person can be courted for the same kind of bond.",
+  "sources": [
+   {
+    "url": "https://coppermind.net:443/wiki/Elhokar",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "class": "book",
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-chapter-58/"
+  }
+ },
+ {
+  "id": "t0134",
+  "a": "f0247",
+  "b": "f0015",
+  "gate": {
+   "w01": "end",
+   "w02": "I-6",
+   "w03": "end"
+  },
+  "title": "How a swordmaster gives himself away",
+  "hint": "Two small oddities in one teacher point the same way.",
+  "answer": "Sensing life and talking in colors both belong to Nalthis, the world of Warbreaker.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Vasher",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "class": "book",
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/"
   }
  }
 ]

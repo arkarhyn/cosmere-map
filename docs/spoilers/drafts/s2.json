@@ -1,0 +1,2138 @@
+{
+ "works": [
+  {
+   "id": "w06",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "I-1",
+    "I-2",
+    "I-3",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "I-4",
+    "I-5",
+    "I-6",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "I-7",
+    "I-8",
+    "I-9",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "I-10",
+    "I-11",
+    "I-12",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w07",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "epilogue"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p14",
+   "kind": "region",
+   "gate": {
+    "w07": "2"
+   },
+   "works": [
+    "w07"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w07": "2"
+     },
+     "text": "Akinah"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0140",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "115"
+     },
+     "text": "A light in a box"
+    }
+   ]
+  },
+  {
+   "id": "e0141",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "84"
+     },
+     "text": "Color-changing sand"
+    }
+   ]
+  },
+  {
+   "id": "e0142",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "97"
+     },
+     "text": "Anti-Light"
+    }
+   ]
+  },
+  {
+   "id": "e0143",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "69"
+     },
+     "text": "Tones and rhythms"
+    }
+   ]
+  },
+  {
+   "id": "e0144",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "84"
+     },
+     "text": "Metals of the gods"
+    }
+   ]
+  },
+  {
+   "id": "e0145",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "75"
+     },
+     "text": "Odium"
+    }
+   ]
+  },
+  {
+   "id": "e0146",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "111"
+     },
+     "text": "Bodies for spren"
+    }
+   ]
+  },
+  {
+   "id": "e0147",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w06": "112"
+     },
+     "text": "Promises that bind a god"
+    }
+   ]
+  },
+  {
+   "id": "e0148",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w06": "42"
+     },
+     "text": "The Sibling"
+    }
+   ]
+  },
+  {
+   "id": "e0149",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w06": "115"
+     },
+     "text": "The Ghostbloods"
+    }
+   ]
+  },
+  {
+   "id": "e0150",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w07": "5"
+     },
+     "text": "Aluminum"
+    }
+   ]
+  },
+  {
+   "id": "e0151",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w07": "2"
+     },
+     "text": "Larkin"
+    }
+   ]
+  },
+  {
+   "id": "e0152",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w07": "end"
+     },
+     "text": "The Sleepless"
+    }
+   ]
+  },
+  {
+   "id": "e0153",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w07": "19"
+     },
+     "text": "Dawnshards"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0140",
+   "gate": {
+    "w01": "end",
+    "w06": "43"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "20"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e09",
+   "kind": "shard",
+   "title": "An answer signed Harmony",
+   "hint": "The words above the chapters have turned into someone writing back.",
+   "nudge": "Read the chapter headings of Part Two together, from the greeting to the signature.",
+   "answer": "The headings are a letter to a traveller, discussing Odium, the enemy god. The writer signs as Harmony and writes as someone who holds great power too. So beings far from Roshar are watching this conflict and write to each other about it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net:443/wiki/Rhythm_of_War/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0141",
+   "gate": {
+    "w01": "end",
+    "w06": "115"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "115"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0140",
+   "kind": "magic",
+   "title": "Something living inside the cube",
+   "hint": "A gadget for talking turns out to be more than a gadget.",
+   "nudge": "Watch what happens when Shallan finally lifts the top off the cube Mraize gave her.",
+   "answer": "The speaking cube holds a living ball of light, a kind of being nobody beside Shallan knows. Wit calls it a seon. It was shut in and used to carry messages. Creatures from far away are being brought to Roshar and used as tools.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-fifteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "status": "A strange being, freed from a box"
+  },
+  {
+   "id": "f0142",
+   "gate": {
+    "w01": "end",
+    "w06": "end"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e01",
+   "kind": "magic",
+   "title": "Light that will not leave home",
+   "hint": "Someone wants to ship a very ordinary local resource, and cannot.",
+   "nudge": "Think about what Mraize wants from Shallan in the long run, and why a better gemstone would not be enough.",
+   "answer": "The Ghostbloods want to carry Stormlight to other worlds. Keeping it in a gem is only half the problem: Investiture, the power that comes from the Shards, is tied to its own land by a link called Connection. Moving magic between worlds would be a huge prize.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Ghostbloods",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/6214063-nathan/d2b9046d-74f3-4813-9ebe-c7dbabeef5b5",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0143",
+   "gate": {
+    "w01": "end",
+    "w06": "84"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "84"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0141",
+   "kind": "magic",
+   "title": "Sand that notices power",
+   "hint": "A scholar is lent a measuring tool that looks like something from a beach.",
+   "nudge": "Look at what Raboniel sends so that Navani can judge how strong a gemstone is.",
+   "answer": "The black sand turns white near Stormlight, and changes faster when the power is stronger. It works as a meter for Investiture, the power that fuels magic. Such a tool does not come from any Rosharan art we have seen, which raises the question of where it was found.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty-four/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-sixty-one/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "status": "A tool for measuring Investiture",
+   "revisions": [
+    {
+     "id": "r0140",
+     "gate": {
+      "w01": "end",
+      "w27": "end",
+      "w06": "84"
+     },
+     "status": "White sand from Taldain",
+     "text": "This is the white sand of Taldain, the world of White Sand. It reacts to Investiture there too. A material from another planet has reached Roshar and ended up on a scholar's table.",
+     "sources": [
+      {
+       "url": "https://reactormag.com/rhythm-of-war-reread-chapter-sixty-one/",
+       "via": "search",
+       "names_chapter": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0144",
+   "gate": {
+    "w01": "end",
+    "w06": "97"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "97"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0142",
+   "kind": "magic",
+   "title": "Power has an opposite",
+   "hint": "A scholar hears something backwards, in a way, and the result is dangerous.",
+   "nudge": "Follow Navani's work with tones once she can reproduce them herself.",
+   "answer": "Navani makes anti-Voidlight, the opposite of the Light that comes from Odium. When the two meet they destroy each other, and it can end beings that would normally return. If power can have an opposite, then things thought immortal, perhaps even greater ones, can be threatened.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-seven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0145",
+   "gate": {
+    "w01": "end",
+    "w06": "69"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "69"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0143",
+   "kind": "magic",
+   "title": "The gods have their own notes",
+   "hint": "Listen to the lesson about which notes belong here and which does not.",
+   "nudge": "Navani and the Sibling talk about pure tones and where each one comes from.",
+   "answer": "Roshar has pure tones, each tied to one of its Shards, the pieces of godhood. Two come from the powers that made the tower spren; Odium's is called an outsider's. Sound is a way to find and handle a god's power, so magic here follows something like physics.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.tor.com/2022/02/17/rhythm-of-war-reread-chapter-sixty-nine/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0146",
+   "gate": {
+    "w01": "end",
+    "w06": "76"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "76"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0143",
+   "kind": "magic",
+   "title": "Two Lights learn to harmonize",
+   "hint": "An experiment that failed again and again works once two people sing.",
+   "nudge": "Navani holds one rhythm while Raboniel holds another, over a waiting gemstone.",
+   "answer": "With Honor's rhythm and Odium's sung in harmony, Stormlight and Voidlight blend and fill one gem. Powers from rival Shards, the pieces of godhood, can be joined as well as set against each other. It suggests every pair of such powers might make something new.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-seventy-six/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0147",
+   "gate": {
+    "w01": "end",
+    "w06": "84"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "84"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0144",
+   "kind": "magic",
+   "title": "A god's own metal",
+   "hint": "Notice what a certain point is made of, and what it needs to touch.",
+   "nudge": "Raboniel explains how a weapon carrying the new Light has to be used.",
+   "answer": "The weapon uses raysium, a metal that is Odium's own power in solid form. It must reach the target's soul to work. A Shard, one of the pieces of godhood, can leave behind a physical metal that moves and channels power, something worth watching for in other places.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.tor.com/2022/07/07/rhythm-of-war-reread-chapter-eighty-four/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0149",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w06": "113"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "113"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0145",
+   "kind": "shard",
+   "title": "A god changes hands",
+   "hint": "Someone who expected to lose brings exactly the wrong thing, or the right one.",
+   "nudge": "Odium pulls a dying man aside to gloat. Watch what comes along with him.",
+   "answer": "Taravangian uses Szeth's black sword to kill Rayse, who held the Shard called Odium, and takes the power for himself. A Shard's holder, its Vessel, is a person who can die and be replaced. The god's power goes on with a new mind steering it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-thirteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0150",
+   "gate": {
+    "w01": "end",
+    "w03": "end",
+    "w06": "epilogue"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "person",
+   "title": "Memories kept in borrowed Breath",
+   "hint": "Pay attention to where a performer keeps what they remember, at the very end.",
+   "nudge": "After Wit meets the new Odium, something about that talk is missing. Ask what held it.",
+   "answer": "Wit stores memories in Breaths, the life force traded in Warbreaker, and the new Odium removes some to hide what happened between them. Wit carries one world's magic on another and uses it as extra memory, and even so can be outplayed.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-epilogue/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0151",
+   "gate": {
+    "w01": "end",
+    "w06": "80"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "80"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The fool has a spren",
+   "hint": "A storyteller gets help with the pictures from a companion of their own.",
+   "nudge": "Look at who helps Wit while a tale is told in a dream Kaladin shares.",
+   "answer": "Wit is bonded to Design, a Cryptic, the kind of pattern spren that grants Lightweaving. A traveller who is not from here can take a local bond and gain Roshar's powers on top of whatever else they carry. That makes Wit more than a watcher.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0152",
+   "gate": {
+    "w01": "end",
+    "w06": "78"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "78"
+   },
+   "approx": false,
+   "place": "p03",
+   "subject": "e06",
+   "kind": "person",
+   "title": "A Herald sits as judge",
+   "hint": "The person Shallan has been hunting turns up in a very public job.",
+   "nudge": "Ask who the honorspren High Judge really is, once that official returns to the fortress.",
+   "answer": "The High Judge is Kalak, one of the Heralds, the ancient champions bound by the Oathpact, and Kalak is also the Restares who led a secret society. Some of the legendary immortals are still around, hiding under other names and taking part in present schemes.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-seventy-eight/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0153",
+   "gate": {
+    "w01": "end",
+    "w06": "111"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "111"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0146",
+   "kind": "magic",
+   "title": "Spren forced into flesh",
+   "hint": "Something is found lying around a camp that should not be able to lie anywhere.",
+   "nudge": "Look at what Dalinar and the others find after Ishar has fled.",
+   "answer": "Ishar has been dragging spren into the physical world, where they grow bodies and die. Spren are living ideas that normally have no flesh here. The border between the world of thought and the world of matter can be forced, which hints at what else might be made to cross.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-eleven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0154",
+   "gate": {
+    "w01": "end",
+    "w06": "112"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "112"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0147",
+   "kind": "shard",
+   "title": "A god held to its word",
+   "hint": "Listen for what one side in a negotiation says it is simply unable to do.",
+   "nudge": "Dalinar presses Odium on what would happen if the deal were broken.",
+   "answer": "Odium agrees to a contest of champions and says he cannot break his word. A Shard, a piece of godhood, is bound by the agreements it makes. That is why careful wording can limit a being no army could, and why any loophole in such a deal matters enormously.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-twelve/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0155",
+   "gate": {
+    "w01": "end",
+    "w06": "42"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "42"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0148",
+   "kind": "shard",
+   "title": "A child of two gods",
+   "hint": "The voice in the tower mentions its parents.",
+   "nudge": "Pay attention when the spren of Urithiru explains where it comes from and what the tower runs on.",
+   "answer": "The Sibling, the great spren of Urithiru, is the child of Honor and Cultivation, two of the Shards or pieces of godhood. The tower runs on a blend of both. Shards can work together to make new living things, not only fight, and their mix has powers of its own.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-forty-two/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0156",
+   "gate": {
+    "w01": "end",
+    "w06": "I-8"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "I-8"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0151",
+   "kind": "open",
+   "title": "A rhythm under the grass",
+   "hint": "A small creature with big new thoughts keeps feeling something from below.",
+   "nudge": "In the interlude seen through Chiri-Chiri's eyes, notice what comes up through the ground.",
+   "answer": "Chiri-Chiri, now larger and beginning to form words, senses a rhythm from the ground that seems to urge it to be better. Its source is not explained. Something under or within this world may speak to creatures other than spren and people.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-interlude-eight/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0157",
+   "gate": {
+    "w01": "end",
+    "w06": "115"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "115"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0149",
+   "kind": "person",
+   "title": "A message for the master",
+   "hint": "A goodbye includes something to be passed up the chain.",
+   "nudge": "As Shallan breaks with the Ghostbloods, listen to who sends word to their leader.",
+   "answer": "Shallan passes Mraize a message from Wit meant for Thaidakar, the leader of the Ghostbloods, a secret group with interests beyond Roshar. Wit knows who is behind it. The people moving between worlds are aware of one another, and some are not friends.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-fifteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0165",
+   "gate": {
+    "w01": "end",
+    "w07": "end"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e0151",
+   "kind": "magic",
+   "title": "A pet that eats Stormlight",
+   "hint": "Consider the diet of a certain small winged companion.",
+   "nudge": "Rysn worries over Chiri-Chiri, whose colour and energy are fading.",
+   "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the power stored in gems. Some animals here use Investiture, the power behind magic, as naturally as food, and can drain it from others. That makes them matter far beyond being pets.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net:443/wiki/Dawnshard_(novella)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/dawnshard-reread-prologue-and-chapters-1-7/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0166",
+   "gate": {
+    "w01": "end",
+    "w07": "5"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "5"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0150",
+   "kind": "magic",
+   "title": "The metal that upsets fabrials",
+   "hint": "A scholar aboard ship has a side project about an unusual material.",
+   "nudge": "Listen to what Rushu says is being studied besides the pieces that move Rysn.",
+   "answer": "Rushu is studying how aluminum affects fabrials, the devices that use trapped spren. A plain metal that interferes with magic is worth remembering: it could shield, block or aim powers that are otherwise hard to control, wherever they turn up.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0167",
+   "gate": {
+    "w01": "end",
+    "w07": "end"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e0152",
+   "kind": "person",
+   "title": "A person made of many",
+   "hint": "Some very small creatures seem to take an unusual interest in the voyage.",
+   "nudge": "Think about what Nikli is made of.",
+   "answer": "Nikli is one of the Sleepless, also called Dysian Aimians: a single mind spread across a swarm of small creatures called hordelings, which can pass together as a human. They are an old non-human people who watch in secret, and they guard things they think could endanger everything.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sleepless",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0168",
+   "gate": {
+    "w01": "end",
+    "w07": "19"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "16"
+   },
+   "approx": false,
+   "place": "p14",
+   "subject": "e0153",
+   "kind": "shard",
+   "title": "A picture of a god broken",
+   "hint": "Deep under the city, a wall has something to show.",
+   "nudge": "Think about the artwork in the cave that Rysn and Cord reach, and what it records.",
+   "answer": "The mural shows the Shattering of Adonalsium: the breaking of one original godlike power into the Shards. This old word, once only a puzzling question, names something that was deliberately split. The gods met in these books are pieces of it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dawnshard",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "A power that was broken apart"
+  },
+  {
+   "id": "f0169",
+   "gate": {
+    "w01": "end",
+    "w07": "end"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p14",
+   "subject": "e0153",
+   "kind": "shard",
+   "title": "Commands older than the gods",
+   "hint": "The guardians say what was used, long ago, for the largest job imaginable.",
+   "nudge": "Recall how Nikli explains what a Dawnshard is.",
+   "answer": "Dawnshards are four primal Commands, orders that helped create all things. They were later used to undo Adonalsium, the original power that became the Shards. So there is something that can harm even a god, which is why the Sleepless hide it and why others would hunt it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Dawnshard",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/dawnshard-reread-chapter-15-epilogue/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0170",
+   "gate": {
+    "w01": "end",
+    "w07": "19"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p14",
+   "subject": "e0153",
+   "kind": "magic",
+   "title": "A person can carry a Command",
+   "hint": "A merchant drives a bargain for something that cannot be put in the hold.",
+   "nudge": "Look at what Rysn agrees to in order to leave alive, and what Nikli says Rysn now is.",
+   "answer": "Rysn has not just picked up the Dawnshard, one of four primal Commands: Rysn now is it. The Sleepless accept this hiding place on conditions, including that Rysn never become a Radiant. An ancient world-changing power can live in an ordinary mind.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.supersummary.com/dawnshard/chapter-16-epilogue-summary/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Dawnshard_(novella)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0171",
+   "gate": {
+    "w01": "end",
+    "w07": "end"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p14",
+   "subject": "e0151",
+   "kind": "magic",
+   "title": "Creatures bred as guardians",
+   "hint": "The beasts near the island are not there by chance.",
+   "nudge": "Ask why the Sleepless care so much about larkin and their enormous relatives.",
+   "answer": "The Sleepless call larkin and their giant kin the Ancient Guardians: they protected the Dawnshard until the ruin of Aimia nearly wiped them out. Creatures that drain Investiture, the power behind magic, make natural guards against anyone who would come wielding it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sleepless",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/dawnshard-reread-chapter-15-epilogue/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0140": [
+   {
+    "w": 3,
+    "any": [
+     "harmony"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "letter",
+     "reply",
+     "message"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "epigraph",
+     "chapter headings",
+     "headings"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "odium"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "wanderer",
+     "traveller"
+    ]
+   }
+  ],
+  "f0141": [
+   {
+    "w": 3,
+    "any": [
+     "seon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cube",
+     "box"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ball of light",
+     "glowing ball",
+     "orb"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trapped",
+     "captive",
+     "prisoner"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mraize"
+    ]
+   }
+  ],
+  "f0142": [
+   {
+    "w": 3,
+    "any": [
+     "connection",
+     "connected"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "offworld",
+     "off world",
+     "other worlds",
+     "leave roshar"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "export",
+     "transport",
+     "carry",
+     "move"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stormlight",
+     "investiture"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ghostbloods",
+     "mraize"
+    ]
+   }
+  ],
+  "f0143": [
+   {
+    "w": 3,
+    "any": [
+     "sand"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "turns white",
+     "changes color",
+     "changes colour",
+     "black to white"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "measure",
+     "detect",
+     "meter"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "raboniel"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "stormlight",
+     "investiture"
+    ]
+   }
+  ],
+  "f0144": [
+   {
+    "w": 3,
+    "any": [
+     "anti light",
+     "antilight",
+     "anti voidlight",
+     "antivoidlight"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "opposite",
+     "inverse",
+     "negative",
+     "antimatter"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "destroy",
+     "kill",
+     "annihilate"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "voidlight"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "navani"
+    ]
+   }
+  ],
+  "f0145": [
+   {
+    "w": 3,
+    "any": [
+     "pure tone",
+     "pure tones"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "tone",
+     "note",
+     "sound",
+     "pitch"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shard",
+     "god",
+     "gods"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "rhythm",
+     "song"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "roshar"
+    ]
+   }
+  ],
+  "f0146": [
+   {
+    "w": 3,
+    "any": [
+     "harmony",
+     "harmonize",
+     "harmonise"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mix",
+     "blend",
+     "combine",
+     "merge"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "voidlight",
+     "stormlight",
+     "two lights"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "rhythm",
+     "sing",
+     "song"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "raboniel",
+     "navani"
+    ]
+   }
+  ],
+  "f0147": [
+   {
+    "w": 3,
+    "any": [
+     "raysium"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "god metal",
+     "godmetal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "metal",
+     "dagger",
+     "knife"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "soul"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "odium"
+    ]
+   }
+  ],
+  "f0149": [
+   {
+    "w": 3,
+    "any": [
+     "vessel"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "taravangian"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "odium",
+     "shard"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "kills rayse",
+     "new odium",
+     "takes up",
+     "replaces",
+     "successor"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sword",
+     "nightblood"
+    ]
+   }
+  ],
+  "f0150": [
+   {
+    "w": 3,
+    "any": [
+     "breath",
+     "breaths"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "memory",
+     "memories"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "forget",
+     "erase",
+     "stolen",
+     "removed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "odium",
+     "taravangian"
+    ]
+   }
+  ],
+  "f0151": [
+   {
+    "w": 3,
+    "any": [
+     "design"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "cryptic"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bond",
+     "bonded",
+     "spren"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "lightweaver",
+     "lightweaving"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   }
+  ],
+  "f0152": [
+   {
+    "w": 3,
+    "any": [
+     "kalak",
+     "kelek"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "restares"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "high judge",
+     "judge"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "herald",
+     "heralds"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "lasting integrity",
+     "honorspren"
+    ]
+   }
+  ],
+  "f0153": [
+   {
+    "w": 3,
+    "any": [
+     "ishar"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spren bodies",
+     "dead spren",
+     "corpses",
+     "bodies"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "physical realm",
+     "physical world",
+     "flesh"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "experiment",
+     "experiments"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "herald"
+    ]
+   }
+  ],
+  "f0154": [
+   {
+    "w": 3,
+    "any": [
+     "cannot break",
+     "cant break",
+     "keep its word",
+     "keep his word"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "oath",
+     "contract",
+     "agreement",
+     "promise",
+     "deal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bound",
+     "binding"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shard",
+     "god",
+     "odium"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "contest",
+     "champion"
+    ]
+   }
+  ],
+  "f0155": [
+   {
+    "w": 3,
+    "any": [
+     "sibling"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "child",
+     "children",
+     "parents",
+     "born"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cultivation"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "honor",
+     "honour"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "urithiru",
+     "tower"
+    ]
+   }
+  ],
+  "f0156": [
+   {
+    "w": 3,
+    "any": [
+     "chiri chiri",
+     "larkin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "rhythm",
+     "vibration",
+     "thrum"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ground",
+     "below",
+     "earth"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "words",
+     "speak",
+     "talk"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mystery",
+     "unexplained"
+    ]
+   }
+  ],
+  "f0157": [
+   {
+    "w": 3,
+    "any": [
+     "thaidakar"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "message",
+     "warning"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ghostbloods"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "leader",
+     "master",
+     "boss"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   }
+  ],
+  "f0165": [
+   {
+    "w": 3,
+    "any": [
+     "larkin",
+     "chiri chiri"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "eats",
+     "feeds",
+     "drains",
+     "absorbs",
+     "consumes"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stormlight",
+     "investiture"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "pet",
+     "creature",
+     "animal"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "rysn"
+    ]
+   }
+  ],
+  "f0166": [
+   {
+    "w": 3,
+    "any": [
+     "aluminum",
+     "aluminium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "metal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "fabrial",
+     "fabrials"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "block",
+     "interfere",
+     "affect",
+     "shield"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "rushu"
+    ]
+   }
+  ],
+  "f0167": [
+   {
+    "w": 3,
+    "any": [
+     "sleepless",
+     "dysian",
+     "hordeling",
+     "hordelings"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "swarm",
+     "insects",
+     "bugs",
+     "many creatures"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "not human",
+     "nonhuman",
+     "disguise"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "nikli"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aimian"
+    ]
+   }
+  ],
+  "f0168": [
+   {
+    "w": 3,
+    "any": [
+     "shattering",
+     "shattered"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "adonalsium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mural",
+     "painting",
+     "carving",
+     "picture"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shards",
+     "pieces",
+     "sixteen"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cave"
+    ]
+   }
+  ],
+  "f0169": [
+   {
+    "w": 3,
+    "any": [
+     "dawnshard",
+     "dawnshards"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "command",
+     "commands"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "four"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shatter",
+     "undo",
+     "break",
+     "kill a god"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "adonalsium"
+    ]
+   }
+  ],
+  "f0170": [
+   {
+    "w": 3,
+    "any": [
+     "dawnshard"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "becomes",
+     "is now",
+     "vessel",
+     "carries",
+     "holds"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "rysn"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bargain",
+     "deal",
+     "condition"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "radiant"
+    ]
+   }
+  ],
+  "f0171": [
+   {
+    "w": 3,
+    "any": [
+     "guardian",
+     "guardians",
+     "guard"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "larkin",
+     "lanceryn",
+     "chiri chiri"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "protect",
+     "defend"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dawnshard"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aimia"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0110",
+   "a": "f0023",
+   "b": "f0150",
+   "gate": {
+    "w01": "end",
+    "w03": "end",
+    "w06": "epilogue"
+   },
+   "title": "A gift that travelled",
+   "hint": "Something ordinary in one city turns out to be useful to a visitor elsewhere.",
+   "answer": "The Breaths that people hand over in Hallandren are the same thing Wit uses on Roshar to hold memories. A power from one world works on another, and can serve purposes its home never advertised.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-epilogue/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0111",
+   "a": "f0020",
+   "b": "f0149",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w03": "end",
+    "w06": "113"
+   },
+   "title": "The visiting blade and the god",
+   "hint": "An object that arrived from elsewhere proves to matter enormously.",
+   "answer": "The black sword that came from Nalthis, the world of Warbreaker, is what kills the holder of Odium. A thing made with one world's magic can end a god on another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-thirteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0112",
+   "a": "f0012",
+   "b": "f0149",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w06": "113"
+   },
+   "title": "Gods can be killed, twice over",
+   "hint": "A warning from early on has an echo.",
+   "answer": "The Almighty was killed by Odium. Now the holder of Odium has been killed as well. No Shard holder is safe, though the power itself outlives the person.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-thirteen/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0113",
+   "a": "f0001",
+   "b": "f0152",
+   "gate": {
+    "w01": "end",
+    "w06": "78"
+   },
+   "title": "One who walked away",
+   "hint": "An ancient departure has a present address.",
+   "answer": "Kalak was among the Heralds who gave up the Oathpact at the very start. Here is where one of them ended up: judging others and running schemes under a false name.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-seventy-eight/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0114",
+   "a": "f0010",
+   "b": "f0168",
+   "gate": {
+    "w01": "end",
+    "w07": "19"
+   },
+   "title": "The jester's old word",
+   "hint": "A question nobody could answer gets a picture.",
+   "answer": "The word Wit once asked Dalinar about, Adonalsium, names the power whose breaking is shown under Akinah. Wit was asking about the origin of the Shards.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dawnshard",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "addRevisions": {
+  "f0003": [
+   {
+    "id": "r0141",
+    "gate": {
+     "w01": "end",
+     "w02": "end",
+     "w06": "94"
+    },
+    "status": "Some spren chose this risk",
+    "text": "At a trial, the deadeyed spren Maya speaks for herself: the spren chose to take part when the knights broke their oaths. They were not only victims of human betrayal. The history that drives the spren's distrust is wrong.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-four/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,330 @@
+[
+ {
+  "line": 13,
+  "work": "w24",
+  "from": "1",
+  "note": "Probably the Duladen speech habit (the 'kolo' tag and 'sule') heard from Galladon."
+ },
+ {
+  "line": 14,
+  "work": "w24",
+  "from": "25",
+  "note": "The mountain pool connected with Elantris, a likely Shard pool (perpendicularity)."
+ },
+ {
+  "line": 15,
+  "work": "w24",
+  "from": "58",
+  "note": "Unsure: some order for goods to be delivered that hints at an outsider's involvement, possibly tied to Hoid. Check the chapter text."
+ },
+ {
+  "line": 16,
+  "work": "w24",
+  "from": "end",
+  "note": "The extra postscript in the 10th Anniversary Edition, understood to follow Hoid. Unsure of its details."
+ },
+ {
+  "line": 19,
+  "work": "w26",
+  "from": "2",
+  "note": "Unsure which language: a remark on Day Two about a foreign tongue that is hard to learn, apparently pointing beyond the local setting."
+ },
+ {
+  "line": 20,
+  "work": "w26",
+  "from": "12",
+  "note": "The mentions of pagan beliefs about other realms or entities, especially on Day Twelve. Unsure of the exact passage."
+ },
+ {
+  "line": 21,
+  "work": "w26",
+  "from": "98",
+  "note": "Clothing of a priest on Day Ninety-eight, apparently marking a religion known from Elantris."
+ },
+ {
+  "line": 24,
+  "work": "w14",
+  "from": "9",
+  "note": "A mention of a god with a thousand eyes, possibly from the religions Sazed describes. Unsure of speaker and context."
+ },
+ {
+  "line": 25,
+  "work": "w14",
+  "from": "19",
+  "note": "Unsure which conversation: check the chapter for talk touching on gods, lost religions or outside knowledge."
+ },
+ {
+  "line": 28,
+  "work": "w15",
+  "from": "58",
+  "note": "What lies on the ledge at the Well: understood to be a bead of metal (lerasium). Check the chapter number against the text."
+ },
+ {
+  "line": 29,
+  "work": "w15",
+  "from": "58",
+  "note": "Unsure which conversation: likely the exchange around the Well and what was released there."
+ },
+ {
+  "line": 32,
+  "work": "w16",
+  "from": "8",
+  "to": "10",
+  "note": "The chapter headings on the powers Ruin and Preservation and their nature. Unsure of the exact point in this span."
+ },
+ {
+  "line": 33,
+  "work": "w16",
+  "from": "27",
+  "note": "Vin turning away from a talk with an informant who is understood to be Hoid."
+ },
+ {
+  "line": 34,
+  "work": "w16",
+  "from": "32",
+  "to": "33",
+  "note": "The chapter headings in this span, on the makeup of the powers or the metals. Unsure of the exact point."
+ },
+ {
+  "line": 35,
+  "work": "w16",
+  "from": "39",
+  "note": "The single chapter heading here. Unsure of its content; take it from the text."
+ },
+ {
+  "line": 36,
+  "work": "w16",
+  "from": "53",
+  "to": "57",
+  "note": "The chapter headings in this span, probably on the god metals and the nature of the two powers. Unsure."
+ },
+ {
+  "line": 37,
+  "work": "w16",
+  "from": "71",
+  "note": "The single chapter heading here. Unsure of its content; take it from the text."
+ },
+ {
+  "line": 40,
+  "work": "w18",
+  "from": "4",
+  "note": "Someone is seen talking with an unlikely person, possibly a beggar who is Hoid. Unsure."
+ },
+ {
+  "line": 41,
+  "work": "w18",
+  "from": "end",
+  "note": "The unfamiliar god named in connection with the antagonist: Trell."
+ },
+ {
+  "line": 44,
+  "work": "w20",
+  "from": "7",
+  "note": "A newly hired worker, possibly a disguised figure of wider Cosmere interest. Unsure who."
+ },
+ {
+  "line": 47,
+  "work": "w21",
+  "from": "11",
+  "note": "An odd encounter in which a stranger, understood to be Hoid, passes something to a lead character."
+ },
+ {
+  "line": 48,
+  "work": "w21",
+  "from": "12",
+  "note": "A dance partner or a dance observed at the gathering. Unsure who matters here."
+ },
+ {
+  "line": 51,
+  "work": "w22",
+  "from": "2-1",
+  "note": "A visitor arrives in Part Two, section 1, understood to be Hoid."
+ },
+ {
+  "line": 52,
+  "work": "w22",
+  "from": "3-2",
+  "note": "A talk in Part Three, section 2, with a knowledgeable figure about the powers and the wider worlds. Unsure of partner."
+ },
+ {
+  "line": 53,
+  "work": "w22",
+  "from": "5-2",
+  "note": "Someone is taken for another person in Part Five, section 2. Unsure of who is mistaken for whom."
+ },
+ {
+  "line": 54,
+  "work": "w22",
+  "from": "5-2",
+  "note": "The group of outsiders met in Part Five, section 2, apparently from another world. Unsure of their origin."
+ },
+ {
+  "line": 57,
+  "work": "w03",
+  "from": "22",
+  "note": "A passing remark about trade or goods, likely hinting at something from another world. Unsure which."
+ },
+ {
+  "line": 58,
+  "work": "w03",
+  "from": "32",
+  "fact": "f0027",
+  "note": "The storyteller's performance: Hoid."
+ },
+ {
+  "line": 59,
+  "work": "w03",
+  "from": "46",
+  "fact": "f0028",
+  "note": "Use of the formal term Investiture and its categories."
+ },
+ {
+  "line": 62,
+  "work": "w01",
+  "from": "I-1",
+  "fact": "f0004",
+  "note": "The three foreigners searching for Hoid."
+ },
+ {
+  "line": 63,
+  "work": "w01",
+  "from": "11",
+  "fact": "f0005",
+  "note": "The chapter heading about three of sixteen and the Broken One."
+ },
+ {
+  "line": 64,
+  "work": "w01",
+  "from": "12",
+  "to": "28",
+  "fact": "f0006",
+  "note": "The Part Two headings that form the letter about Rayse."
+ },
+ {
+  "line": 65,
+  "work": "w01",
+  "from": "46",
+  "fact": "f0008",
+  "note": "The storm voice naming Kaladin a child of Tanavast and Honor."
+ },
+ {
+  "line": 66,
+  "work": "w01",
+  "from": "54",
+  "fact": "f0010",
+  "note": "Wit's question about Adonalsium."
+ },
+ {
+  "line": 67,
+  "work": "w01",
+  "from": "57",
+  "note": "Kaladin's talk with Wit, who tells the Wandersail story and shows knowledge of far places.",
+  "fact": "f0246"
+ },
+ {
+  "line": 68,
+  "work": "w01",
+  "from": "75",
+  "fact": "f0012",
+  "note": "The last vision's warning about Odium."
+ },
+ {
+  "line": 71,
+  "work": "w02",
+  "from": "end",
+  "note": "The handwritten annotations on some art, understood to be by Nazh, an off-world observer.",
+  "fact": "f0255"
+ },
+ {
+  "line": 72,
+  "work": "w02",
+  "from": "18",
+  "note": "An unusual turn of phrase, possibly Zahel's colour-based exclamation. Unsure of speaker.",
+  "fact": "f0247"
+ },
+ {
+  "line": 73,
+  "work": "w02",
+  "from": "31",
+  "note": "Something unexpected watching a scene, possibly a strangely behaving cremling. Unsure.",
+  "fact": "f0248"
+ },
+ {
+  "line": 74,
+  "work": "w02",
+  "from": "I-6",
+  "fact": "f0015",
+  "note": "Zahel sensing nearby life."
+ },
+ {
+  "line": 75,
+  "work": "w02",
+  "from": "43",
+  "note": "Mraize's collection of off-world objects and the mask worn by Iyatil.",
+  "fact": "f0249"
+ },
+ {
+  "line": 76,
+  "work": "w02",
+  "from": "44",
+  "note": "A game being played, possibly one tied to another world. Unsure which.",
+  "fact": "f0250"
+ },
+ {
+  "line": 77,
+  "work": "w02",
+  "from": "45",
+  "note": "The drink and the talk with Wit in Shallan's flashback. Check the chapter's details.",
+  "fact": "f0251"
+ },
+ {
+  "line": 78,
+  "work": "w02",
+  "from": "59",
+  "to": "75",
+  "fact": "f0016",
+  "note": "The Part Four headings that reply to the earlier letter."
+ },
+ {
+  "line": 79,
+  "work": "w02",
+  "from": "59",
+  "note": "Probably Wit's visit: a handy talent (such as perfect pitch) and a puzzling allusion. Unsure.",
+  "fact": "f0252"
+ },
+ {
+  "line": 80,
+  "work": "w02",
+  "from": "81",
+  "note": "Unsure which conversation: check the chapter for talk about other powers or worlds.",
+  "fact": "f0253"
+ },
+ {
+  "line": 81,
+  "work": "w02",
+  "from": "85",
+  "note": "The single chapter heading here. Unsure of its content; take it from the text.",
+  "fact": "f0254"
+ },
+ {
+  "line": 82,
+  "work": "w02",
+  "from": "88",
+  "fact": "f0020",
+  "note": "The black sword given to Szeth: Nightblood."
+ },
+ {
+  "line": 83,
+  "work": "w02",
+  "from": "epilogue",
+  "fact": "f0022",
+  "note": "Wit's talk with Jasnah on her return."
+ },
+ {
+  "line": 86,
+  "work": "w04",
+  "from": "12",
+  "note": "A seemingly mad person whose words matter, possibly connected to the Heralds. Unsure.",
+  "unidentified": true
+ }
+]

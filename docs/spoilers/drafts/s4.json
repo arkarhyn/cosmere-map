@@ -1,0 +1,2174 @@
+{
+ "sections": [
+  {
+   "id": "s19",
+   "order": 19,
+   "names": [
+    {
+     "gate": {
+      "w01": "I-4"
+     },
+     "text": "Peoples and their past"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0230",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "74"
+     },
+     "text": "The Ghostbloods"
+    }
+   ]
+  },
+  {
+   "id": "e0231",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "prologue"
+     },
+     "text": "A black sphere"
+    }
+   ]
+  },
+  {
+   "id": "e0232",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "19"
+     },
+     "text": "Urithiru"
+    }
+   ]
+  },
+  {
+   "id": "e0233",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "45"
+     },
+     "text": "Figures with symbol heads"
+    }
+   ]
+  },
+  {
+   "id": "e0234",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w01": "I-4"
+     },
+     "text": "An older history"
+    }
+   ]
+  },
+  {
+   "id": "e0235",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "end"
+     },
+     "text": "The Unmade"
+    }
+   ]
+  },
+  {
+   "id": "e0236",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w02": "31"
+     },
+     "text": "A note writer"
+    },
+    {
+     "gate": {
+      "w02": "end"
+     },
+     "text": "Nazh"
+    }
+   ]
+  },
+  {
+   "id": "e0237",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w01": "prologue"
+     },
+     "text": "Parshmen and Parshendi"
+    }
+   ]
+  },
+  {
+   "id": "e0238",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "end"
+     },
+     "text": "Cultivation"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0230",
+   "gate": {
+    "w01": "prelude",
+    "w06": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "prelude"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e06",
+   "kind": "person",
+   "title": "One Herald did not stay hidden",
+   "hint": "The very first figure you follow walks away from a meeting. Remember that name, much further on.",
+   "nudge": "Think about the one whose eyes you see through before the story starts, and what they might do with thousands of years.",
+   "answer": "Kalak, one of the ten immortal Heralds, later lives under the name Restares and is hunted by a secret society. Even a servant of a god can spend ages hiding among ordinary people, and others find him worth chasing.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0231",
+   "gate": {
+    "w01": "prologue",
+    "w06": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "prologue"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0230",
+   "kind": "person",
+   "title": "A warning for a hidden master",
+   "hint": "A dying king sends word to someone who is not in the room and never explained.",
+   "nudge": "Listen to the names Gavilar guesses and warns while he lies dying. One of them is not a suspect.",
+   "answer": "Thaidakar, the name in the dying message, is the master of the Ghostbloods, a secret society whose members and interests reach beyond this world. From the first pages, an off stage power is watching events here.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ghostbloods",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0232",
+   "gate": {
+    "w01": "prologue",
+    "w06": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "prologue"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0231",
+   "kind": "magic",
+   "title": "The sphere was anti-light",
+   "hint": "Something small changes hands as a king dies. Look at the colour of what it gives off.",
+   "nudge": "Gavilar pulls an object from his pocket for Szeth. It glows in a way that should not be possible.",
+   "answer": "The black sphere held anti-Voidlight, the opposite of the power of Odium, the god of hatred. Meeting its opposite destroys that power, so beings once thought to return forever can truly end. Investiture, magical power, can be cancelled.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Black_sphere",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0233",
+   "gate": {
+    "w01": "prologue",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "prologue"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e02",
+   "kind": "magic",
+   "title": "Whose sword the assassin carries",
+   "hint": "Watch the weapon the man in white summons. It is older than anyone at the feast supposes.",
+   "nudge": "Szeth has powers without a spren. Think back to the swords left in the stone before the story began.",
+   "answer": "Szeth carries the Honorblade of Jezrien, leader of the Heralds. It is one of the swords the Heralds set aside, and it lends its holder their powers. A god given weapon has been in mortal hands, used as a tool for murder.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Szeth-son-son-Vallano",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0234",
+   "gate": {
+    "w01": "epilogue",
+    "w08": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e06",
+   "kind": "magic",
+   "title": "The wrong sword arrived",
+   "hint": "A visitor at the city gates brings a weapon. Do not assume it stays the same one all the way.",
+   "nudge": "Follow the sword of the man who collapses at the gates. What is delivered later is not quite what he carried.",
+   "answer": "Taln, the Herald who held on alone, arrives carrying his Honorblade, a Herald weapon that grants powers. It was swapped for an ordinary Shardblade before he reached the Shattered Plains, and ended up in Shinovar. Someone was watching and moved fast.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0235",
+   "gate": {
+    "w01": "I-4",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "I-4"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0234",
+   "kind": "place",
+   "title": "Grass from another world",
+   "hint": "A merchant apprentice is unsettled by something under her feet that simply stays where it is.",
+   "nudge": "Rysn visits Shinovar. Ask why the plants there behave unlike plants everywhere else.",
+   "answer": "Shinovar is where humans first settled after leaving Ashyn, a neighbouring planet they had ruined. Its soft soil and still grass differ from the rest of Roshar. Humanity here is an arrival from elsewhere, and the land shows it.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0236",
+   "gate": {
+    "w01": "72",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "72"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0234",
+   "kind": "place",
+   "title": "Who the invaders really were",
+   "hint": "A scholar reaches a confident conclusion about an ancient enemy. It is only half of the story.",
+   "nudge": "Jasnah explains who the Voidbringers were. Consider who was living on this land first.",
+   "answer": "Humans came to Roshar from another world, while the ancestors of the parshmen were already there. The first Voidbringers, the feared invaders of legend, were the humans. Histories in the Cosmere can be turned exactly backwards.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0237",
+   "gate": {
+    "w01": "I-7",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "I-7"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e06",
+   "kind": "person",
+   "title": "An immortal erasing her own face",
+   "hint": "A hired helper carries tools for an employer with a very particular and destructive hobby.",
+   "nudge": "Baxil never learns why his mistress breaks what she breaks. Notice whom the broken works show.",
+   "answer": "Baxil works for Shalash, one of the ten immortal Heralds. She destroys images of herself wherever she finds them. The beings people worship are walking among them, and not at peace with how they are remembered.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://coppermind.net:443/wiki/Baxil",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Shalash",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0238",
+   "gate": {
+    "w01": "15",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "15"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0238",
+   "kind": "shard",
+   "title": "A god took that memory",
+   "hint": "A man of sharp mind has a hole in it, shaped like one particular person.",
+   "nudge": "Dalinar cannot recall anything about his late wife. Grief alone does not do that.",
+   "answer": "Dalinar went to the Old Magic, and Cultivation, one of the gods called Shards, dealt with him personally. She took his memories of his wife. A god of growth is quietly shaping people for the long game.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dalinar_Kholin",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0239",
+   "gate": {
+    "w01": "19",
+    "w06": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0232",
+   "kind": "magic",
+   "title": "The tower is alive",
+   "hint": "Inside a storm vision, someone invites a stranger to come to a famous place.",
+   "nudge": "A Radiant tells Dalinar where to bring his skills. Much later that place is more than stone.",
+   "answer": "Urithiru, the city of the knights, has a spren of its own, called the Sibling: a great living being tied to the tower, which powers its wonders. A whole building can be a partner that bonds with a person.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0240",
+   "gate": {
+    "w01": "45",
+    "w02": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "45"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0233",
+   "kind": "magic",
+   "title": "The symbol heads are partners",
+   "hint": "A young artist puts figures on the page that nobody else in the room can see.",
+   "nudge": "Look at what Shallan draws behind Kabsal. They are not there to harm her.",
+   "answer": "The figures with symbols for heads are Cryptics, spren that bond people and give them Lightweaving, the power of illusion. They are drawn to lies and truths. Radiant powers come from living minds that seek people out.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Patternblade",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Shalash",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0241",
+   "gate": {
+    "w01": "58",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "58"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0233",
+   "kind": "magic",
+   "title": "The king was not imagining it",
+   "hint": "A man everyone thinks jumpy describes what he catches sight of. Hear the exact shapes.",
+   "nudge": "Elhokar talks about faces in his mirrors. Compare them with what someone else has been sketching.",
+   "answer": "Elhokar was seeing Cryptics, the spren of illusion weaving Radiants, because one was drawing near to bond him. His fears were real. Bonds can start long before anyone swears an oath, even with people written off as weak.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Elhokar",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0242",
+   "gate": {
+    "w01": "56",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "56"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0235",
+   "kind": "shard",
+   "title": "The battle joy is a being",
+   "hint": "A rush that soldiers prize comes and goes strangely in one man. Treat it as if it came from outside.",
+   "nudge": "Watch how Dalinar feels in the middle of the fight, when joy and sickness trade places.",
+   "answer": "The Thrill comes from Nergaoul, one of the Unmade, ancient great spren that serve the god Odium. A feeling a whole nation honors is an outside influence. Gods in the Cosmere can work through emotions.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Nergaoul",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0243",
+   "gate": {
+    "w01": "end",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e0235",
+   "kind": "shard",
+   "title": "Something is feeding the dying",
+   "hint": "Those small headings spoken by people close to death. Ask what they have in common besides dying.",
+   "nudge": "Read the headings in the first part where people say strange things with their last breaths.",
+   "answer": "The death rattles come from Moelach, one of the Unmade, ancient great spren tied to the god Odium. It moves about and gives the dying glimpses of the future near it. Seeing ahead has a source, and it may not be trustworthy.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://coppermind.net:443/wiki/Moelach",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Death_Rattle",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0244",
+   "gate": {
+    "w01": "46",
+    "w02": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "46"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0237",
+   "kind": "person",
+   "title": "The quiet worker is a spy",
+   "hint": "A new member joins the crew, one whom nobody expects to think, speak much or choose.",
+   "nudge": "Watch the slave handed to Bridge Four. Most of the men barely trust him.",
+   "answer": "Shen, the parshman given to the bridge crew, is Rlain, a spy from the free people known as listeners. He wore dullform, a plain body shape that passes as a parshman. These people change form and mind by bonding different spren.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Shen",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Rlain",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0245",
+   "gate": {
+    "w01": "65",
+    "w02": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "65"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0237",
+   "kind": "magic",
+   "title": "The song keeps them together",
+   "hint": "Listen to what the enemy does even as they lie dying. It is not just noise.",
+   "nudge": "Kaladin fights among wounded Parshendi who are still singing. Ask what the music is for.",
+   "answer": "The Parshendi, who call themselves listeners, live by Rhythms: tones they can all hear, which carry mood and let them keep time together. On Roshar, sound and rhythm are built into a people, and into how they touch spren and power.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://tor.com/2014/10/02/words-of-radiance-reread-interlude-4",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0246",
+   "gate": {
+    "w01": "57"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "57"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A story from very far away",
+   "hint": "Down in a dark place at night, music leads to a man who has a tale ready.",
+   "nudge": "Kaladin finds Wit with a flute. Think about where a court jester picks up stories like this.",
+   "answer": "Wit, who also calls himself Hoid, tells of a sailor seeking where the Voidbringers, legendary enemies, were born, then leaves his flute behind. He carries stories others have lost, and uses them to steer people at turning points.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/the-way-of-kings-reread-chapter-57/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0247",
+   "gate": {
+    "w01": "end",
+    "w02": "18",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "18"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e12",
+   "kind": "person",
+   "title": "Colorful language from elsewhere",
+   "hint": "A swordmaster swears in a way that leaves his students puzzled.",
+   "nudge": "Listen to Zahel while he trains the princes. His turns of phrase keep returning to one theme.",
+   "answer": "Zahel talks in terms of colors, a habit that means little here but fits Nalthis, the world of Warbreaker, where magic drains color. Speech habits travel with people, and can give a worldhopper (someone who has crossed worlds) away.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Vasher",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Strifelover",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0248",
+   "gate": {
+    "w01": "end",
+    "w02": "31"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "31"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0236",
+   "kind": "person",
+   "title": "The ardent with a sketchbook",
+   "hint": "Someone is shooed away from the barracks for taking an interest that seems harmless.",
+   "nudge": "Rock chases off a visitor who wanted to draw. Then look at who signed notes on a nearby picture.",
+   "answer": "The loitering ardent is Nazh, who writes notes on some of the art in these books and serves a scholar who studies many worlds. Outsiders are quietly recording the people of Roshar.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Nazh",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/53634-list-of-cosmere-easter-eggs-in-one-spot-please-add-anything-we-missed/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Interior_art",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0249",
+   "gate": {
+    "w01": "end",
+    "w02": "43",
+    "w21": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "43"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0230",
+   "kind": "person",
+   "title": "A mask and trophies from afar",
+   "hint": "A secretive group keeps a display of curiosities, and one member never shows a face.",
+   "nudge": "At the meeting Shallan attends as Veil, study the collection and what the small woman wears.",
+   "answer": "Iyatil wears a mask like those of the masked people of southern Scadrial, the Mistborn world. The collection around her holds items gathered from several worlds. The Ghostbloods have been travelling and shopping across the Cosmere.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-43/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Iyatil",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0250",
+   "gate": {
+    "w01": "end",
+    "w02": "44",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "44"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e12",
+   "kind": "person",
+   "title": "A game of colored rocks",
+   "hint": "A teacher passes the time with an odd pastime while a student waits to be noticed.",
+   "nudge": "When Kaladin asks for training, watch what Zahel is doing with stones.",
+   "answer": "Zahel amuses himself tossing stones into a circle, and his talk and stones are full of color. Color is the raw material of magic on Nalthis, the world of Warbreaker. The habits of another world stay with him.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_44",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-44/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0251",
+   "gate": {
+    "w01": "end",
+    "w02": "45",
+    "w14": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "45"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "magic",
+   "title": "What was in that cup",
+   "hint": "A visitor prepares a drink in an unusual way before a conversation with a sheltered girl.",
+   "nudge": "In the flashback, watch what Wit adds to his own cup.",
+   "answer": "The powder Wit swallows is metal, the fuel of Allomancy, the magic of the Mistborn books, where swallowed metals grant powers such as nudging emotions. Hoid carries abilities from other worlds and uses them quietly here.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_45",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-45/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0252",
+   "gate": {
+    "w01": "end",
+    "w02": "59",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "59"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "magic",
+   "title": "A gift of perfect pitch",
+   "hint": "While tuning up, a visitor remarks that something comes far easier than it used to.",
+   "nudge": "Listen to Wit before he starts the story in the prison.",
+   "answer": "Readers take this as a sign that Hoid holds Breaths, the life force traded on Nalthis in Warbreaker. Enough of them grant perfect pitch. It would mean he collects powers from world to world. The books do not say so here.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_59",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/7387-hoid-with-breath/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "theory"
+  },
+  {
+   "id": "f0253",
+   "gate": {
+    "w01": "end",
+    "w02": "81",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "81"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e12",
+   "kind": "person",
+   "title": "A lake that feels like home",
+   "hint": "Before a desperate day, an injured man seeks advice and gets a stray personal remark.",
+   "nudge": "Zahel mentions what a certain warm, shallow water reminds him of.",
+   "answer": "Zahel says the Purelake, a vast shallow lake on Roshar, reminds him of home. His home is Nalthis, the world of Warbreaker. Worldhoppers, people who cross between worlds, can miss the places they left.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_81",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Vasher",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0254",
+   "gate": {
+    "w01": "end",
+    "w02": "85"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "85"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "open",
+   "title": "Who the Diagram warns about",
+   "hint": "One heading quotes a plan that frets about someone it cannot fully account for.",
+   "nudge": "Read the single heading taken from the Diagram near the end, and the note attached to it.",
+   "answer": "The Diagram, a book of predictions written by Taravangian, seems to point at a figure outside its reckoning. Many readers think it means Hoid, the wanderer between worlds, though others disagree. Even careful prophecy may miss outsiders.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-85/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/14122-ch-85-epigraph-refers-to-hoid/page/2/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "class": "theory"
+  },
+  {
+   "id": "f0255",
+   "gate": {
+    "w01": "end",
+    "w02": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e0236",
+   "kind": "person",
+   "title": "Notes from a visiting observer",
+   "hint": "Some of the pictures have been written on by a hand that is not the artist in the story.",
+   "nudge": "Read the small handwritten remarks on the art, not just the drawings.",
+   "answer": "The notes are signed by Nazh, who gathers material for a scholar studying many worlds. He is not from Roshar. The art itself is evidence that people from elsewhere are here, collecting knowledge.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Interior_art",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://tor.com/2020/05/07/the-art-of-the-cosmere-an-interview-with-isaac-stewart",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  }
+ ],
+ "keys": {
+  "f0230": [
+   {
+    "w": 3,
+    "any": [
+     "kalak",
+     "kelek"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "restares"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "herald",
+     "heralds"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hiding",
+     "hid",
+     "secret name",
+     "alias"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hunted",
+     "ghostbloods"
+    ]
+   }
+  ],
+  "f0231": [
+   {
+    "w": 3,
+    "any": [
+     "thaidakar"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "ghostbloods",
+     "ghostblood"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "leader",
+     "master",
+     "boss"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "warning",
+     "too late",
+     "message"
+    ]
+   }
+  ],
+  "f0232": [
+   {
+    "w": 3,
+    "any": [
+     "anti voidlight",
+     "antivoidlight",
+     "anti light"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sphere",
+     "orb"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "black",
+     "dark"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "opposite",
+     "cancels",
+     "destroys"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "gavilar",
+     "szeth"
+    ]
+   }
+  ],
+  "f0233": [
+   {
+    "w": 3,
+    "any": [
+     "honorblade",
+     "honor blade"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "jezrien"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "szeth",
+     "assassin"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "herald",
+     "heralds"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sword",
+     "blade"
+    ]
+   }
+  ],
+  "f0234": [
+   {
+    "w": 3,
+    "any": [
+     "honorblade",
+     "honor blade"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "taln",
+     "talenel"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "swapped",
+     "switched",
+     "stolen",
+     "replaced"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sword",
+     "blade"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shinovar",
+     "shin"
+    ]
+   }
+  ],
+  "f0235": [
+   {
+    "w": 3,
+    "any": [
+     "ashyn"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "another world",
+     "another planet",
+     "came from elsewhere"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shinovar",
+     "shin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "grass",
+     "soil",
+     "plants"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "humans",
+     "humanity",
+     "settled",
+     "arrived"
+    ]
+   }
+  ],
+  "f0236": [
+   {
+    "w": 3,
+    "any": [
+     "humans were the voidbringers",
+     "humans are the voidbringers",
+     "we were the voidbringers"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "voidbringers",
+     "voidbringer"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "invaders",
+     "invaded",
+     "came from another world"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "humans",
+     "humanity"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "backwards",
+     "other way round"
+    ]
+   }
+  ],
+  "f0237": [
+   {
+    "w": 3,
+    "any": [
+     "shalash",
+     "ash"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "herald",
+     "heralds"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "statues",
+     "art",
+     "paintings",
+     "images"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "destroys",
+     "destroying",
+     "breaks",
+     "vandal"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "herself",
+     "her own"
+    ]
+   }
+  ],
+  "f0238": [
+   {
+    "w": 3,
+    "any": [
+     "cultivation"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "old magic",
+     "nightwatcher"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "memory",
+     "memories",
+     "forgot"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wife"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "god",
+     "shard"
+    ]
+   }
+  ],
+  "f0239": [
+   {
+    "w": 3,
+    "any": [
+     "sibling"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "urithiru"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spren"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "tower",
+     "city"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "alive",
+     "living"
+    ]
+   }
+  ],
+  "f0240": [
+   {
+    "w": 3,
+    "any": [
+     "cryptic",
+     "cryptics"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spren"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "symbol heads",
+     "symbolheads",
+     "symbol headed"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "illusion",
+     "lightweaving",
+     "lightweaver"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "drawing",
+     "sketch",
+     "shallan"
+    ]
+   }
+  ],
+  "f0241": [
+   {
+    "w": 3,
+    "any": [
+     "cryptic",
+     "cryptics"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "elhokar",
+     "king"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mirror",
+     "mirrors"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spren",
+     "bond"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "lightweaver",
+     "radiant"
+    ]
+   }
+  ],
+  "f0242": [
+   {
+    "w": 3,
+    "any": [
+     "nergaoul"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "unmade"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "thrill"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "odium"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "spren",
+     "being",
+     "outside"
+    ]
+   }
+  ],
+  "f0243": [
+   {
+    "w": 3,
+    "any": [
+     "moelach"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "death rattles",
+     "death rattle",
+     "dying words"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "unmade"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "future",
+     "foresight",
+     "prophecy"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "odium"
+    ]
+   }
+  ],
+  "f0244": [
+   {
+    "w": 3,
+    "any": [
+     "rlain",
+     "shen"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spy",
+     "disguise"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "parshman",
+     "listener",
+     "listeners"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dullform",
+     "form"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bridge four"
+    ]
+   }
+  ],
+  "f0245": [
+   {
+    "w": 3,
+    "any": [
+     "rhythms",
+     "rhythm"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "singing",
+     "song",
+     "sing"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "parshendi",
+     "listeners"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "keep time",
+     "together",
+     "coordinate"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mood",
+     "emotion"
+    ]
+   }
+  ],
+  "f0246": [
+   {
+    "w": 3,
+    "any": [
+     "wandersail"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "story",
+     "tale"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "flute"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "kaladin"
+    ]
+   }
+  ],
+  "f0247": [
+   {
+    "w": 3,
+    "any": [
+     "zahel",
+     "vasher"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "color",
+     "colors",
+     "colour"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "nalthis",
+     "warbreaker"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "swearing",
+     "phrase",
+     "expression"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "another world",
+     "worldhopper"
+    ]
+   }
+  ],
+  "f0248": [
+   {
+    "w": 3,
+    "any": [
+     "nazh"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ardent"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sketch",
+     "drawing",
+     "sketchbook"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bridge four"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "observer",
+     "watching",
+     "worldhopper"
+    ]
+   }
+  ],
+  "f0249": [
+   {
+    "w": 3,
+    "any": [
+     "iyatil"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "scadrial",
+     "southern scadrians",
+     "mistborn"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mask"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "collection",
+     "trophies",
+     "artifacts"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ghostbloods",
+     "mraize"
+    ]
+   }
+  ],
+  "f0250": [
+   {
+    "w": 3,
+    "any": [
+     "zahel",
+     "vasher"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stones",
+     "rocks",
+     "pebbles"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "game",
+     "circle"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "color",
+     "colors",
+     "colour"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "nalthis",
+     "warbreaker"
+    ]
+   }
+  ],
+  "f0251": [
+   {
+    "w": 3,
+    "any": [
+     "allomancy",
+     "allomantic",
+     "allomancer"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "metal",
+     "metals",
+     "zinc",
+     "brass"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "drink",
+     "cup",
+     "powder"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mistborn",
+     "emotions"
+    ]
+   }
+  ],
+  "f0252": [
+   {
+    "w": 3,
+    "any": [
+     "breath",
+     "breaths"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "perfect pitch"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "warbreaker",
+     "nalthis",
+     "heightening"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "music",
+     "tuning",
+     "instrument"
+    ]
+   }
+  ],
+  "f0253": [
+   {
+    "w": 3,
+    "any": [
+     "zahel",
+     "vasher"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "purelake",
+     "lake"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "home"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "nalthis",
+     "warbreaker",
+     "another world"
+    ]
+   }
+  ],
+  "f0254": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "diagram"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "epigraph",
+     "heading"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "taravangian"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "unknown",
+     "outsider",
+     "prediction"
+    ]
+   }
+  ],
+  "f0255": [
+   {
+    "w": 3,
+    "any": [
+     "nazh"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "notes",
+     "annotations",
+     "handwriting"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "art",
+     "pictures",
+     "maps"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "observer",
+     "scholar",
+     "khriss",
+     "another world"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0130",
+   "a": "f0230",
+   "b": "f0001",
+   "gate": {
+    "w01": "prelude",
+    "w06": "end"
+   },
+   "title": "What an oath breaker did next",
+   "hint": "An old decision and a much later manhunt share a person.",
+   "answer": "One of those who walked away from the Oathpact, the pact binding the Heralds, spends the ages after in hiding, until people come looking.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "t0131",
+   "a": "f0233",
+   "b": "f0019",
+   "gate": {
+    "w01": "end",
+    "w02": "87",
+    "w05": "end"
+   },
+   "title": "Borrowed power has an owner",
+   "hint": "One weapon connects a palace murder with a duel in the sky.",
+   "answer": "The sword that gives powers without any spren is an Honorblade, and this one belonged to the Herald Jezrien.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_87",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Szeth-son-son-Vallano",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "t0132",
+   "a": "f0231",
+   "b": "f0249",
+   "gate": {
+    "w01": "end",
+    "w02": "43",
+    "w06": "end",
+    "w21": "end"
+   },
+   "title": "The society with long arms",
+   "hint": "A dying message and a private collection lead to the same circle.",
+   "answer": "The master named by the dying king leads the Ghostbloods, whose members gather people and objects from other worlds.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Ghostbloods",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Iyatil",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "t0133",
+   "a": "f0240",
+   "b": "f0241",
+   "gate": {
+    "w01": "58",
+    "w02": "end",
+    "w05": "end"
+   },
+   "title": "Two people, one kind of watcher",
+   "hint": "An artist and a nervous ruler describe much the same thing.",
+   "answer": "Both were being approached by Cryptics, the spren of illusion. More than one person can be courted for the same kind of bond.",
+   "sources": [
+    {
+     "url": "https://coppermind.net:443/wiki/Elhokar",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "t0134",
+   "a": "f0247",
+   "b": "f0015",
+   "gate": {
+    "w01": "end",
+    "w02": "I-6",
+    "w03": "end"
+   },
+   "title": "How a swordmaster gives himself away",
+   "hint": "Two small oddities in one teacher point the same way.",
+   "answer": "Sensing life and talking in colors both belong to Nalthis, the world of Warbreaker.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Vasher",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  }
+ ],
+ "tour": {
+  "67": "f0246",
+  "72": "f0247",
+  "73": "f0248",
+  "75": "f0249",
+  "76": "f0250",
+  "77": "f0251",
+  "79": "f0252",
+  "80": "f0253",
+  "81": "f0254",
+  "71": "f0255"
+ },
+ "addRevisions": {
+  "f0003": [
+   {
+    "id": "r0001",
+    "gate": {
+     "w01": "end",
+     "w02": "end"
+    },
+    "status": "Revealed to be dead spren",
+    "text": "These Blades are the remains of spren, living beings tied to ideas, who died when their knights broke their oaths. Touched by someone with a living bond, one can scream. The most treasured weapons in the land come from broken promises.",
+    "sources": [
+     {
+      "url": "https://www.goodreads.com/notes/208033371-words-of-radiance/7943035-kent-latimer/eae1d271-8acf-414d-a48a-986729649f3c",
+      "via": "search",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net:443/wiki/Deadeye",
+      "via": "search",
+      "names_chapter": false
+     }
+    ]
+   }
+  ],
+  "f0012": [
+   {
+    "id": "r0002",
+    "gate": {
+     "w01": "end",
+     "w02": "89"
+    },
+    "status": "Something of him survives",
+    "text": "The Stormfather, the great being tied to the highstorms, says he is the sliver that remains of the Almighty. The god died, but not all of him is gone.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/words-of-radiance-reread-chapter-89/",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://reactormag.com/words-of-radiance-reread-chapter-82/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ }
+}

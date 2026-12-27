@@ -1,0 +1,1911 @@
+{
+ "works": [
+  {
+   "id": "w04",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ]
+  },
+  {
+   "id": "w05",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "I-1",
+    "I-2",
+    "I-3",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "I-4",
+    "I-5",
+    "I-6",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "I-7",
+    "I-8",
+    "I-9",
+    "I-10",
+    "I-11",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "I-12",
+    "I-13",
+    "I-14",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "epilogue"
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "y01",
+   "names": [
+    {
+     "gate": {
+      "w01": "46"
+     },
+     "text": "Roshar's star system"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w35": "end"
+     },
+     "text": "The Rosharan system"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p01",
+   "system": "y01"
+  },
+  {
+   "id": "p10",
+   "kind": "world",
+   "gate": {
+    "w01": "end",
+    "w05": "111"
+   },
+   "works": [
+    "w05"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111"
+     },
+     "text": "The world humans left"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111",
+      "w35": "end"
+     },
+     "text": "Ashyn"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e100",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "53",
+      "w16": "end"
+     },
+     "text": "Harmony"
+    }
+   ]
+  },
+  {
+   "id": "e101",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "75"
+     },
+     "text": "Odium"
+    }
+   ]
+  },
+  {
+   "id": "e102",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w05": "I-4"
+     },
+     "text": "Soulcasting"
+    }
+   ]
+  },
+  {
+   "id": "e103",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "30"
+     },
+     "text": "The Unmade"
+    }
+   ]
+  },
+  {
+   "id": "e104",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w05": "120"
+     },
+     "text": "Where realms join"
+    }
+   ]
+  },
+  {
+   "id": "e105",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "57"
+     },
+     "text": "Cultivation"
+    }
+   ]
+  },
+  {
+   "id": "e106",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w05": "70"
+     },
+     "text": "Azure"
+    },
+    {
+     "gate": {
+      "w03": "end",
+      "w05": "end"
+     },
+     "text": "Azure, likely Vivenna"
+    }
+   ]
+  },
+  {
+   "id": "e107",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w05": "111"
+     },
+     "text": "Where humans came from"
+    }
+   ]
+  },
+  {
+   "id": "e108",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w04": "4"
+     },
+     "text": "Lift's unusual gifts"
+    }
+   ]
+  },
+  {
+   "id": "e109",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w04": "18"
+     },
+     "text": "The Sleepless"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0100",
+   "gate": {
+    "w01": "end",
+    "w05": "33"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "33"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e09",
+   "kind": "open",
+   "title": "Someone writes back to Cephandrius",
+   "hint": "Read the small headings as Part Two opens. Someone there is answering mail.",
+   "nudge": "Look above the first chapters of Part Two. Note the name the writer uses for the person addressed, and the tone.",
+   "answer": "The headings form replies to an unnamed traveler, called Cephandrius. The writers are not ordinary people: they discuss great powers as neighbours would. So the person who sent the earlier messages is writing to several of them, and they answer for themselves.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://tor.com/2018/07/26/oathbringer-reread-chapter-thirty-three/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0101",
+   "gate": {
+    "w01": "end",
+    "w05": "53"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "53"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e09",
+   "kind": "open",
+   "title": "A writer torn by two powers",
+   "hint": "One correspondent explains why even easy things are hard for them now.",
+   "nudge": "Read the last of the letters in the Part Two headings. What does the writer say about the powers they carry?",
+   "answer": "The third reply comes from someone holding powers that pull against each other so hard that simple acts are difficult. So one being can carry more than one of these great powers, and that does not make them free to act.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-parts-1-3-review/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0102",
+   "gate": {
+    "w01": "end",
+    "w05": "53",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "53"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e100",
+   "kind": "person",
+   "title": "An old friend from another series",
+   "hint": "One letter writer sounds like a scholar you may have met on a very different world.",
+   "nudge": "Read the third reply in Part Two with the end of The Hero of Ages in mind.",
+   "answer": "The third writer appears to be Sazed, now called Harmony, who holds both Ruin and Preservation from the Mistborn world. He is corresponding about events on other worlds, so the great powers of separate series know of one another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-parts-1-3-review/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0103",
+   "gate": {
+    "w01": "end",
+    "w05": "57"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "57"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e101",
+   "kind": "shard",
+   "title": "The enemy says he is stuck",
+   "hint": "A friendly-sounding stranger interrupts an old vision and wants to talk terms.",
+   "nudge": "At the close of Part Two, listen to what Odium says about who matters here and why he has not simply left.",
+   "answer": "Odium, a Shard (one of the great powers), talks with Dalinar. He counts three that matter here: himself, Honor and Cultivation, and suggests he cannot simply leave. Even a god in this universe can be bound, and that is why one world became a battleground.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-seven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0104",
+   "gate": {
+    "w01": "end",
+    "w05": "I-4"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "I-4"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e102",
+   "kind": "magic",
+   "title": "The tool that changes its user",
+   "hint": "A woman on a sea voyage hides how much of herself is no longer flesh.",
+   "nudge": "Follow Kaza between parts. What is her device doing to her, and where is she hoping to find help?",
+   "answer": "Long use of a Soulcaster, a device that turns one material into another, slowly changes the user into what they make. She sails for Aimia, once the source of knowledge about these devices. Holding this much magic for long reshapes a person.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-interlude-four-kaza/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0105",
+   "gate": {
+    "w01": "end",
+    "w05": "30"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "30"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e103",
+   "kind": "open",
+   "title": "A creature that copies people",
+   "hint": "Deep in the new tower, something has been watching people and practising.",
+   "nudge": "Follow Shallan into the heart of the tower near the end of Part One. What is down there, and what is it doing?",
+   "answer": "It is Re-Shephir, the Midnight Mother, one of the Unmade: ancient, powerful spren that serve the enemy. She spawns copies of what she sees. Shallan drives her off rather than destroying her, so these things can be hurt, frightened and still at large.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapters-twenty-nine-and-thirty/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0106",
+   "gate": {
+    "w01": "end",
+    "w05": "120"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "120"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e103",
+   "kind": "magic",
+   "title": "A gem that holds a great spirit",
+   "hint": "On a ruined field, a man greets an old companion and holds something up.",
+   "nudge": "Watch what Dalinar does with the red mist, and what Lift and the others see him holding afterwards.",
+   "answer": "Dalinar draws the Thrill, the battle rage of an Unmade called Nergaoul, into a large ruby and traps it there. Gemstones can hold more than light: even an ancient, mighty spren can be caught and kept. That is a weapon, and a warning.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0107",
+   "gate": {
+    "w01": "end",
+    "w05": "120"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "120"
+   },
+   "approx": false,
+   "place": "p03",
+   "subject": "e104",
+   "kind": "place",
+   "title": "A doorway where realms meet",
+   "hint": "At the worst moment, two hands come together and the air opens.",
+   "nudge": "Look at what Dalinar makes in the battle for the city, and who is able to come out of it.",
+   "answer": "Dalinar opens a perpendicularity, a point where the Physical, Cognitive and Spiritual realms (body, thought and spirit) are joined. It floods the area with Stormlight and lets people cross from Shadesmar. Such crossing points are a way to travel that bypasses ordinary distance.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-nineteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0108",
+   "gate": {
+    "w01": "end",
+    "w05": "114"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "114"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e105",
+   "kind": "shard",
+   "title": "The gardener who trims memories",
+   "hint": "A grieving man asks a strange being for one thing, and someone greater steps in.",
+   "nudge": "Read the memory of the visit to the Old Magic. Who answers when the daughter cannot?",
+   "answer": "Dalinar asked the Nightwatcher for forgiveness. Her mother, Cultivation, a Shard concerned with growth, came instead and pruned his memories so he could grow before facing them again. Another great power is active on this world, and it plans long ahead.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-fourteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0109",
+   "gate": {
+    "w01": "end",
+    "w05": "87"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "87"
+   },
+   "approx": false,
+   "place": "p03",
+   "subject": "e106",
+   "kind": "person",
+   "title": "Not her first time there",
+   "hint": "When the group lands somewhere impossible, one of them seems far less lost than the rest.",
+   "nudge": "As Part Three ends, compare how the captain of the Wall Guard reacts to the new sky and ground.",
+   "answer": "Azure recognises Shadesmar, the realm of thought, as someone who has been there before. That is very unusual for a soldier in a city guard. It suggests some people already use this realm to get about, and that she is not what she seems.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-eighty-seven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0110",
+   "gate": {
+    "w01": "end",
+    "w03": "end",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "70"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e106",
+   "kind": "person",
+   "title": "A princess in a captain's coat",
+   "hint": "The captain of the guard uses some very colorful comparisons and carries an unusual sword.",
+   "nudge": "Watch Azure speak of colors, of a swordmaster, and of the man being hunted. Think back to Warbreaker.",
+   "answer": "Azure appears to be Vivenna from Warbreaker, now hunting for Vasher and using a sword from her own world. Her color sayings and training give it away. A second person from that world is moving about here, so crossing between worlds is not a one-off.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://medium.com/@alifewellread/cosmere-connections-in-oathbringer-7b321b82ca18",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/62912-ob-how-do-we-know-who-the-azure-is/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0111",
+   "gate": {
+    "w01": "end",
+    "w05": "99"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "99"
+   },
+   "approx": false,
+   "place": "p03",
+   "subject": "e13",
+   "kind": "place",
+   "title": "Ships sail the other side",
+   "hint": "Travelers in a strange land book passage and argue over which way to go.",
+   "nudge": "Follow the group in Part Four after the lighthouse. How do they get around, and where can they head?",
+   "answer": "Shadesmar is not just a vision: it has ships, ports and spren who live and trade there. Travelers can cross it to reach far places. This makes the realm of thought a road between distant points, which matters for anyone who wants to travel far.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-ninety-nine/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0112",
+   "gate": {
+    "w01": "end",
+    "w05": "111"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "111"
+   },
+   "approx": false,
+   "place": "p10",
+   "subject": "e107",
+   "kind": "place",
+   "title": "Humans came from somewhere else",
+   "hint": "An old carved text is finally translated, and a familiar word changes owners.",
+   "nudge": "Read what Jasnah and Navani get out of the stele. Who were the newcomers, and what had they done?",
+   "answer": "The Eila Stele says humans arrived from another world, one they ruined using Surges (the Radiants' powers), and that the singers took them in. Humans were the first Voidbringers. People here are not native, and their magic has destroyed a world before.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Oathbringer",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/b7b4091d-f9f2-4028-94d6-016d98e585cb",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0114",
+   "gate": {
+    "w01": "end",
+    "w05": "121"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "121"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e06",
+   "kind": "person",
+   "title": "A knife that keeps its victim",
+   "hint": "A gift with a glowing pommel is put in a bitter man's hand.",
+   "nudge": "Follow Moash near the end. Who does he go to find in the gardens, and what happens to the gem?",
+   "answer": "Moash kills the beggar Jezrien, one of the Heralds, with a golden knife whose gem appears to capture him. A Herald who should return after death is instead held or ended. Even the deathless can be trapped, and someone has made a tool for it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryer.com/story/oathbringer/oathbringer-121-ideals/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.tor.com/2020/04/02/oathbringer-reread-chapter-one-hundred-twenty-one/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0115",
+   "gate": {
+    "w01": "end",
+    "w03": "end",
+    "w05": "epilogue"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "magic",
+   "title": "A doll that gets up",
+   "hint": "In a fallen city, a storyteller does something small for a child and his clothes lose something.",
+   "nudge": "Watch what Wit does with the doll at the very end, and what happens to the colors around him.",
+   "answer": "Wit brings a doll to life by Awakening, the magic of Warbreaker: he spends Breath, and color drains from his clothes. He carries power from another world and can use it here. Magic is not locked to where it began.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-epilogue-and-ars-arcanum/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0116",
+   "gate": {
+    "w01": "end",
+    "w05": "epilogue"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The traveler gets a spren",
+   "hint": "Someone goes looking through a damaged palace for a small, frightened thing left behind.",
+   "nudge": "Follow Wit in the closing pages. Whose intended partner does he find, and what does he offer?",
+   "answer": "Wit bonds the Cryptic, a spren of patterns, that had been about to bond King Elhokar. That makes him a Lightweaver, a kind of Radiant. A man who moves between worlds now holds this world's magic too, adding to what he already carries.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/dbd2f91a-c50f-4c10-90c9-01905367139e",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Design",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0120",
+   "gate": {
+    "w01": "end",
+    "w04": "4"
+   },
+   "at": {
+    "work": "w04",
+    "ch": "4"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e108",
+   "kind": "magic",
+   "title": "Halfway into the other side",
+   "hint": "A companion who should be impossible to grab makes a handy handhold.",
+   "nudge": "Watch Lift and Wyndle on the move. What can she do with him that surprises even him?",
+   "answer": "Lift can physically touch Wyndle, a spren who mostly exists in Shadesmar, the realm of thought. It seems she is partly there herself, likely from her visit to the Old Magic. A person can be changed to stand across two realms at once.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/edgedancer-reread-chapters-3-and-4/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0121",
+   "gate": {
+    "w01": "end",
+    "w04": "end"
+   },
+   "at": {
+    "work": "w04",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e108",
+   "kind": "magic",
+   "title": "Dinner turned into light",
+   "hint": "This hero cares about meals for more than the usual reason.",
+   "nudge": "Compare what happens to Lift's strength when she is hungry and after she eats, with no gems around.",
+   "answer": "Lift can turn food into Stormlight inside her body, where others must draw it from gems. It is rare, perhaps unique. It shows that the fuel for magic can be made in other ways, and that a special boon can change the usual rules.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Lift",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Lift",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0122",
+   "gate": {
+    "w01": "end",
+    "w04": "18"
+   },
+   "at": {
+    "work": "w04",
+    "ch": "18"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e109",
+   "kind": "person",
+   "title": "An old man made of many",
+   "hint": "In a dark alley, a polite old stranger does not hold together quite the way a person should.",
+   "nudge": "Look closely at the man Lift meets beside two bodies during the storm, especially his skin.",
+   "answer": "Arclo is one of the Sleepless: a single mind made of many small creatures shaped to look like a man. He says others like him exist and once knew the Radiants. Old, hidden peoples are watching, and they do not have to look like themselves.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_18",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/edgedancer-novella-explained/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0123",
+   "gate": {
+    "w01": "end",
+    "w04": "19"
+   },
+   "at": {
+    "work": "w04",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e06",
+   "kind": "person",
+   "title": "A lawman faces the sky",
+   "hint": "On a roof in the storm, someone very sure of himself is made to look.",
+   "nudge": "At the climax, see what Lift forces Darkness to face, and what name the story starts giving him.",
+   "answer": "Darkness is Nale, a Herald, who has been killing new Radiants to stop the world-ending return he feared. Seeing the Everstorm, he admits he failed. An immortal can spend years acting on a wrong belief, and can still change course.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/edgedancer-reread-chapters-19-and-20/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0001",
+   "status": "Gave up their pact"
+  },
+  {
+   "id": "f0009",
+   "status": "Abandoned their oaths, reason unknown"
+  },
+  {
+   "id": "f0014",
+   "status": "Change form by taking in spren"
+  },
+  {
+   "id": "f0020",
+   "status": "Passed to a new bearer"
+  }
+ ],
+ "keys": {
+  "f0100": [
+   {
+    "w": 3,
+    "any": [
+     "cephandrius"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "letter",
+     "letters",
+     "reply",
+     "replies",
+     "answer"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "epigraph",
+     "epigraphs",
+     "headings"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "part two"
+    ]
+   }
+  ],
+  "f0101": [
+   {
+    "w": 2,
+    "any": [
+     "conflict",
+     "pull against",
+     "opposed",
+     "at odds"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "two powers",
+     "two shards"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "letter",
+     "third letter",
+     "reply"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cannot act",
+     "hard to act"
+    ]
+   }
+  ],
+  "f0102": [
+   {
+    "w": 3,
+    "any": [
+     "sazed"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "harmony"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mistborn",
+     "scadrial",
+     "hero of ages"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "letter",
+     "epigraph",
+     "reply"
+    ]
+   }
+  ],
+  "f0103": [
+   {
+    "w": 3,
+    "any": [
+     "odium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trapped",
+     "bound",
+     "stuck",
+     "cannot leave",
+     "prison"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cultivation",
+     "honor",
+     "three shards"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "vision",
+     "talks"
+    ]
+   }
+  ],
+  "f0104": [
+   {
+    "w": 3,
+    "any": [
+     "soulcaster",
+     "soulcasting"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "smoke",
+     "turning into",
+     "transforming"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "kaza"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "aimia"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "overuse",
+     "side effect",
+     "cost"
+    ]
+   }
+  ],
+  "f0105": [
+   {
+    "w": 3,
+    "any": [
+     "re-shephir",
+     "midnight mother"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "unmade"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "copies",
+     "mimics",
+     "imitates"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "tower",
+     "urithiru"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "spren"
+    ]
+   }
+  ],
+  "f0106": [
+   {
+    "w": 3,
+    "any": [
+     "nergaoul",
+     "thrill"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ruby",
+     "gem",
+     "gemstone"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trap",
+     "trapped",
+     "prison",
+     "captured"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "unmade"
+    ]
+   }
+  ],
+  "f0107": [
+   {
+    "w": 3,
+    "any": [
+     "perpendicularity"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "three realms",
+     "realms"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "portal",
+     "doorway",
+     "opening",
+     "crossing"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shadesmar"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "stormlight"
+    ]
+   }
+  ],
+  "f0108": [
+   {
+    "w": 3,
+    "any": [
+     "cultivation"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "nightwatcher",
+     "old magic"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "memory",
+     "memories",
+     "forgot"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "prune",
+     "pruned",
+     "pruning"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "boon",
+     "forgiveness"
+    ]
+   }
+  ],
+  "f0109": [
+   {
+    "w": 3,
+    "any": [
+     "azure"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar",
+     "bead sea"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "been before",
+     "knows",
+     "familiar",
+     "recognizes"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "highmarshal",
+     "wall guard"
+    ]
+   }
+  ],
+  "f0110": [
+   {
+    "w": 3,
+    "any": [
+     "vivenna"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "azure"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "warbreaker",
+     "nalthis"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "color",
+     "colour",
+     "colors"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "vasher",
+     "zahel"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sword"
+    ]
+   }
+  ],
+  "f0111": [
+   {
+    "w": 2,
+    "any": [
+     "ship",
+     "ships",
+     "boat",
+     "sailing"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "travel",
+     "road",
+     "journey"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "celebrant",
+     "city",
+     "port"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "spren trade",
+     "trade"
+    ]
+   }
+  ],
+  "f0112": [
+   {
+    "w": 3,
+    "any": [
+     "eila stele",
+     "stele"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "humans",
+     "people"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "another world",
+     "other planet",
+     "immigrants",
+     "arrived"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "voidbringers"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "destroyed",
+     "ruined"
+    ]
+   }
+  ],
+  "f0114": [
+   {
+    "w": 3,
+    "any": [
+     "jezrien"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "knife",
+     "dagger",
+     "blade"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "moash"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "herald"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "gem",
+     "sapphire",
+     "trapped",
+     "soul"
+    ]
+   }
+  ],
+  "f0115": [
+   {
+    "w": 3,
+    "any": [
+     "awakening",
+     "awaken",
+     "awakened"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "doll"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "breath",
+     "breaths"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "color",
+     "colour",
+     "drain"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "warbreaker"
+    ]
+   }
+  ],
+  "f0116": [
+   {
+    "w": 2,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "cryptic"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "lightweaver"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bond",
+     "bonds",
+     "bonded",
+     "spren"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "elhokar"
+    ]
+   }
+  ],
+  "f0120": [
+   {
+    "w": 3,
+    "any": [
+     "touch",
+     "grab",
+     "hold"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "wyndle"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar",
+     "cognitive realm"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "partly",
+     "halfway",
+     "both realms"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "lift"
+    ]
+   }
+  ],
+  "f0121": [
+   {
+    "w": 3,
+    "any": [
+     "food",
+     "eat",
+     "eating",
+     "pancakes"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "stormlight",
+     "lifelight"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "turns into",
+     "converts",
+     "metabolize"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "lift"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hungry"
+    ]
+   }
+  ],
+  "f0122": [
+   {
+    "w": 3,
+    "any": [
+     "sleepless",
+     "arclo"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "cremlings",
+     "hordelings",
+     "insects",
+     "bugs"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "made of",
+     "swarm",
+     "hive"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "old man"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aimian"
+    ]
+   }
+  ],
+  "f0123": [
+   {
+    "w": 3,
+    "any": [
+     "nale",
+     "nalan",
+     "darkness"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "herald"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wrong",
+     "admits",
+     "failed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "everstorm",
+     "storm"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hunting radiants"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0100",
+   "a": "f0006",
+   "b": "f0103",
+   "gate": {
+    "w01": "end",
+    "w05": "57"
+   },
+   "title": "The warning gets a face",
+   "hint": "A plea you pieced together long ago, and a conversation in a vision.",
+   "answer": "The old letter warned about Rayse and the dreadful power he holds. In the vision that power, Odium, speaks for himself, politely. The warning was about someone who can be reasonable to talk to.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-seven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0101",
+   "a": "f0024",
+   "b": "f0115",
+   "gate": {
+    "w01": "end",
+    "w03": "end",
+    "w05": "epilogue"
+   },
+   "title": "The same craft, another city",
+   "hint": "Something done in one book happens again where you would not expect it.",
+   "answer": "The doll in the fallen city is moved by the same method that wakes objects in Hallandren: a Command, Breath and drained color. The whole craft works far from home.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-epilogue-and-ars-arcanum/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0102",
+   "a": "f0015",
+   "b": "f0110",
+   "gate": {
+    "w01": "end",
+    "w02": "I-6",
+    "w03": "end",
+    "w05": "end"
+   },
+   "title": "Two students of one teacher",
+   "hint": "Two swordfighters in different books share a habit.",
+   "answer": "The sword teacher in the warcamp and the guard captain both seem to come from Warbreaker, and she is looking for him. Their old story there is carrying on here.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://medium.com/@alifewellread/cosmere-connections-in-oathbringer-7b321b82ca18",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0103",
+   "a": "f0016",
+   "b": "f0101",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w05": "53"
+   },
+   "title": "The mailbag keeps filling",
+   "hint": "Headings in two books belong to one long exchange.",
+   "answer": "The reply in the earlier book was not the only one. More answers arrive, each from a different writer. The sender has been asking several great beings for help.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Epigraphs",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0104",
+   "a": "f0106",
+   "b": "f0114",
+   "gate": {
+    "w01": "end",
+    "w05": "121"
+   },
+   "title": "Prisons you can hold",
+   "hint": "Look at what two gemstones are used for near the end.",
+   "answer": "One stone takes in an ancient spirit, another appears to take a Herald. In the same few chapters both sides learn that a gem can jail something that was thought beyond reach.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summaryer.com/story/oathbringer/oathbringer-121-ideals/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "addRevisions": {
+  "f0001": [
+   {
+    "id": "r0100",
+    "gate": {
+     "w01": "end",
+     "w04": "19"
+    },
+    "status": "One is still acting",
+    "text": "Nale, a Herald, is active in the present, hunting new Radiants to prevent the return he feared. In the Everstorm he admits he was wrong.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/edgedancer-reread-chapters-19-and-20/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ]
+   }
+  ],
+  "f0009": [
+   {
+    "id": "r0101",
+    "gate": {
+     "w01": "end",
+     "w05": "113"
+    },
+    "status": "They feared destroying the world",
+    "text": "The Stormfather says the knights became convinced their own powers would destroy the world, as had happened before. Giving them up was meant to save it.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-and-twelve-one-hundred-and-thirteen-and-venli-interlude/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ]
+   }
+  ],
+  "f0014": [
+   {
+    "id": "r0102",
+    "gate": {
+     "w01": "end",
+     "w02": "I-5",
+     "w05": "I-6"
+    },
+    "status": "Ancient souls can take the body",
+    "text": "In the Everstorm, the Fused, ancient singer souls, take over listeners' bodies. A form can bring in a whole other person, not only a spren.",
+    "sources": [
+     {
+      "url": "https://www.supersummary.com/oathbringer/part-2-interlude-6-summary/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ]
+   }
+  ],
+  "f0020": [
+   {
+    "id": "r0103",
+    "gate": {
+     "w01": "end",
+     "w02": "88",
+     "w03": "end",
+     "w05": "end"
+    },
+    "status": "Can destroy even a giant",
+    "text": "Drawn in battle, the sword cuts apart a huge stone monster in a burst of black smoke. It feeds on Investiture (magical power), including its wielder's.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-seventeen/",
+      "via": "search",
+      "names_chapter": false
+     },
+     {
+      "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ },
+ "tour": {
+  "86": null
+ }
+}

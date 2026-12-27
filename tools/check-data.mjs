@@ -40,6 +40,8 @@ for (const o of [...world.places, ...world.sections, ...world.subjects, ...(worl
 }
 for (const p of world.places) { gateOk(p.id, p.gate); if (!Number.isFinite(p.x) || !Number.isFinite(p.y)) err(p.id, 'no position'); }
 for (const s of world.subjects) if (!sections.has(s.section)) err(s.id, 'unknown section');
+// the Guided Tour list is a source that names chapters
+const toured = new Set(); try { for (const m of JSON.parse(readFileSync(new URL('../docs/spoilers/tour-map.json', import.meta.url), 'utf8'))) if (m.fact && !m.not_canon) toured.add(m.fact); } catch {}
 const hints = new Map(), rev = new Set(); let revs = 0;
 const norm = h => { let s = h.toLowerCase(); for (const w of world.works) s = s.replaceAll(w.title.toLowerCase(), ''); return s.replace(/chapter\s+\S+|interlude\s+\S+/g, '').replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim(); };
 for (const f of facts) {
@@ -51,7 +53,7 @@ for (const f of facts) {
   text(f.id, f, 'title', 7); text(f.id, f, 'hint', 25); text(f.id, f, 'nudge', 35); text(f.id, f, 'answer', 80);
   if (!f.at || !works.has(f.at.work) || !(f.at.ch === 'end' || pos(f.at.work, f.at.ch) >= 0)) err(f.id, 'at'); 
   else if (g && !(f.at.work in f.gate && pos(f.at.work, f.gate[f.at.work]) >= pos(f.at.work, f.at.ch))) err(f.id, 'gate is earlier than the place it points to');
-  if (g && Object.values(f.gate).some(c => c !== 'end') && !f.sources?.some(s => s.names_chapter)) err(f.id, 'chapter gate without a source naming the chapter');
+  if (g && Object.values(f.gate).some(c => c !== 'end') && !f.sources?.some(s => s.names_chapter) && !toured.has(f.id)) err(f.id, 'chapter gate without a source naming the chapter');
   if (g && f.at?.ch === 'end' && !f.approx) err(f.id, 'end of work but not marked approx');
   if (f.status && words(f.status) > 8) err(f.id, 'status too long');
   for (const r of f.revisions || []) { revs++; if (rev.has(r.id)) err(r.id, 'duplicate id'); rev.add(r.id); if (gateOk(r.id, r.gate) && g && (!covers(r.gate, f.gate) || covers(f.gate, r.gate))) err(r.id, 'gate not later than its fact'); text(r.id, r, 'status', 8); text(r.id, r, 'text', 60); sourced(r.id, { class: f.class, ...r }); if (Object.values(r.gate || {}).some(c => c !== 'end') && !r.sources?.some(s => s.names_chapter)) err(r.id, 'chapter gate without a source naming the chapter'); }

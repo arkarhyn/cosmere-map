@@ -1,0 +1,339 @@
+[
+ {
+  "id": "f0140",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Letters",
+  "set": {
+   "title": "An answer in the chapter headings",
+   "nudge": "Read the chapter headings of Part Two together, from the greeting to the very end.",
+   "answer": "The headings are a letter replying to a traveller about Rayse, who holds Odium, the enemy god's power. The writer has great power too, and speaks of being made from two others, Ruin and Preservation. So beings far from Roshar are watching this conflict and writing to each other about it.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "ruin and preservation",
+      "ruin",
+      "preservation"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "letter",
+      "reply",
+      "message"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "epigraph",
+      "chapter headings",
+      "headings"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "odium",
+      "rayse"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "wanderer",
+      "traveller",
+      "traveler"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0141",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/6214063-nathan/e7e1178e-d99d-4030-90c0-9d2a818f5cb8",
+  "set": {
+   "status": "A strange being, found inside a box",
+   "answer": "The speaking cube holds a living ball of light, a kind of being Shallan has not met. Wit calls it a seon. It was shut in and used to carry messages over great distances. Beings foreign to Roshar are being brought here and used as tools."
+  }
+ },
+ {
+  "id": "f0142",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.wikiwand.com/en/articles/Rhythm_of_War"
+ },
+ {
+  "id": "f0143",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/126015427-emily/d724575e-9f20-4d92-9d27-a6572a7ea6d8"
+ },
+ {
+  "id": "f0144",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
+ },
+ {
+  "id": "f0145",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.tor.com/2022/02/17/rhythm-of-war-reread-chapter-sixty-nine/",
+  "only": true
+ },
+ {
+  "id": "f0146",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
+ },
+ {
+  "id": "f0147",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Raboniel",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w06": "97"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "97"
+   },
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-seven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "answer": "The weapon is made of raysium, a metal that is Odium's own power in solid form. The new Light sits in a gem and has to flow through the blade into the victim. A Shard, one of the pieces of godhood, can leave behind a physical metal that moves and channels power, something worth watching for elsewhere.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "raysium"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "god metal",
+      "godmetal"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "metal",
+      "dagger",
+      "knife"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "channel",
+      "conduct",
+      "flow"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "odium"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0149",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
+ },
+ {
+  "id": "f0150",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+  "set": {
+   "answer": "Wit stores memories in Breaths, the life force traded in Warbreaker, and the new Odium tampers with them to hide what happened between them. Wit carries one world's magic on another and uses it as extra memory, and even so can be outplayed."
+  }
+ },
+ {
+  "id": "f0151",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net:443/wiki/Cryptic"
+ },
+ {
+  "id": "f0152",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.supersummary.com/rhythm-of-war/part-4-summary"
+ },
+ {
+  "id": "f0153",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/"
+ },
+ {
+  "id": "f0154",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/blogs/entry/926-chapter-112/"
+ },
+ {
+  "id": "f0155",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/The_Sibling",
+  "set": {
+   "nudge": "Pay attention when the spren of Urithiru explains where it comes from.",
+   "answer": "The Sibling, the great spren of Urithiru, is the child of Honor and Cultivation, two of the Shards or pieces of godhood. Shards can work together to make new living things, not only fight."
+  }
+ },
+ {
+  "id": "f0156",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net:443/wiki/Chiri-Chiri"
+ },
+ {
+  "id": "f0157",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Talk:Kelsier"
+ },
+ {
+  "id": "f0165",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Larkin"
+ },
+ {
+  "id": "f0166",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Special:MobileDiff/134952"
+ },
+ {
+  "id": "f0167",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net:443/wiki/Nikli"
+ },
+ {
+  "id": "f0168",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net:443/wiki/Akinah_Dawnshard_mural"
+ },
+ {
+  "id": "f0169",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Shattering_of_Adonalsium"
+ },
+ {
+  "id": "f0170",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nikliasorm"
+ },
+ {
+  "id": "f0171",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Larkin"
+ },
+ {
+  "id": "r0140",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/126015427-emily/d724575e-9f20-4d92-9d27-a6572a7ea6d8",
+  "set": {
+   "status": "Sand from the world of White Sand",
+   "text": "This is the sand of the world in White Sand, where it also changes colour as power drains from it or returns. A material from another planet has reached Roshar and ended up on a scholar's table."
+  }
+ },
+ {
+  "id": "r0141",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/blogs/entry/902-chapter-94/"
+ },
+ {
+  "id": "t0110",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "t0111",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/",
+  "set": {
+   "answer": "The black sword that came from the world of Warbreaker is what kills the holder of Odium. A thing made with one world's magic can end a god on another."
+  }
+ },
+ {
+  "id": "t0112",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
+ },
+ {
+  "id": "t0113",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.supersummary.com/rhythm-of-war/part-4-summary"
+ },
+ {
+  "id": "t0114",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Shattering_of_Adonalsium"
+ }
+]

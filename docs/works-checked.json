@@ -1,0 +1,687 @@
+{
+ "date": "2026-12-27",
+ "works": [
+  {
+   "title": "The Way of Kings",
+   "type": "novel",
+   "series": "The Stormlight Archive",
+   "published": "2010-08-31",
+   "order": 1,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Words of Radiance",
+   "type": "novel",
+   "series": "The Stormlight Archive",
+   "published": "2014-03-04",
+   "order": 2,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Edgedancer",
+   "type": "novella",
+   "series": "The Stormlight Archive",
+   "published": "2016-11-22",
+   "order": 3,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Oathbringer",
+   "type": "novel",
+   "series": "The Stormlight Archive",
+   "published": "2017-11-14",
+   "order": 4,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Rhythm of War",
+   "type": "novel",
+   "series": "The Stormlight Archive",
+   "published": "2020-11-17",
+   "order": 5,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Dawnshard",
+   "type": "novella",
+   "series": "The Stormlight Archive",
+   "published": "2020-11",
+   "order": 6,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Wind and Truth",
+   "type": "novel",
+   "series": "The Stormlight Archive",
+   "published": "2024-12-06",
+   "order": 7,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Elsecaller",
+   "type": "short",
+   "series": "The Stormlight Archive",
+   "published": "2024-12",
+   "order": 8,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "King Lopen the First of Alethkar",
+   "type": "short",
+   "series": "The Stormlight Archive",
+   "published": "2024-12",
+   "order": 9,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Wandersail",
+   "type": "short",
+   "series": "The Stormlight Archive",
+   "published": "2026",
+   "order": 10,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Girl Who Looked Up",
+   "type": "short",
+   "series": "The Stormlight Archive",
+   "published": "2026",
+   "order": 11,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Dog and the Dragon",
+   "type": "short",
+   "series": "The Stormlight Archive",
+   "published": "2026",
+   "order": 12,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Final Empire",
+   "type": "novel",
+   "series": "Mistborn",
+   "published": "2006-07-17",
+   "order": 1,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Well of Ascension",
+   "type": "novel",
+   "series": "Mistborn",
+   "published": "2007-08-21",
+   "order": 2,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Hero of Ages",
+   "type": "novel",
+   "series": "Mistborn",
+   "published": "2008-10-14",
+   "order": 3,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Eleventh Metal",
+   "type": "short",
+   "series": "Mistborn",
+   "published": "2011",
+   "order": 4,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Alloy of Law",
+   "type": "novel",
+   "series": "Mistborn",
+   "published": "2011-11-08",
+   "order": 5,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Allomancer Jak and the Pits of Eltania",
+   "type": "short",
+   "series": "Mistborn",
+   "published": "2014-08",
+   "order": 6,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Shadows of Self",
+   "type": "novel",
+   "series": "Mistborn",
+   "published": "2015-10-06",
+   "order": 7,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Bands of Mourning",
+   "type": "novel",
+   "series": "Mistborn",
+   "published": "2016-01-26",
+   "order": 8,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Mistborn: Secret History",
+   "type": "novella",
+   "series": "Mistborn",
+   "published": "2016-01",
+   "order": 9,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Lost Metal",
+   "type": "novel",
+   "series": "Mistborn",
+   "published": "2022-11-15",
+   "order": 10,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Elantris",
+   "type": "novel",
+   "series": "Elantris",
+   "published": "2005-04-21",
+   "order": 1,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Hope of Elantris",
+   "type": "short",
+   "series": "Elantris",
+   "published": "2006",
+   "order": 2,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Emperor's Soul",
+   "type": "novella",
+   "series": "Elantris",
+   "published": "2012-10",
+   "order": 3,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Warbreaker",
+   "type": "novel",
+   "series": "Other novels",
+   "published": "2009-06-09",
+   "order": 1,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "White Sand",
+   "type": "graphic",
+   "series": "Other novels",
+   "published": "2016-06",
+   "order": 2,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Tress of the Emerald Sea",
+   "type": "novel",
+   "series": "Other novels",
+   "published": "2023-01-01",
+   "order": 3,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Yumi and the Nightmare Painter",
+   "type": "novel",
+   "series": "Other novels",
+   "published": "2023-07-01",
+   "order": 4,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Sunlit Man",
+   "type": "novel",
+   "series": "Other novels",
+   "published": "2023-10-01",
+   "order": 5,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Isles of the Emberdark",
+   "type": "novel",
+   "series": "Other novels",
+   "published": "2025",
+   "order": 6,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "The Fires of December",
+   "type": "novel",
+   "series": "Other novels",
+   "published": "2026-10-06",
+   "order": 7,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Shadows for Silence in the Forests of Hell",
+   "type": "novella",
+   "series": "Other short works",
+   "published": "2013-12",
+   "order": 1,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Sixth of the Dusk",
+   "type": "novella",
+   "series": "Other short works",
+   "published": "2014",
+   "order": 2,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched"
+    },
+    {
+     "url": "https://winteriscoming.net/every-book-brandon-sanderson-cosmere-4-recommended-reading-orders-updated-2026",
+     "via": "fetched"
+    }
+   ]
+  },
+  {
+   "title": "Arcanum Unbounded essays",
+   "type": "essays",
+   "series": "Other short works",
+   "published": "2016-11-22",
+   "order": 3,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Arcanum_Unbounded",
+     "via": "fetched"
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search"
+    }
+   ]
+  },
+  {
+   "title": "A Demon Ethnography",
+   "type": "short",
+   "series": "Other short works",
+   "published": "2026-12-08",
+   "order": 4,
+   "sources": [
+    {
+     "url": "https://khanlist.com/story/brandon-sandersons-surprise-new-cosmere-release-now-fa9d09d8",
+     "via": "fetched"
+    },
+    {
+     "url": "https://screenrant.com/brandon-sanderson-new-cosmere-story-demon-ethnogrophy-where-read/",
+     "via": "search"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "title": "The ChasmFriends Get a Pet",
+   "reason": "Picture book described by the bibliography as non-canon"
+  },
+  {
+   "title": "Arcanum Unbounded: The Cosmere Collection",
+   "reason": "Collection; its stories and essays are listed individually"
+  },
+  {
+   "title": "White Sand Omnibus",
+   "reason": "Collected edition of the graphic novel already listed"
+  },
+  {
+   "title": "White Sand (prose version)",
+   "reason": "Unpublished draft; only an excerpt appears in a collection; revision still planned"
+  },
+  {
+   "title": "The Way of Kings Prime",
+   "reason": "Early unpublished-form draft released as a curiosity; non-canon"
+  },
+  {
+   "title": "Dragonsteel Prime",
+   "reason": "Early draft released as a curiosity; non-canon"
+  },
+  {
+   "title": "Aether of Night",
+   "reason": "Unpublished draft"
+  },
+  {
+   "title": "The Liar of Partinel",
+   "reason": "Unpublished draft"
+  },
+  {
+   "title": "Horneater",
+   "reason": "Not released"
+  },
+  {
+   "title": "Word, Wood, Stone, Steel",
+   "reason": "Unpublished; only an excerpt has been read aloud"
+  },
+  {
+   "title": "Mistborn: Ghostbloods",
+   "reason": "Not released"
+  },
+  {
+   "title": "Cosmere Roleplaying Game books and adventures",
+   "reason": "Game material, not a story by Sanderson in the listed types"
+  },
+  {
+   "title": "Stormlight Lost Tales Story Deck",
+   "reason": "Card format; its two stories are listed individually"
+  },
+  {
+   "title": "Shadows Beneath",
+   "reason": "Multi-author anthology; its Sanderson story is listed individually"
+  },
+  {
+   "title": "Dangerous Women",
+   "reason": "Multi-author anthology; its Sanderson story is listed individually"
+  },
+  {
+   "title": "Tailored Realities",
+   "reason": "Non-Cosmere collection"
+  },
+  {
+   "title": "The Frugal Wizard's Handbook for Surviving Medieval England",
+   "reason": "Non-Cosmere"
+  }
+ ]
+}

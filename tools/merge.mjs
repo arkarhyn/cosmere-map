@@ -1,7 +1,11 @@
 // Merges an agent's draft into data/, or applies a second agent's records. Prints ids and counts only.
 // node tools/merge.mjs draft <batch>      docs/spoilers/drafts/<batch>.json
 // node tools/merge.mjs check <batch>      docs/spoilers/checks/<batch>.json: [{ id, ok, claim, gate, url, set?: {...}, drop?: true }]
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, rmdirSync, writeFileSync } from 'node:fs';
+// one writer at a time
+const lock = new URL('../data/.lock', import.meta.url);
+for (let i = 0; ; i++) { try { mkdirSync(lock); break; } catch { if (i > 200) { console.log('data is locked by another run'); process.exit(1); } await new Promise(r => setTimeout(r, 100)); } }
+process.on('exit', () => { try { rmdirSync(lock); } catch {} });
 const u = n => new URL('../' + n, import.meta.url), j = n => JSON.parse(readFileSync(u(n), 'utf8'));
 const world = j('data/world.json'), facts = j('data/facts.json'), threads = j('data/threads.json'), keys = j('data/keys.json'), [mode, batch] = process.argv.slice(2);
 world.systems ??= []; let added = 0, changed = 0, dropped = 0; const odd = [];
@@ -13,6 +17,7 @@ if (mode === 'draft') {
   for (const f of d.facts || []) { const { x, y, second, ...rest } = f; put(facts, rest); }
   for (const t of d.threads || []) { const { second, ...rest } = t; put(threads, rest); }
   Object.assign(keys, d.keys || {});
+  if (d.tour) { const tm = j('docs/spoilers/tour-map.json'); for (const [line, fact] of Object.entries(d.tour)) { const m = tm.find(x => x.line === +line); if (!m) odd.push('line' + line); else if (fact === null) m.unidentified = true; else { m.fact = fact; delete m.unidentified; } } writeFileSync(u('docs/spoilers/tour-map.json'), JSON.stringify(tm, null, 1) + '\n'); }
   for (const [id, revs] of Object.entries(d.addRevisions || {})) { const f = facts.find(x => x.id === id); if (!f) { odd.push(id); continue; } f.revisions = [...(f.revisions || []).filter(r => !revs.some(n => n.id === r.id)), ...revs]; changed++; }
   for (const [id, names] of Object.entries(d.addNames || {})) { const o = all(id); if (!o?.names) { odd.push(id); continue; } for (const n of names) if (!o.names.some(x => x.text === n.text)) o.names.push(n); changed++; }
 } else if (mode === 'check') {

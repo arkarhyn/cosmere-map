@@ -4,6 +4,7 @@
    "id": "w01",
    "title": "The Way of Kings",
    "series": "The Stormlight Archive",
+   "kind": "novel",
    "chapters": [
     "prelude",
     "prologue",
@@ -98,6 +99,7 @@
    "id": "w02",
    "title": "Words of Radiance",
    "series": "The Stormlight Archive",
+   "kind": "novel",
    "chapters": [
     "prologue",
     "1",
@@ -207,9 +209,665 @@
    ]
   },
   {
+   "id": "w04",
+   "title": "Edgedancer",
+   "series": "The Stormlight Archive",
+   "kind": "novella",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ]
+  },
+  {
+   "id": "w05",
+   "title": "Oathbringer",
+   "series": "The Stormlight Archive",
+   "kind": "novel",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "I-1",
+    "I-2",
+    "I-3",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "I-4",
+    "I-5",
+    "I-6",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "I-7",
+    "I-8",
+    "I-9",
+    "I-10",
+    "I-11",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "I-12",
+    "I-13",
+    "I-14",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w06",
+   "title": "Rhythm of War",
+   "series": "The Stormlight Archive",
+   "kind": "novel",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "I-1",
+    "I-2",
+    "I-3",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "I-4",
+    "I-5",
+    "I-6",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "I-7",
+    "I-8",
+    "I-9",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "I-10",
+    "I-11",
+    "I-12",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w07",
+   "title": "Dawnshard",
+   "series": "The Stormlight Archive",
+   "kind": "novella",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w08",
+   "title": "Wind and Truth",
+   "series": "The Stormlight Archive",
+   "kind": "novel",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "I-1",
+    "I-2",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "I-3",
+    "I-4",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "I-5",
+    "I-6",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "I-7",
+    "I-8",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "I-9",
+    "I-10",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "I-11",
+    "I-12",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "I-13",
+    "I-14",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "I-15",
+    "I-16",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "I-17",
+    "I-18",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "epilogue",
+    "postlude"
+   ]
+  },
+  {
+   "id": "w09",
+   "title": "Elsecaller",
+   "series": "The Stormlight Archive",
+   "kind": "short",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w10",
+   "title": "King Lopen the First of Alethkar",
+   "series": "The Stormlight Archive",
+   "kind": "short",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w11",
+   "title": "Wandersail",
+   "series": "The Stormlight Archive",
+   "kind": "short",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w12",
+   "title": "The Girl Who Looked Up",
+   "series": "The Stormlight Archive",
+   "kind": "short",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w13",
+   "title": "The Dog and the Dragon",
+   "series": "The Stormlight Archive",
+   "kind": "short",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w14",
+   "title": "The Final Empire",
+   "series": "Mistborn",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w15",
+   "title": "The Well of Ascension",
+   "series": "Mistborn",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w16",
+   "title": "The Hero of Ages",
+   "series": "Mistborn",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w17",
+   "title": "The Eleventh Metal",
+   "series": "Mistborn",
+   "kind": "short",
+   "chapters": []
+  },
+  {
+   "id": "w18",
+   "title": "The Alloy of Law",
+   "series": "Mistborn",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w19",
+   "title": "Allomancer Jak and the Pits of Eltania",
+   "series": "Mistborn",
+   "kind": "short",
+   "chapters": []
+  },
+  {
+   "id": "w20",
+   "title": "Shadows of Self",
+   "series": "Mistborn",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w21",
+   "title": "The Bands of Mourning",
+   "series": "Mistborn",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w22",
+   "title": "Mistborn: Secret History",
+   "series": "Mistborn",
+   "kind": "novella",
+   "chapters": []
+  },
+  {
+   "id": "w23",
+   "title": "The Lost Metal",
+   "series": "Mistborn",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w24",
+   "title": "Elantris",
+   "series": "Elantris",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w25",
+   "title": "The Hope of Elantris",
+   "series": "Elantris",
+   "kind": "short",
+   "chapters": []
+  },
+  {
+   "id": "w26",
+   "title": "The Emperor's Soul",
+   "series": "Elantris",
+   "kind": "novella",
+   "chapters": []
+  },
+  {
    "id": "w03",
    "title": "Warbreaker",
-   "series": "Warbreaker",
+   "series": "Other novels",
+   "kind": "novel",
    "chapters": [
     "prologue",
     "1",
@@ -272,6 +930,76 @@
     "58",
     "epilogue"
    ]
+  },
+  {
+   "id": "w27",
+   "title": "White Sand",
+   "series": "Other novels",
+   "kind": "graphic",
+   "chapters": []
+  },
+  {
+   "id": "w28",
+   "title": "Tress of the Emerald Sea",
+   "series": "Other novels",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w29",
+   "title": "Yumi and the Nightmare Painter",
+   "series": "Other novels",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w30",
+   "title": "The Sunlit Man",
+   "series": "Other novels",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w31",
+   "title": "Isles of the Emberdark",
+   "series": "Other novels",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w32",
+   "title": "The Fires of December",
+   "series": "Other novels",
+   "kind": "novel",
+   "chapters": []
+  },
+  {
+   "id": "w33",
+   "title": "Shadows for Silence in the Forests of Hell",
+   "series": "Other short works",
+   "kind": "novella",
+   "chapters": []
+  },
+  {
+   "id": "w34",
+   "title": "Sixth of the Dusk",
+   "series": "Other short works",
+   "kind": "novella",
+   "chapters": []
+  },
+  {
+   "id": "w35",
+   "title": "Arcanum Unbounded essays",
+   "series": "Other short works",
+   "kind": "essays",
+   "chapters": []
+  },
+  {
+   "id": "w36",
+   "title": "A Demon Ethnography",
+   "series": "Other short works",
+   "kind": "short",
+   "chapters": []
   }
  ],
  "places": [
@@ -295,7 +1023,8 @@
      "text": "Roshar"
     }
    ],
-   "hue": 205
+   "hue": 205,
+   "system": "y01"
   },
   {
    "id": "p02",
@@ -339,6 +1068,115 @@
     }
    ],
    "hue": 280
+  },
+  {
+   "id": "p14",
+   "kind": "region",
+   "gate": {
+    "w07": "2"
+   },
+   "works": [
+    "w07"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w07": "2"
+     },
+     "text": "Akinah"
+    }
+   ],
+   "hue": 150,
+   "x": -1772,
+   "y": -244
+  },
+  {
+   "id": "p17",
+   "kind": "realm",
+   "gate": {
+    "w01": "end",
+    "w08": "26"
+   },
+   "works": [
+    "w08"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "26"
+     },
+     "text": "The Spiritual Realm"
+    }
+   ],
+   "hue": 340,
+   "x": -573,
+   "y": 1656
+  },
+  {
+   "id": "p18",
+   "kind": "world",
+   "gate": {
+    "w01": "end",
+    "w08": "100"
+   },
+   "works": [
+    "w08"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "end",
+      "w30": "end",
+      "w35": "end"
+     },
+     "text": "Yolen"
+    }
+   ],
+   "hue": 95,
+   "x": -1097,
+   "y": -1644
+  },
+  {
+   "id": "p10",
+   "kind": "world",
+   "gate": {
+    "w01": "end",
+    "w05": "111"
+   },
+   "works": [
+    "w05",
+    "w08"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111"
+     },
+     "text": "The world humans left"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111",
+      "w08": "104"
+     },
+     "text": "Alaswha"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111",
+      "w35": "end"
+     },
+     "text": "Ashyn"
+    }
+   ],
+   "hue": 38,
+   "x": -2496,
+   "y": 801
   }
  ],
  "sections": [
@@ -412,6 +1250,18 @@
       "w01": "45"
      },
      "text": "Other realms"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "order": 19,
+   "names": [
+    {
+     "gate": {
+      "w01": "I-4"
+     },
+     "text": "Peoples and their past"
     }
    ]
   }
@@ -596,6 +1446,583 @@
       "w01": "45"
      },
      "text": "The sea of beads"
+    }
+   ]
+  },
+  {
+   "id": "e0140",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "115"
+     },
+     "text": "A light in a box"
+    }
+   ]
+  },
+  {
+   "id": "e0141",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "84"
+     },
+     "text": "Color-changing sand"
+    }
+   ]
+  },
+  {
+   "id": "e0142",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "97"
+     },
+     "text": "Anti-Light"
+    }
+   ]
+  },
+  {
+   "id": "e0143",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "69"
+     },
+     "text": "Tones and rhythms"
+    }
+   ]
+  },
+  {
+   "id": "e0144",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "84"
+     },
+     "text": "Metals of the gods"
+    }
+   ]
+  },
+  {
+   "id": "e0146",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w06": "111"
+     },
+     "text": "Bodies for spren"
+    }
+   ]
+  },
+  {
+   "id": "e0147",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w06": "112"
+     },
+     "text": "Promises that bind a god"
+    }
+   ]
+  },
+  {
+   "id": "e0148",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w06": "42"
+     },
+     "text": "The Sibling"
+    }
+   ]
+  },
+  {
+   "id": "e0149",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "74"
+     },
+     "text": "The Ghostbloods"
+    }
+   ]
+  },
+  {
+   "id": "e0150",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w07": "5"
+     },
+     "text": "Aluminum"
+    }
+   ]
+  },
+  {
+   "id": "e0151",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w07": "2"
+     },
+     "text": "Larkin"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w06": "I-8"
+     },
+     "text": "Larkin"
+    }
+   ]
+  },
+  {
+   "id": "e0153",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w07": "19"
+     },
+     "text": "Dawnshards"
+    }
+   ]
+  },
+  {
+   "id": "e0180",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "26"
+     },
+     "text": "The Spiritual Realm"
+    }
+   ]
+  },
+  {
+   "id": "e0181",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w16": "end",
+      "w08": "25"
+     },
+     "text": "Felt"
+    }
+   ]
+  },
+  {
+   "id": "e0182",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "I-11"
+     },
+     "text": "The Iriali"
+    }
+   ]
+  },
+  {
+   "id": "e0184",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "100"
+     },
+     "text": "Dragons"
+    }
+   ]
+  },
+  {
+   "id": "e0185",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "104"
+     },
+     "text": "Shard against Shard"
+    }
+   ]
+  },
+  {
+   "id": "e0186",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "51"
+     },
+     "text": "The Wind"
+    }
+   ]
+  },
+  {
+   "id": "e0187",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "123"
+     },
+     "text": "The Shattering"
+    }
+   ]
+  },
+  {
+   "id": "e0188",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "147"
+     },
+     "text": "Retribution"
+    }
+   ]
+  },
+  {
+   "id": "e0189",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w18": "end",
+      "w08": "epilogue"
+     },
+     "text": "Time around Roshar"
+    }
+   ]
+  },
+  {
+   "id": "e0190",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w08": "end"
+     },
+     "text": "Pools of power"
+    }
+   ]
+  },
+  {
+   "id": "e0191",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w16": "end",
+      "w08": "I-7"
+     },
+     "text": "Spikes and sight"
+    }
+   ]
+  },
+  {
+   "id": "e0192",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w02": "end",
+      "w09": "end"
+     },
+     "text": "Worldhoppers in Shadesmar"
+    }
+   ]
+  },
+  {
+   "id": "e100",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "57",
+      "w16": "end"
+     },
+     "text": "Sazed"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "57",
+      "w16": "end",
+      "w18": "end"
+     },
+     "text": "Harmony"
+    }
+   ]
+  },
+  {
+   "id": "e101",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "75"
+     },
+     "text": "Odium"
+    }
+   ]
+  },
+  {
+   "id": "e102",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w05": "I-4"
+     },
+     "text": "Soulcasting"
+    }
+   ]
+  },
+  {
+   "id": "e103",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "30"
+     },
+     "text": "The Unmade"
+    }
+   ]
+  },
+  {
+   "id": "e104",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w05": "120"
+     },
+     "text": "Where realms join"
+    }
+   ]
+  },
+  {
+   "id": "e105",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "57"
+     },
+     "text": "Cultivation"
+    }
+   ]
+  },
+  {
+   "id": "e106",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w05": "70"
+     },
+     "text": "Azure"
+    },
+    {
+     "gate": {
+      "w03": "end",
+      "w05": "end"
+     },
+     "text": "Azure, likely Vivenna"
+    }
+   ]
+  },
+  {
+   "id": "e107",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w05": "111"
+     },
+     "text": "Where humans came from"
+    }
+   ]
+  },
+  {
+   "id": "e108",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w04": "4"
+     },
+     "text": "Lift's unusual gifts"
+    }
+   ]
+  },
+  {
+   "id": "e109",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w04": "18"
+     },
+     "text": "The Sleepless"
+    },
+    {
+     "gate": {
+      "w07": "end"
+     },
+     "text": "The Sleepless"
+    }
+   ]
+  },
+  {
+   "id": "e0231",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "prologue"
+     },
+     "text": "A black sphere"
+    }
+   ]
+  },
+  {
+   "id": "e0232",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "19"
+     },
+     "text": "Urithiru"
+    }
+   ]
+  },
+  {
+   "id": "e0233",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "45"
+     },
+     "text": "Figures with symbol heads"
+    }
+   ]
+  },
+  {
+   "id": "e0234",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w01": "I-4"
+     },
+     "text": "An older history"
+    }
+   ]
+  },
+  {
+   "id": "e0235",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "end"
+     },
+     "text": "The Unmade"
+    }
+   ]
+  },
+  {
+   "id": "e0236",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w02": "31"
+     },
+     "text": "A note writer"
+    },
+    {
+     "gate": {
+      "w02": "end"
+     },
+     "text": "Nazh"
+    }
+   ]
+  },
+  {
+   "id": "e0237",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w01": "prologue"
+     },
+     "text": "Parshmen and Parshendi"
+    }
+   ]
+  },
+  {
+   "id": "e0238",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w05": "end"
+     },
+     "text": "Cultivation"
+    }
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "y01",
+   "names": [
+    {
+     "gate": {
+      "w01": "46"
+     },
+     "text": "Roshar's star system"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w35": "end"
+     },
+     "text": "The Rosharan system"
     }
    ]
   }
