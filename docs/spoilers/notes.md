@@ -423,3 +423,46 @@ The sample chapters there were not read. Four facts (f0202, f0739, f0763, f0767)
 - v6 f0831: chapter gate moved to end of work (only the Coppermind-derived parapith page named the chapter; parapith removed from sources). Second check url is a search excerpt (beyondhogwarts, with a fan wiki excerpt agreeing); the page itself answers 403. Fan-guide identification of an unnamed figure.
 
 - v4: f0200 now also gated on A Demon Ethnography (only human page found for the home world). Cut as unsupported by any page read this pass: a rescue detail (f0200, t0530) and an age detail (f0643, e0629; the writer's wiki excerpts could not be re-read).
+
+## m1: term gates added after the minimum-progress leak pass (2026-12-27)
+- x0886 {"w35":"4"} https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/
+- x0858 {"w08":"epilogue"} https://en.wikipedia.org/wiki/Wind_and_Truth
+- x0523 {"w02":"end"} https://parapith.weebly.com/book-summaries/words-of-radiance
+- x0524 {"w02":"43"} https://parapith.weebly.com/book-summaries/words-of-radiance
+- x0949 {"w23":"end"} http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html
+- x0691 {"w14":"end"} https://parapith.weebly.com/book-summaries/mistborn-the-final-empire
+- x332 {"w14":"9"} https://www.tumblr.com/butwhybother/663539175383023616/mistborn-the-final-empire-chapter-9-sazed-tries
+- x0744 {"w23":"13"} https://parapith.weebly.com/book-summaries/the-lost-metal
+- x296 {"w23":"epilogue 6"} https://parapith.weebly.com/book-summaries/the-lost-metal
+- x362 {"w05":"119"} https://parapith.weebly.com/book-summaries/oathbringer
+- x286 {"w30":"10"} https://www.brandonsanderson.com/blogs/blog/first-look-at-secret-project-four-hint-its-stormlight-adjacent
+- x056 {"w30":"10"} https://www.brandonsanderson.com/blogs/blog/first-look-at-secret-project-four-hint-its-stormlight-adjacent
+- x286 {"w31":"prologue"} https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/173382942-katherine-x1faf6-x1f3fc
+- x121 {"w31":"prologue"} https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/173382942-katherine-x1faf6-x1f3fc
+- x086 {"w31":"end"} https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha
+- x102 {"w31":"end"} https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha
+- x283 {"w31":"end"} https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha
+- x0689 {"w16":"end"} https://parapith.weebly.com/book-summaries/hero-of-ages
+
+## Batch q1 (five replacements: f0840 to f0844, t0840 to t0842), points for the second checker
+- f0840: chapter rests on the chapter 34 annotation naming the term; what wakes the gift comes from a fan guide and the Theoryland interview page.
+- f0841: no chapter found (gated at end). The scene rests on one summary; confirm the bracer remark.
+- f0842: no chapter found. "A pair of spikes" rests on the Hero of Ages summary; confirm the reversion plan in Shadows of Self.
+- f0843, f0844: one summary of the wiki (parapith) only; confirm both in the graphic novel, not the prose draft.
+- t0332, t0407: moved from a dropped fact to f0323; their old second-agent records are still attached.
+
+## Batch q2 (rework after critic C), for the second checker
+- Reworked, second set to null: f0250, f0330, f0412, f0643, f0730, f0731, f0736, f0738, t0523 (now points to f0323). Dropped: f0761, f0763, t0524.
+- f0738: that the apprentice is named or knowable by the end of w01 rests on two summaries; verify the gate.
+- f0643: rests on one review page quoting the story (speaker and listener not named there).
+- f0731: the motive is an author answer on the theoryland tag page for the wanderer.
+- f0330: the source is a reader highlight page with no chapter shown; chapter comes from the tour line.
+
+## q13b: second check of batch q1, t0332, t0407, f0860 to f0863
+- f0863 dropped: no page read shows the book itself gives the explanation (only reread and reader commentary).
+- x0862 {"w01":"19"} added to terms.json: https://www.whathappened.fyi/books/the-way-of-kings/chapter-24-summary (names chapter 19).
+- x121 and x286 at {"w31":"prologue"} (listed under m1) are not in terms.json and no page read names the prologue with them: f0600, t0469 and the f0600 keys reworded instead.
+- only: true on f0841, f0843, t0840, t0841. The shared search budget ran out more than once, so these had limited searching.
+- f0844: the common belief and the test rest on the parapith page; the second page supports the result only.
+- f0842: gate now also needs the end of w15 (term gate; no chapter-naming source). The plan itself rests on the writer's pages; the second page supports the pair of spikes.
+- t0407: "where gods have put down roots" cut as unsupported.

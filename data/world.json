@@ -2797,6 +2797,12 @@
       "w36": "6"
      },
      "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w08": "end"
+     },
+     "text": "Other realms"
     }
    ]
   },
@@ -3423,7 +3429,7 @@
       "w02": "end",
       "w09": "end"
      },
-     "text": "Worldhoppers in Shadesmar"
+     "text": "Visitors in Shadesmar"
     }
    ]
   },
@@ -5186,7 +5192,7 @@
   },
   {
    "id": "e0629",
-   "section": "s03",
+   "section": "s04",
    "names": [
     {
      "gate": {
@@ -5194,7 +5200,7 @@
       "w02": "end",
       "w09": "end"
      },
-     "text": "Lorieta's predictions"
+     "text": "The word cosmere"
     }
    ]
   },
@@ -5348,6 +5354,32 @@
       "w05": "end"
      },
      "text": "The Oathgates"
+    }
+   ]
+  },
+  {
+   "id": "e0860",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "19",
+      "w06": "end"
+     },
+     "text": "Living armor"
+    }
+   ]
+  },
+  {
+   "id": "e0862",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "prelude",
+      "w08": "end"
+     },
+     "text": "Damnation"
     }
    ]
   }

@@ -1,0 +1,694 @@
+{
+ "subjects": [
+  {
+   "id": "e0629",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w02": "end",
+      "w09": "end"
+     },
+     "text": "The word cosmere"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0250",
+   "gate": {
+    "w01": "end",
+    "w02": "44",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "44"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e12",
+   "kind": "person",
+   "title": "A god in the practice yard",
+   "hint": "While Zahel trains Kaladin and his men, notice how this odd instructor passes the time. Might you have seen it before?",
+   "nudge": "Look at what Zahel throws, and where it lands. Then recall how a pampered god in Warbreaker fills an afternoon.",
+   "answer": "Zahel's colored stones may be a small version of tarachin, a ball game from the divine court of Nalthis, the world of Warbreaker. Readers suggest this; the book does not say. Zahel appears to be Vasher, a Returned: someone who died, came back and counts there as a god. If so, one world's god can live on another as a grumpy sword teacher.",
+   "revisions": [],
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-twenty-two",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://17thshard.com/forums/topic/56204-zahel-playing-a-game",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_44",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "class": "theory"
+  },
+  {
+   "id": "f0330",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "10"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "10"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0307",
+   "kind": "magic",
+   "title": "Power that teaches its holder",
+   "hint": "Around chapter ten of The Hero of Ages, read the headings about Rashek at the Well. Rashek left with more than strength.",
+   "nudge": "Ask how someone could understand things nobody had taught them, and who else might have been talking.",
+   "answer": "When Rashek, later the Lord Ruler, took up the power at the Well of Ascension, Rashek suddenly knew things nobody had taught, such as how the metal magics work. Some of this came with the power itself. Some was whispered by Ruin, the god of destruction. So a god's power can bring knowledge along, and not every source of it is a friend.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0730",
+   "class": "author",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e100",
+   "kind": "shard",
+   "title": "A god who waits for consent",
+   "hint": "Miles calls on an unfamiliar power. Consider what this world's own god might do about Miles, and why that does not happen.",
+   "nudge": "Miles carries pierced metal. Think about what Sazed would have to be willing to do to someone, and what Sazed believes.",
+   "answer": "The author says Harmony, this world's god, will not take direct control of people unless they have given themselves to Harmony, as most kandra (a shapeshifting people) have by now. Even then Harmony usually only nudges. So a god's own beliefs can limit it. The author also flags Trell, the name Miles calls: a god from the old religions Sazed described.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0731",
+   "class": "author",
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w18": "4"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "4"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e11",
+   "kind": "person",
+   "title": "Not every visit is a mission",
+   "hint": "A shabby guest chats with the newlyweds. What would bring someone like that to a wedding?",
+   "nudge": "Before the trouble starts, see who is talking with the bride and groom. Remember other beggars who were more than they seemed.",
+   "answer": "The author has said that the scruffy guest is Hoid, a wanderer between worlds, who came only for the wedding and was not much interested in events there. How deeply Hoid gets involved depends on how interested Hoid is. So spotting this wanderer does not always mean something huge is under way: sometimes it is just a social call.",
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0412",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "12"
+   },
+   "at": {
+    "work": "w21",
+    "ch": "12"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0417",
+   "kind": "person",
+   "title": "Nobody has finished the rulebook",
+   "hint": "A woman cuts in while Wax is dancing at the party. What is she really after?",
+   "nudge": "Listen to what she knows about rare metal powers, what she asks Wax to try, and who let her in.",
+   "answer": "The uninvited woman wants Wax to make himself heavier while in the air, for her research. Wax is Twinborn, with one power from Allomancy (swallowed metals) and one from Feruchemy (traits stored in worn metal). Wax is one of only three born with this pairing. So these magics still hold open questions, and someone is testing them in person, as a scientist would.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "An uninvited researcher",
+   "revisions": []
+  },
+  {
+   "id": "f0738",
+   "class": "book",
+   "gate": {
+    "w01": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "57"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The storyteller has an apprentice",
+   "hint": "Listen to what Wit says on leaving, after the tale in the chasm. Someone is nearer to Kaladin than Kaladin knows.",
+   "nudge": "Wit asks for somebody to be looked after. Which bridgeman knows about other lands and once had an unusual teacher?",
+   "answer": "Before leaving, Wit asks Kaladin to look after an apprentice, meaning Sigzil of Bridge Four. Sigzil trained with Wit as a Worldsinger, a traveller who carries tales and customs from one people to another. So the wandering storyteller does not only tell stories: Wit passes the craft on, and a pupil of this odd figure can be hiding in plain sight.",
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0643",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w09": "end"
+   },
+   "at": {
+    "work": "w09",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p03",
+   "subject": "e0629",
+   "kind": "place",
+   "title": "A name for all the worlds",
+   "hint": "In Jasnah's short story, listen when someone explains the strange land being crossed. How big is the picture?",
+   "nudge": "Notice what Shadesmar is said to join together, and what that whole collection is called.",
+   "answer": "In Jasnah's short story, Jasnah is told that Shadesmar, the realm of thought, connects all worlds, and that these worlds together are called the cosmere. So the name readers use for this shared universe is also used inside it. Some people in the story already know that their world is one of many, with a road between them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://blurbos.com/2026/09/10/elsecaller-and-king-lopen-the-first-of-alethkar-by-brandon-sanderson-dan-wells-isaac-stewart-erion-makuo-and-marie-seeberger/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0736",
+   "class": "book",
+   "gate": {
+    "w24": "end",
+    "w25": "1"
+   },
+   "at": {
+    "work": "w25",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0451",
+   "kind": "magic",
+   "title": "A seon can serve again",
+   "hint": "After Ashe's tale, Raoden recalls rewarding a father. Think about who was free to be given, and why.",
+   "nudge": "Look at the two companions handed to Dashe, and what had happened to the people they served before.",
+   "answer": "A seon, a thinking ball of light bound to a person, can outlive that person. When Elantris was restored, seons whose masters had died got their wits back and had no one to serve, so Raoden gave two of them to Dashe. So this bond need not end with one life: repair the magic, and a broken companion can find someone new.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0250": [
+   {
+    "w": 3,
+    "any": [
+     "tarachin",
+     "tarachen"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "returned",
+     "god",
+     "divine",
+     "deity"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "game",
+     "sport",
+     "pastime",
+     "playing"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stones",
+     "rocks",
+     "pebbles",
+     "marbles",
+     "circle",
+     "tossing"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "court of gods",
+     "nalthis",
+     "warbreaker",
+     "lightsong"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "zahel",
+     "vasher",
+     "swordmaster",
+     "instructor"
+    ]
+   }
+  ],
+  "f0330": [
+   {
+    "w": 3,
+    "any": [
+     "rashek",
+     "lord ruler"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "knowledge",
+     "knew",
+     "knows",
+     "learned",
+     "understanding",
+     "instinct",
+     "instinctive"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "power",
+     "well of ascension",
+     "well",
+     "holding the power",
+     "godhood"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ruin",
+     "whispered",
+     "whisper",
+     "voice"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "metal arts",
+     "metallic arts",
+     "allomancy"
+    ]
+   }
+  ],
+  "f0730": [
+   {
+    "w": 3,
+    "any": [
+     "free will",
+     "consent",
+     "permission",
+     "given themselves",
+     "willing",
+     "willingly",
+     "choice"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "kandra"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "control",
+     "take over",
+     "force",
+     "nudge",
+     "nudges",
+     "interfere"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harmony",
+     "sazed"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "trell"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "miles"
+    ]
+   }
+  ],
+  "f0731": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit",
+     "hoyd"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "just for the wedding",
+     "only for the wedding",
+     "congratulate",
+     "social call",
+     "just visiting",
+     "guest",
+     "attend"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wedding",
+     "reception",
+     "newlyweds"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "beggar",
+     "scruffy",
+     "shabby",
+     "ragged"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "not interested",
+     "interest",
+     "not involved",
+     "no mission"
+    ]
+   }
+  ],
+  "f0412": [
+   {
+    "w": 3,
+    "any": [
+     "research",
+     "experiment",
+     "study",
+     "studying",
+     "test",
+     "testing",
+     "scientist",
+     "scholar",
+     "researcher"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dance",
+     "dancing",
+     "dance partner",
+     "ballroom"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "weight in the air",
+     "heavier",
+     "increase weight",
+     "mid air",
+     "physics"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "twinborn",
+     "rare combination",
+     "rare powers",
+     "crasher",
+     "pair of powers"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "card",
+     "woman",
+     "stranger"
+    ]
+   }
+  ],
+  "f0738": [
+   {
+    "w": 3,
+    "any": [
+     "apprentice",
+     "student",
+     "pupil",
+     "trained",
+     "teacher",
+     "master"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "sigzil",
+     "sig"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "worldsinger",
+     "world singer"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wit",
+     "hoid",
+     "storyteller"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bridge four",
+     "bridgeman",
+     "flute"
+    ]
+   }
+  ],
+  "f0643": [
+   {
+    "w": 3,
+    "any": [
+     "cosmere"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "name for the worlds",
+     "word for all worlds",
+     "universe",
+     "called"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar",
+     "cognitive plane",
+     "cognitive realm"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "connects all worlds",
+     "all worlds",
+     "many worlds",
+     "other worlds",
+     "linked worlds"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "jasnah",
+     "tyvneri",
+     "elsecaller"
+    ]
+   }
+  ],
+  "f0736": [
+   {
+    "w": 3,
+    "any": [
+     "seon",
+     "seons",
+     "ashe"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "new master",
+     "new owner",
+     "serve again",
+     "passed on",
+     "given to",
+     "outlive",
+     "survive"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "died",
+     "dead masters",
+     "master died"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "healed",
+     "recovered",
+     "sane again",
+     "restored",
+     "wits"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dashe",
+     "matisse",
+     "gift"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0523",
+   "a": "f0317",
+   "b": "f0323",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "title": "Two gods, two bodies",
+   "hint": "A hoard and a single bead have something in common.",
+   "answer": "Atium, which the kandra guard, is the solid body of Ruin. The bead at the Well is the solid power of Preservation. Both of this world's gods can be held in the hand as metal, and whoever holds it holds part of a god.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ ]
+}

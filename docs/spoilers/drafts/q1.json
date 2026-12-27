@@ -1,0 +1,527 @@
+{
+ "facts": [
+  {
+   "id": "f0840",
+   "gate": {
+    "w14": "end",
+    "w15": "34"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "34"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0300",
+   "kind": "magic",
+   "title": "Power that waits for harm",
+   "hint": "In a chapter where Zane opens up to Vin, listen for how an Allomancer's gift first wakes.",
+   "nudge": "A word from the first book returns here. Think about how Kelsier came into his powers.",
+   "answer": "Someone can be born able to use Allomancy, the magic of swallowed metals, and never know it. The gift usually wakes only after terrible strain, such as a savage beating or a brush with death. This is called Snapping. It shows that harm can open a person to power, a pattern to watch for in other magics.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-thirty-four",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://themeltingthought2000.wordpress.com/2015/04/06/mistborn-reading-guide-part-v-allomatic-metals-part-i/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=snapping",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0841",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "end"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0301",
+   "kind": "magic",
+   "title": "Stored power resists a Push",
+   "hint": "Before questioning a prisoner, Wax judges the metal bands on the man's arms. How can he tell?",
+   "nudge": "Wax uses his power on the bands. Consider how they would behave if something were stored inside them.",
+   "answer": "Wax can tell that a prisoner's bracers are not metalminds, metal that stores a personal quality for later. If they were, he would have more trouble Pushing on them, which means shoving on metal with magic. So power held inside an object helps it resist outside magic. That is a useful rule whenever two powers meet.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=investiture",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0842",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "end"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0308",
+   "kind": "magic",
+   "title": "A mind held in by metal",
+   "hint": "MeLaan has a plan for stopping the killer. Why would taking out one small thing be enough?",
+   "nudge": "Think about what kandra were before they could think, and what was done to change that.",
+   "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. With both gone it falls back into a mistwraith, a mindless creature. So Hemalurgy, the craft of moving power with spikes, can supply selfhood itself. On this world a thinking being can be made, and unmade, with metal.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/hero-of-ages",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0843",
+   "gate": {
+    "w27": "16"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "16"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0504",
+   "kind": "magic",
+   "title": "Strain can stretch a gift",
+   "hint": "Count the ribbons Kenton controls at the start, then again late in the story. What happened in between?",
+   "nudge": "Look at what Kenton can do each time he recovers from using far more water than is safe.",
+   "answer": "Overmastery means pushing sand mastery, the control of sand with the mind, until the body runs dangerously dry. It can burn the gift out. Yet Kenton comes back from it able to control more ribbons of sand than before. So the limit of a magic is not always fixed: the strain that can destroy a power can also enlarge it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/white-sand",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0844",
+   "gate": {
+    "w27": "epilogue"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0504",
+   "kind": "magic",
+   "title": "Sand answers a Darksider",
+   "hint": "Aboard the departing ship in the closing pages, a test is run early. Who takes it?",
+   "nudge": "Khriss means to study something once home. Watch the handful of sand, and what her people have always assumed.",
+   "answer": "A common belief says that people from Darkside, the dim half of this planet, cannot master sand. Then Baon, a Darksider, takes the test and gets an unusually strong response. So the gift is not limited to one people. What a world believes about who can use its magic may simply be wrong.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/white-sand",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "id": "t0332",
+   "a": "f0444",
+   "b": "f0323",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "64",
+    "w01": "end",
+    "w08": "end",
+    "w15": "epilogue"
+   },
+   "title": "Pools that are doorways",
+   "hint": "Set a chamber under Luthadel beside a glow beneath a house in Bilming.",
+   "answer": "Where a Shard's power (godly power) gathers as liquid, it can act as a way between realms. The Well of Ascension and the pool under Bilming belong to different powers but work on the same principle.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+   }
+  },
+  {
+   "id": "t0407",
+   "a": "f0455",
+   "b": "f0323",
+   "gate": {
+    "w14": "end",
+    "w15": "epilogue",
+    "w22": "end",
+    "w24": "end",
+    "w16": "end"
+   },
+   "title": "Power that pools",
+   "hint": "Compare the still liquid above Elantris with what is hidden beneath Luthadel.",
+   "answer": "The pool above Elantris and the Well of Ascension are both places where the power of a Shard, a godly force, has gathered in physical form. Such pools mark where gods have put down roots.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-seven/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+   }
+  },
+  {
+   "id": "t0840",
+   "a": "f0840",
+   "b": "f0011",
+   "gate": {
+    "w01": "end",
+    "w14": "end",
+    "w15": "34"
+   },
+   "title": "Cracks that let power in",
+   "hint": "Set Kaladin's hardest years beside what Kelsier went through.",
+   "answer": "The author has said that a wounded spirit is easier for power to fill, much as a cut lets things into the blood, and that this holds across the Cosmere, the shared universe of these books. Snapping wakes Allomancers, and spren (living ideas) seek something similar in the people they bond.",
+   "class": "author",
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=snapping",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0841",
+   "a": "f0841",
+   "b": "f0025",
+   "gate": {
+    "w03": "end",
+    "w14": "end",
+    "w16": "end",
+    "w20": "end"
+   },
+   "title": "One rule for charged things",
+   "hint": "Set a prisoner's bracers beside a very unusual sword.",
+   "answer": "The author has said that anything filled with Investiture (magical power), from any world, resists magic. So Wax's test for metalminds reflects a law of the whole Cosmere, one that would also cover an object as full of power as Nightblood.",
+   "class": "author",
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=investiture",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0842",
+   "a": "f0844",
+   "b": "f0450",
+   "gate": {
+    "w24": "end",
+    "w27": "epilogue"
+   },
+   "title": "Who is allowed to have magic",
+   "hint": "Compare the people the Shaod passes over with a test aboard a ship.",
+   "answer": "The Shaod, the change that once made Elantrians, takes only people from in or near one land. On the world of white sand, a belief that one people cannot master sand proves false. Each magic sets its own limits, and local belief is not proof of where they lie.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/white-sand",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0840": [
+   {
+    "w": 3,
+    "any": [
+     "snapping",
+     "snapped",
+     "snap",
+     "snaps"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trauma",
+     "suffering",
+     "beating",
+     "beaten",
+     "near death",
+     "hurt",
+     "pain",
+     "abuse"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wake",
+     "awaken",
+     "unlock",
+     "trigger",
+     "activate",
+     "first get"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "allomancy",
+     "allomancer",
+     "powers",
+     "gift"
+    ]
+   }
+  ],
+  "f0841": [
+   {
+    "w": 3,
+    "any": [
+     "metalmind",
+     "metalminds",
+     "bracers",
+     "bracer"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "wax"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "resist",
+     "harder to push",
+     "hard to push",
+     "trouble pushing",
+     "resistance",
+     "interfere"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stored power",
+     "charged",
+     "invested",
+     "investiture",
+     "full of power"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "push",
+     "steelpush",
+     "shove"
+    ]
+   }
+  ],
+  "f0842": [
+   {
+    "w": 3,
+    "any": [
+     "kandra"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "mistwraith",
+     "mistwraiths"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "blessing",
+     "blessings"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spike",
+     "spikes",
+     "hemalurgy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mind",
+     "sentience",
+     "self",
+     "think",
+     "intelligence",
+     "mindless",
+     "personhood"
+    ]
+   }
+  ],
+  "f0843": [
+   {
+    "w": 3,
+    "any": [
+     "overmaster",
+     "overmastery",
+     "overmastering",
+     "overburn"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "kenton"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ribbons",
+     "ribbon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stronger",
+     "more power",
+     "grow",
+     "stretch",
+     "expand",
+     "muscle",
+     "increase"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dehydration",
+     "water",
+     "dry",
+     "burn out",
+     "limit"
+    ]
+   }
+  ],
+  "f0844": [
+   {
+    "w": 3,
+    "any": [
+     "baon"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "darksider",
+     "darksiders",
+     "darkside"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sand mastery",
+     "sand master",
+     "master sand",
+     "control sand"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "can use",
+     "myth",
+     "belief",
+     "anyone",
+     "test",
+     "born"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ship",
+     "epilogue",
+     "end"
+    ]
+   }
+  ]
+ }
+}

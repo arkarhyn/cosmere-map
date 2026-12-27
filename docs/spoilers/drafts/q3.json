@@ -1,0 +1,348 @@
+{
+ "subjects": [
+  {
+   "id": "e0860",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "19",
+      "w06": "end"
+     },
+     "text": "Living armor"
+    }
+   ]
+  },
+  {
+   "id": "e0862",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "prelude",
+      "w08": "end"
+     },
+     "text": "Damnation"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0860",
+   "gate": {
+    "w01": "19",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e103",
+   "kind": "magic",
+   "title": "A god's servant copies living things",
+   "hint": "In a vision, Dalinar fights in the dark with whatever is at hand. Look hard at what he is fighting.",
+   "nudge": "In the chapter Starfalls, notice how strange the bodies of the attackers are and what leaves their wounds. Someone made them.",
+   "answer": "The black creatures in the vision are Midnight Essence. Oathbringer shows their source: Re-Shephir, the Midnight Mother, one of the Unmade (ancient great spren tied to the god Odium). Her creatures copy people and beasts, a clumsy attempt to understand humanity. So a being of pure magic can study people by making solid, deadly imitations.",
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-24-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0861",
+   "gate": {
+    "w01": "19",
+    "w06": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0860",
+   "kind": "magic",
+   "title": "Armor made of tiny living beings",
+   "hint": "Rescuers arrive from the sky in one of Dalinar's visions. Compare what they wear with the armor you know from his war.",
+   "nudge": "At the end of the fight in the barn and village vision, note how the two knights' armor looks. Ask what it is made from.",
+   "answer": "The knights in the vision wear glowing Shardplate (magic armor). Rhythm of War shows what living Plate of that kind is made from: Kaladin's forms when thousands of windspren, small spren (living ideas) of the wind, gather onto him. So a knight's armor can be a crowd of living beings, not just a crafted object.",
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-24-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-123-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0862",
+   "gate": {
+    "w01": "prelude",
+    "w08": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "prelude"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0862",
+   "kind": "place",
+   "title": "The hell of religion is a planet",
+   "hint": "One of the first characters you meet dreads going back somewhere. Ask where that somewhere could be.",
+   "nudge": "In the prelude, read Kalak's memories of fire and pain. Later books give the place a location.",
+   "answer": "The place of pain and fire that Kalak dreads is Braize, a real planet in the same system as Roshar. Religion calls it Damnation. The Heralds, immortal champions of the Almighty (Roshar's God), were tortured there between Desolations (great invasions) to keep the enemy locked away. A faith's hell can be a neighbouring world.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prelude",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/everything-we-know-about-the-fused/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  },
+  {
+   "id": "f0863",
+   "gate": {
+    "w01": "51",
+    "w06": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "51"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e01",
+   "kind": "magic",
+   "title": "Healing obeys how you see yourself",
+   "hint": "A flashback shows how a mark got onto Kaladin's forehead. Keep track of that mark for much longer than you expect.",
+   "nudge": "Read the flashback with Amaram after the Shardbearer fight. Then watch the brand once Kaladin can draw on Stormlight.",
+   "answer": "Stormlight (stored magical power) heals Kaladin's wounds, yet the slave brand stays. It falls away only in Rhythm of War, when Kaladin swears a new oath and makes peace with the past. The author is reported to say that such healing follows how people see themselves. If so, a lasting scar shows what someone believes about who they are.",
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-59-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-123-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-ten/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "class": "book"
+  }
+ ],
+ "keys": {
+  "f0860": [
+   {
+    "w": 3,
+    "any": [
+     "midnight essence",
+     "re-shephir",
+     "reshephir",
+     "midnight mother"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "unmade"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "black creatures",
+     "monsters",
+     "beasts",
+     "things in the barn",
+     "shadow creatures"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "copy",
+     "copies",
+     "imitate",
+     "mimic",
+     "made by"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "vision",
+     "barn",
+     "farmhouse"
+    ]
+   }
+  ],
+  "f0861": [
+   {
+    "w": 3,
+    "any": [
+     "shardplate",
+     "plate"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "windspren",
+     "spren"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "armor",
+     "armour",
+     "suit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "made of",
+     "made from",
+     "formed from",
+     "living"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "glowing",
+     "knights",
+     "radiant"
+    ]
+   }
+  ],
+  "f0862": [
+   {
+    "w": 3,
+    "any": [
+     "braize"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "damnation",
+     "hell"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "planet",
+     "another world",
+     "neighbour"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "torture",
+     "pain and fire",
+     "where heralds go",
+     "prison"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "kalak",
+     "heralds"
+    ]
+   }
+  ],
+  "f0863": [
+   {
+    "w": 3,
+    "any": [
+     "brand",
+     "brands",
+     "shash",
+     "sas nahn"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "scar",
+     "mark",
+     "forehead",
+     "tattoo"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "heal",
+     "healing",
+     "does not fade",
+     "stays"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "self image",
+     "how you see yourself",
+     "perception",
+     "identity",
+     "believes about"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "stormlight",
+     "kaladin"
+    ]
+   }
+  ]
+ }
+}

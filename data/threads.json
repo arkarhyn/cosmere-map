@@ -655,33 +655,6 @@
   }
  },
  {
-  "id": "t0133",
-  "a": "f0240",
-  "b": "f0241",
-  "gate": {
-   "w01": "58",
-   "w02": "end",
-   "w05": "end"
-  },
-  "title": "Two people, one kind of watcher",
-  "hint": "An artist's pages and a nervous king's complaints belong side by side.",
-  "answer": "Shallan and Elhokar were both being approached by Cryptics, the spren (living ideas) that grant illusions. So more than one person can be courted for the same kind of bond.",
-  "sources": [
-   {
-    "url": "https://coppermind.net:443/wiki/Elhokar",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "class": "book",
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://reactormag.com/the-way-of-kings-reread-chapter-58/"
-  }
- },
- {
   "id": "t0321",
   "a": "f0384",
   "b": "f0185",
@@ -869,14 +842,14 @@
  {
   "id": "t0332",
   "a": "f0444",
-  "b": "f0321",
+  "b": "f0323",
   "gate": {
    "w14": "end",
    "w16": "end",
    "w23": "64",
    "w01": "end",
    "w08": "end",
-   "w15": "58"
+   "w15": "epilogue"
   },
   "title": "Pools that are doorways",
   "hint": "Set a chamber under Luthadel beside a glow beneath a house in Bilming.",
@@ -898,7 +871,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+   "url": "https://theoryland.com/intvsresults.php?kwt=shardpool"
   }
  },
  {
@@ -914,7 +887,7 @@
   },
   "title": "Where that mask comes from",
   "hint": "Think about who covers their face on Roshar, and who does so far from there.",
-  "answer": "The masked woman among the Ghostbloods, a secret society on Roshar, dresses like the masked people of southern Scadrial, the Mistborn world. The mask is a clue that the ways of one planet's far south may have reached another planet.",
+  "answer": "The masked woman among the Ghostbloods, a secret society on Roshar, dresses like the masked people in the far south of the Mistborn world. The mask is a clue that the ways of one planet's far south may have reached another planet.",
   "class": "book",
   "sources": [
    {
@@ -1227,16 +1200,17 @@
  {
   "id": "t0407",
   "a": "f0455",
-  "b": "f0321",
+  "b": "f0323",
   "gate": {
    "w14": "end",
-   "w15": "58",
+   "w15": "epilogue",
    "w22": "end",
-   "w24": "end"
+   "w24": "end",
+   "w16": "end"
   },
   "title": "Power that pools",
   "hint": "Compare the still liquid above Elantris with what is hidden beneath Luthadel.",
-  "answer": "The pool above Elantris and the Well of Ascension are both places where the power of a Shard, a godly force, has gathered in physical form. Such pools mark where gods have put down roots.",
+  "answer": "The pool above Elantris and the Well of Ascension are both places where the power of a Shard, a godly force, has gathered in physical form. Two different worlds hold the same kind of thing, so a strange pool anywhere deserves a close look.",
   "class": "book",
   "sources": [
    {
@@ -1254,7 +1228,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+   "url": "https://theoryland.com/intvsresults.php?kwt=shardpool"
   }
  },
  {
@@ -1298,7 +1272,7 @@
   "b": "f0004",
   "gate": {
    "w01": "I-1",
-   "w24": "1"
+   "w24": "4"
   },
   "title": "One of the three searchers",
   "hint": "One grumbling foreigner wading in the Purelake has a way of talking worth remembering.",
@@ -1769,7 +1743,7 @@
   },
   "title": "What a god once was",
   "hint": "Compare the arrival in Honor's old memories with the opening of Isles of the Emberdark.",
-  "answer": "Cultivation's holder, Koravellium Avast, is a dragon from another world. The prologue on Yolen shows how dragons grow: they spend decades as humans first and learn empathy. A dragon who takes a Shard, a piece of godhood, likely carries that upbringing along.",
+  "answer": "Cultivation's holder, Koravellium Avast, is a dragon from another world. The prologue of Isles of the Emberdark shows how dragons grow: they spend decades as humans first and learn empathy. A dragon who takes a Shard, a piece of godhood, likely carries that upbringing along.",
   "class": "book",
   "sources": [
    {
@@ -2473,7 +2447,7 @@
   },
   "title": "Those who stay behind",
   "hint": "A stubborn man and a settlement's restless ancestors share something uncomfortable.",
-  "answer": "Kelsier lingers after death in the in-between realm, and the dead of the Threnodites, a people from the world Threnody, can rise as shades. Both are minds outlasting their bodies. Kelsier keeps his sense of self, while shades lose their memories.",
+  "answer": "Kelsier lingers after death in the in-between realm, and the settlement's dead ancestors linger as shades. Both are minds outlasting their bodies. Kelsier keeps his sense of self, while shades lose their memories.",
   "class": "book",
   "sources": [
    {
@@ -2636,7 +2610,7 @@
    "w14": "end",
    "w15": "end",
    "w16": "end",
-   "w22": "3-2"
+   "w22": "4-1"
   },
   "title": "The weapon and the deed",
   "hint": "Put what Nikli guards beside what Khriss teaches in Secret History.",
@@ -2896,7 +2870,7 @@
  {
   "id": "t0523",
   "a": "f0317",
-  "b": "f0330",
+  "b": "f0323",
   "gate": {
    "w14": "end",
    "w15": "end",
@@ -2922,123 +2896,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/hero-of-ages"
-  }
- },
- {
-  "id": "t0524",
-  "a": "f0643",
-  "b": "f0303",
-  "gate": {
-   "w01": "end",
-   "w02": "end",
-   "w09": "end",
-   "w14": "end"
-  },
-  "title": "Two ways to see ahead",
-  "hint": "A voice in one story and a rare metal in another offer the same glimpse.",
-  "answer": "Lorieta, met in Jasnah's story, makes predictions about what is to come, and Atium shows a Mistborn what others are about to do. Sight of the future turns up in very different stories and forms, so it is never safe to assume an enemy lacks it.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirteen/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/book/show/244958810-elsecaller-king-lopen-the-first-of-alethkar"
-  }
- },
- {
-  "id": "t0550",
-  "a": "f0009",
-  "b": "f0805",
-  "gate": {
-   "w01": "end",
-   "w06": "94"
-  },
-  "title": "The day of surrender, from inside",
-  "hint": "A sight from a storm and a voice from a hearing concern the same old event.",
-  "answer": "The vision showed knights walking away from their weapons. The testimony adds what no watcher could see: their spren had agreed. A scene that looked like betrayal was a decision made by both halves of the bond.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_52",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-52/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://stormlightarchive.fandom.com/wiki/Knights_Radiant"
-  }
- },
- {
-  "id": "t0551",
-  "a": "f0805",
-  "b": "f0811",
-  "gate": {
-   "w01": "end",
-   "w06": "94",
-   "w08": "end"
-  },
-  "title": "Who chose, and why",
-  "hint": "One witness says who decided. A later look into the past goes after the reason.",
-  "answer": "Testimony shows the knights and their spren chose together. The later visions show what pushed them: what Honor had done, and a feared future. The two halves answer a question the histories got wrong.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.dalinar.com/the-unmade-explained-all-nine/"
+   "url": "https://storytellingdb.com/preservation-ruin-harmony/"
   }
  },
  {
@@ -3156,6 +3014,94 @@
    "claim": true,
    "gate": true,
    "url": "https://goral.net.pl/post/cosmere-encyclopedia/"
+  }
+ },
+ {
+  "id": "t0840",
+  "a": "f0840",
+  "b": "f0011",
+  "gate": {
+   "w01": "end",
+   "w14": "end",
+   "w15": "34"
+  },
+  "title": "Cracks that let power in",
+  "hint": "Set Kaladin's hardest years beside what Kelsier went through.",
+  "answer": "The author has said that a wounded spirit is easier for power to fill, much as a cut lets things into the blood, and that this holds across the Cosmere, the shared universe of these books. Snapping wakes Allomancers, and spren (living ideas) seek something similar in the people they bond.",
+  "class": "author",
+  "sources": [
+   {
+    "url": "https://theoryland.com/intvsresults.php?kwt=snapping",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://theoryland.com/intvsresults.php?kwt=snapping",
+   "only": true
+  }
+ },
+ {
+  "id": "t0841",
+  "a": "f0841",
+  "b": "f0025",
+  "gate": {
+   "w03": "end",
+   "w14": "end",
+   "w16": "end",
+   "w20": "end"
+  },
+  "title": "One rule for charged things",
+  "hint": "Set a prisoner's bracers beside a very unusual sword.",
+  "answer": "The author has said that anything filled with Investiture (magical power), from any world, resists magic. So Wax's test for metalminds reflects a law of the whole Cosmere, one that would also cover an object as full of power as Nightblood.",
+  "class": "author",
+  "sources": [
+   {
+    "url": "https://theoryland.com/intvsresults.php?kwt=investiture",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://theoryland.com/intvsresults.php?kwt=investiture",
+   "only": true
+  }
+ },
+ {
+  "id": "t0842",
+  "a": "f0844",
+  "b": "f0450",
+  "gate": {
+   "w24": "end",
+   "w27": "epilogue"
+  },
+  "title": "Who is allowed to have magic",
+  "hint": "Compare the people the Shaod passes over with a test aboard a ship.",
+  "answer": "The Shaod, the change that once made Elantrians, takes only people from in or near one land. On the world of white sand, a belief that one people cannot master sand proves false. Each magic sets its own limits, and local belief is not proof of where they lie.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/white-sand",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/pages/elantris-glossary"
   }
  }
 ]

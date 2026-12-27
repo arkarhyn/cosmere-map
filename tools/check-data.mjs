@@ -81,8 +81,8 @@ let tour = { mapped: 0, unidentified: 0, other: 0, total: 0 };
 try {
   const list = readFileSync(new URL('../docs/goals/cosmere-map.tour.md', import.meta.url), 'utf8').split(/\r?\n/), map = JSON.parse(readFileSync(new URL('../docs/spoilers/tour-map.json', import.meta.url), 'utf8'));
   list.forEach((l, i) => { if (!/\b(chapter|interlude|epilogue|prologue|prelude)\b/i.test(l) || l.length > 140) return; tour.total++; const m = map.find(x => x.line === i + 1); if (!m) return err('tour line ' + (i + 1), 'not mapped');
-    if (m.not_canon) { tour.other++; return; } if (m.unidentified) { tour.unidentified++; return; }
-    const f = F.get(m.fact); if (!f) return err('tour line ' + (i + 1), 'maps to no fact'); if (f.at.work !== m.work || pos(m.work, f.at.ch) < pos(m.work, m.from) || pos(m.work, f.at.ch) > pos(m.work, m.to ?? m.from)) return err('tour line ' + (i + 1), `${f.id} points to another chapter`); tour.mapped++; });
+    if (m.not_canon) { if (!m.note) err('tour line ' + (i + 1), 'marked not canon without a reason'); tour.other++; return; } if (m.unidentified) { tour.unidentified++; return; }
+    const f = F.get(m.fact); if (!f) return err('tour line ' + (i + 1), 'maps to no fact'); if (strict && f.class !== 'book') err('tour line ' + (i + 1), `${f.id} is ${f.class}, switched off by default: the line needs a book fact or not_canon with a reason`); if (f.at.work !== m.work || pos(m.work, f.at.ch) < pos(m.work, m.from) || pos(m.work, f.at.ch) > pos(m.work, m.to ?? m.from)) return err('tour line ' + (i + 1), `${f.id} points to another chapter`); tour.mapped++; });
   if (tour.unidentified > 10) err('tour', 'too many unidentified');
 } catch (e) { if (strict) err('tour-map', 'missing or not valid'); }
 if (strict) {

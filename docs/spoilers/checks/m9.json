@@ -1,0 +1,210 @@
+[
+ {
+  "id": "f0020",
+  "keep": true,
+  "set": {
+   "nudge": "Look closely at what Szeth is given near the end. Have you seen a sword like that in a very different book?"
+  }
+ },
+ {
+  "id": "f0185",
+  "keep": true,
+  "set": {
+   "answer": "Crystal spikes driven into Moash's eyes let him see the raw power behind magic. This closely resembles Hemalurgy, the spike magic of Mistborn, which creates the eyeless Inquisitors. So a technique known from one world seems to be turning up on another."
+  }
+ },
+ {
+  "id": "f0418",
+  "keep": true,
+  "set": {
+   "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and even the raw power behind magic. These are traits of the spirit, not of the body. So metal magic reaches the hidden layer that other worlds' powers seem to work on."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "answer": "This world's demons are understood to come from Ambition, a Shard (a piece of the original god) that was destroyed. Its remains spread across worlds as living power, magic with form and mind. A war between gods long ago still shapes daily life in a distant kingdom."
+  }
+ },
+ {
+  "id": "f0520",
+  "keep": true,
+  "set": {
+   "answer": "This world's magical power comes from Autonomy, a Shard (a piece of the original god). Autonomy has blocked outsiders' access to this star system. So one god's temperament can make a whole world hard to reach."
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "answer": "Those who served a god long ago can still be found. Kalak, one of the ten immortal Heralds of old, later lives under the name Restares, and a secret society is hunting for Restares. So ancient history here has living witnesses, and some people very much want to find them."
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "answer": "Guards at the Ire fortress wonder whether the figure they glimpsed came from the world Threnody, though that seems a long way to come, and their general says none is within a day's march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near."
+  }
+ },
+ {
+  "id": "f0345",
+  "keep": true,
+  "set": {
+   "answer": "Preservation and Ruin are two of sixteen pieces of one great power. Khriss, a scholar from another world, explains that sixteen people killed a god called Adonalsium and each took a piece. The other pieces are elsewhere. That division is the frame behind world after world.",
+   "gate": {
+    "w14": "end",
+    "w22": "4-1",
+    "w15": "end",
+    "w16": "end"
+   }
+  }
+ },
+ {
+  "id": "f0416",
+  "keep": true,
+  "set": {
+   "answer": "Allik's people speak of Herr and Frue, siblings who are also spouses, their own version of Ruin and Preservation, the two god powers behind this world. Cultures that never met remember the same powers in different shapes, so a local religion may echo real godly powers."
+  }
+ },
+ {
+  "id": "f0419",
+  "keep": true,
+  "set": {
+   "answer": "Harmony has been holding off an outside threat, a red haze around this world that even Harmony does not fully understand. A god holding two godly powers is on the defensive, so another great power is reaching in from beyond the planet. Gods can act against each other's worlds."
+  }
+ },
+ {
+  "id": "r0434",
+  "keep": true,
+  "set": {
+   "text": "The men of red and gold are an army from beyond this world. Autonomy, one of the godly powers, is ready to send that army against it."
+  }
+ },
+ {
+  "id": "r0953",
+  "keep": true,
+  "set": {
+   "text": "VenDell suggests that Harmony may be hiding a loss of strength, while something darker begins to show. Holding two opposed godly powers does not make a god twice as strong."
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "answer": "TwinSoul is an aetherbound: he carries a bud of a living thing called an aether, which lets him grow solid shapes of crystal. The aether dates from before the Shattering, when one god broke into many pieces. So some magic does not come from any of those pieces at all."
+  }
+ },
+ {
+  "id": "f0417",
+  "keep": true,
+  "set": {
+   "answer": "Allik's ship runs on a strange metal that explodes when it touches water and can be built into bombs. It is not one of the familiar metals used for powers. A material holding this much energy can drive machines, and can also destroy on a huge scale."
+  }
+ },
+ {
+  "id": "r0412",
+  "keep": true,
+  "set": {
+   "text": "The metal that runs Allik's ship is really harmonium, a God Metal, meaning a god's power in solid form. It comes from Harmony, so the southern ships fly on a piece of their own god."
+  }
+ },
+ {
+  "id": "f0437",
+  "keep": true,
+  "set": {
+   "answer": "Wayne is eating chouta, a kind of flatbread wrap that comes from Herdaz, a country in The Stormlight Archive. The dish is now sold in Wayne's city. Even recipes travel between worlds, so ordinary people must be crossing with them."
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "answer": "Above the city lies a pool of strange liquid. A suffering Elantrian, lost to endless pain, is placed in the pool and dissolves away, finally released. So even someone who seemed unable to die has a way out. This strange pool is worth remembering."
+  }
+ },
+ {
+  "id": "r0540",
+  "keep": true,
+  "set": {
+   "text": "The narrator says the wizard comes from the world of Warbreaker, where magic runs on Breath, a kind of life force. So someone from that world has traded a device to a sailor on this one."
+  }
+ },
+ {
+  "id": "f0672",
+  "keep": true,
+  "set": {
+   "answer": "The author has said that Vasher, known on Roshar as Zahel, went there because Stormlight (storm power held in gems) is easy to get. He can live on it instead of Breaths, the life force people give up on the world of Warbreaker. One form of magical power can stand in for another."
+  }
+ },
+ {
+  "id": "f0670",
+  "keep": true,
+  "set": {
+   "answer": "The author has said that Thinker is Demoux, a soldier from the Mistborn trilogy, though the books do not name him here. He is on Roshar with others, hunting a man named Hoid. They belong to a group that travels between worlds."
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "hint": "The god who watches over the Mistborn world is acting strangely in The Lost Metal. What might be happening to him?"
+  }
+ },
+ {
+  "id": "t0333",
+  "keep": true,
+  "set": {
+   "answer": "The masked woman among the Ghostbloods, a secret society on Roshar, dresses like the masked people in the far south of the Mistborn world. The mask is a clue that the ways of one planet's far south may have reached another planet."
+  }
+ },
+ {
+  "id": "f0635",
+  "keep": true,
+  "set": {
+   "answer": "No Shard (piece of the old god) lives in the Drominad system, yet its first planet has a pool joining the physical world to the Cognitive Realm, the realm of minds. Such doorways usually form where divine power gathers, so something here remains unexplained."
+  }
+ },
+ {
+  "id": "t0512",
+  "keep": true,
+  "set": {
+   "answer": "Kelsier lingers after death in the in-between realm, and the settlement's dead ancestors linger as shades. Both are minds outlasting their bodies. Kelsier keeps his sense of self, while shades lose their memories."
+  }
+ },
+ {
+  "id": "f0451",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w24": "4",
+    "w01": "I-1"
+   }
+  }
+ },
+ {
+  "id": "t0409",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "I-1",
+    "w24": "4"
+   }
+  }
+ },
+ {
+  "id": "t0541",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "4-1"
+   }
+  }
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "id": "f0840",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-3-chapter-seventy"
+ },
+ {
+  "id": "f0841",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+  "only": true
+ },
+ {
+  "id": "f0842",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=kandra",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w20": "end"
+   },
+   "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. With both gone it falls back into a mistwraith, a mindless creature. So Hemalurgy, the craft of moving power with spikes, can supply selfhood itself. On this world metal can create a thinking being, and taking it away can end one."
+  }
+ },
+ {
+  "id": "f0843",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/white-sand",
+  "only": true
+ },
+ {
+  "id": "f0844",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://royalpolarbear.wordpress.com/2020/01/19/mini-book-review-white-sand-vol-3-by-brandon-sanderson/"
+ },
+ {
+  "id": "f0860",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/everything-we-know-about-the-unmade/"
+ },
+ {
+  "id": "f0861",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/"
+ },
+ {
+  "id": "f0862",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever",
+  "set": {
+   "answer": "The place of pain and fire that Kalak dreads is Braize, a real planet circling the same sun as the world of this book. Religion calls it Damnation. The Heralds, immortal champions who guard humanity, were tortured there between Desolations (great invasions) to keep the enemy locked away. A faith's hell can be a neighbouring world."
+  }
+ },
+ {
+  "id": "f0863",
+  "drop": true
+ },
+ {
+  "id": "t0840",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=snapping",
+  "only": true
+ },
+ {
+  "id": "t0841",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=investiture",
+  "only": true
+ },
+ {
+  "id": "t0842",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/pages/elantris-glossary"
+ },
+ {
+  "id": "t0332",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=shardpool"
+ },
+ {
+  "id": "t0407",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=shardpool",
+  "set": {
+   "answer": "The pool above Elantris and the Well of Ascension are both places where the power of a Shard, a godly force, has gathered in physical form. Two different worlds hold the same kind of thing, so a strange pool anywhere deserves a close look."
+  }
+ },
+ {
+  "id": "f0600",
+  "keep": true,
+  "set": {
+   "answer": "Dragons spend their first thirty years in human form before they can change shape, so that they learn empathy for mortals. Frost treats this as an old and deliberate wisdom. So a person met on any world might really be a young dragon.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "dragon",
+      "dragons"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "thirty years",
+      "30 years",
+      "thirty",
+      "first 30"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "human form",
+      "human shape",
+      "as humans",
+      "human body",
+      "like people",
+      "look human",
+      "in human shape"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "frost says",
+      "frost"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "empathy",
+      "transformation",
+      "learn empathy",
+      "compassion",
+      "transform",
+      "change shape",
+      "grow up",
+      "growing up",
+      "childhood"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "young dragon",
+      "dragons grow",
+      "years as"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "t0469",
+  "keep": true,
+  "set": {
+   "answer": "Cultivation's holder, Koravellium Avast, is a dragon from another world. The prologue of Isles of the Emberdark shows how dragons grow: they spend decades as humans first and learn empathy. A dragon who takes a Shard, a piece of godhood, likely carries that upbringing along."
+  }
+ }
+]

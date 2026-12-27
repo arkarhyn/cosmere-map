@@ -1,0 +1,237 @@
+[
+ {
+  "id": "f0250",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.tor.com/2015/06/25/words-of-radiance-reread-chapter-44/",
+  "set": {
+   "answer": "Zahel's colored stones may be a small version of tarachin, a ball game from the divine court in Warbreaker. Readers suggest this; the book does not say. Zahel appears to be Vasher, a Returned: someone who died, came back and counts there as a god. If so, one world's god can live on another as a grumpy sword teacher.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "tarachin",
+      "tarachen"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "returned",
+      "god",
+      "divine",
+      "deity"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "game",
+      "sport",
+      "pastime",
+      "playing"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "stones",
+      "rocks",
+      "pebbles",
+      "marbles",
+      "circle",
+      "tossing"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "court of gods",
+      "warbreaker",
+      "lightsong"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "zahel",
+      "vasher",
+      "swordmaster",
+      "instructor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0330",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2",
+  "only": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "15"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "f0412",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://blog.river.me/fantasy/bands-of-mourning/",
+  "set": {
+   "class": "theory",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "12",
+    "w22": "4-1"
+   },
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Khriss",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheBandsOfMourning",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "kind": "person",
+   "title": "A scholar cuts in",
+   "hint": "A woman cuts in while Wax is dancing at the party. What is she really after?",
+   "nudge": "Listen to what she knows about rare powers and what she asks Wax to try. Who collects knowledge like that?",
+   "answer": "Readers widely take this uninvited woman to be Khriss, a scholar from another world; the book does not name her. She asks Wax, who has a rare pair of metal powers, to make himself heavier in mid-air for her research. If so, people from other worlds are not just passing through: some travel to study how each world’s magic works, and test it in person.",
+   "status": "An uninvited researcher",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "khriss",
+      "khrissalla"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "research",
+      "experiment",
+      "study",
+      "studying",
+      "test",
+      "testing",
+      "scientist",
+      "scholar",
+      "researcher"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "dance",
+      "dancing",
+      "dance partner",
+      "ballroom"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "weight in the air",
+      "heavier",
+      "increase weight",
+      "mid air",
+      "physics"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "twinborn",
+      "rare combination",
+      "rare powers",
+      "crasher",
+      "pair of powers"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "card",
+      "woman",
+      "stranger"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0643",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://blurbos.com/2026/09/10/elsecaller-and-king-lopen-the-first-of-alethkar-by-brandon-sanderson-dan-wells-isaac-stewart-erion-makuo-and-marie-seeberger/",
+  "only": true,
+  "set": {
+   "answer": "In Jasnah's short story, someone explains that Shadesmar, the realm of thought, connects all worlds, and that these worlds together are called the cosmere. So the name readers use for this shared universe is also used inside it. Some people in the story already know that their world is one of many, with a road between them."
+  }
+ },
+ {
+  "id": "f0730",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.theoryland.com/intvmain.php?i=708"
+ },
+ {
+  "id": "f0731",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.theoryland.com/intvmain.php?i=632",
+  "set": {
+   "answer": "The author has said that the scruffy guest is Hoid, a wanderer between worlds, who came only for the wedding and was not much interested in what was happening on that world. How deeply Hoid gets involved depends on how interested Hoid is. So spotting this wanderer does not always mean something huge is under way: sometimes it is just a social call."
+  }
+ },
+ {
+  "id": "f0736",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+  "only": true
+ },
+ {
+  "id": "f0738",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27"
+ },
+ {
+  "id": "t0523",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/preservation-ruin-harmony/"
+ }
+]
