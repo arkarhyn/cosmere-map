@@ -475,3 +475,8 @@ The sample chapters there were not read. Four facts (f0202, f0739, f0763, f0767)
 ## q6: second check of f0247, keys for f0247 f0252 f0254 f0379 f0470
 - f0247: kept. Cut the sentence about what the books do not say on the saying's origin (no source supports the negative). Second source is a search excerpt of a fan reread (robots closes the page).
 - f0247: a search summary drew on an unofficial copy of the chapter: not used. Still to confirm on an authorised copy: whether the chapter itself explains the saying (the answer and the tour-map line 72 note may understate it).
+
+## Sweep g63
+- f0762: main claim (the last part, what the rhythm once did) had no page or excerpt I could open this pass. Proposed drop, not merged. Its old `second` record still stands; gate moved to end.
+- t0124 still states the part cut from f0193 (what the power took and where it went). t0530 still states the home world cut from f0200, and its source is dragonsteelnexus, which the rules ban. Neither is in this block: needs a check.
+- WebSearch budget ran out at the start of g63's sweep: evidence is from cached pages and tools/fetch.mjs only, so some "moved to end" could be recovered with search later (reactormag refuses the fetcher).

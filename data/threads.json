@@ -487,7 +487,7 @@
   },
   "title": "Gods who stand aside",
   "hint": "Set the letter in The Way of Kings beside what Cultivation shows Odium in Wind and Truth.",
-  "answer": "The old letter urged someone to stop standing aside. Much later, Cultivation shows that the other Shards, the great divine powers, are still mostly leaving Roshar alone.",
+  "answer": "The old letter urged someone to stop standing aside. Much later, Cultivation shows the new Odium the other Shards, the great divine powers that exist beyond Roshar.",
   "class": "book",
   "sources": [
    {
@@ -1303,7 +1303,7 @@
   "b": "f0186",
   "gate": {
    "w01": "end",
-   "w08": "104",
+   "w08": "end",
    "w28": "51"
   },
   "title": "Kin beneath the sea",
@@ -1568,7 +1568,7 @@
   "b": "f0586",
   "gate": {
    "w14": "end",
-   "w16": "33",
+   "w16": "end",
    "w30": "28",
    "w07": "end"
   },
@@ -1706,7 +1706,7 @@
   "b": "f0600",
   "gate": {
    "w01": "end",
-   "w08": "104",
+   "w08": "end",
    "w31": "prologue"
   },
   "title": "What a god once was",
@@ -1838,7 +1838,7 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w21": "21",
+   "w21": "end",
    "w31": "end"
   },
   "title": "Where the southern path led",
@@ -1871,7 +1871,7 @@
   "gate": {
    "w27": "1",
    "w01": "end",
-   "w06": "84"
+   "w06": "89"
   },
   "title": "The same strange sand",
   "hint": "Watch what color sand turns in two very different places.",
@@ -1966,7 +1966,7 @@
   "gate": {
    "w32": "end",
    "w01": "end",
-   "w05": "111",
+   "w05": "end",
    "w08": "108"
   },
   "title": "What became of Ambition",
@@ -2063,7 +2063,7 @@
    "w03": "end",
    "w24": "end",
    "w14": "end",
-   "w16": "33"
+   "w16": "end"
   },
   "title": "A spike by another name",
   "hint": "Look closely at what the great sword in a giant demon is made from.",
@@ -2165,7 +2165,7 @@
   "gate": {
    "w01": "end",
    "w06": "end",
-   "w30": "44",
+   "w30": "45",
    "w24": "end",
    "w14": "end",
    "w16": "end",
@@ -2371,7 +2371,7 @@
   "b": "f0583",
   "gate": {
    "w01": "end",
-   "w05": "111",
+   "w05": "end",
    "w08": "108",
    "w30": "7",
    "w35": "end"
@@ -2479,7 +2479,7 @@
    "w35": "end",
    "w32": "end",
    "w01": "end",
-   "w05": "111",
+   "w05": "end",
    "w08": "104"
   },
   "title": "What broken gods leave",
@@ -2610,7 +2610,7 @@
   "gate": {
    "w01": "end",
    "w07": "end",
-   "w08": "123"
+   "w08": "end"
   },
   "title": "What the breaking left behind",
   "hint": "Set the flute lesson in Wind and Truth beside the thing guarded under Akinah.",

@@ -48,10 +48,11 @@ export function createGate(data) {
   }
   function entry(state, f) {
     const s = subjects.get(f.subject), sec = sections.get(s.section), rec = state.found[f.id];
+    // a lone first status stays unshown: only entries that change have one, so showing it would say that something is still to come
     const states = f.status ? [{ status: f.status, text: null, since: [spot(f.at)] }] : [];
     for (const r of f.revisions || []) if (met(state, r.gate)) states.push({ status: r.status, text: r.text, since: lastGate(r.gate) });
     return { id: f.id, x: f.x, y: f.y, place: f.place, kind: f.kind, title: f.title, answer: f.answer, hint: f.hint, at: spot(f.at),
-      approx: !!f.approx, cls: f.class, states, how: rec.how, words: rec.words || null, t: rec.t,
+      approx: !!f.approx, cls: f.class, states: states.length > 1 ? states : [], how: rec.how, words: rec.words || null, t: rec.t,
       subject: { id: s.id, name: nameOf(state, s) }, section: { id: sec.id, order: sec.order, name: nameOf(state, sec) } };
   }
   const openThread = (state, t) => allowed(state, t) && [t.a, t.b].every(id => openFact(state, id) && isFound(state, id));

@@ -1,0 +1,585 @@
+[
+ {
+  "id": "f0453",
+  "keep": true,
+  "set": {
+   "answer": "AonDor is magic drawn in the air as characters called Aons. Drawing one lets through a force called the Dor, which does the work, and the shape tells that force what to do. An Aon works like a precise instruction, so a flawed one fails.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://jayangeline.com/elantris-reod-magic-loss/"
+   }
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/elantris"
+   }
+  }
+ },
+ {
+  "id": "f0456",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://jayangeline.com/elantris-reod-magic-loss/"
+   }
+  }
+ },
+ {
+  "id": "f0457",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-58-2",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/the-way-of-kings-reread-interludes-1-2-3/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/elantris"
+   }
+  }
+ },
+ {
+  "id": "f0458",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0459",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/The_Dor"
+   }
+  }
+ },
+ {
+  "id": "f0460",
+  "keep": true,
+  "set": {
+   "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian, one of the city's magic users. He has not. A dark floating sphere points this out, and he leaves through the pool. Hoid wanted this world's power, and left without it.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0461",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/The_Dor"
+   }
+  }
+ },
+ {
+  "id": "f0674",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://theoryland.com/intvsresults.php?kwt=%27seons%27"
+   }
+  }
+ },
+ {
+  "id": "f0735",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris"
+   }
+  }
+ },
+ {
+  "id": "f0736",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0465",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://summarybook.net/the-emperors-soul-by-brandon-sanderson/"
+   }
+  }
+ },
+ {
+  "id": "f0469",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.chakeira.com/the-emperors-soul/"
+   }
+  }
+ },
+ {
+  "id": "f0470",
+  "keep": true,
+  "set": {
+   "answer": "The Emperor's Soul shares a world with Elantris, and a faith from that book has reached this empire too. Shai passes a man in red priest's armor near the end. That is the dress of a gyorn, a high priest of Shu-Dereth, the religion of Fjorden in Elantris. This faith seeks converts for its homeland.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+   }
+  }
+ },
+ {
+  "id": "f0472",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt"
+   }
+  }
+ },
+ {
+  "id": "f0471",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+   }
+  }
+ },
+ {
+  "id": "f0514",
+  "keep": true,
+  "set": {
+   "answer": "Sand mastery, the control of white sand with the mind, drains water from the user's body and leaves the used sand discolored. So this magic has a fuel, a price and a gauge that anyone can see. It is a clear example of how magic can run on a physical cost.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/White_Sand",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/white-sand",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/taldain/"
+   }
+  }
+ },
+ {
+  "id": "f0517",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_mastery",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/white-sand",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/taldain/"
+   }
+  }
+ },
+ {
+  "id": "f0520",
+  "keep": true,
+  "set": {
+   "answer": "The magic of Taldain, the world of White Sand, comes from Autonomy, a Shard (a piece of the original god). Autonomy has blocked outsiders' access to this star system. So one god's choice can make a whole world hard to reach.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0521",
+  "keep": true,
+  "set": {
+   "answer": "The white sand of Taldain is covered in tiny plants that soak up the power of Autonomy, one of the Shards (pieces of a shattered god). Plants full of power are white and drained ones black. Water sets off a burst of energy in them, which sand masters use to control the sand. So living things can store a god's magic, much like a battery.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+   }
+  }
+ },
+ {
+  "id": "f0522",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/taldain/"
+   }
+  }
+ },
+ {
+  "id": "f0843",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/taldain/"
+   }
+  }
+ },
+ {
+  "id": "f0844",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/white-sand",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0540",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/tress-chapter-one",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0542",
+  "keep": true,
+  "set": {
+   "answer": "Fort speaks through a board that shows words, which he got from a wizard who, the narrator says, came from another world. So travellers between worlds can quietly do business here, and their devices can end up in local hands.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0545",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0547",
+  "keep": true,
+  "set": {
+   "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books who take their forms from bodies. Hoid remarks that Sazed released Ulaam's kind. So the kandra have been free for some time, and at least one now lives and works on another world.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
+   }
+  }
+ },
+ {
+  "id": "f0548",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0550",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Cosmere"
+   }
+  }
+ },
+ {
+  "id": "f0554",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0801",
+  "keep": true,
+  "set": {
+   "answer": "A magic tied to one land can be carried far from home and passed on. Hoid wins a wager with the Sorceress and gains the power of an Elantrian, a magic user from the book Elantris. In the Sorceress's tower, Hoid shields Tress from a curse with Aons, the written magic of Elantris.",
+   "hint": "At the last stand in Tress's story, look at what the cabin boy makes to stop a curse.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0561",
+  "keep": true,
+  "set": {
+   "answer": "Spirits are drawn to Yumi's stacked stones, and at her request one turns into a tool the town needs. Yumi is a yoki-hijo, a woman trained to call them. Living magical beings on this world take useful physical shapes when asked, and people rely on that bargain.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four"
+   }
+  }
+ },
+ {
+  "id": "f0563",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0564",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+   }
+  }
+ },
+ {
+  "id": "f0565",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0567",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0569",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0571",
+  "keep": true,
+  "set": {
+   "answer": "A Command, an idea familiar from Warbreaker, is at work on this world too. In Warbreaker, a Command is the instruction given when something is Awakened (filled with life force and set to work). The scholars' machine did its harm while trying to fulfil its own Command. Magic given an order may carry it out in terrible ways.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Warbreaker"
+   }
+  }
+ },
+ {
+  "id": "f0572",
+  "keep": true,
+  "set": {
+   "answer": "Nikaro paints a nightmare, one of the dark creatures that stalk his city, as the person it once was, and it becomes that person and stays. What an artist sees in someone can reshape a soul. So on this world, painting is a real way of working magic.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0800",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-one",
+    "only": true
+   }
+  }
+ }
+]

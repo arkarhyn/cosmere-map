@@ -1,0 +1,30 @@
+[
+ {
+  "id": "f0322",
+  "keep": true,
+  "set": {
+   "title": "The Well held a prisoner"
+  }
+ },
+ {
+  "id": "f0344",
+  "keep": true,
+  "set": {
+   "answer": "A pool of power can be a doorway between the two sides of reality, and Hoid knows how to use this one. Hoid arrives at the Well of Ascension, a pool of godly power, beats Kelsier in a scuffle, steps into the pool, crosses into the living world and takes a bead of metal. At least one traveller clearly knows this route."
+  }
+ },
+ {
+  "id": "f0374",
+  "keep": true,
+  "set": {
+   "answer": "Some people believe in a power above the known gods. Wayne speaks of a God Beyond, a greater god of everything, above Harmony, who is the god of Wayne's world. So even on a world whose god is known, whether anything stands above that god is an open question."
+  }
+ },
+ {
+  "id": "r0972",
+  "keep": true,
+  "set": {
+   "text": "People in the haunted forests of another world also speak of a God Beyond. So the same idea of a higher god appears on planets far apart."
+  }
+ }
+]

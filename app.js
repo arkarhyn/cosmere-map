@@ -74,7 +74,7 @@ const HOW = { knew: 'You knew it', nudge: 'Found with a nudge', shown: 'Looked u
 function states(f) {
   if (!f.states.length) return null;
   return h('div', { class: 'states' }, f.states.slice(0, -1).map((s, i) => h('p', { class: 'was' }, h('s', {}, s.status), ` until ${f.states[i + 1].since.at(-1).title}`)),
-    h('p', { class: 'now' }, h('b', {}, f.states.length > 1 ? 'Now: ' : 'So far: '), f.states.at(-1).status), f.states.at(-1).text && h('p', {}, f.states.at(-1).text));
+    h('p', { class: 'now' }, h('b', {}, 'Now: '), f.states.at(-1).status), f.states.at(-1).text && h('p', {}, f.states.at(-1).text));
 }
 function openFact(id, fresh = false) {
   const f = factOf(id); if (!f) return; if (joinFrom && joinFrom !== id) return finishJoin(id);
@@ -167,7 +167,7 @@ function drawChronicle() {
     ...secs.map(s => h('section', {}, h('h2', {}, s.name), s.entries.map(e => h('article', {}, h('h3', {}, e.name),
       e.facts.map(f => h('div', { class: 'note', 'data-id': f.id }, outside(f),
         h('button', { class: 'go', onclick: () => openFact(f.id) }, f.title, state.found[f.id].seen < (f.before.length + (f.now ? 1 : 0)) && h('span', { class: 'upd' }, 'Updated')),
-        f.now && h('p', { class: 'now' }, h('b', {}, f.before.length ? 'Now: ' : 'So far: '), f.now.status), f.before.map(b => h('p', { class: 'was' }, h('s', {}, b.status), ` until ${b.until}`)),
+        f.now && h('p', { class: 'now' }, h('b', {}, 'Now: '), f.now.status), f.before.map(b => h('p', { class: 'was' }, h('s', {}, b.status), ` until ${b.until}`)),
         h('p', {}, f.text), f.now?.text && h('p', {}, f.now.text), f.words && h('p', { class: 'mine' }, `You said: “${f.words}”`),
         f.links.map(t => h('button', { class: 'link', onclick: () => openThread(t.id) }, '⟷ ' + t.title + tagged(t))), h('p', { class: 'where' }, where(f.at, f.approx)))))))),
     state.theories.length ? h('section', { id: 'theories' }, h('h2', {}, 'Your theories'), theoryList()) : ''];

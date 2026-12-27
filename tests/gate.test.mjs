@@ -81,7 +81,7 @@ for (const [name, [from, to]] of Object.entries(BREAKS)) test(`c2: broken gate i
 });
 
 const withoutLocked = progress => { const m = marks(progress), facts = data.facts.filter(f => may(m, f.gate)), ids = new Set(facts.map(f => f.id));
-  return { ...data, facts: facts.map(f => ({ ...f, revisions: (f.revisions || []).filter(r => may(m, r.gate)) })), threads: data.threads.filter(t => ids.has(t.a) && ids.has(t.b) && may(m, t.gate)), keys: Object.fromEntries(Object.entries(data.keys).filter(([k]) => ids.has(k))),
+  return { ...data, facts: facts.map(f => ({ ...f, revisions: (f.revisions || []).filter(r => may(m, r.gate)) })).map(f => f.revisions.length ? f : { ...f, status: undefined }), threads: data.threads.filter(t => ids.has(t.a) && ids.has(t.b) && may(m, t.gate)), keys: Object.fromEntries(Object.entries(data.keys).filter(([k]) => ids.has(k))),
     places: data.places.filter(p => facts.some(f => f.place === p.id)).map(p => ({ ...p, names: p.names.filter(n => may(m, n.gate)) })) }; };
 test('c4: typing about locked facts gives the same answer as if they did not exist', () => {
   let locked = 0, junk = 0;
@@ -107,7 +107,7 @@ test('c8: an entry changes status between books and keeps its history', () => {
     const g = createGate(data), found = { [f.id]: { how: 'knew', t: 1 } }, get = progress => { const v = g.view({ ...emptyState(), progress, found }); return chronicle(v)[0]?.entries[0].facts[0]; };
     const early = get(Object.fromEntries(Object.entries(f.gate).map(([w, ch]) => [w, ch === 'end' ? { s: 'finished' } : { s: 'reading', ch }])));
     const late = get(Object.fromEntries(data.works.map(w => [w.id, { s: 'finished' }])));
-    assert.ok(early && early.before.length === 0 && early.now, f.id); assert.ok(late.before.length === f.revisions.length, f.id); assert.ok(late.now.status !== early.now.status, f.id); changed++;
+    assert.ok(early && early.before.length === 0 && early.now === null, f.id); assert.ok(late.before.length === f.revisions.length, f.id); assert.equal(late.before[0].status, f.status); assert.ok(late.now.status !== f.status, f.id); changed++;
   }
   assert.ok(changed >= 1); console.log(`  ${changed} entries change status`);
 });

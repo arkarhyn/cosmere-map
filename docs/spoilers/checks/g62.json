@@ -1,0 +1,635 @@
+[
+ {
+  "id": "f0026",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-three"
+   }
+  }
+ },
+ {
+  "id": "f0027",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.supersummary.com/the-way-of-kings/interludes-1-3-summary"
+   }
+  }
+ },
+ {
+  "id": "f0028",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-forty-six"
+   }
+  }
+ },
+ {
+  "id": "f0030",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Warbreaker",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0523",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net:443/wiki/Royal_Locks"
+   }
+  }
+ },
+ {
+  "id": "f0524",
+  "keep": true,
+  "set": {
+   "answer": "Awakening, the magic that runs on Breath (life force), drains color from things around it. Hallandren's flowers, the Tears of Edgli, give cheap, rich dyes, so the kingdom has both wealth and a ready stock of color. A magic's raw materials can shape a nation's trade and wealth.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-forty-six"
+   }
+  }
+ },
+ {
+  "id": "f0671",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Vasher"
+   }
+  }
+ },
+ {
+  "id": "f0120",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://stormlightarchive.fandom.com/wiki/Wyndle"
+   }
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Order_of_Edgedancers"
+   }
+  }
+ },
+ {
+  "id": "f0122",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/edgedancer"
+   }
+  }
+ },
+ {
+  "id": "f0102",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
+   }
+  }
+ },
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-61-summary"
+   }
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "answer": "Magic can reshape the person who wields it. Long use of a Soulcaster, a device that changes one material into another, is slowly turning Kaza into smoke. Kaza is sailing to Aimia in the hope of finding a cure. So using this magic can carry a heavy bodily price.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-62-summary"
+   }
+  }
+ },
+ {
+  "id": "f0107",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer"
+   }
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "answer": "Azure appears to be Vivenna from Warbreaker. Azure has come to Roshar chasing a man and a weapon tied to that man. Sword training shared with someone Adolin knows is one clue. Travelers between worlds do not only wander: some follow each other across, with unfinished business.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Vivenna"
+   }
+  }
+ },
+ {
+  "id": "f0111",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer"
+   }
+  }
+ },
+ {
+  "id": "f0114",
+  "keep": true,
+  "set": {
+   "title": "A blade that ends the deathless",
+   "answer": "Moash stabs Jezrien, now living as a beggar, with a golden knife set with a sapphire. Jezrien is a Herald, one of the champions who came back after earlier deaths, but this death appears to be final. So even the deathless can be ended, and someone has made a tool for doing it.",
+   "nudge": "Follow Moash near the end. What is Moash handed, and whom does it lead to in the gardens?",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-136-summary"
+   }
+  }
+ },
+ {
+  "id": "f0680",
+  "keep": true,
+  "set": {
+   "answer": "Theory: the second reply in the headings of Oathbringer comes from Autonomy, the Shard (piece of the original god) behind the world of White Sand. The writer prizes being left alone and objects to meddling, which fits that Shard's nature.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
+   }
+  }
+ },
+ {
+  "id": "f0701",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
+   }
+  }
+ },
+ {
+  "id": "f0802",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0803",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0809",
+  "keep": true,
+  "set": {
+   "title": "Gatekeepers still bound by old oaths",
+   "answer": "The Oathgate that Shallan tries to use is one of an old network of magical gates, run by spren (living ideas). They could let people out of Shadesmar, the realm of thought, but refuse because of oaths sworn to Honor, a god now dead. Oaths to a god can bind long after the god is gone.",
+   "hint": "In the final battle, escape depends on persuading gatekeepers who have their own reason to say no.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Oathbringer",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0141",
+  "keep": true,
+  "set": {
+   "answer": "A living being can be shut in a box and used as a tool. The speaking cube holds a living ball of light that Wit calls a seon. It was shut inside to carry messages over great distances.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-fifteen/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "title": "A plan to export Stormlight",
+   "status": "Seeking to move power off world",
+   "answer": "The Ghostbloods, a secret society, are searching for ways to carry Stormlight, a magical power kept in gems, away from Roshar. So one world's magic could matter far beyond it, and moving that power is a problem a secret society thinks worth solving.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   }
+  }
+ },
+ {
+  "id": "f0143",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w06": "89"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "89"
+   },
+   "answer": "A black sand can detect magical power. Navani asks for a way to measure the strength of Stormlight, the power stored in gems, and is given this sand, which turns white when exposed to such power. So the power behind magic is something a scholar can test.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   }
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "answer": "Roshar has pure tones, each tied to a Shard, a piece of godhood. Two belong to Honor and Cultivation, who made the Sibling, the spren (living idea) of the tower city. Navani suggests that Odium may have become a third tone. So sound is tied to divine power.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   }
+  }
+ },
+ {
+  "id": "f0146",
+  "keep": true,
+  "set": {
+   "answer": "Stormlight and Voidlight, glowing powers from two rival gods, can be blended into one sphere. The trick is to sing the rhythms of the two Lights until they harmonize. The gods, Honor and Odium, are Shards, pieces of godhood. So the Lights of rival gods can be joined, not only set against each other.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   }
+  }
+ },
+ {
+  "id": "f0149",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   }
+  }
+ },
+ {
+  "id": "f0150",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   }
+  }
+ },
+ {
+  "id": "f0153",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-124-summary"
+   }
+  }
+ },
+ {
+  "id": "f0154",
+  "keep": true,
+  "set": {
+   "answer": "Odium agrees to a contest of champions on fixed terms. Odium is a Shard, a piece of godhood, and Dalinar counts on a god that cannot afford to break its word. So careful wording can limit a being that no army could.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   }
+  }
+ },
+ {
+  "id": "f0155",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   }
+  }
+ },
+ {
+  "id": "f0739",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/en/book/show/245001446-the-dog-and-the-dragon",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0804",
+  "keep": true,
+  "set": {
+   "answer": "Ba-Ado-Mishram, one of the Unmade (ancient great spren), was Connected, tied in spirit, to all the singers and gave them powerful forms. When humans captured Mishram, the singers lost part of themselves. So a spiritual tie can reach a whole people, and cutting it can damage them deeply.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/the-unmade-explained-all-nine/"
+   }
+  }
+ },
+ {
+  "id": "f0165",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/dawnshard-novella-explained/"
+   }
+  }
+ },
+ {
+  "id": "f0169",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/dawnshard-novella-explained/"
+   }
+  }
+ },
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "answer": "A world-changing power can live in an ordinary mind. A Dawnshard is one of four primal Commands, orders that helped create all things. Rysn has not merely picked one up but has become it. Its guardians accept Rysn as its protector on conditions, including never bonding a spren (living idea), as Radiant knights do.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Rsyn"
+   }
+  }
+ },
+ {
+  "id": "f0700",
+  "keep": true,
+  "set": {
+   "answer": "A plain metal can block a magic weapon. Aluminum, if thick enough, stops a Shardblade, a magic sword that cuts through stone and souls. It is rare on Roshar, where people get it by Soulcasting, the art of changing one material into another, and only a few can make it.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Shardblade"
+   }
+  }
+ },
+ {
+  "id": "f0180",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/wind-and-truth/chapter-2-summary"
+   }
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "answer": "Felt, a scout from Dalinar's camp, comes from the world of the Mistborn books, so this man has crossed between worlds. Felt spies for the Ghostbloods, a secret society. They had quietly placed someone from elsewhere inside a household that matters.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
+   }
+  }
+ },
+ {
+  "id": "r0511",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net:443/wiki/Royal_Locks"
+   }
+  }
+ },
+ {
+  "id": "r0433",
+  "keep": true,
+  "set": {
+   "text": "Harmony, as Sazed is now called, is being blinded by another Shard (piece of godhood). His two powers, Ruin and Preservation, also pull against each other. The letter writer has serious troubles at home.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0430",
+  "keep": true,
+  "set": {
+   "text": "In Elendel, a city in the Mistborn books, the Ghostbloods (a secret society) speak with their leader through a living companion charged with magical power. Living messengers serve on more than one world.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0432",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0580",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w30": "45",
+    "w24": "end"
+   },
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0140",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w27": "end",
+    "w06": "89"
+   },
+   "text": "This sand behaves like the sand of the world of White Sand, which also changes color when its power is spent and restored. A material from another planet seems to have reached Roshar and ended up on a scholar's table.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/White_Sand_(graphic_novel)"
+   }
+  }
+ },
+ {
+  "id": "t0420",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w27": "1",
+    "w01": "end",
+    "w06": "89"
+   }
+  }
+ },
+ {
+  "id": "t0503",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w30": "45",
+    "w24": "end",
+    "w14": "end",
+    "w16": "end",
+    "w26": "end",
+    "w23": "54"
+   }
+  }
+ }
+]

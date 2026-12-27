@@ -1,0 +1,1212 @@
+[
+ {
+  "id": "f0183",
+  "keep": true,
+  "set": {
+   "answer": "Besides the physical world and Shadesmar, the realm of thought, there is a third: the Spiritual Realm. Honor's power waits there, and someone can go there to learn about the past. It is thought a dangerous place. So reality has more layers than the ones people see.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-read-along-discussion-chapters-25-and-26/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/wind-and-truth/chapter-25-summary"
+   }
+  }
+ },
+ {
+  "id": "f0184",
+  "keep": true,
+  "set": {
+   "title": "Gods beyond Roshar",
+   "status": "Other gods exist beyond Roshar",
+   "answer": "Cultivation shows the new holder of Odium the other Shards across the cosmere, the universe of these books. Shards are great divine powers, and how they stand toward one another matters. So the struggle on Roshar is only one corner of a universe that holds many such powers.",
+   "revisions": [
+    {
+     "id": "r0184",
+     "gate": {
+      "w01": "end",
+      "w08": "end"
+     },
+     "status": "The others cannot ignore it",
+     "text": "By the end, the other Shards, the great divine powers, can no longer ignore the danger that has grown on Roshar.",
+     "sources": [
+      {
+       "url": "https://reactormag.com/wind-and-truth-reread-chapters-67-and-68-and-interludes-9-and-10/",
+       "via": "search",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-read-along-discussion-interludes-3-and-4/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth"
+   }
+  }
+ },
+ {
+  "id": "f0185",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-54-and-interludes-7-and-8/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/odium-and-retribution-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "answer": "The one who holds Cultivation is a dragon who came from another world. Cultivation is a Shard, one of the pieces of divine power. So a god on Roshar can be a person from elsewhere, and not even a human one.",
+   "gate": {
+    "w01": "end",
+    "w08": "end"
+   },
+   "approx": true,
+   "hint": "In Wind and Truth, Honor's old memories show a woman arriving to join him. Watch for remarks about what she is. The place is approximate.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://khanlist.com/story/brandon-sandersons-surprise-new-cosmere-release-now-fa9d09d8"
+   }
+  }
+ },
+ {
+  "id": "f0188",
+  "keep": true,
+  "set": {
+   "answer": "The Iriali, a people who have been living on Roshar, follow what they call the Long Trail. They pack up and set out together for somewhere beyond this world. So a whole people can leave one world behind and travel on, and Roshar is not the end of their road.",
+   "gate": {
+    "w01": "end",
+    "w08": "end"
+   },
+   "approx": true,
+   "hint": "In a late Wind and Truth interlude, a child in her mother's shop learns it is time to go. Where? The place is approximate.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-77-interludes-11-and-12/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever"
+   }
+  }
+ },
+ {
+  "id": "f0190",
+  "keep": true,
+  "set": {
+   "title": "A remnant of the first god",
+   "answer": "The Wind is an ancient spren left behind by Adonalsium, the original god that was broken into the Shards, the great divine powers. A spren is a living idea. So something of that first god still remains on Roshar.",
+   "gate": {
+    "w01": "end",
+    "w08": "end"
+   },
+   "approx": true,
+   "hint": "In Wind and Truth, Wit gives Kaladin a flute lesson. Pay attention to what comes back after Kaladin plays. The place is approximate.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-49-51/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/wind-and-truth"
+   }
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "status": "Killed by Odium",
+   "answer": "Honor's old memories show that Rayse, who holds Odium, did away with Ambition. Odium and Ambition are both Shards, pieces of an original godlike power. So Odium's attacks on other gods began before the wars on Roshar.",
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w08": "108"
+   },
+   "approx": true,
+   "hint": "In Wind and Truth, one of the old memories shows Honor paying a call on Rayse. Listen to Rayse brag. The place is approximate.",
+   "revisions": [
+    {
+     "id": "r0956",
+     "gate": {
+      "w01": "end",
+      "w05": "end",
+      "w08": "108",
+      "w35": "4"
+     },
+     "status": "The battlefield is located",
+     "text": "The fight happened in the Threnodite star system, far from Roshar. The conflict left deep marks on the planet Threnody there. The final splintering, or breaking apart, of Ambition happened elsewhere.",
+     "sources": [
+      {
+       "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Threnodite_system",
+       "via": "search",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Threnody",
+       "via": "search",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/wind-and-truth"
+   }
+  }
+ },
+ {
+  "id": "f0193",
+  "keep": true,
+  "set": {
+   "nudge": "Watch what Tanavast's own power does.",
+   "answer": "The power of Honor rejects Tanavast, the person who held it. Honor is a Shard, one of the pieces of godhood. So a Shard is not a mere tool to be picked up and used. It can turn away the very person who holds it.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-124-125-interludes-17-and-18/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/wind-and-truth"
+   }
+  }
+ },
+ {
+  "id": "f0195",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://medium.com/@alifewellread/cosmere-connections-in-wind-and-truth-5349057a0b3a",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/odium-and-retribution-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/wind-and-truth"
+   }
+  }
+ },
+ {
+  "id": "f0196",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever"
+   }
+  }
+ },
+ {
+  "id": "f0197",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0199",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/odium-and-retribution-explained/"
+   }
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "title": "A scholar who travels",
+   "nudge": "Follow Tyvneri from Jasnah's story into the demon field notes, and notice what the scholar studies there.",
+   "answer": "Tyvneri, a historian who appears in Jasnah's short story, turns up again among demons, studying them to learn whether they have a culture. So at least one scholar of the cosmere leaves one strange land for another to study how others live.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://blurbos.com/2026/09/10/elsecaller-and-king-lopen-the-first-of-alethkar-by-brandon-sanderson-dan-wells-isaac-stewart-erion-makuo-and-marie-seeberger/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://khanlist.com/story/brandon-sandersons-surprise-new-cosmere-release-now-fa9d09d8"
+   }
+  }
+ },
+ {
+  "id": "f0643",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://blurbos.com/2026/09/10/elsecaller-and-king-lopen-the-first-of-alethkar-by-brandon-sanderson-dan-wells-isaac-stewart-erion-makuo-and-marie-seeberger/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://blurbos.com/2026/09/10/elsecaller-and-king-lopen-the-first-of-alethkar-by-brandon-sanderson-dan-wells-isaac-stewart-erion-makuo-and-marie-seeberger/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0762",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w11": "end",
+    "w01": "end",
+    "w08": "end"
+   },
+   "approx": true,
+   "hint": "A flute tune in Wind and Truth goes with this sailor's tale. Hear what its rhythm once did. The place is approximate.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-chapters-3-and-4/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0300",
+  "keep": true,
+  "set": {
+   "answer": "Worlds can differ in what seems natural. Here plants are brown, not green, and ash falls from the sky, yet the people living there treat all of it as perfectly normal.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-eight-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-eight-part-two"
+   }
+  }
+ },
+ {
+  "id": "f0301",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-seven-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-seven-part-two"
+   }
+  }
+ },
+ {
+  "id": "f0302",
+  "keep": true,
+  "set": {
+   "title": "A forgotten god of many eyes",
+   "nudge": "Note the name of that faith's god, and how that god was pictured.",
+   "answer": "This world once held faiths that are now lost. Sazed, who collects them, tells Vin of one whose god had a thousand eyes. That god was called Trell.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Trelagism",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-nine/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/taldain/"
+   }
+  }
+ },
+ {
+  "id": "f0303",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirteen/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-thirteen"
+   }
+  }
+ },
+ {
+  "id": "f0307",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-three/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-thirty-eight-part-three"
+   }
+  }
+ },
+ {
+  "id": "f0311",
+  "keep": true,
+  "set": {
+   "answer": "This world has a buried history. Many religions existed before the empire wiped them out. Sazed belongs to the Keepers, a sect of Terris people who preserve their memory. So something of the world before the empire survives in the Keepers' care.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-ten-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-ten-part-two"
+   }
+  }
+ },
+ {
+  "id": "f0312",
+  "keep": true,
+  "set": {
+   "answer": "Lord Renoux, the nobleman who fronts for the crew, is played by a kandra. Kandra are a whole people, not human, who can take on a person's look after digesting that person's bones. So shape-takers live quietly among humans here.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-eight-part-one/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-four-part-one/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://recaprapture.home.blog/2019/01/17/mistborn-final-empire/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://theoryland.com/intvsresults.php?kwt=kandra"
+   }
+  }
+ },
+ {
+  "id": "f0313",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-eight/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-fifty-five/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-3-chapter-fifty-five"
+   }
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "answer": "A magic system can hold more than its users know. Duralumin is a metal for Allomancy, the magic of swallowed metals, that Vin's crew had not heard of. So even after many centuries of use, knowledge of this art was still incomplete.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-five/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-five"
+   }
+  }
+ },
+ {
+  "id": "f0317",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Hero_of_Ages",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/First_Contract",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-thirty-three"
+   }
+  }
+ },
+ {
+  "id": "f0323",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-nine/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-fifty-five/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/topic/83284-phase-states-of-investiture/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-fifty-nine"
+   }
+  }
+ },
+ {
+  "id": "f0324",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-epilogue/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-epilogue"
+   }
+  }
+ },
+ {
+  "id": "f0840",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-thirty-four",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://themeltingthought2000.wordpress.com/2015/04/06/mistborn-reading-guide-part-v-allomatic-metals-part-i/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=snapping",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-thirty-four",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0330",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0332",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://readingseconds.com/the-hero-of-ages-chapter-summary/"
+   }
+  }
+ },
+ {
+  "id": "f0333",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end"
+   },
+   "approx": true,
+   "hint": "In The Hero of Ages, a chapter heading judges the craft of metal spikes. Weigh the verdict. The place is approximate.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-3-chapter-thirty-five"
+   }
+  }
+ },
+ {
+  "id": "f0334",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0335",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-nine/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-3-chapter-thirty-nine",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2"
+   }
+  }
+ },
+ {
+  "id": "f0336",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://readingseconds.com/the-hero-of-ages-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+   }
+  }
+ },
+ {
+  "id": "f0338",
+  "keep": true,
+  "set": {
+   "at": {
+    "work": "w16",
+    "ch": "54"
+   },
+   "approx": true,
+   "hint": "A heading past the middle of The Hero of Ages concerns how people were made. Compare what each maker put in.",
+   "nudge": "Read the headings after the middle of the book, and ask what gives a person awareness, and where it came from.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-eight/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+   }
+  }
+ },
+ {
+  "id": "f0339",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Mistfallen",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-hero-of-ages-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-3-chapter-seventy"
+   }
+  }
+ },
+ {
+  "id": "f0341",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-eighty-two/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Hero_of_Ages",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://readingseconds.com/the-hero-of-ages-chapter-summary/"
+   }
+  }
+ },
+ {
+  "id": "f0342",
+  "keep": true,
+  "set": {
+   "nudge": "Find out what Rashek moved first, and how the harm was then repaired.",
+   "answer": "Using the power at the Well of Ascension, Rashek, who became the Lord Ruler, shoved the planet too close to its sun. Rashek then raised the Ashmounts, great volcanoes, to cool the air. So a god's power in human hands can reshape a planet, mistakes and all.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ascension_of_the_Lord_Ruler",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb"
+   }
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "answer": "A god may guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel talks to someone nobody else can see and knows things about Kelsier's past. So a hero's teacher may have been serving a higher power all along.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Gemmel",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Malatium",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/mistborn-the-eleventh-metal"
+   }
+  }
+ },
+ {
+  "id": "f0353",
+  "keep": true,
+  "set": {
+   "answer": "The Eleventh Metal is malatium, an alloy of atium that shows a person's past. Atium is a rare metal that is really the substance of Ruin, the god of destruction. So the hopeful legend that drives Kelsier rests on a piece of a destructive god.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Malatium",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://mistborn.fandom.com/wiki/Malatium",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://alchetron.com/Magic-in-the-Mistborn-series",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-thirty-eight-part-one"
+   }
+  }
+ },
+ {
+  "id": "t0443",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "end",
+    "w28": "51"
+   }
+  }
+ },
+ {
+  "id": "t0469",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "end",
+    "w31": "prologue"
+   }
+  }
+ },
+ {
+  "id": "t0542",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w08": "end"
+   }
+  }
+ },
+ {
+  "id": "t0423",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w01": "end",
+    "w05": "end",
+    "w08": "108"
+   }
+  }
+ },
+ {
+  "id": "t0511",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w08": "108",
+    "w30": "7",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "t0463",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w30": "28",
+    "w07": "end"
+   }
+  }
+ },
+ {
+  "id": "t0426",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w03": "end",
+    "w24": "end",
+    "w14": "end",
+    "w16": "end"
+   }
+  }
+ },
+ {
+  "id": "t0122",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "I-4"
+   },
+   "answer": "The old letter urged someone to stop standing aside. Much later, Cultivation shows the new Odium the other Shards, the great divine powers that exist beyond Roshar."
+  }
+ }
+]

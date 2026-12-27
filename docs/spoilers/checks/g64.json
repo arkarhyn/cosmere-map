@@ -1,0 +1,1187 @@
+[
+ {
+  "id": "f0370",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://recaptains.co.uk/2017/11/the-alloy-of-law-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://reactormag.com/the-alloy-of-law-excerpt/"
+   }
+  }
+ },
+ {
+  "id": "f0373",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-five",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://marloyonocruz.com/2026/11/18/book-notes-the-alloy-of-law-by-brandon-sanderson/"
+   }
+  }
+ },
+ {
+  "id": "f0375",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-eleven",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://marloyonocruz.com/2026/11/18/book-notes-the-alloy-of-law-by-brandon-sanderson/"
+   }
+  }
+ },
+ {
+  "id": "f0379",
+  "keep": true,
+  "set": {
+   "answer": "Another god may have followers on Harmony's world. As Miles dies, Miles preaches about Trell, a name from an old religion that Sazed studied, and warns of coming rulers, men of gold and red. Who they are is left unexplained. So Miles followed a god other than Harmony, the god who remade this world.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Miles_Dagouter",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.theoryland.com/intvmain.php?i=708",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://marloyonocruz.com/2026/11/18/book-notes-the-alloy-of-law-by-brandon-sanderson/"
+   }
+  }
+ },
+ {
+  "id": "r0434",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0730",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.theoryland.com/intvmain.php?i=708"
+   }
+  }
+ },
+ {
+  "id": "f0731",
+  "keep": true,
+  "set": {
+   "answer": "Travellers between worlds can drop in for ordinary reasons. The author has confirmed that the scruffy guest is Hoid, one such wanderer, and is reported to have said that Hoid came to congratulate friends. So spotting Hoid does not always mean something huge is under way.",
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0732",
+  "keep": true,
+  "set": {
+   "answer": "People of the city draw on the Words of Founding, writings left by Sazed, who became the god Harmony. They preserve knowledge of the old world, including science and many religions. So someone holding godly power did more than remake the land: Sazed chose what knowledge to pass down.",
+   "nudge": "Think about what the survivors were given when Sazed remade the world. Which writings would they have started from?",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Founding",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Harmony",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Preservers"
+   }
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Survivor's_Treasure",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Pits_of_Eltania",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Jak"
+   }
+  }
+ },
+ {
+  "id": "f0384",
+  "keep": true,
+  "set": {
+   "answer": "Wax's earring is a small Hemalurgic spike, a piece of metal that pierces the body to carry power. While Wax wears it, the god Harmony can speak in Wax's mind. The same craft that once let the destructive god Ruin whisper to people now connects Harmony to the wearer.",
+   "sources": [
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+   }
+  }
+ },
+ {
+  "id": "f0385",
+  "keep": true,
+  "set": {
+   "answer": "Harmony says that there are limits to what Harmony can do. The killer, a servant who goes about with one of two metal spikes removed, is hard for Harmony to find, and holding two opposed godly powers keeps Harmony from simply stepping in. Even someone who holds a Shard, a piece of godhood, needs people to act.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+   }
+  }
+ },
+ {
+  "id": "r0953",
+  "keep": true,
+  "set": {
+   "text": "VenDell suggests that Harmony may be hiding a loss of strength, while something darker begins to show.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0390",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+   }
+  }
+ },
+ {
+  "id": "f0391",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+   }
+  }
+ },
+ {
+  "id": "r0436",
+  "keep": true,
+  "set": {
+   "text": "Tests show that the unknown metal, called trellium, is a God Metal: the power of a Shard (a piece of godhood) in solid form.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0392",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/"
+   }
+  }
+ },
+ {
+  "id": "f0765",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Letters",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs"
+   }
+  }
+ },
+ {
+  "id": "f0841",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=investiture",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0842",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/hero-of-ages",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning"
+   }
+  }
+ },
+ {
+  "id": "r0410",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning"
+   }
+  }
+ },
+ {
+  "id": "f0412",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Khriss",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheBandsOfMourning",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://blog.river.me/fantasy/bands-of-mourning/"
+   }
+  }
+ },
+ {
+  "id": "f0414",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning"
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "end"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "f0415",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://meta.audiosilo.app/works/the-bands-of-mourning/recap"
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "end"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "f0416",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "only": true
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "end"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "f0417",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "only": true
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "end"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "r0412",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "end",
+    "w23": "end"
+   },
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/preservation-ruin-harmony/"
+   }
+  }
+ },
+ {
+  "id": "f0419",
+  "keep": true,
+  "set": {
+   "answer": "Harmony has been holding off an outside threat, shown as a red haze around this world. A god holding two godly powers is on the defensive, so something powerful may be reaching in from beyond the planet. Even a god can face threats from outside.",
+   "nudge": "Harmony shows Wax the world from above. Note the color around it, and what that suggests about where trouble comes from.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "only": true
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "end"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "f0343",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/secret-history/recap",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0345",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://meta.audiosilo.app/works/secret-history/recap"
+   }
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "answer": "Guards at the Ire fortress wonder about a glimpsed figure, but doubt that someone from Threnody, another homeland, could have come so far. Their general says nobody from there is within a day’s march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/52912-secret-history-threnody-spoilerswhats-happening-on-threnody/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0350",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0351",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0433",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0420",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0434",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapter-nineteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapter-nineteen/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0437",
+  "keep": true,
+  "set": {
+   "answer": "Wayne is eating chouta, a kind of flatbread wrap that comes from Herdaz, a country in The Stormlight Archive. The dish is now sold on Wayne’s world too. Even recipes travel between worlds, which hints that ordinary people have been crossing as well.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Chouta",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html"
+   }
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "answer": "TwinSoul is an aetherbound: he carries a bud of a living thing called an aether, which lets him grow solid objects. The aether is older than the Shattering, when one god broke into many pieces. So some magic did not begin with any of those pieces.",
+   "hint": "On the train, TwinSoul explains how the shapes he makes are possible. How old is their source?",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0440",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+   }
+  }
+ },
+ {
+  "id": "f0442",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html"
+   }
+  }
+ },
+ {
+  "id": "f0444",
+  "keep": true,
+  "set": {
+   "answer": "The glowing pool is a doorway that enemy troops from elsewhere can cross. Allomancers, people who fuel magic by swallowing metals, draw on the power in the pool and burn it until it is spent, which closes the way. So a gateway is not permanent: the power holding it open can be used up.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "answer": "Theory: Sazed, who holds the Shards Ruin and Preservation (two pieces of a shattered god) as the god Harmony, is slipping toward a harsher form called Discord. In its favour, an old Terris prophecy speaks of that name, and Sazed struggles to act with two opposed powers. Nothing in these books settles it.",
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/193570-harmony-vs-discord/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/preservation-ruin-harmony/"
+   }
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/112913-ettemetal-trelliumm-explosion-questions/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Trellium",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal"
+   }
+  }
+ },
+ {
+  "id": "f0450",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/pages/elantris-glossary"
+   }
+  }
+ },
+ {
+  "id": "f0451",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Way_of_Kings",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-1",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forum/blogs/entry/998-the-way-of-kings-interlude-i-1-i-2-i-3/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-way-of-kings"
+   }
+  }
+ },
+ {
+  "id": "f0452",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-16",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/elantris"
+   }
+  }
+ },
+ {
+  "id": "r0450",
+  "keep": true,
+  "set": {
+   "text": "Seons are Splinters, small living pieces, of Devotion, one of two Shards (godly powers) broken on this world, along with Dominion. Beings called skaze are Splinters too.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/sel-cosmere/"
+   }
+  }
+ }
+]
