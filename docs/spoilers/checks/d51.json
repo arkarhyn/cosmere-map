@@ -1,0 +1,121 @@
+[
+ {
+  "id": "r0141",
+  "keep": true,
+  "set": {
+   "text": "At a trial, Maya, a spren badly harmed by a broken bond, speaks for herself: the spren chose to take part when the knights broke their oaths. They were not only victims of human betrayal. The history that drives the spren's distrust is wrong."
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "answer": "Ancient servants of a god are still alive. Kalak, one of the ten immortal Heralds, has been living under the name Restares, and a secret society is hunting for Restares. So this world's ancient history has living witnesses, and some people very much want to find them."
+  }
+ },
+ {
+  "id": "f0232",
+  "keep": true,
+  "set": {
+   "title": "A magic power has a deadly opposite"
+  }
+ },
+ {
+  "id": "f0237",
+  "keep": true,
+  "set": {
+   "answer": "An immortal Herald, a holy figure of this world's religion, can walk among people and reject being worshipped. Baxil's mysterious employer is Shalash, one of ten such Heralds, who destroys images of herself wherever she finds them. So holy art may show real, long-lived people who would tell the story very differently."
+  }
+ },
+ {
+  "id": "f0251",
+  "keep": true,
+  "set": {
+   "title": "A sign of metal magic on Roshar"
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "answer": "Even very powerful foresight can have blind spots. The Diagram is a great plan and book of predictions that Taravangian wrote on one day of extraordinary intelligence. Yet one passage asks about a wanderer, a loose piece in events that its writer cannot make sense of. Seeing far ahead is not the same as seeing everything."
+  }
+ },
+ {
+  "id": "f0679",
+  "keep": true,
+  "set": {
+   "answer": "Theory: the letter in the headings of The Way of Kings was written to Frost, an old dragon of the world Yolen. The writer calls the recipient an old reptile who refuses to interfere, and Frost counsels exactly that restraint. The letter names nobody. If the theory holds, someone is urging a dragon on another world to act."
+  }
+ },
+ {
+  "id": "f0738",
+  "keep": true,
+  "set": {
+   "answer": "Hoid, the storyteller also called Wit, has taught a travelling craft to a pupil. Sigzil of Bridge Four was Hoid's apprentice as a Worldsinger, someone who carries tales and customs from one people to another. On leaving, Wit asks Kaladin to look after this apprentice. So a pupil of this odd traveller can be hiding in plain sight."
+  }
+ },
+ {
+  "id": "f0861",
+  "keep": true,
+  "set": {
+   "answer": "A knight's Shardplate (magic armor) can be made of living beings. The knights in the vision wear glowing Plate. Rhythm of War shows such Plate forming on Kaladin as thousands of windspren, small spren (living ideas) of the wind, gather onto him. So such armor can be a living crowd, not just a crafted object."
+  }
+ },
+ {
+  "id": "f0116",
+  "keep": true,
+  "set": {
+   "answer": "A spren (living idea) that loses its intended partner can choose another. A Cryptic, a spren of patterns, was about to bond King Elhokar. After Elhokar dies, it bonds Wit instead. That makes Wit, a jester with secrets, a Lightweaver, a Radiant (magical knight) who creates illusions."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "hint": "In Edgedancer, Lift keeps returning to one everyday habit that looks merely childish. Is there more to it?"
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "answer": "Some dangerous magic is buried on purpose. Zahel appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, to stop more swords like Nightblood, a talking black blade, being made. Zahel advises Kaladin to choose whatever allows sleep at night, and wishes to have done the same, perhaps thinking of this. Travellers can carry such knowledge between worlds."
+  }
+ },
+ {
+  "id": "f0672",
+  "keep": true,
+  "set": {
+   "hint": "Zahel, the grumpy swordmaster, trains soldiers on Roshar. What might draw someone like Zahel to settle there?"
+  }
+ },
+ {
+  "id": "f0102",
+  "keep": true,
+  "set": {
+   "nudge": "Read the third reply in those headings for its manner and its worries, and ask what sort of person would write that way."
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "nudge": "Watch how Azure talks about colors and about learning the sword, and what Azure says about the reason for this journey."
+  }
+ },
+ {
+  "id": "f0252",
+  "keep": true,
+  "set": {
+   "answer": "A side gift of one world's magic travels with whoever holds it. Wit tunes with ease thanks to Breaths, units of life force from the world of Warbreaker; holding about two hundred gives perfect pitch. Rhythm of War shows Wit carrying Breaths and, after losing some, losing that pitch. So the gift works even on worlds that do not use Breath."
+  }
+ },
+ {
+  "id": "f0255",
+  "keep": true,
+  "set": {
+   "answer": "A scholar is studying many worlds, and Roshar is one of them. Handwritten notes on some of the art are signed by Nazh, who gathers material for this scholar. So the pictures are a collection with an outsider's comments, not mere decoration. Read them as evidence of what a visitor finds strange on Roshar."
+  }
+ }
+]

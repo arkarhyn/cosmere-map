@@ -3,7 +3,7 @@
 // node tools/fetch.mjs <url> [...]
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-const DENY = /(^|\.)(coppermind\.net|17thshard\.com|dragonsteelbooks\.com|kurt-anderson\.com|grokipedia\.com|se7en\.ws|reddit\.com|redd\.it)$/i, UA = 'cosmere-map-research/1.0', BOTS = ['*', 'claudebot', 'claude-user', 'claude-web', 'claude-searchbot', 'anthropic-ai', 'cosmere-map-research'];
+const DENY = /(^|\.)(coppermind\.net|17thshard\.com|dragonsteelbooks\.com|dragonsteelnexus\.com|kurt-anderson\.com|grokipedia\.com|se7en\.ws|reddit\.com|redd\.it)$/i, UA = 'cosmere-map-research/1.0', BOTS = ['*', 'claudebot', 'claude-user', 'claude-web', 'claude-searchbot', 'anthropic-ai', 'cosmere-map-research'];
 const dir = new URL('../tmp/pages/', import.meta.url); mkdirSync(dir, { recursive: true });
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 export function robotsAllow(txt, path) {

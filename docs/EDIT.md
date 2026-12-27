@@ -71,3 +71,12 @@ one at a time, slowly, and write a card for each in `tmp/cards-<block>.json`:
 - `clear`: read it aloud once. One idea per sentence, no pronoun without a clear owner, no clipped or tangled clause.
 Limits: answer 25 to 80 words, hint up to 25, nudge up to 35. No forward-looking clause ("later", "will", "not yet"), no new claim without a page, no `keys` or gate changes (a gate may move
 later). `f0001` to `f0030` are the approved sample: change them only for a real fault. The critics' notes are in `tmp/critic-D.json` and `tmp/critic-E.json`.
+
+## Pass 5 check: the second agent (blocks `c1` to `c4`, saved as `d51` to `d54`)
+150 facts were reworded in pass 5 without new pages. For each id in `tmp/check-<block>.json` compare the text now (`data/facts.json`) with the one before (`tmp/before-pass5.json`):
+1. Claims: does the new text say anything the old one did not, or say it more strongly? If so it needs a source: the fact's own, a page in `tmp/pages`, `node tools/fetch.mjs <url>`, or a web search.
+   Not confirmed: cut it or soften it back. Never leave a guess, also not a likely one.
+2. Gate: could a reader at exactly this gate know every part of it (Pass 3 rules)? A general statement about the wider Cosmere is often known only from a later or another book. If in doubt, cut it;
+   or move the gate later, never earlier.
+3. Hint and nudge: read them without the answer first. Do they tell it, or half of it? Would they fit another fact of that book?
+4. Answer: 25 to 80 words, special words explained, every sentence clear at one reading, the wider point stated plainly and not as a stock phrase tacked on the end.

@@ -143,7 +143,8 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - Guided Tour: 34 of 38 lines map to a fact confirmed in the books, 1 is unidentified, 3 (lines 40, 48, 76) rest only on the author's word or a reader theory. Those three are
   in the "Outside the books" layer and marked not canon after an independent ruling. The data checker rejects a tour line served only by such a fact.
 - Sources: a machine-written encyclopedia, a repost of a refused article and a page copying book text are blocked in tools/fetch.mjs, and nothing cites them. The publisher's
-  shop site forbids automated reading in its terms; four facts cite pages of it opened before that was noticed, none since.
+  shop site forbids automated reading in its terms; four facts cite pages of it opened before that was noticed, none since. Its convention site allows reading in robots.txt but asks automated
+  visitors for an identification ours does not send; f0200, f0641, f0737 and t0530 cite pages opened before that was noticed, and it is blocked since.
 - Tabs: Reread, Find and Save share the Chronicle panel. The "Outside the books" switch sits on the Books screen. A place label names at most two books.
 - Not yet possible: ticking only Arcanum Unbounded or only A Demon Ethnography lights nothing, since their facts need another book; the app says so.
 - Before the first push the unpublished history is rewritten once so that the public repo carries no real name or private email.

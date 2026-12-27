@@ -1,0 +1,87 @@
+[
+ {
+  "id": "f0374",
+  "keep": true,
+  "set": {
+   "nudge": "Wayne knows the local religions well. Listen closely for which god Wayne turns to."
+  }
+ },
+ {
+  "id": "f0375",
+  "keep": true,
+  "set": {
+   "answer": "Miles heals almost any wound by compounding, which means using two metal arts on the same metal, gold. He stores health in gold, then swallows and burns that charged gold, which multiplies what was stored. So this trick, which made the Lord Ruler seem immortal, can now come by birth to an ordinary lawbreaker."
+  }
+ },
+ {
+  "id": "f0377",
+  "keep": true,
+  "set": {
+   "nudge": "Look at what the Vanishers are stockpiling, and at what some of them carry when they face Wax."
+  }
+ },
+ {
+  "id": "f0379",
+  "keep": true,
+  "set": {
+   "answer": "Another god may have followers on Harmony's world. As Miles dies, Miles preaches about Trell, a name from an old religion that Sazed studied, and warns of coming rulers, men of gold and red, who bear what Miles calls the final metal. Miles does not say who they are. So Miles followed a god other than Harmony, the god who remade this world."
+  }
+ },
+ {
+  "id": "f0391",
+  "keep": true,
+  "set": {
+   "answer": "One spike taken from the killer is made of a metal that even the god Harmony has never seen. Metals are the basis of magic on this world, so an unknown one suggests that something is at work which even this world's god does not know. Marasi starts looking into the name Trell."
+  }
+ },
+ {
+  "id": "f0392",
+  "keep": true,
+  "set": {
+   "hint": "Listen to the names people in Elendel call on. Where have you met those names before?",
+   "answer": "Here, history has turned into religion within a few centuries. Kelsier is now worshipped as the Survivor and Vin as the Ascendant Warrior, alongside a faith in the god Harmony. People from the first trilogy have become scripture, and rival faiths can be stirred into riots."
+  }
+ },
+ {
+  "id": "f0421",
+  "keep": true,
+  "set": {
+   "answer": "Death was not the end for one figure on this world. The coin's memory shows that the Sovereign, honoured for saving the southern people, was Kelsier, who died in The Final Empire, and not the Lord Ruler as some assumed."
+  }
+ },
+ {
+  "id": "f0433",
+  "keep": true,
+  "set": {
+   "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently. Pushing one into the other wrecked the laboratory. The same effect could be made into a terrible weapon, so the solid power of gods can be turned to destruction."
+  }
+ },
+ {
+  "id": "f0442",
+  "keep": true,
+  "set": {
+   "answer": "Moonlight, who gives the name Shay-I, is Shai, the forger from The Emperor's Soul, far from her own world. With a carved seal and bottled Dor, the power of Elantris's world, Shai rewrites her past and becomes an Elantrian, one of the glowing magic users of the city of Elantris. So power can be carried between worlds and used."
+  }
+ },
+ {
+  "id": "f0452",
+  "keep": true,
+  "set": {
+   "hint": "Ashe and Ien are both floating lights. Why does one behave so differently from the other?"
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "answer": "Above the city lies a pool of strange liquid. A suffering Elantrian, lost to endless pain, is lowered in and dissolves away, finally released. So this world holds a place that can free even someone who seemed unable to die."
+  }
+ },
+ {
+  "id": "f0457",
+  "keep": true,
+  "set": {
+   "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers are hunting in The Way of Kings. If it is the same person, this wanderer does more than watch: Hoid takes sides and helps arm a resistance."
+  }
+ }
+]
