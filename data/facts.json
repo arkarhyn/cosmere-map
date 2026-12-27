@@ -1789,7 +1789,7 @@
   "title": "The gods have their own notes",
   "hint": "In Rhythm of War, the Sibling teaches Navani about certain special notes. Ask where each one comes from.",
   "nudge": "Navani and the Sibling discuss pure tones. Notice what each tone is linked to, and what Navani suspects has changed.",
-  "answer": "Roshar has pure tones, each tied to a Shard, a piece of godhood. Two belong to Honor and Cultivation, who made the Sibling, the spren (living idea) of the tower city. Navani suggests that Odium, another Shard, may now have a tone too. So sound is tied to divine power.",
+  "answer": "Roshar has pure tones, each tied to a Shard, a piece of godhood. Two belong to Honor and Cultivation. Navani suggests that Odium, another Shard, may now have a tone too. So sound is tied to divine power.",
   "class": "book",
   "sources": [
    {
@@ -3419,7 +3419,7 @@
   "title": "Magic fuel can come from food",
   "hint": "In Edgedancer, Lift keeps returning to one everyday habit that looks merely childish. Is there more to it?",
   "nudge": "Compare how Lift fares at different moments in the story, and what happens just before each change.",
-  "answer": "Magic fuel does not always come from outside. Lift turns food into Stormlight, the glowing power behind Roshar's magic, inside her own body, while others draw it from gems. Her gift is unusual. So even a basic rule of a magic can have exceptions.",
+  "answer": "Magic fuel does not always come from outside. Lift turns food into Stormlight, the glowing power behind Roshar's magic, inside her own body, while others draw it from gems. So even a basic rule of a magic can have exceptions.",
   "class": "book",
   "sources": [
    {
@@ -3719,7 +3719,7 @@
   "title": "Illusion magic has its own spren",
   "hint": "Look closely at what Shallan sketches in the great cavern of the Palanaeum. Something on her pages is not in the room.",
   "nudge": "Odd figures with symbols for heads keep appearing in Shallan's drawings. Ask what those figures want with Shallan.",
-  "answer": "The figures with symbols for heads are Cryptics, a kind of spren (living ideas). A Cryptic bonds a person and grants Lightweaving, the power to make illusions. Cryptics are drawn to lies and truths. So each order of Knights Radiant has its own kind of spren, with tastes of its own.",
+  "answer": "The figures with symbols for heads are Cryptics, a kind of spren (living ideas). A Cryptic bonds a person and grants Lightweaving, the power to make illusions. Cryptics are drawn to lies and truths. So this magic comes from a partner with tastes of its own.",
   "revisions": [],
   "sources": [
    {
@@ -3968,7 +3968,7 @@
   "title": "A mask from far away",
   "hint": "When Shallan, as Veil, meets the Ghostbloods, take a long look at the small masked woman.",
   "nudge": "Set the mask Iyatil wears beside the peoples you have met in the Mistborn books. Where is covering one's face normal?",
-  "answer": "A woman of the Ghostbloods wears a mask like those of a people from the far south of the world in the Mistborn books. Their custom has turned up on Roshar inside this secret society. So the society's reach crosses worlds.",
+  "answer": "A woman of the Ghostbloods, a secret society, wears a mask like those of a people from the far south of the world in the Mistborn books. So the society's reach appears to cross worlds.",
   "revisions": [],
   "sources": [
    {
@@ -4784,13 +4784,13 @@
  },
  {
   "id": "f0390",
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "class": "book",
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w20": "21"
+   "w20": "end"
   },
   "at": {
    "work": "w20",
@@ -4799,17 +4799,17 @@
   "subject": "e0302",
   "kind": "magic",
   "title": "A dead god's craft still invents",
-  "hint": "The things that attack Wax and TenSoon underground match no known kind of being. What made them?",
+  "hint": "The things that attack Wax and TenSoon underground match no known kind of being. What made them? The place is approximate.",
   "nudge": "Look closely at what is unusual about the attackers' bodies, and think of other creatures that someone made on purpose.",
-  "answer": "A god's magic can keep producing new things after that god is gone. The attackers are a fresh design made with Hemalurgy, the craft of moving power with metal spikes, once tied to the destructive god Ruin. They differ from the older spiked creatures. So anyone who learns the rules can invent new beings with them.",
+  "answer": "A god's magic can keep producing new things after that god is gone. The attackers are new creatures made with Hemalurgy, the craft of moving power with metal spikes, once tied to the destructive god Ruin. So this old craft can still be used to design new kinds of beings.",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
    },
    {
-    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
     "via": "fetched",
     "names_chapter": false
    }
@@ -4819,7 +4819,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+   "url": "https://en.wikipedia.org/wiki/Shadows_of_Self"
   },
   "x": 328
  },
@@ -5598,7 +5598,7 @@
   "title": "Peoples travel the realm of thought",
   "hint": "As Kelsier sneaks around the Ire fortress, listen to the guards guess what they might have seen. The place is approximate.",
   "nudge": "The guards name a kind of visitor, and their commander checks. What does that say about who travels here?",
-  "answer": "Guards at the Ire fortress wonder about a glimpsed figure, but doubt that someone from a place called Threnody could have come so far. Their general says nobody from there is within a day's march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near.",
+  "answer": "Guards at the fortress of a group called the Ire wonder about a glimpsed figure, but doubt that someone from a place called Threnody could have come so far. Their general says nobody from there is within a day's march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near.",
   "class": "book",
   "sources": [
    {
@@ -5802,7 +5802,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/mistborn-the-eleventh-metal"
+   "url": "https://www.theoryland.com/intvsresults.php?kwt=kelsier"
   },
   "x": 97
  },
@@ -5998,7 +5998,7 @@
   "title": "Powers handed to anyone",
   "hint": "On the small ship, Allik hands around some discs. What can people do while wearing them?",
   "nudge": "Think about what a person had to be born with to use a metal power, then watch what Allik's discs change.",
-  "answer": "Allik's medallions are metalminds, pieces of metal that store traits, and they give a wearer a power or two without being born to it, such as storing weight or heat. So a magic that seemed fixed by birth can be built into objects, shared.",
+  "answer": "Allik's medallions are metalminds, pieces of metal that store traits, and they give a wearer a power or two without being born to it, such as storing weight or heat. So a magic that seemed fixed by birth can be built into objects and shared.",
   "class": "book",
   "sources": [
    {
@@ -6132,7 +6132,7 @@
   "title": "A metal that powers airships",
   "hint": "In The Bands of Mourning, Allik shows Marasi the workings of the airship. What makes the thing run?",
   "nudge": "Watch what Allik shows Marasi inside the vessel, and what else Allik's people have built from the same material.",
-  "answer": "Metal on this world can power machines, not only people. Allik's airship runs on a strange metal that explodes when it touches water, and the same metal can be built into bombs. So metal here can also be fuel for technology.",
+  "answer": "Allik's airship runs on a strange metal that explodes when it touches water, and the same metal can be built into bombs. So on this world metal can fuel machines and weapons, not only people's powers.",
   "class": "book",
   "sources": [
    {
@@ -6240,8 +6240,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-   "only": true
+   "url": "https://www.theoryland.com/intvsresults.php?kwt=connection"
   },
   "x": -414,
   "revisions": [],
@@ -6376,32 +6375,7 @@
   "revisions": [
    {
     "id": "r0420",
-    "gate": {
-     "w14": "end",
-     "w16": "end",
-     "w23": "epilogue 4"
-    },
-    "status": "The split worked after all",
-    "text": "The experiment did split harmonium after all: dust of atium (Ruin's metal) was found in the laboratory. Harmony's merged metal can be taken apart into the separate metals of its two godly powers, Ruin and Preservation.",
-    "sources": [
-     {
-      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-      "via": "search",
-      "names_chapter": true
-     },
-     {
-      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-      "via": "fetched",
-      "names_chapter": true
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-     "only": true
-    }
+    "text": "Dust of atium, Ruin's metal, was found in the laboratory, so the blast had split harmonium. Harmony's merged metal can be taken apart into the separate metals of its two godly powers, Ruin and Preservation."
    }
   ],
   "y": -1786,
@@ -6960,7 +6934,7 @@
   "title": "Drinking in the mist",
   "hint": "At the climax of The Final Empire, Vin is outmatched. Watch where the extra strength comes from.",
   "nudge": "Compare what Vin has swallowed with what Vin manages to do. Ask where the added strength comes from.",
-  "answer": "Vin draws the mists into herself and uses them to fuel Allomancy, a magic that normally runs on swallowed metals. The mists let Vin do what swallowed metals alone could not. So metals are not the only thing that can fuel this magic.",
+  "answer": "Vin draws the mists into herself and uses them to fuel Allomancy, a magic that normally runs on swallowed metals. So metals are not the only thing that can fuel this magic: the mists can do it too.",
   "class": "book",
   "sources": [
    {
@@ -7351,7 +7325,7 @@
   "title": "Writing that cannot be trusted",
   "hint": "At the very end, Sazed returns to an old metal inscription. Watch what comes of comparing it with the copy Sazed relied on.",
   "nudge": "Set the two wordings side by side, and consider who would gain from any difference.",
-  "answer": "Sazed's copy of an old warning no longer matches the original cut in steel. The imprisoned power had been altering writing, bending the Terris prophecies so that someone would free it. So a mighty being can change what people write and believe.",
+  "answer": "Sazed's copy of an old warning no longer matches the original cut in steel. A power held in a prison had been altering writing, bending the Terris prophecies so that someone would free it. So a mighty being can change what people write and believe.",
   "class": "book",
   "sources": [
    {
@@ -7425,14 +7399,9 @@
   "title": "A familiar face far from home",
   "hint": "Galladon has a memorable way of checking that you follow him. Where else might this character turn up?",
   "nudge": "Think of the travellers in the interludes of another epic series.",
-  "answer": "People from one world can turn up on another. Galladon of Elantris comes from Duladel, where people end questions with \"kolo?\". In The Way of Kings, three foreigners pay a fisherman to help find a man called Hoid. One of those three is taken to be Galladon.",
+  "answer": "People from one world can turn up on another. Galladon of Elantris comes from Duladel, where people end questions with \"kolo?\". In The Way of Kings, three foreigners have a fisherman helping them search for a man called Hoid. One of those three is taken to be Galladon.",
   "class": "book",
   "sources": [
-   {
-    "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
-    "via": "fetched",
-    "names_chapter": false
-   },
    {
     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
     "via": "fetched",
@@ -7444,9 +7413,14 @@
     "names_chapter": true
    },
    {
-    "url": "https://www.17thshard.com/forum/blogs/entry/998-the-way-of-kings-interlude-i-1-i-2-i-3/",
+    "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -12,
@@ -7615,38 +7589,7 @@
   "revisions": [
    {
     "id": "r0451",
-    "gate": {
-     "w24": "end",
-     "w14": "end",
-     "w22": "end",
-     "w35": "end"
-    },
-    "status": "A doorway between realms",
-    "text": "This pool is a perpendicularity: a crossing, made by a god's power, between the physical world and the realm of minds. Like pools on the Mistborn world, travellers can use it to move between worlds.",
-    "sources": [
-     {
-      "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
-      "via": "fetched",
-      "names_chapter": false
-     },
-     {
-      "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
-      "via": "fetched",
-      "names_chapter": false
-     },
-     {
-      "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
-      "via": "search",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
-     "only": true
-    }
+    "text": "This pool is a perpendicularity: a crossing, made by a god's power, between the physical world and the realm of minds. As with pools on the Mistborn world, travellers can use it to move between worlds."
    }
   ],
   "y": 63,
@@ -8009,7 +7952,7 @@
   "title": "Stamps that rewrite one person",
   "hint": "On Day Two, a small box is brought out and Shai's heart leaps. Ask what is inside, and whom it could serve.",
   "nudge": "Look at the five stones set in a case with a worn notebook. Find out what they do when used, and to whom.",
-  "answer": "Forging, magic worked with carved stamps, can rewrite a person, not only an object. Shai owns five Essence Marks, stamps that give her a different history, personality and soul for a short time. Each Mark must be matched to one individual, and these fit Shai. So here magic treats every soul as distinct. The books also connect: just before the box appears, Shai likens a hard-to-read man to a book in Svordish, a language named in Elantris.",
+  "answer": "Forging, magic worked with carved stamps, can rewrite a person, not only an object. Shai owns five Essence Marks, stamps that give her a different history, personality and soul for a short time. Each Mark must be matched to one individual, and these fit Shai. So here magic treats every soul as distinct.",
   "class": "book",
   "sources": [
    {
@@ -8129,7 +8072,7 @@
   "title": "One church spans both books",
   "hint": "On Day Ninety-eight, watch for a man in red armor. Who dresses like that?",
   "nudge": "Recall what the holy man in that armor in another book was sent to do there.",
-  "answer": "The Emperor's Soul shares a world with Elantris, and a faith from that book has reached this empire too. A man in red priest's armor appears near the end. That is the dress of a gyorn, a high priest of Shu-Dereth, the religion of Fjorden in Elantris. This faith seeks converts for its homeland.",
+  "answer": "The Emperor's Soul shares a world with Elantris. Near the end a man in red priest's armor appears in the empire where Shai is held. That is the dress of a gyorn, a high priest of Shu-Dereth, the religion of Fjorden in Elantris, which seeks converts for its homeland. So that faith has reached this far.",
   "class": "book",
   "sources": [
    {
@@ -10861,7 +10804,7 @@
   "title": "A White Sand scholar studies the stars",
   "hint": "The collection gives each star system its own essay. Whose observations are these, and which world is that writer from?",
   "nudge": "The same scholar writes the appendices on magic found in other books. Ask which world that writer calls home.",
-  "answer": "The essays on each star system are written by Khriss, the scholar from White Sand. So someone from that desert world has studied places far beyond it. What the pages say is one observer's view.",
+  "answer": "The essays on each star system in this collection are written by Khriss, the scholar from White Sand. So someone from that desert world has studied places far beyond it, and each essay is one observer's view.",
   "class": "book",
   "sources": [
    {
@@ -11273,7 +11216,7 @@
   "title": "A hoard of spikes in the wild",
   "hint": "Jak goes to great lengths for a treasure that the koloss know secrets about. Read carefully what the prize turns out to be.",
   "nudge": "Look past the name of the Survivor's Treasure. Notice what the chest is made of and what is inside it.",
-  "answer": "In Jak's account, the Survivor's Treasure that Jak pursues among the koloss is an aluminum chest of spikes for making koloss. The spikes work by Hemalurgy, the craft of moving power with metal, once tied to the destructive god Ruin. So the tools of a dead god's craft can lie hidden long after the old wars. Whoever holds them can remake people.",
+  "answer": "In Jak's account, the Survivor's Treasure, sought among the koloss (huge brutes made with metal spikes), is an aluminum chest of spikes for making more of them. The spikes work by Hemalurgy, the craft of moving power with metal, once tied to the destructive god Ruin. So the tools of a dead god's craft can lie hidden long after the old wars.",
   "class": "book",
   "sources": [
    {
@@ -11303,7 +11246,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Jak"
+   "url": "https://www.coppermind.net/wiki/Jak"
   }
  },
  {
@@ -12306,7 +12249,7 @@
   "subject": "e0184",
   "kind": "person",
   "title": "Two dragons, one name?",
-  "hint": "Find out who owns Starling's ship, the Dynamic. You may have heard that name before, when someone sailed a sea of spores.",
+  "hint": "Find out who owns Starling's ship, the Dynamic. Give that owner's name some thought.",
   "nudge": "Find out who owns the Dynamic. Then think back to who Crow wanted to bargain with under the Crimson Sea.",
   "answer": "Xisis, the dragon who owns the starship Dynamic, shares a name with the dragon under the Crimson Sea in Tress, who trades favors for servants. Both deal in bound service. If they are the same dragon, it has business on more than one world, including a ship that sails the realm of thought.",
   "class": "book",

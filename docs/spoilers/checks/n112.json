@@ -1,0 +1,124 @@
+[
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "answer": "Magic fuel does not always come from outside. Lift turns food into Stormlight, the glowing power behind Roshar's magic, inside her own body, while others draw it from gems. So even a basic rule of a magic can have exceptions."
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "answer": "Roshar has pure tones, each tied to a Shard, a piece of godhood. Two belong to Honor and Cultivation. Navani suggests that Odium, another Shard, may now have a tone too. So sound is tied to divine power."
+  }
+ },
+ {
+  "id": "f0240",
+  "keep": true,
+  "set": {
+   "answer": "The figures with symbols for heads are Cryptics, a kind of spren (living ideas). A Cryptic bonds a person and grants Lightweaving, the power to make illusions. Cryptics are drawn to lies and truths. So this magic comes from a partner with tastes of its own."
+  }
+ },
+ {
+  "id": "f0249",
+  "keep": true,
+  "set": {
+   "answer": "A woman of the Ghostbloods, a secret society, wears a mask like those of a people from the far south of the world in the Mistborn books. So the society's reach appears to cross worlds."
+  }
+ },
+ {
+  "id": "f0307",
+  "keep": true,
+  "set": {
+   "answer": "Vin draws the mists into herself and uses them to fuel Allomancy, a magic that normally runs on swallowed metals. So metals are not the only thing that can fuel this magic: the mists can do it too."
+  }
+ },
+ {
+  "id": "f0324",
+  "keep": true,
+  "set": {
+   "answer": "Sazed's copy of an old warning no longer matches the original cut in steel. A power held in a prison had been altering writing, bending the Terris prophecies so that someone would free it. So a mighty being can change what people write and believe."
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "answer": "Guards at the fortress of a group called the Ire wonder about a glimpsed figure, but doubt that someone from a place called Threnody could have come so far. Their general says nobody from there is within a day's march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near."
+  }
+ },
+ {
+  "id": "f0414",
+  "keep": true,
+  "set": {
+   "answer": "Allik's medallions are metalminds, pieces of metal that store traits, and they give a wearer a power or two without being born to it, such as storing weight or heat. So a magic that seemed fixed by birth can be built into objects and shared."
+  }
+ },
+ {
+  "id": "f0417",
+  "keep": true,
+  "set": {
+   "answer": "Allik's airship runs on a strange metal that explodes when it touches water, and the same metal can be built into bombs. So on this world metal can fuel machines and weapons, not only people's powers."
+  }
+ },
+ {
+  "id": "f0433",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0420",
+     "text": "Dust of atium, Ruin's metal, was found in the laboratory, so the blast had split harmonium. Harmony's merged metal can be taken apart into the separate metals of its two godly powers, Ruin and Preservation."
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0451",
+     "text": "This pool is a perpendicularity: a crossing, made by a god's power, between the physical world and the realm of minds. As with pools on the Mistborn world, travellers can use it to move between worlds."
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0468",
+  "keep": true,
+  "set": {
+   "answer": "Forging, magic worked with carved stamps, can rewrite a person, not only an object. Shai owns five Essence Marks, stamps that give her a different history, personality and soul for a short time. Each Mark must be matched to one individual, and these fit Shai. So here magic treats every soul as distinct."
+  }
+ },
+ {
+  "id": "f0470",
+  "keep": true,
+  "set": {
+   "answer": "The Emperor's Soul shares a world with Elantris. Near the end a man in red priest's armor appears in the empire where Shai is held. That is the dress of a gyorn, a high priest of Shu-Dereth, the religion of Fjorden in Elantris, which seeks converts for its homeland. So that faith has reached this far."
+  }
+ },
+ {
+  "id": "f0630",
+  "keep": true,
+  "set": {
+   "answer": "The essays on each star system in this collection are written by Khriss, the scholar from White Sand. So someone from that desert world has studied places far beyond it, and each essay is one observer's view."
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "answer": "In Jak's account, the Survivor's Treasure, sought among the koloss (huge brutes made with metal spikes), is an aluminum chest of spikes for making more of them. The spikes work by Hemalurgy, the craft of moving power with metal, once tied to the destructive god Ruin. So the tools of a dead god's craft can lie hidden long after the old wars."
+  }
+ },
+ {
+  "id": "f0810",
+  "keep": true,
+  "set": {
+   "hint": "Find out who owns Starling's ship, the Dynamic. Give that owner's name some thought."
+  }
+ }
+]

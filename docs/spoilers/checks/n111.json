@@ -1,0 +1,130 @@
+[
+ {
+  "id": "f0390",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "end"
+   },
+   "approx": true,
+   "hint": "The things that attack Wax and TenSoon underground match no known kind of being. What made them? The place is approximate.",
+   "answer": "A god's magic can keep producing new things after that god is gone. The attackers are new creatures made with Hemalurgy, the craft of moving power with metal spikes, once tied to the destructive god Ruin. So this old craft can still be used to design new kinds of beings.",
+   "sources": [
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Shadows_of_Self"
+   }
+  }
+ },
+ {
+  "id": "f0418",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=connection"
+   }
+  }
+ },
+ {
+  "id": "f0451",
+  "keep": true,
+  "set": {
+   "answer": "People from one world can turn up on another. Galladon of Elantris comes from Duladel, where people end questions with \"kolo?\". In The Way of Kings, three foreigners have a fisherman helping them search for a man called Hoid. One of those three is taken to be Galladon.",
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-4",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-way-of-kings"
+   }
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=kelsier"
+   }
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.coppermind.net/wiki/Jak"
+   }
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://17thshard.com/forums/topic/56204-zahel-playing-a-game",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0330",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/"
+   }
+  }
+ }
+]
