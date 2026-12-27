@@ -1,0 +1,30 @@
+[
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "nudge": "These are not ordinary stones, and Kelsier cannot pass through them. Look at what the walls are made from, and what runs through them."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "answer": "A beggar, taken to be the wanderer Hoid, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So a traveller from elsewhere can leave Wax a clue to something unknown."
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "nudge": "Listen for the name of the living bud TwinSoul carries, and how the age of its kind compares with the age of the world."
+  }
+ },
+ {
+  "id": "f0444",
+  "keep": true,
+  "set": {
+   "nudge": "Work out who this leader is, then ask what kind of being that person has become, and what that means for leaving the planet."
+  }
+ }
+]

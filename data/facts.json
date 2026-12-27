@@ -5612,7 +5612,7 @@
   "kind": "place",
   "title": "Building with the spirits of things",
   "hint": "As Kelsier sneaks up to the Ire fortress, notice what its walls are made of. The place is approximate.",
-  "nudge": "These are not ordinary stones, and Kelsier cannot pass through them. Look at what runs through the walls, and what grows inside.",
+  "nudge": "These are not ordinary stones, and Kelsier cannot pass through them. Look at what the walls are made from, and what runs through them.",
   "answer": "People can build in the Cognitive Realm, the side of reality shaped by thought. A group called the Ire has a fortress there, with walls made from the spirits of stones and laced with power, which Kelsier cannot pass through. So in that realm the spirits of things can serve as building material.",
   "class": "book",
   "sources": [
@@ -5884,7 +5884,7 @@
   "title": "A traveller's strange coin",
   "hint": "On the way into a party, a beggar throws something back to Wax. Look closely at it.",
   "nudge": "Wax gives money to a man in the bushes. Examine what the man returns: the writing on it, and the face.",
-  "answer": "A beggar, taken to be the wandering traveller Hoid, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So a traveller from elsewhere can slip an object that Wax cannot place into local hands.",
+  "answer": "A beggar, taken to be the wanderer Hoid, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So a traveller from elsewhere can leave Wax a clue to something unknown.",
   "class": "book",
   "sources": [
    {
@@ -6527,7 +6527,7 @@
   "kind": "magic",
   "title": "A magic older than this world",
   "hint": "When Moonlight explains how TwinSoul grows solid shapes, listen to how far back that power goes.",
-  "nudge": "When Moonlight introduces what lets TwinSoul grow solid shapes, note what is said about its age.",
+  "nudge": "Listen for the name of the living bud TwinSoul carries, and how the age of its kind compares with the age of the world.",
   "answer": "TwinSoul is an aetherbound, a partner to a bud of a living thing called an aether, which lets TwinSoul grow solid objects. Aethers are ancient beings that existed before this world was made. So this magic is older than the world itself.",
   "class": "book",
   "sources": [
@@ -6678,7 +6678,7 @@
   "kind": "person",
   "title": "A soul tied to its world",
   "hint": "The Ghostbloods' leader relies on agents far from home. Ask why that leader does not simply go in person.",
-  "nudge": "Think about what Kelsier is after dying and staying on, and what that means for leaving the planet.",
+  "nudge": "Work out who this leader is, then ask what kind of being that person has become, and what that means for leaving the planet.",
   "answer": "Kelsier lives on as a Cognitive Shadow, a mind that lingers after death. Such a soul is tied to this planet and cannot simply leave for other worlds, even while leading the Ghostbloods, who reach across many. So lingering after death can have a price: a world may hold its ghosts close.",
   "class": "book",
   "sources": [

@@ -3029,9 +3029,12 @@
   {
    "w": 2,
    "any": [
-    "bad",
-    "dangerous",
-    "never happen"
+    "create all things",
+    "adonalsium",
+    "broke apart god",
+    "basic orders",
+    "primal command",
+    "one of four"
    ]
   }
  ],
@@ -6643,10 +6646,13 @@
   {
    "w": 1,
    "any": [
-    "punch",
-    "fuzz",
-    "instead of dying",
-    "moving on"
+    "beyond",
+    "the beyond",
+    "moving on",
+    "in between place",
+    "strong will",
+    "willpower",
+    "delay"
    ]
   }
  ],
@@ -6876,17 +6882,23 @@
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
-    "threnodite",
-    "guards"
+    "cannot pass",
+    "cant get through",
+    "cant pass",
+    "blocked",
+    "laced with power",
+    "infused walls",
+    "building material"
    ]
   },
   {
    "w": 1,
    "any": [
     "kelsier sneaks",
-    "climbs the wall"
+    "kelsier",
+    "sneaking in"
    ]
   }
  ],
@@ -9078,10 +9090,13 @@
   {
    "w": 2,
    "any": [
-    "threatened elend",
     "warned vin",
     "scared vin",
-    "frightened"
+    "frightened",
+    "frightening",
+    "looked like a threat",
+    "seemed evil",
+    "hint"
    ]
   },
   {
@@ -10674,7 +10689,6 @@
    "w": 3,
    "any": [
     "sazed",
-    "harmony",
     "sa zed",
     "sazed released"
    ]
@@ -16412,12 +16426,7 @@
    "w": 2,
    "any": [
     "hoid",
-    "cabin boy",
-    "wager",
-    "bet",
-    "gamble",
-    "wins",
-    "won"
+    "cabin boy"
    ]
   },
   {
@@ -16428,8 +16437,8 @@
     "far from home",
     "carried",
     "crossover",
-    "passed on",
-    "different planet"
+    "different planet",
+    "used far away"
    ]
   }
  ],
@@ -17501,7 +17510,10 @@
    "w": 3,
    "any": [
     "dashe",
-    "hoed"
+    "hoed",
+    "her father",
+    "matisses father",
+    "her dad"
    ]
   },
   {
