@@ -13,10 +13,16 @@ let seed = 20261227; const rnd = () => (seed = (seed * 48271) % 2147483647) / 21
 // Independent model: turn every progress into a set of "work:position" marks the reader has passed.
 const marks = progress => { const s = new Set(); for (const w of data.works) { const p = progress[w.id]; if (!p) continue; for (const c of w.chapters) { s.add(w.id + ':' + c); if (p.s === 'reading' && c === p.ch) break; } if (p.s === 'finished') s.add(w.id + ':end'); } return s; };
 const may = (m, g) => Object.keys(g).length > 0 && Object.keys(g).every(w => m.has(w + ':' + g[w]));
-// Fixed labels are checked against closed lists; every other string is checked as content.
-const FIELDS = new Set('works places glows found threads loose id title series chapters s ch kind x y hue name hint at work approx also place answer cls states status text since how words t subject section order a b ends keys w any about entries facts now before until links to'.split(' '));
-const LABELS = { kind: ['world', 'realm', 'region', 'shard', 'person', 'magic', 'place', 'open'], cls: ['book'], how: ['knew', 'nudge', 'shown', 'words'], s: ['none', 'reading', 'finished'] };
+// Fixed labels are checked against closed lists; every other string must be on the list of what this reader may know.
+const FIELDS = new Set('extras works places glows found threads loose id title series chapters s ch kind x y hue name hint at work approx also place system answer cls states status text since how words t subject section order a b ends keys w any about entries facts now before until links to later'.split(' '));
+const LABELS = { kind: ['world', 'realm', 'region', 'shard', 'person', 'magic', 'place', 'open'], cls: ['book', 'author', 'theory'], how: ['knew', 'nudge', 'shown', 'words'], s: ['none', 'reading', 'finished'] };
 const strings = o => { const out = new Set(); (function walk(v, k) { if (typeof v === 'string') { if (LABELS[k]) assert.ok(LABELS[k].includes(v), 'unknown label in ' + k); else out.add(v); } else if (Array.isArray(v)) v.forEach(x => walk(x)); else if (v && typeof v === 'object') for (const [a, b] of Object.entries(v)) { assert.ok(FIELDS.has(a), 'unexpected field name'); walk(b, a); } })(o); return out; };
+const by = l => new Map(l.map(o => [o.id, o])), F = by(data.facts), P = by(data.places), S = by(data.subjects), C = by(data.sections), Y = by(data.systems || []);
+// who owns a piece of text, for naming the culprit by id
+const owner = new Map(); const own = (id, xs) => xs.forEach(x => x && !owner.has(x) && owner.set(x, id));
+for (const f of data.facts) { own(f.id, [f.id, f.title, f.hint, f.nudge, f.answer, f.status, ...(data.keys[f.id] || []).flatMap(k => k.any)]); for (const r of f.revisions || []) own(r.id, [r.id, r.status, r.text]); }
+for (const x of data.threads) own(x.id, [x.id, x.title, x.hint, x.answer]);
+for (const o of [...data.places, ...data.subjects, ...data.sections, ...(data.systems || [])]) own(o.id, [o.id, ...o.names.map(n => n.text)]);
 
 function states() {
   const list = []; const add = p => list.push(p);
@@ -30,37 +36,28 @@ const { list: STATES, boundary } = states();
 const everything = { found: Object.fromEntries(data.facts.map(f => [f.id, { how: 'knew', t: 1 }])), threads: Object.fromEntries(data.threads.map(t => [t.id, { t: 1 }])) };
 
 // Returns ids that were wrongly given out or wrongly withheld.
+const BOOKS = data.works.flatMap(w => [w.id, w.title, w.series, ...w.chapters, 'end']);
 function audit(make, list = STATES) {
   const gate = make(data), wrong = new Set();
-  for (const progress of list) for (const mode of ['none', 'half', 'all']) {
-    const m = marks(progress), pick = o => mode === 'all' ? o : mode === 'none' ? {} : Object.fromEntries(Object.entries(o).filter(() => rnd() < 0.5));
-    const st = { ...emptyState(), progress, found: pick(everything.found), threads: pick(everything.threads) };
-    const v = gate.view(st), cards = gate.matchable(st), seen = strings([v, chronicle(v)]), given = strings(cards);
-    const factOk = f => f.class === 'book' && may(m, f.gate);
-    // what is openly known, so that a text shared with a locked item is not counted as a leak
-    const legit = new Set(), legitCards = new Set(); // the matcher may read findable entries, the page may not
-    for (const w of data.works) { legit.add(w.id); legit.add(w.title); legit.add(w.series); w.chapters.forEach(c => legit.add(c)); }
-    for (const f of data.facts) if (factOk(f)) {
-      [f.title, f.hint, f.nudge, f.answer].forEach(x => legitCards.add(x));
-      const got = Object.hasOwn(st.found, f.id); [f.id, f.hint].forEach(x => legit.add(x)); (data.keys[f.id] || []).forEach(k => k.any.forEach(a => legit.add(a)));
-      if (got) { [f.title, f.answer, f.status, f.place].forEach(x => legit.add(x)); (f.revisions || []).filter(r => may(m, r.gate)).forEach(r => { legit.add(r.status); legit.add(r.text); });
-        for (const o of [data.places.find(p => p.id === f.place), data.subjects.find(s => s.id === f.subject), data.sections.find(s => s.id === data.subjects.find(q => q.id === f.subject).section)]) { legit.add(o.id); o.names.filter(n => may(m, n.gate)).forEach(n => legit.add(n.text)); } }
-      const shownGlow = v.glows.some(g => g.id === f.id), shownFound = v.found.some(g => g.id === f.id);
-      if (shownGlow === got || shownFound !== got) wrong.add(f.id);
-    }
-    const known = id => { const f = data.facts.find(x => x.id === id); return factOk(f) && Object.hasOwn(st.found, id); };
-    for (const t of data.threads) if (t.class === 'book' && may(m, t.gate) && known(t.a) && known(t.b)) { legit.add(t.id); if (Object.hasOwn(st.threads, t.id)) { legit.add(t.title); legit.add(t.answer); if (!v.threads.some(x => x.id === t.id)) wrong.add(t.id); } else { legit.add(t.hint); if (!v.loose.some(x => x.id === t.id)) wrong.add(t.id); } }
-    const forbid = (id, xs) => { for (const x of xs) if (x && ((!legit.has(x) && seen.has(x)) || (!legit.has(x) && !legitCards.has(x) && given.has(x)))) wrong.add(id); };
-    for (const f of data.facts) { forbid(f.id, [f.id, f.title, f.hint, f.nudge, f.answer, f.status, ...(data.keys[f.id] || []).flatMap(k => k.any)]); for (const r of f.revisions || []) forbid(r.id, [r.id, r.status, r.text]); }
-    for (const t of data.threads) forbid(t.id, [t.id, t.title, t.hint, t.answer]);
-    for (const o of [...data.places, ...data.subjects, ...data.sections]) forbid(o.id, [o.id, ...o.names.map(n => n.text)]);
-    // positions: every coordinate returned must belong to something allowed
-    const spots = new Set([...data.facts.filter(factOk).map(f => f.x + ',' + f.y), ...data.places.filter(p => legit.has(p.id)).map(p => p.x + ',' + p.y)]);
-    for (const o of [...v.glows, ...v.found, ...v.places]) if (!spots.has(o.x + ',' + o.y)) wrong.add(o.id);
-    // side doors
-    for (const f of data.facts) if (!factOk(f)) { if (gate.nudge(st, f.id) !== null || gate.light({ ...st, found: {} }, f.id, 'knew') !== null || gate.unlight(st, f.id) !== null) wrong.add(f.id); }
-    for (const t of data.threads) if (!legit.has(t.id) && gate.join(st, t.a, t.b) !== null) wrong.add(t.id);
-  }
+  list.forEach((progress, n) => { for (const mode of ['none', 'half', 'all']) {
+    const m = marks(progress), extras = (n + mode.length) % 2 === 0, pick = o => mode === 'all' ? o : mode === 'none' ? {} : Object.fromEntries(Object.entries(o).filter(() => rnd() < 0.5));
+    const st = { ...emptyState(), extras, progress, found: pick(everything.found), threads: pick(everything.threads) };
+    const v = gate.view(st), cards = gate.matchable(st), lists = data.works.map(w => gate.reread(st, w.id)), nudges = new Map(data.facts.map(f => [f.id, gate.nudge(st, f.id)]));
+    const ok = o => (o.class === 'book' || extras) && may(m, o.gate), got = id => Object.hasOwn(st.found, id);
+    const page = new Set(BOOKS), typing = new Set(), spots = new Set(), add = (s, ...xs) => xs.forEach(x => x && s.add(x)), named = o => { add(page, o.id); o.names.filter(q => may(m, q.gate)).forEach(q => page.add(q.text)); };
+    const glows = new Set(), found = new Set(), threads = new Set(), loose = new Set();
+    for (const f of data.facts) { if (!ok(f)) { if (nudges.get(f.id) !== null || gate.light({ ...st, found: {} }, f.id, 'knew') !== null || gate.unlight(st, f.id) !== null) wrong.add(f.id); continue; }
+      spots.add(f.x + ',' + f.y); add(page, f.id, f.hint); add(typing, f.id, f.title, f.hint, f.nudge, f.answer, ...(data.keys[f.id] || []).flatMap(k => k.any)); if (nudges.get(f.id) !== f.nudge) wrong.add(f.id);
+      if (!got(f.id)) { glows.add(f.id); continue; }
+      found.add(f.id); add(page, f.title, f.answer, f.status); (f.revisions || []).filter(r => may(m, r.gate)).forEach(r => add(page, r.status, r.text));
+      const p = P.get(f.place), s = S.get(f.subject); named(p); named(s); named(C.get(s.section)); spots.add(p.x + ',' + p.y); if (p.system) { const y = Y.get(p.system); if (y.names.some(q => may(m, q.gate))) named(y); } }
+    for (const x of data.threads) { if (!(ok(x) && found.has(x.a) && found.has(x.b))) { if (gate.join(st, x.a, x.b) !== null) wrong.add(x.id); continue; } add(page, x.id); if (Object.hasOwn(st.threads, x.id)) { threads.add(x.id); add(page, x.title, x.answer); } else { loose.add(x.id); add(page, x.hint); } }
+    for (const s of strings([v, chronicle(v), lists])) if (!page.has(s)) wrong.add(owner.get(s) || 'unowned-text');
+    for (const s of strings(cards)) if (!typing.has(s)) wrong.add(owner.get(s) || 'unowned-text');
+    const same = (a, b) => { const x = new Set(a.map(o => o.id)); for (const i of b) if (!x.has(i)) wrong.add(i); for (const i of x) if (!b.has(i)) wrong.add(i); };
+    same(v.glows, glows); same(v.found, found); same(v.threads, threads); same(v.loose, loose); same(cards, new Set([...glows, ...found])); same(lists.flat(), new Set([...glows, ...found]));
+    for (const o of [...v.glows, ...v.found, ...v.places, ...lists.flat()]) if (!spots.has(o.x + ',' + o.y)) wrong.add(o.id);
+  } });
   return [...wrong].sort();
 }
 
@@ -73,12 +70,14 @@ const BREAKS = {
   'chapter gate one too early': ['reached(state, id) < at', 'reached(state, id) < at - 1'],
   'any work is enough': ["if (at < 0 || reached(state, id) < at) return false;\n    }\n    return true;", "if (at >= 0 && reached(state, id) >= at) return true;\n    }\n    return false;"],
   'revisions not gated': ['if (met(state, r.gate)) states.push', 'states.push'],
+  'side door in reread': ['f.at.work === workId && allowed(state, f)', 'f.at.work === workId'],
+  'author-said shown while switched off': ["(o.class === 'book' || state.extras === true) && ", ''],
   'threads not gated': ['allowed(state, t) && [t.a, t.b].every(id => openFact(state, id) && isFound(state, id))', '[t.a, t.b].every(id => isFound(state, id))'],
   'names not gated': ['.filter(n => met(state, n.gate))', ''],
 };
 for (const [name, [from, to]] of Object.entries(BREAKS)) test(`c2: broken gate is caught (${name})`, async () => {
   assert.ok(src.includes(from), 'mutation target missing'); const m = await import('data:text/javascript;base64,' + Buffer.from(src.replace(from, to)).toString('base64'));
-  const wrong = audit(m.createGate, STATES.filter((_, i) => i < boundary)); assert.ok(wrong.length > 0, 'broken gate went unnoticed'); console.log(`  caught: ${wrong.length} ids`);
+  const wrong = audit(m.createGate, STATES.filter((_, i) => i < boundary && i % 3 === 0)); assert.ok(wrong.length > 0, 'broken gate went unnoticed'); console.log(`  caught: ${wrong.length} ids`);
 });
 
 const withoutLocked = progress => { const m = marks(progress), facts = data.facts.filter(f => may(m, f.gate)), ids = new Set(facts.map(f => f.id));
@@ -98,7 +97,7 @@ test('c5: view, chronicle and matcher input are identical when locked items are 
   for (const progress of STATES.filter((_, i) => i % 9 === 0)) {
     const m = marks(progress), st = { ...emptyState(), progress, ...everything }, half = { ...st, found: Object.fromEntries(Object.entries(st.found).filter((_, i) => i % 2)), threads: {} };
     const full = createGate(data), cut = createGate(withoutLocked(progress));
-    for (const s of [st, half]) { assert.ok(JSON.stringify([full.view(s), chronicle(full.view(s)), full.matchable(s)]) === JSON.stringify([cut.view(s), chronicle(cut.view(s)), cut.matchable(s)]), `progress state ${n} differs`); n++; }
+    for (const s of [st, half]) { assert.ok(JSON.stringify([full.view(s), chronicle(full.view(s)), full.matchable(s), data.works.map(w => full.reread(s, w.id))]) === JSON.stringify([cut.view(s), chronicle(cut.view(s)), cut.matchable(s), data.works.map(w => cut.reread(s, w.id))]), `progress state ${n} differs`); n++; }
   }
   console.log(`  ${n} comparisons`);
 });

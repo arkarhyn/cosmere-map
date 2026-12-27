@@ -2,7 +2,8 @@
 import { readFileSync } from 'node:fs';
 const dir = new URL('../data/', import.meta.url);
 const load = n => { try { return JSON.parse(readFileSync(new URL(n, dir), 'utf8')); } catch (e) { console.log(`FAIL ${n}: missing or not valid JSON`); process.exit(1); } };
-const strict = !process.argv.includes('--draft'); // --draft: second-agent records not required yet
+// --draft: second-agent records and the final counts are not required yet
+const strict = !process.argv.includes('--draft');
 const world = load('world.json'), facts = load('facts.json'), threads = load('threads.json'), keys = load('keys.json');
 const bad = [];
 const err = (id, what) => bad.push(`${id}: ${what}`);
@@ -28,9 +29,12 @@ const sourced = (id, o) => {
   if (!o.sources?.length) err(id, 'no source');
   for (const s of o.sources || []) { if (!/^https?:\/\//.test(s.url || '')) err(id, 'source url bad'); if (!['fetched', 'search'].includes(s.via)) err(id, 'source via bad'); }
   if (strict && !(o.second?.ok && o.second.claim && o.second.gate)) err(id, 'no agreeing second record');
+  if (strict && o.second && !/^https?:\/\//.test(o.second.url || '')) err(id, 'second record without its own source'); else if (strict && o.second && !o.second.only && o.sources.some(s => s.url === o.second.url)) err(id, 'second record reuses the same source');
 };
 for (const w of world.works) { if (!w.title || !w.series || !w.chapters?.length) err(w.id, 'work incomplete'); if (new Set(w.chapters).size !== w.chapters.length) err(w.id, 'chapter repeated'); }
-for (const o of [...world.places, ...world.sections, ...world.subjects]) {
+const systems = byId(world.systems || [], 'systems');
+for (const p of world.places) if (p.system && !systems.has(p.system)) err(p.id, 'unknown system');
+for (const o of [...world.places, ...world.sections, ...world.subjects, ...(world.systems || [])]) {
   if (!o.names?.length) err(o.id, 'names missing');
   for (const n of o.names || []) { gateOk(o.id, n.gate, 'name gate'); if (!n.text) err(o.id, 'name text missing'); }
 }
@@ -50,7 +54,7 @@ for (const f of facts) {
   if (g && Object.values(f.gate).some(c => c !== 'end') && !f.sources?.some(s => s.names_chapter)) err(f.id, 'chapter gate without a source naming the chapter');
   if (g && f.at?.ch === 'end' && !f.approx) err(f.id, 'end of work but not marked approx');
   if (f.status && words(f.status) > 8) err(f.id, 'status too long');
-  for (const r of f.revisions || []) { revs++; if (rev.has(r.id)) err(r.id, 'duplicate id'); rev.add(r.id); if (gateOk(r.id, r.gate) && g && (!covers(r.gate, f.gate) || covers(f.gate, r.gate))) err(r.id, 'gate not later than its fact'); text(r.id, r, 'status', 8); text(r.id, r, 'text', 60); }
+  for (const r of f.revisions || []) { revs++; if (rev.has(r.id)) err(r.id, 'duplicate id'); rev.add(r.id); if (gateOk(r.id, r.gate) && g && (!covers(r.gate, f.gate) || covers(f.gate, r.gate))) err(r.id, 'gate not later than its fact'); text(r.id, r, 'status', 8); text(r.id, r, 'text', 60); sourced(r.id, { class: f.class, ...r }); if (Object.values(r.gate || {}).some(c => c !== 'end') && !r.sources?.some(s => s.names_chapter)) err(r.id, 'chapter gate without a source naming the chapter'); }
   if (f.revisions?.length && !f.status) err(f.id, 'revised but no first status');
   sourced(f.id, f);
   const h = norm(f.hint || ''); if (hints.has(h)) err(f.id, `same hint as ${hints.get(h)}`); hints.set(h, f.id);
@@ -65,9 +69,30 @@ for (const t of threads) {
   text(t.id, t, 'title', 8); text(t.id, t, 'hint', 25); text(t.id, t, 'answer', 70); sourced(t.id, t);
 }
 for (const k of Object.keys(keys)) if (!F.has(k)) err(k, 'keys for unknown fact');
-const cross = threads.filter(t => { const s = f => works.get(F.get(f)?.at?.work)?.series; return s(t.a) !== s(t.b); }).length;
+const cross = threads.filter(t => t.class === 'book').filter(t => { const s = f => works.get(F.get(f)?.at?.work)?.series; return s(t.a) !== s(t.b); }).length;
+const n = w => facts.filter(f => f.at?.work === w.id && f.class === 'book').length, book = facts.filter(f => f.class === 'book'), named = book.filter(f => f.at?.ch !== 'end').length;
+const stormlight = new Set(world.works.filter(w => w.series === 'The Stormlight Archive').map(w => w.id));
+const later = book.filter(f => f.at?.work === 'w01' && Object.keys(f.gate).length > 1 && Object.keys(f.gate).every(w => stormlight.has(w))).length;
+// Guided Tour: every line of the list that names a place in a book must be mapped
+let tour = { mapped: 0, unidentified: 0, other: 0, total: 0 };
+try {
+  const list = readFileSync(new URL('../docs/goals/cosmere-map.tour.md', import.meta.url), 'utf8').split(/\r?\n/), map = JSON.parse(readFileSync(new URL('../docs/spoilers/tour-map.json', import.meta.url), 'utf8'));
+  list.forEach((l, i) => { if (!/\b(chapter|interlude|epilogue|prologue|prelude)\b/i.test(l) || l.length > 140) return; tour.total++; const m = map.find(x => x.line === i + 1); if (!m) return err('tour line ' + (i + 1), 'not mapped');
+    if (m.not_canon) { tour.other++; return; } if (m.unidentified) { tour.unidentified++; return; }
+    const f = F.get(m.fact); if (!f) return err('tour line ' + (i + 1), 'maps to no fact'); if (f.at.work !== m.work || pos(m.work, f.at.ch) < pos(m.work, m.from) || pos(m.work, f.at.ch) > pos(m.work, m.to ?? m.from)) return err('tour line ' + (i + 1), `${f.id} points to another chapter`); tour.mapped++; });
+  if (tour.unidentified > 10) err('tour', 'too many unidentified');
+} catch (e) { if (strict) err('tour-map', 'missing or not valid'); }
+if (strict) {
+  const log = readFileSync(new URL('../docs/goals/cosmere-map.md', import.meta.url), 'utf8').split('## Decision log')[1] || '';
+  const listed = JSON.parse(readFileSync(new URL('../docs/works-checked.json', import.meta.url), 'utf8'));
+  for (const w of listed.works) { if (!world.works.some(x => x.title === w.title)) err(w.title, 'published work missing from data'); if (new Set((w.sources || []).map(s => new URL(s.url).host.replace(/^www\./, ''))).size < 2) err(w.title, 'needs two sources'); }
+  for (const w of world.works) { if (!listed.works.some(x => x.title === w.title)) err(w.id, 'work not in the checked list'); const min = ['novel', 'graphic'].includes(w.kind) ? 8 : 2; if (n(w) < min && !log.includes(`Fewer facts: ${w.title}`)) err(w.id, `only ${n(w)} facts, needs ${min}`); }
+  if (book.length < 250) err('total', 'under 250 facts'); if (threads.filter(t => t.class === 'book').length < 80) err('total', 'under 80 threads'); if (named < 80) err('total', 'under 80 facts with a named chapter'); if (later < 12) err('w01', 'under 12 details gated on later works');
+}
+if (strict && cross < 60) err('total', 'under 60 threads across series');
 for (const b of bad) console.log('FAIL ' + b);
 console.log(`works ${works.size}, places ${places.size}, facts ${facts.length}, revisions ${revs}, threads ${threads.length} (${cross} join different series)`);
 for (const w of world.works) console.log(`  ${w.id} ${w.title}: ${facts.filter(f => f.at?.work === w.id).length} facts`);
-console.log(`chapter named: ${facts.filter(f => f.at?.ch !== 'end').length}, needs more than one work: ${facts.filter(f => Object.keys(f.gate || {}).length > 1).length}`);
+console.log(`book facts ${book.length}, author-said ${facts.filter(f => f.class === 'author').length}, fan theory ${facts.filter(f => f.class === 'theory').length}; Way of Kings details gated on later Stormlight books: ${later}; tour ${tour.mapped} mapped, ${tour.unidentified} unidentified, ${tour.other} not canon, of ${tour.total}`);
+console.log(`chapter named: ${named}, needs more than one work: ${facts.filter(f => Object.keys(f.gate || {}).length > 1).length}`);
 console.log(bad.length ? `${bad.length} problems` : 'data OK'); process.exit(bad.length ? 1 : 0);

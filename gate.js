@@ -9,6 +9,7 @@ export function createGate(data) {
   const places = new Map(data.places.map(p => [p.id, p]));
   const subjects = new Map(data.subjects.map(s => [s.id, s]));
   const sections = new Map(data.sections.map(s => [s.id, s]));
+  const systems = new Map((data.systems || []).map(s => [s.id, s]));
 
   const position = (w, ch) => ch === 'end' ? w.chapters.length : w.chapters.indexOf(ch);
   function reached(state, workId) {
@@ -33,11 +34,13 @@ export function createGate(data) {
   const openFact = (state, id) => { const f = facts.get(id); return f && allowed(state, f) ? f : null; };
   const isFound = (state, id) => Object.hasOwn(state.found, id);
   const nameOf = (state, o) => (o?.names || []).filter(n => met(state, n.gate)).at(-1)?.text ?? null;
+  // A star system is known only once its name is; until then its worlds stand alone.
+  const systemOf = (state, p) => { const s = systems.get(p.system), name = nameOf(state, s); return name ? { id: s.id, name } : null; };
   const spot = at => ({ work: at.work, title: works.get(at.work).title, ch: at.ch });
   const lastGate = gate => { const ids = Object.keys(gate).sort((a, b) => data.works.indexOf(works.get(a)) - data.works.indexOf(works.get(b))); return ids.map(id => spot({ work: id, ch: gate[id] })); };
 
   function glow(state, f) {
-    return { id: f.id, x: f.x, y: f.y, hint: f.hint, at: spot(f.at), approx: !!f.approx,
+    return { id: f.id, x: f.x, y: f.y, hint: f.hint, at: spot(f.at), approx: !!f.approx, cls: f.class,
       also: Object.keys(f.gate).filter(w => w !== f.at.work).map(w => works.get(w).title) };
   }
   function entry(state, f) {
@@ -60,19 +63,26 @@ export function createGate(data) {
     for (const t of data.threads) {
       if (!openThread(state, t)) continue;
       if (Object.hasOwn(state.threads, t.id)) threads.push({ id: t.id, a: t.a, b: t.b, title: t.title, answer: t.answer, cls: t.class });
-      else loose.push({ id: t.id, ends: [t.a, t.b], hint: t.hint });
+      else loose.push({ id: t.id, ends: [t.a, t.b], hint: t.hint, cls: t.class });
     }
     return {
+      extras: state.extras === true,
       works: data.works.map(w => ({ id: w.id, title: w.title, series: w.series, chapters: w.chapters.slice(),
         s: state.progress[w.id]?.s || 'none', ch: state.progress[w.id]?.ch ?? null })),
       places: data.places.filter(p => lit.has(p.id) && met(state, p.gate)).map(p => ({ id: p.id, kind: p.kind, x: p.x, y: p.y, hue: p.hue,
-        name: nameOf(state, p), works: p.works.filter(w => reached(state, w) >= 0).map(w => works.get(w).title) })),
+        name: nameOf(state, p), system: systemOf(state, p), works: p.works.filter(w => reached(state, w) >= 0).map(w => works.get(w).title) })),
       glows, found, threads, loose,
     };
   }
   return {
     view,
     nudge(state, id) { return openFact(state, id)?.nudge ?? null; },
+    // One book's facts in the order its pages reach them. `later` marks details that only make sense because of other finished books.
+    reread(state, workId) {
+      const w = works.get(workId); if (!w || reached(state, workId) < 0) return [];
+      return data.facts.filter(f => f.at.work === workId && allowed(state, f)).sort((a, b) => position(w, a.at.ch) - position(w, b.at.ch) || (a.id < b.id ? -1 : 1))
+        .map(f => ({ ...glow(state, f), found: isFound(state, f.id), title: isFound(state, f.id) ? f.title : null, later: Object.keys(f.gate).length > 1 }));
+    },
     // What the typing matcher may see: findable and found facts only.
     matchable(state) {
       return data.facts.filter(f => allowed(state, f)).map(f => ({ id: f.id, keys: data.keys[f.id] || [], about: [f.title, f.hint, f.nudge, f.answer], found: isFound(state, f.id) }));
