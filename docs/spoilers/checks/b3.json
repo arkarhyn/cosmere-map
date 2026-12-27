@@ -1,0 +1,255 @@
+[
+ {
+  "id": "f0302",
+  "keep": true,
+  "set": {
+   "title": "A forgotten god of the stars",
+   "answer": "This world's past held other faiths, now lost. Sazed, who collects them, tells Vin of one that saw the stars as the thousand eyes of its god, Trell. So people here once looked to the night sky and found a god there."
+  }
+ },
+ {
+  "id": "f0305",
+  "keep": true,
+  "set": {
+   "answer": "One wanderer may turn up on more than one world. The street informant who sells rumours to Kelsier, leader of a crew planning to topple an empire, is named Hoid, like the man three strangers hunt in The Way of Kings. If they are one, people can travel between worlds, and this one does so quietly."
+  }
+ },
+ {
+  "id": "f0311",
+  "keep": true,
+  "set": {
+   "title": "Keepers of a wiped out past",
+   "answer": "This world has a buried history. Many religions existed before the empire wiped them out. Sazed belongs to the Keepers, a secret order of Terris people who preserve them. So a memory of the world before the empire survives in the Keepers' care."
+  }
+ },
+ {
+  "id": "f0312",
+  "keep": true,
+  "set": {
+   "nudge": "Think about how Renoux behaves among the crew, and what the others let slip about him."
+  }
+ },
+ {
+  "id": "f0313",
+  "keep": true,
+  "set": {
+   "answer": "A god can be broken and still linger. The figure of mist that watches Vin is what remains of the mind of Preservation, one of the two gods of this world. Preservation mostly spent that mind to imprison Ruin, the other god, and what remains is cut off from Preservation's power. So a god's mind and strength can come apart."
+  }
+ },
+ {
+  "id": "f0317",
+  "keep": true,
+  "set": {
+   "title": "Guards of a god's body",
+   "answer": "A whole people can be set to guard a god's secret. The kandra, shape-taking creatures bound to human masters by an agreement called the Contract, also keep a hidden hoard of atium. This rare metal is the solid body of Ruin, the god of destruction. So while seeming only to serve, they kept part of Ruin's power out of Ruin's reach."
+  }
+ },
+ {
+  "id": "f0322",
+  "keep": true,
+  "set": {
+   "answer": "Something held at the Well of Ascension escapes when Vin releases the power, crying that it is free. The Well, a pool of liquid power, was connected to its prison. So a being far greater than any ruler can be locked away, and can get out again."
+  }
+ },
+ {
+  "id": "f0330",
+  "keep": true,
+  "set": {
+   "hint": "Read the headings about Rashek at the Well around chapter ten of The Hero of Ages. What would an ordinary person lack there?",
+   "nudge": "Rashek had no training for this. Ask where the know-how came from, and who else might have been talking.",
+   "answer": "When Rashek, the man who became the Lord Ruler, took up the power at the Well of Ascension, Rashek suddenly knew things nobody had taught, such as how the metal magics work. Some of this came with the power itself. Some was whispered by Ruin, the god of destruction. So a god's power can bring knowledge along, and not every source of it is a friend."
+  }
+ },
+ {
+  "id": "f0333",
+  "keep": true,
+  "set": {
+   "hint": "In The Hero of Ages, one chapter heading passes judgement on the craft of metal spikes. Find it and weigh the verdict.",
+   "nudge": "Find the heading that judges Hemalurgy. Compare what the spikes take with what they give, and ask who would favour such a trade."
+  }
+ },
+ {
+  "id": "f0334",
+  "keep": true,
+  "set": {
+   "answer": "Among the three metal arts, Feruchemy is the balanced one. It stores a personal quality in metal and gives back only what was put in. Allomancy, which burns swallowed metals, gives extra. Hemalurgy, which moves powers with metal spikes, loses some. Together they mirror this world's two gods and the middle ground between them."
+  }
+ },
+ {
+  "id": "f0339",
+  "keep": true,
+  "set": {
+   "answer": "Exactly sixteen in a hundred people fall sick from the mists, matching the sixteen metals used in metal magic. The figure is a deliberate sign left by Preservation, one of this world's gods, in a form that Ruin, the other god, could not alter. So one god can leave people a message that a rival god cannot rewrite."
+  }
+ },
+ {
+  "id": "f0766",
+  "keep": true,
+  "set": {
+   "hint": "In chapter twenty-seven, Vin turns away from an informant on a sudden bad feeling. Secret History shows where it came from.",
+   "answer": "Vin's unease about the beggar, who is the wanderer Hoid, was not just instinct. Kelsier, dead but lingering in the Cognitive Realm (the realm of minds), recognised Hoid, strained to make Vin leave, and found that Vin could sense it. So the dead can sometimes nudge the living."
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "answer": "A god may guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel knows things about Kelsier, and about a secret metal, that he could hardly have learned alone. So a hero's teacher may have been serving a higher power all along."
+  }
+ },
+ {
+  "id": "f0373",
+  "keep": true,
+  "set": {
+   "title": "From weapon to family line",
+   "answer": "A people made by magic can become part of ordinary family lines. Koloss, the huge blue brutes of the first Mistborn trilogy, were made from humans with metal spikes as weapons. Centuries later, one of these armed robbers is koloss-blooded, meaning partly descended from them. So what a magic creates can pass its traits down to children."
+  }
+ },
+ {
+  "id": "f0374",
+  "keep": true,
+  "set": {
+   "answer": "Some people believe in a power above the known gods. Wayne speaks of a God Beyond, a greater god of everything, above Harmony, who is the god of Wayne's world. So whether anything stands above the known gods, and what lies past death, are open questions."
+  }
+ },
+ {
+  "id": "f0375",
+  "keep": true,
+  "set": {
+   "answer": "Miles heals almost any wound by compounding, which means using two metal arts on the same metal, gold. He stores health in gold, then swallows and burns that charged gold, which multiplies what was stored. So anyone born with both powers in gold can use the same trick that made the Lord Ruler seem immortal."
+  }
+ },
+ {
+  "id": "f0377",
+  "keep": true,
+  "set": {
+   "nudge": "Look at what the Vanishers are stockpiling, and at the unusual weapons some of them carry against people like Wax.",
+   "answer": "Aluminum cannot be Pushed or Pulled by Allomancy, the magic fueled by swallowing metals. Guns and bullets made of aluminum are therefore deadly against people who use that power, and the metal is precious. So even a powerful magic has a material that resists it."
+  }
+ },
+ {
+  "id": "f0378",
+  "keep": true,
+  "set": {
+   "title": "A legend with a very long life",
+   "answer": "Magic can stretch a life across centuries. The figure called Ironeyes, spoken of as Death, is Marsh, Kelsier's brother, an Inquisitor (a servant changed by metal spikes). Marsh is still alive and hands Marasi a book for Wax. So a figure of legend can be a living witness to the old history."
+  }
+ },
+ {
+  "id": "f0379",
+  "keep": true,
+  "set": {
+   "answer": "Another god may have followers on Harmony's world. As Miles dies, Miles preaches about Trell, a name from an old religion that Sazed studied, and warns of coming rulers, men of gold and red, who bear what Miles calls the final metal. Miles does not say who they are. So someone serves a power other than Harmony, the god who remade this world."
+  }
+ },
+ {
+  "id": "f0730",
+  "keep": true,
+  "set": {
+   "nudge": "Miles wears metal that pierces the body. Think about what Sazed would have to be willing to do to someone, and what Sazed believes.",
+   "answer": "The author says Harmony, this world's god, does not take direct control of people unless they have given themselves to Harmony, as most kandra (a shapeshifting people) have. Even then, Harmony usually only nudges. So a god's own beliefs can limit what it does."
+  }
+ },
+ {
+  "id": "f0731",
+  "keep": true,
+  "set": {
+   "answer": "Travellers between worlds can drop in for ordinary reasons. The author has said that the scruffy guest is Hoid, one such wanderer, who came only for the wedding and was not much interested in what was happening on that world. So spotting Hoid does not always mean something huge is under way."
+  }
+ },
+ {
+  "id": "f0732",
+  "keep": true,
+  "set": {
+   "nudge": "Watch Waxillium switch on the electric lights, and think about the Path, a faith of the city. What older writing comes up with both?"
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "answer": "In Jak's account, the Survivor's Treasure that the koloss hold sacred is an aluminum chest of spikes for making koloss. The spikes work by Hemalurgy, the craft of moving power with metal, once tied to the destructive god Ruin. So the tools of a dead god's craft can lie hidden long after the old wars. Whoever holds them can remake people."
+  }
+ },
+ {
+  "id": "f0384",
+  "keep": true,
+  "set": {
+   "answer": "Wax's earring is a small Hemalurgic spike, a piece of metal that pierces the body to carry power. While Wax wears it, the god Harmony can speak to him and read his thoughts. The same craft that once let the destructive god Ruin whisper to people now connects Harmony to those who follow Harmony."
+  }
+ },
+ {
+  "id": "f0392",
+  "keep": true,
+  "set": {
+   "title": "Heroes turned into faiths",
+   "hint": "Listen to the everyday exclamations of people in Elendel. Where have you met those names before?",
+   "answer": "On this world, living history has turned into religion within a few centuries. Kelsier is now worshipped as the Survivor and Vin as the Ascendant Warrior, alongside a faith in the god Harmony. So the faiths that people riot over grow partly from deeds seen in the first trilogy."
+  }
+ },
+ {
+  "id": "f0765",
+  "keep": true,
+  "set": {
+   "answer": "Wax's new coachman is Hoid, a wanderer between worlds. A letter printed in Oathbringer, apparently from Harmony to Hoid, invites Hoid to come to Harmony's lands and approach the servants there. So while Wax talks with Harmony, Hoid sits close by. Major players from different series seem to be in touch."
+  }
+ },
+ {
+  "id": "f0841",
+  "keep": true,
+  "set": {
+   "answer": "Wax can tell that a prisoner's bracers are not metalminds, metal that stores a personal quality for later. Wax Pushes on them, shoving with magic, and meets no unusual resistance. A metalmind would be harder to move. So power held inside an object helps it resist outside magic."
+  }
+ },
+ {
+  "id": "f0391",
+  "keep": true,
+  "set": {
+   "answer": "One spike taken from the killer is made of a metal that even the god Harmony has never seen. Metals are the basis of magic on this world, so an unknown one suggests a source outside Harmony's knowledge. So even this world's god does not know every power at work here. Marasi starts looking into the name Trell."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "title": "A traveller's strange coin"
+  }
+ },
+ {
+  "id": "f0414",
+  "keep": true,
+  "set": {
+   "answer": "Allik's medallions are metalminds, pieces of metal that store traits, and they give a wearer a power or two without being born to it, such as storing weight or heat. So a magic that seemed fixed by birth can be built into objects, shared and traded."
+  }
+ },
+ {
+  "id": "f0415",
+  "keep": true,
+  "set": {
+   "answer": "A civilization of masked people lives far to the south of the lands the heroes know. When the god Harmony remade the world, the south froze, until a mysterious rescuer taught these people to use metalminds (metal that stores traits) and survive. So this world has a whole second history beyond the familiar maps."
+  }
+ },
+ {
+  "id": "f0417",
+  "keep": true,
+  "set": {
+   "title": "A metal that powers airships",
+   "answer": "Metal on this world can power machines, not only people. Allik's airship runs on a strange metal that explodes when it touches water, and the same metal can be built into bombs. It is not one of the familiar metals that grant powers."
+  }
+ },
+ {
+  "id": "f0421",
+  "keep": true,
+  "set": {
+   "title": "Death was not the end",
+   "answer": "Someone can die on this world and still return to act among the living. The coin's memory shows that the Sovereign, honoured for saving the southern people, was Kelsier, who died in The Final Empire, and not the Lord Ruler as some assumed."
+  }
+ },
+ {
+  "id": "f0343",
+  "keep": true,
+  "set": {
+   "answer": "A strong enough will lets Kelsier linger after death instead of moving on. The dead normally pass through an in-between place before going to the Beyond, the unknown that follows, and the power Kelsier wielded in life helps him stay. So death on this world has a waiting room, and not everyone moves on."
+  }
+ }
+]

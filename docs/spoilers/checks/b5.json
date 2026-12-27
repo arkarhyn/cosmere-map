@@ -1,0 +1,150 @@
+[
+ {
+  "id": "f0569",
+  "keep": true,
+  "set": {
+   "title": "A non-human people next door"
+  }
+ },
+ {
+  "id": "f0571",
+  "keep": true,
+  "set": {
+   "answer": "Commands, known from Warbreaker, work on this world too. In Warbreaker, a Command is the instruction given when something is Awakened (filled with life force and set to work). The scholars' machine did its harm while trying to fulfil its own Command. Magic given vague orders may carry them out in terrible ways."
+  }
+ },
+ {
+  "id": "f0572",
+  "keep": true,
+  "set": {
+   "answer": "Nikaro paints a nightmare, one of the dark creatures that stalk his city, as the person it once was, and it becomes that person and stays. What an artist sees and believes can reshape a soul. So on this world, painting is a real way of working magic."
+  }
+ },
+ {
+  "id": "f0585",
+  "keep": true,
+  "set": {
+   "answer": "Wit, also called Hoid, says he was a boy on the world Yolen before God died and worlds started ending. So this wandering storyteller was already alive before that catastrophe, and remembers a time that most people can only guess at."
+  }
+ },
+ {
+  "id": "f0807",
+  "keep": true,
+  "set": {
+   "answer": "Nomad can Skip: jump from one planet to another once he holds enough Investiture, the power behind magic. So stored power can carry a person between worlds, and a traveller who can feed on power can stay ahead of pursuers across the stars.",
+   "hint": "Nomad keeps checking how close he is to something before he can leave this planet. What is he building up, and toward what?",
+   "nudge": "Nomad talks about needing a strong enough power source. What can he do once he is full, and what does he call it?"
+  }
+ },
+ {
+  "id": "f0600",
+  "keep": true,
+  "set": {
+   "answer": "Dragons, one of the peoples of the Cosmere, grow up in human form. They spend their first thirty years that way before they can change shape, so that they learn empathy for mortals. Frost treats this as an old and deliberate wisdom."
+  }
+ },
+ {
+  "id": "f0609",
+  "keep": true,
+  "set": {
+   "hint": "Dusk's people teach children about a sailor named Cakoban. What kind of sea did he sail?"
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "answer": "Chrysalis, the ship's doctor, is one of the Sleepless, a people also found on Roshar: each is a single mind made of many small creatures. Others fear her kind, and she must hide from the Scadrians, people from another planet, who come aboard. So this people lives and works far beyond Roshar."
+  }
+ },
+ {
+  "id": "f0505",
+  "keep": true,
+  "set": {
+   "title": "A sword that holds living magic captive",
+   "answer": "A made object can hold living magic captive. December sees the Ever-Slaying Sword, a blade fixed in the heart of the giant demon (a creature of magical power) called Megalith. It is more than a relic of an old victory: it is what has kept that vast being bound for centuries."
+  }
+ },
+ {
+  "id": "f0509",
+  "keep": true,
+  "set": {
+   "title": "Hoid can show possible futures",
+   "answer": "Hoid, the travelling storyteller, carries magic that can show a person a possible future, lived as a whole lifetime. Facing a threat she cannot yet handle, December asks him to send her ahead again, and she learns about demons there. So it was within Hoid's power to cause the long life she lived earlier."
+  }
+ },
+ {
+  "id": "f0510",
+  "keep": true,
+  "set": {
+   "title": "A trail toward dragon worlds",
+   "answer": "Hoid is hunting for Valor, a Shard (a piece of an original god), and the temple's artwork narrows the search to three worlds ruled by dragons, ancient and powerful beings. He also learns that the temple's protections are what killed him, before he recovered. Someone guarded that door even against Hoid."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "answer": "This world's demons appear to come from Ambition, a Shard (a piece of the original god) that was destroyed. Its remains spread across worlds as living power, magic with form and mind. So a war between gods long ago still shapes daily life in December's kingdom."
+  }
+ },
+ {
+  "id": "f0768",
+  "keep": true,
+  "set": {
+   "answer": "A religion's sayings can hold the key to working magic. The mandata, holy sayings of the Prophet, carry clues to the Commands for the sword that binds a giant demon. A Command is a spoken order that magic obeys."
+  }
+ },
+ {
+  "id": "f0820",
+  "keep": true,
+  "set": {
+   "title": "One demon's blood shapes a kingdom",
+   "answer": "On December's world, a single magical creature can shape a whole land. The three great rivers of Mountaincrest, her kingdom, are the blood of one demon. Priests say a prophet pinned it with a sword centuries ago, and towns still live along what it bleeds."
+  }
+ },
+ {
+  "id": "f0821",
+  "keep": true,
+  "set": {
+   "answer": "Some people in the Cosmere, the shared universe of these books, seem to have modern science. The storyteller's listeners are expected to know far more than December's people do, even the letters of the genetic code (the chemical alphabet of inheritance). The tale is aimed well beyond these townsfolk."
+  }
+ },
+ {
+  "id": "f0621",
+  "keep": true,
+  "set": {
+   "answer": "Silver is the one thing that works against shades, the dangerous spirits of the dead, and it can stop the withering their touch causes. Contact with them spoils the metal, so it must be maintained and replaced. On this world, an ordinary metal has power over spirits."
+  }
+ },
+ {
+  "id": "f0625",
+  "keep": true,
+  "set": {
+   "answer": "Aviar, island birds with powers of the mind, are not born with their gifts. They gain them by eating fruit that carries tiny parasites, found beside a pool on the island. So here magic can come from a tiny living thing inside the body, a source that people can fight over."
+  }
+ },
+ {
+  "id": "f0630",
+  "keep": true,
+  "set": {
+   "title": "A White Sand scholar studies the stars",
+   "answer": "The essays on each star system are written by Khriss, the scholar from White Sand. So someone from that desert world has studied places far beyond it. What the pages say is one observer's view."
+  }
+ },
+ {
+  "id": "f0637",
+  "keep": true,
+  "set": {
+   "title": "A cold neighbor home to Splinters",
+   "answer": "Braize, the third habitable planet in Roshar's system, is too cold for humans and is home to self-aware Splinters. These are fragments of a god's power that can think for themselves, and spren (living ideas) are one kind. So a world too harsh for people can still hold thinking beings."
+  }
+ },
+ {
+  "id": "f0737",
+  "keep": true,
+  "set": {
+   "answer": "Living magic can seem to grow a self through contact with people. Here a demon, a creature made of magical power, has taken the shape of a pigeon. The more Tyvneri talks with it, the more it acts like a person with its own wishes, and it accepts a name."
+  }
+ }
+]

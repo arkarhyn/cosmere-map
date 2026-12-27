@@ -1,0 +1,271 @@
+[
+ {
+  "id": "f0524",
+  "keep": true,
+  "set": {
+   "answer": "Awakening, the magic that runs on Breath (life force), drains color from things around it. Hallandren's flowers, the Tears of Edgli, give cheap, rich dyes, so the kingdom has both wealth and a ready stock of color. A magic's raw materials can shape a nation's trade and politics."
+  }
+ },
+ {
+  "id": "f0671",
+  "keep": true,
+  "set": {
+   "answer": "The author has said that Vasher visited Roshar, saw Shardblades (soul-cutting swords made from spren, which are living ideas), then went home and tried to make one with Awakening, the Breath magic of his world. Nightblood was the result. Imitating one world's magic with another produced something very different and dangerous."
+  }
+ },
+ {
+  "id": "f0120",
+  "keep": true,
+  "set": {
+   "nudge": "Watch what passes between Lift and Wyndle, her constant companion, and how Wyndle reacts to it."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "hint": "In Edgedancer, Lift keeps returning to one everyday habit that others laugh off. Is it only a joke?",
+   "answer": "Magic fuel does not always come from outside. Lift turns food into Stormlight, the glowing power behind Roshar's magic, inside her own body, while others draw it from gems. Her gift is rare, perhaps unique. So even a basic rule of a magic can have exceptions."
+  }
+ },
+ {
+  "id": "f0102",
+  "keep": true,
+  "set": {
+   "nudge": "Read the third reply in those headings for its manner and its worries, and think of other series you have read."
+  }
+ },
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "nudge": "At the close of Part Two, pay attention to which names the visitor brings up when talking about this world."
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "nudge": "Follow Kaza between parts. Ask what she hopes to find in Aimia, and why someone of her trade needs it."
+  }
+ },
+ {
+  "id": "f0107",
+  "keep": true,
+  "set": {
+   "nudge": "Look closely at what Dalinar does in the battle for the city, and what people around him notice right afterward."
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "hint": "In Oathbringer, a guard captain in Kholinar uses odd sayings and carries an unusual sword. Listen closely to those sayings.",
+   "nudge": "Watch how Azure talks about colors and about learning the sword, and what Azure says about a personal search."
+  }
+ },
+ {
+  "id": "f0111",
+  "keep": true,
+  "set": {
+   "answer": "Shadesmar, the realm of thought, has ships, ports and spren (living ideas) who live and trade there. Travelers can cross it to reach far places. So the realm of thought is not empty: it has its own societies and serves as a road between distant points."
+  }
+ },
+ {
+  "id": "f0114",
+  "keep": true,
+  "set": {
+   "hint": "Near the end of Oathbringer, Moash is given an unusual golden knife. Look at it carefully before and after it is used."
+  }
+ },
+ {
+  "id": "f0116",
+  "keep": true,
+  "set": {
+   "title": "A spren chooses again",
+   "answer": "Until a bond is made, a spren (living idea) can still turn to someone else. After King Elhokar dies, the Cryptic, a spren of patterns, that had been about to bond him bonds Wit instead. Wit, a jester with secrets, becomes a Lightweaver, a Radiant (magical knight) who creates illusions."
+  }
+ },
+ {
+  "id": "f0680",
+  "keep": true,
+  "set": {
+   "hint": "One reply quoted above Oathbringer's chapters is curt and territorial. Whose temperament does it sound like?"
+  }
+ },
+ {
+  "id": "f0701",
+  "keep": true,
+  "set": {
+   "hint": "Read the headings in Part Two of Oathbringer as letters. The first writer has a grievance. What is it about?",
+   "nudge": "Look at what the writer says about others of their own kind, and what was expected of them."
+  }
+ },
+ {
+  "id": "f0803",
+  "keep": true,
+  "set": {
+   "hint": "Down in a pit, beside a pillar set with gems, a scholar explains to her ward what makes it and things like it work.",
+   "nudge": "Read the talk between Jasnah and Shallan by the jewelled column. Listen for how Jasnah says such devices are made.",
+   "answer": "Fabrials, the magical devices of Roshar, work by trapping a spren (a living idea) in a gem and stimulating it to act. So much of Roshar's useful technology depends on captured living beings."
+  }
+ },
+ {
+  "id": "f0809",
+  "keep": true,
+  "set": {
+   "nudge": "Watch Shallan at the platform on the Shadesmar side. Who runs the gate, and what reason do they give for refusing?",
+   "answer": "The Oathgate that Shallan tries to use is one of an old network of magical gates. Two spren (living ideas) run it. They could move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, ordered them not to. A god's orders can bind long after the god is gone."
+  }
+ },
+ {
+  "id": "f0141",
+  "keep": true,
+  "set": {
+   "answer": "Spren (living ideas) are not the only strange beings around. The speaking cube holds a living ball of light that Wit calls a seon, a kind Shallan has never met. It was shut inside to carry messages over great distances, so here a living being is used as a tool."
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "answer": "Magic is tied to the world it comes from. The Ghostbloods, a secret society, want to carry Stormlight, a magical power kept in gems, to other worlds. A gem alone will not do it, because Investiture, the power behind magic, is held to its land by a spiritual link called Connection."
+  }
+ },
+ {
+  "id": "f0143",
+  "keep": true,
+  "set": {
+   "answer": "A black sand can measure the strength of magical power. It turns white near Stormlight, the power stored in gems, and changes faster when the power is stronger. So the power behind magic is something a scholar can test and measure."
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "answer": "Roshar has pure tones, and each belongs to a Shard, a piece of godhood. Two belong to Honor and Cultivation, who made the Sibling, the spren (living idea) of the tower city. Odium's tone is treated as an outsider's. So sound is tied to divine power, and magic here works something like physics."
+  }
+ },
+ {
+  "id": "f0739",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Wit's tale to Kaladin does not run smoothly. What trips up the listener, and why?",
+   "answer": "Wit's stories can come from other worlds. When Wit tells Kaladin the tale of the dog and the dragon, Kaladin interrupts to ask what a dog is, an animal unknown on Roshar. So an unfamiliar word in a story can be a trace of somewhere far away."
+  }
+ },
+ {
+  "id": "f0165",
+  "keep": true,
+  "set": {
+   "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the magical power stored in gems. The Sleepless, a secretive old people, value larkin and their giant relatives as guardians. So magic has natural enemies: an animal that drains power can stop intruders who come wielding it."
+  }
+ },
+ {
+  "id": "f0169",
+  "keep": true,
+  "set": {
+   "answer": "Dawnshards are four primal Commands, orders so basic that they helped create all things. They were also used to undo Adonalsium, the original godlike power that became the Shards (pieces of godhood). So something exists that can harm even a god, which is why the one under Akinah is guarded and why others would hunt it."
+  }
+ },
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "hint": "In Dawnshard, Rysn must strike a hard bargain with Nikli before sailing home. Why do the terms matter so much?",
+   "answer": "A world-changing power can live in an ordinary mind. A Dawnshard is one of four primal Commands, orders that helped create all things. Rysn has not merely picked one up but has become it. Its guardians accept Rysn as its hiding place on conditions, including that Rysn never become a Radiant (magical knight)."
+  }
+ },
+ {
+  "id": "f0700",
+  "keep": true,
+  "set": {
+   "answer": "A plain metal can block powerful magic. Aluminum, if thick enough, stops a Shardblade, a magic sword that cuts through stone and souls. On Roshar it is rare, got mainly by Soulcasting, the art of changing one material into another, though some comes through trade."
+  }
+ },
+ {
+  "id": "f0180",
+  "keep": true,
+  "set": {
+   "nudge": "Listen to what Gavilar says about his researcher, and how he describes that person."
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "answer": "Felt, a soldier and scout from Dalinar's camp, also served in the Mistborn trilogy, so this man has crossed between worlds. Felt spies for the Ghostbloods, a secret society. They had quietly placed someone from elsewhere inside a household that matters."
+  }
+ },
+ {
+  "id": "f0184",
+  "keep": true,
+  "set": {
+   "answer": "Most of the other Shards are paying Roshar no attention. Shards are the great divine powers spread across the cosmere, the universe of these books. Cultivation shows these gods to the new holder of Odium. Some are still hurt from old fights with Odium's power."
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "answer": "Koravellium Avast, who holds Cultivation, is a dragon who came from another world. Cultivation is a Shard, one of the pieces of divine power. So a god on Roshar can be a person from elsewhere, and not even a human one."
+  }
+ },
+ {
+  "id": "f0189",
+  "keep": true,
+  "set": {
+   "answer": "The primal Commands draw each other. A Dawnshard is one of four such Commands, very basic orders that helped create all things and were used to break apart the god Adonalsium. Hoid and Rysn each hold one, and the two pull together when near. They nearly join, which is meant never to happen."
+  }
+ },
+ {
+  "id": "f0197",
+  "keep": true,
+  "set": {
+   "answer": "Hoid was destroyed on Roshar and then grown again on another world from a sample of his own flesh. Ulaam, known from the Mistborn books, had kept that sample safe. So Hoid plans for death across worlds, with help waiting far from where he falls."
+  }
+ },
+ {
+  "id": "f0199",
+  "keep": true,
+  "set": {
+   "answer": "Odium, an enemy god, asks Battar to travel to other worlds as the god's steward. Battar is one of the Heralds, the ancient immortal servants of a different god. So Odium's ambitions do not stop at Roshar: the god is already reaching toward the rest of the Cosmere, the universe these books share."
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "hint": "In Jasnah's short story, Shadesmar holds a historian who turns up again among demons. Follow that scholar.",
+   "nudge": "Follow Tyvneri from Jasnah's story into the demon field notes, and listen for any mention of home."
+  }
+ },
+ {
+  "id": "f0767",
+  "keep": true,
+  "set": {
+   "answer": "Roshar has a legend of an age before its storms. In it, a girl's village has never had Stormlight, the glowing power that fuels magic there, until she climbs a wall, sees it for the first time and brings some home. It is a tale, not a record of what happened."
+  }
+ },
+ {
+  "id": "f0202",
+  "keep": true,
+  "set": {
+   "answer": "Wit could make faint illusions for storytelling long before bonding Design, a spren (living idea) of patterns. The bond lets Wit paint whole scenes with Stormlight, Roshar's stored storm power. So the same art can come from more than one source, and bonds like those of the Radiants, Roshar's magical knights, are not the only road to it."
+  }
+ },
+ {
+  "id": "f0300",
+  "keep": true,
+  "set": {
+   "answer": "Plants on this world are not green, and nothing flowers. Ash falls from the sky, and the people living there treat all of it as perfectly normal. So what counts as natural can differ greatly from one world to another."
+  }
+ },
+ {
+  "id": "f0301",
+  "keep": true,
+  "set": {
+   "nudge": "Recall Vin's early practice with metals, and what her teacher says cannot be done."
+  }
+ }
+]

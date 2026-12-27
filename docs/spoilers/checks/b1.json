@@ -1,0 +1,193 @@
+[
+ {
+  "id": "f0017",
+  "keep": true,
+  "set": {
+   "answer": "As Kaladin backs a plot that goes against his oaths, his bond with Syl weakens and his powers fail. Only by recommitting does he get them back. Here an oath is a working part of the magic, and breaking it has a price."
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "answer": "Ancient servants of a god are still alive. Kalak, one of the ten immortal Heralds, has been living under the name Restares, and a secret society is hunting for Restares. So this world's oldest history has living witnesses, and some people very much want to find them."
+  }
+ },
+ {
+  "id": "f0232",
+  "keep": true,
+  "set": {
+   "title": "Investiture has an opposite that destroys",
+   "nudge": "Study the sphere Gavilar passes to Szeth while dying. Compare its glow with ordinary Stormlight, and ask what a light like that could do.",
+   "answer": "Gavilar's black sphere held anti-Voidlight, the opposite of the power of Odium, the god of hatred. Odium's power is destroyed when it meets this opposite, so beings once thought to return forever can truly end. This shows that Investiture, the magical power in these books, can be cancelled."
+  }
+ },
+ {
+  "id": "f0236",
+  "keep": true,
+  "set": {
+   "title": "Humans came from another world",
+   "answer": "The first Voidbringers, the feared invaders of legend, were humans. They ruined their old world and then came to Roshar. The ancestors of the parshmen, a servant people, already lived there. Humans were first allowed to settle in Shinovar, where soft soil still grows unusual grass. So humans are the newcomers here, and legend has history backwards."
+  }
+ },
+ {
+  "id": "f0237",
+  "keep": true,
+  "set": {
+   "title": "A living Herald rejects being honoured",
+   "answer": "The immortal Heralds, holy figures of this world's religion, can walk among people and reject their own worship. Baxil's mysterious employer is Shalash, one of the ten, who destroys images of herself wherever she finds them. So holy art may show real, long-lived people who would tell the story very differently."
+  }
+ },
+ {
+  "id": "f0238",
+  "keep": true,
+  "set": {
+   "title": "A god reshapes a mortal's mind",
+   "answer": "A god of Roshar can act directly on one person's mind. Dalinar had gone to the Old Magic, an ancient power people visit to ask for a boon, and Cultivation, a god of growth, dealt with him personally. Cultivation took his memories of his wife, and so has quietly had a hand in shaping Dalinar."
+  }
+ },
+ {
+  "id": "f0240",
+  "keep": true,
+  "set": {
+   "title": "Illusion magic has its own spren"
+  }
+ },
+ {
+  "id": "f0243",
+  "keep": true,
+  "set": {
+   "title": "An Unmade gives the dying visions"
+  }
+ },
+ {
+  "id": "f0670",
+  "keep": true,
+  "set": {
+   "title": "A Mistborn soldier travels between worlds",
+   "hint": "By a shallow lake, three out-of-place foreigners question a fisherman. Listen closely to the one nicknamed Thinker.",
+   "answer": "The author has said that Thinker is Demoux, a soldier from the Mistborn trilogy, though the books do not name him here. Demoux is on Roshar with others, hunting a man named Hoid. They belong to a group that travels between worlds."
+  }
+ },
+ {
+  "id": "f0679",
+  "keep": true,
+  "set": {
+   "answer": "Theory: the letter in the headings of The Way of Kings was written to Frost, an old dragon of the world Yolen. The writer calls the recipient an old reptile who refuses to interfere, and Frost counsels exactly that restraint. The letter names nobody. If the theory holds, a quarrel about Roshar reaches a dragon on another world."
+  }
+ },
+ {
+  "id": "f0738",
+  "keep": true,
+  "set": {
+   "title": "Hoid has trained a Worldsinger",
+   "answer": "Hoid, the storyteller also called Wit, passes a travelling craft on to others. Sigzil of Bridge Four was Hoid's apprentice as a Worldsinger, someone who carries tales and customs from one people to another. On leaving, Wit asks Kaladin to look after this apprentice. So a pupil of this odd traveller can be hiding in plain sight."
+  }
+ },
+ {
+  "id": "f0860",
+  "keep": true,
+  "set": {
+   "answer": "The black creatures in the vision, called Midnight Essence, come from Re-Shephir, the Midnight Mother. She is one of the Unmade, ancient great spren tied to the god Odium. Her creatures copy people and beasts, a clumsy attempt to understand humanity. So a being of pure magic can study people by making solid, deadly imitations."
+  }
+ },
+ {
+  "id": "f0861",
+  "keep": true,
+  "set": {
+   "answer": "A knight's Shardplate (magic armor) can be made of living beings. The knights in the vision wear glowing Plate. Rhythm of War shows such Plate forming on Kaladin as thousands of windspren, small spren (living ideas) of the wind, gather onto him. So this armor is a living crowd, not just a crafted object."
+  }
+ },
+ {
+  "id": "f0862",
+  "keep": true,
+  "set": {
+   "nudge": "In the prelude, read Kalak's memories of fire and pain. Ask what kind of place could do that to an immortal."
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "title": "Speech can betray a world traveller",
+   "answer": "An odd figure of speech can give away a traveller from another world. Zahel grumbles that having to repeat himself makes him eat the wrong flower, a saying that sounds unlike anything from Roshar. Zahel appears to be Vasher, a swordsman from the world of the novel Warbreaker."
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "answer": "The loitering ardent, a member of Roshar's religious order, appears to be Nazh, whose signed notes turn up on the art. Nazh comes from Threnody, the world of Shadows for Silence, where the dead linger as shades. So someone from that dangerous frontier world is working quietly inside Roshar's war camps."
+  }
+ },
+ {
+  "id": "f0251",
+  "keep": true,
+  "set": {
+   "title": "Metal magic used on Roshar"
+  }
+ },
+ {
+  "id": "f0252",
+  "keep": true,
+  "set": {
+   "nudge": "Listen to Wit before the tale starts. Compare how Wit plays now with the way Wit says it used to be.",
+   "answer": "A side gift of one world's magic travels with whoever holds it. Wit tunes with ease thanks to Breaths, units of life force from the world of Warbreaker; holding about two hundred gives perfect pitch. Rhythm of War shows Wit carrying Breaths and, after losing some, losing that pitch. This works even on worlds that do not use Breath."
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "hint": "Near the end of Words of Radiance, the headings quote the Diagram. Notice which passage turns into a question.",
+   "answer": "Even very powerful foresight has blind spots. The Diagram is a great plan and book of predictions that Taravangian wrote on one day of extraordinary intelligence. Yet one passage asks about a wanderer, a loose piece in events that its writer cannot make sense of. Seeing far ahead is not seeing everything."
+  }
+ },
+ {
+  "id": "f0255",
+  "keep": true,
+  "set": {
+   "title": "A scholar studies many worlds",
+   "answer": "Someone is studying many worlds, and Roshar is one of them. Handwritten notes on some of the art are signed by Nazh, who gathers material for that scholar. So the pictures are a collection with an outsider's comments, not mere decoration. Read them as evidence of what a visitor finds strange here."
+  }
+ },
+ {
+  "id": "f0672",
+  "keep": true,
+  "set": {
+   "title": "One magic fuel can replace another",
+   "hint": "Zahel, the grumpy swordmaster, trains soldiers in a land of great storms. What might suit someone like Zahel about living there?",
+   "nudge": "Recall what Zahel needed to stay alive in an earlier life, and ask what could replace it here.",
+   "answer": "The author has said that Vasher, known on Roshar as Zahel, went there because Stormlight (storm power held in gems) is easy to get. He can live on it instead of Breaths, the life force people can hand over on the world of Warbreaker. One form of magical power can stand in for another."
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "answer": "Some dangerous magic is buried on purpose. Zahel appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, to stop more swords like Nightblood, a talking black blade, being made. Zahel tells Kaladin that another choice would have let him sleep, perhaps looking back on this. Travellers can carry such knowledge between worlds."
+  }
+ },
+ {
+  "id": "f0523",
+  "keep": true,
+  "set": {
+   "title": "Some magic runs in the blood",
+   "answer": "Magic on this world can be carried in the blood. The royal family of Idris have the Royal Locks, hair that changes color with their mood unless they control it. So a small inherited magic lives on in the ruling family of a kingdom that distrusts magic."
+  }
+ },
+ {
+  "id": "r0141",
+  "keep": true,
+  "set": {
+   "text": "At a trial, Maya, a spren left mindless by a broken bond, speaks for herself: the spren chose to take part when the knights broke their oaths. They were not only victims of human betrayal. The history that drives the spren's distrust is wrong."
+  }
+ },
+ {
+  "id": "r0181",
+  "keep": true,
+  "set": {
+   "text": "A vision shows what broke the knights. Imprisoning an ancient spren, Ba-Ado-Mishram, did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a future where Radiants destroy Roshar."
+  }
+ }
+]
