@@ -1,0 +1,187 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0520",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/ (book review); https://storytellingdb.com/taldain/ (fan guide)"
+  },
+  {
+   "id": "f0417",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://parapith.weebly.com/book-summaries/the-bands-of-mourning (summary); https://storytellingdb.com/preservation-ruin-harmony/ (fan guide); https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/ (summary)"
+  },
+  {
+   "id": "f0011",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.whathappened.fyi/books/the-way-of-kings/chapter-78-summary (chapter summary of chapter 67)"
+  },
+  {
+   "id": "f0186",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: \"dragon heretic of Yolen Wind and Truth\" (goodreads reader highlights; coppermind excerpt); fetched page: https://www.whathappened.fyi/books/wind-and-truth (chapter list)"
+  },
+  {
+   "id": "f0185",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://en.wikipedia.org/wiki/Wind_and_Truth (encyclopedia); search excerpt: Interlude 7 spikes (reactormag reread and coppermind excerpts)"
+  },
+  {
+   "id": "f0196",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever (article); search excerpt: Wind and Truth epilogue time dilation (reread and reader highlight excerpts)"
+  },
+  {
+   "id": "f0589",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2 (reader highlights)"
+  },
+  {
+   "id": "f0303",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-thirteen (author annotation)"
+  },
+  {
+   "id": "f0442",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html (review); search excerpt: soulstamp rewrites history (coppermind excerpt)"
+  },
+  {
+   "id": "f0243",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.dalinar.com/the-unmade-explained-all-nine/ (fan article)"
+  },
+  {
+   "id": "f0324",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://en.wikipedia.org/wiki/The_Well_of_Ascension (encyclopedia)"
+  },
+  {
+   "id": "f0351",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://parapith.weebly.com/book-summaries/mistborn-secret-histories (summary); https://bookishgoblin.com/mistborn-secret-history-review-and-recap/ (recap)"
+  },
+  {
+   "id": "f0540",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.brandonsanderson.com/blogs/blog/tress-chapter-one (official chapter preview)"
+  },
+  {
+   "id": "f0461",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett (reader highlights); https://storytellingdb.com/sel-cosmere/ (fan guide); search excerpt: the Dor (coppermind excerpt)"
+  },
+  {
+   "id": "f0840",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://themeltingthought2000.wordpress.com/2015/04/06/mistborn-reading-guide-part-v-allomatic-metals-part-i/ (reading guide); https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-thirty-four (author annotation)"
+  },
+  {
+   "id": "f0347",
+   "claim": true,
+   "too_early": null,
+   "support": "fetched page: https://bookishgoblin.com/mistborn-secret-history-review-and-recap/ (recap); https://storytellingdb.com/sel-cosmere/ (fan guide); https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/ (review)",
+   "note": "Revision r0330 names the planet \"Sel\"; its gate lacks Arcanum Unbounded, and world.json shows that name only with that volume. No page confirms any book in the revision gate uses the name. The rest checks out."
+  },
+  {
+   "id": "f0245",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.whathappened.fyi/books/words-of-radiance/chapter-43-summary (chapter summary); search excerpt: dying Parshendi singing, chapter 65 (chapter summary excerpts)"
+  },
+  {
+   "id": "f0564",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.brandonsanderson.com/blogs/blog/yumi-chapter-five (official chapter preview); https://krenzcreative.org/cosmere/hoid (fan guide)"
+  },
+  {
+   "id": "f0255",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.theoryland.com/intvsresults.php?kwt=nazh (author interviews); https://en.wikipedia.org/wiki/Mistborn:_Secret_History (encyclopedia)"
+  },
+  {
+   "id": "f0392",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://meta.audiosilo.app/works/shadows-of-self/recap (recap); https://en.wikipedia.org/wiki/Shadows_of_Self (encyclopedia)"
+  },
+  {
+   "id": "f0626",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://madscientistbooks.wordpress.com/2015/02/03/sixth-of-the-dusk-brandon-sanderson/ (review); https://summaryhive.com/isles-of-the-emberdark-summary/ (summary)"
+  },
+  {
+   "id": "f0434",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://meta.audiosilo.app/works/the-lost-metal/characters (character list); https://storytellingdb.com/taldain/ (fan guide)"
+  },
+  {
+   "id": "f0671",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://theoryland.com/intvsresults.php?kwt=%27nightblood%27 (author interviews)"
+  },
+  {
+   "id": "f0377",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/ (publisher extract); https://meta.audiosilo.app/works/the-alloy-of-law/recap (recap)"
+  },
+  {
+   "id": "f0025",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue (official chapter)"
+  },
+  {
+   "id": "f0802",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://en.wikipedia.org/wiki/Oathbringer (encyclopedia); https://www.whathappened.fyi/books/oathbringer/chapter-109-summary (chapter summary)"
+  },
+  {
+   "id": "f0111",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.whathappened.fyi/books/oathbringer/chapter-114-summary and chapter-109-summary (chapter summaries)"
+  },
+  {
+   "id": "f0029",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-fifty-eight (official chapter); https://en.wikipedia.org/wiki/Warbreaker (encyclopedia)"
+  },
+  {
+   "id": "f0766",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched page: https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/ (article); https://parapith.weebly.com/book-summaries/mistborn-secret-histories (summary); https://brandonsanderson.com/annotation-mistborn-3-chapter-twenty-seven/ (author annotation)"
+  },
+  {
+   "id": "f0016",
+   "claim": true,
+   "too_early": true,
+   "support": "fetched page: https://www.dalinar.com/9-things-you-missed-in-words-of-radiance/ (fan article)",
+   "note": "Gate is the first chapter of the part (59), but the reply is spread over that part's chapter headings (59 to 75) and the refusal comes at its end; a reader at 59 has only the opening fragment."
+  }
+ ]
+}

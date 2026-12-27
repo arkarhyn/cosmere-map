@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0806",
+   "ok": true,
+   "reason": "Points at the unit's name without telling it; answer explains its terms."
+  },
+  {
+   "id": "f0155",
+   "ok": true,
+   "reason": "Points at the origin statement without naming it; clear answer."
+  },
+  {
+   "id": "f0545",
+   "ok": true,
+   "reason": "Points at a scene; answer explains aether and bond."
+  },
+  {
+   "id": "f0621",
+   "ok": true,
+   "reason": "Points at what is reached for without naming it."
+  },
+  {
+   "id": "f0700",
+   "ok": true,
+   "reason": "Asks for the exception without naming the material."
+  },
+  {
+   "id": "f0523",
+   "ok": true,
+   "reason": "Vague pointer to what shows without words; clear answer."
+  },
+  {
+   "id": "f0332",
+   "ok": true,
+   "reason": "Points at the sums, not the source of the difference."
+  },
+  {
+   "id": "f0455",
+   "ok": true,
+   "reason": "Points at the destination without saying what is there."
+  },
+  {
+   "id": "f0586",
+   "ok": true,
+   "reason": "Names the symptom but not the cause; specific and clear."
+  },
+  {
+   "id": "f0565",
+   "ok": true,
+   "reason": "Points at the counter scene without naming the mechanism."
+  },
+  {
+   "id": "f0307",
+   "ok": true,
+   "reason": "Points at the source of strength without telling it."
+  },
+  {
+   "id": "f0807",
+   "ok": true,
+   "reason": "Points at the condition without stating it; terms explained."
+  },
+  {
+   "id": "f0804",
+   "ok": true,
+   "reason": "Vague, specific pointer; answer explains its terms."
+  },
+  {
+   "id": "f0180",
+   "ok": true,
+   "reason": "Points at a slip of the tongue without revealing it."
+  },
+  {
+   "id": "f0465",
+   "ok": true,
+   "reason": "Asks what the knowledge is for without telling."
+  },
+  {
+   "id": "f0416",
+   "ok": true,
+   "reason": "Points at the two names without saying whom they mirror."
+  },
+  {
+   "id": "f0197",
+   "ok": true,
+   "reason": "Raises the puzzle without the explanation."
+  },
+  {
+   "id": "f0461",
+   "ok": true,
+   "reason": "Points at the essay without naming the force."
+  },
+  {
+   "id": "f0737",
+   "ok": true,
+   "reason": "Specific thing to watch; answer clear."
+  },
+  {
+   "id": "f0831",
+   "ok": true,
+   "reason": "Points at the musician without naming anyone."
+  },
+  {
+   "id": "f0352",
+   "ok": true,
+   "reason": "Points at habits without the conclusion."
+  },
+  {
+   "id": "f0116",
+   "ok": false,
+   "reason": "Answer is cramped and unclear: uses Radiants before explaining it, stacks asides, and its closing 'new one' is muddled; below sample."
+  },
+  {
+   "id": "f0736",
+   "ok": true,
+   "reason": "Asks how the gift became possible without telling."
+  },
+  {
+   "id": "f0739",
+   "ok": true,
+   "reason": "Asks what trips him up without telling."
+  },
+  {
+   "id": "f0417",
+   "ok": true,
+   "reason": "Asks what powers it without telling."
+  },
+  {
+   "id": "f0143",
+   "ok": true,
+   "reason": "Points at behaviour without describing it."
+  },
+  {
+   "id": "f0230",
+   "ok": true,
+   "reason": "Points at who is waiting without naming them."
+  },
+  {
+   "id": "f0810",
+   "ok": true,
+   "reason": "Points at the owner's name without telling why."
+  },
+  {
+   "id": "f0602",
+   "ok": true,
+   "reason": "Asks what kind of being without saying."
+  },
+  {
+   "id": "f0589",
+   "ok": true,
+   "reason": "Points at the answer given without repeating it."
+  },
+  {
+   "id": "f0120",
+   "ok": true,
+   "reason": "Asks which rule without naming it."
+  },
+  {
+   "id": "f0330",
+   "ok": true,
+   "reason": "Asks a question without the explanation; answer long but within limit and clear."
+  },
+  {
+   "id": "f0146",
+   "ok": true,
+   "reason": "Points at the change without naming it; answer clear enough."
+  },
+  {
+   "id": "f0122",
+   "ok": true,
+   "reason": "Points at him without telling what he is."
+  },
+  {
+   "id": "f0605",
+   "ok": false,
+   "reason": "Hint describes the thing itself and why it matters as a place to cross, handing over much of the answer instead of pointing."
+  },
+  {
+   "id": "f0440",
+   "ok": true,
+   "reason": "Points at the leader without naming anyone."
+  },
+  {
+   "id": "f0313",
+   "ok": true,
+   "reason": "Points at a hidden watcher without saying what."
+  },
+  {
+   "id": "f0184",
+   "ok": true,
+   "reason": "Asks what is shown without telling."
+  },
+  {
+   "id": "f0631",
+   "ok": true,
+   "reason": "Points at the essay section without telling."
+  },
+  {
+   "id": "f0303",
+   "ok": true,
+   "reason": "Points at the fight without naming the effect."
+  }
+ ]
+}
