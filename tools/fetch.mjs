@@ -3,7 +3,7 @@
 // node tools/fetch.mjs <url> [...]
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-const DENY = /(^|\.)(coppermind\.net|17thshard\.com|dragonsteelbooks\.com|dragonsteelnexus\.com|kurt-anderson\.com|khanlist\.com|audiobooks4soul\.com|grokipedia\.com|se7en\.ws|reddit\.com|redd\.it)$/i, UA = 'cosmere-map-research/1.0', BOTS = ['*', 'claudebot', 'claude-user', 'claude-web', 'claude-searchbot', 'anthropic-ai', 'cosmere-map-research'];
+const DENY = /(^|\.)(coppermind\.net|17thshard\.com|dragonsteelbooks\.com|dragonsteelnexus\.com|kurt-anderson\.com|khanlist\.com|audiobooks4soul\.com|csclub\.uwaterloo\.ca|grokipedia\.com|se7en\.ws|reddit\.com|redd\.it)$/i, UA = 'cosmere-map-research/1.0', BOTS = ['*', 'claudebot', 'claude-user', 'claude-web', 'claude-searchbot', 'anthropic-ai', 'cosmere-map-research'];
 const dir = new URL('../tmp/pages/', import.meta.url); mkdirSync(dir, { recursive: true });
 // a page that says its text was taken from the wiki is that wiki's text, so it is closed to us too
 const COPY = /(summar(y|ies)|text|article|plot|content|this)[^.\n]{0,40}\b(comes?|is|are|taken|copied|borrowed|adapted)?\s*from:?\s+(the\s+)?coppermind|^[\s\S]{0,1500}\bfrom:? coppermind/i;

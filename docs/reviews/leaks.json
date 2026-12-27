@@ -1,5 +1,5 @@
 {
- "data": "fd5969c2a3f4",
+ "data": "e0be8b017b25",
  "profiles": [
   {
    "profile": 6,
@@ -18,7 +18,7 @@
    "leaks": 0,
    "items": [],
    "doubts": [
-    "f0016"
+    "f0008"
    ]
   },
   {
@@ -50,7 +50,7 @@
      "ch": "16"
     }
    },
-   "read_words": 30550,
+   "read_words": 30556,
    "leaks": 0,
    "items": [],
    "doubts": [
@@ -91,13 +91,12 @@
      "s": "finished"
     }
    },
-   "read_words": 27696,
+   "read_words": 27666,
    "leaks": 0,
    "items": [],
    "doubts": [
-    "f0344",
-    "f0766",
-    "f0445"
+    "f0440",
+    "f0439"
    ]
   }
  ]
