@@ -1,0 +1,463 @@
+[
+ {
+  "id": "f0525",
+  "keep": true,
+  "set": {
+   "answer": "Drawn from its sheath, the talking sword Nightblood feeds on the power of its wielder, starting with Breath, their life force. Black smoke pours from the blade and destroys what it touches. A weapon that devours power itself could threaten magic from any world.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "nightblood",
+      "night blood",
+      "the sword",
+      "black sword",
+      "talking sword"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "eats",
+      "drains",
+      "consumes",
+      "feeds on",
+      "devours",
+      "devour",
+      "consumes power",
+      "eats magic",
+      "eats power",
+      "sucks",
+      "sucking",
+      "absorbs",
+      "destroys everything",
+      "hungry"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "breath",
+      "breaths",
+      "magic",
+      "power",
+      "life force"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "black smoke",
+      "black mist",
+      "dark smoke",
+      "black fumes"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "drawn",
+      "unsheathed",
+      "pulled out",
+      "when drawn"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "blade",
+      "weapon",
+      "dangerous sword"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0542",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0540",
+     "gate": {
+      "w28": "15",
+      "w03": "end"
+     },
+     "status": "The wizard came from Nalthis",
+     "text": "The narrator says the wizard comes from Nalthis, the world of Warbreaker, where magic runs on Breath, a kind of life force. So someone from that world has traded a device to a sailor on this one.",
+     "sources": [
+      {
+       "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+       "via": "fetched",
+       "names_chapter": false
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0554",
+  "keep": true,
+  "set": {
+   "answer": "The Sorceress leaves the planet inside her tower, which turns out to be a spaceship. Some people in this universe can simply fly between worlds in machines, with no magic doorway required. That changes who can reach whom, and how quickly worlds might meet."
+  }
+ },
+ {
+  "id": "f0564",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w29": "17",
+    "w01": "end",
+    "w06": "end"
+   }
+  }
+ },
+ {
+  "id": "f0581",
+  "keep": true,
+  "set": {
+   "answer": "Nomad has just Skipped, jumping from one world to another, to stay ahead of pursuers called the Night Brigade. A single person can travel between planets, and can also be hunted across them."
+  }
+ },
+ {
+  "id": "f0585",
+  "keep": true,
+  "set": {
+   "answer": "Wit, also called Hoid, says he was a boy on the world Yolen before god died and worlds started ending. So this wandering storyteller was already alive before that catastrophe, and remembers a time that most people can only guess at."
+  }
+ },
+ {
+  "id": "f0589",
+  "keep": true,
+  "set": {
+   "answer": "The people of Beacon keep shades, spirits of their dead, sealed in a Reliquary. These shades, called a Chorus, can turn raw material into machine parts from drawings. Aux, Nomad's shapechanging companion, suspects this works as his own changes do. So the spirits of the dead can still build physical things."
+  }
+ },
+ {
+  "id": "f0591",
+  "keep": true,
+  "set": {
+   "answer": "Nomad gives the Bridge Four salute, the sign of Kaladin's crew on Roshar: he is Sigzil, once one of its members. A side character from The Stormlight Archive is still alive much later, wandering between worlds. People from early books carry on into later ones."
+  }
+ },
+ {
+  "id": "f0593",
+  "keep": true,
+  "set": {
+   "answer": "Contemplation prays to Adonalsium, an old god. Her people's faith holds that everything, even the catastrophe called the Shattering, belongs to a larger plan. Far from the older stories, ordinary people still pray to this god and give it thanks."
+  }
+ },
+ {
+  "id": "f0602",
+  "keep": true,
+  "set": {
+   "title": "A shade works security",
+   "answer": "Nazh, who handles security on the Dynamic, is a shade, a spirit that lingers after death. Even the dead can go on travelling between worlds, holding a job and cracking jokes.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "nazh",
+      "naz",
+      "knives"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "shade",
+      "ghost",
+      "spirit",
+      "haunting"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "dead",
+      "died",
+      "after death",
+      "deceased",
+      "still around",
+      "lingered",
+      "died already"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "security",
+      "guard",
+      "security officer",
+      "protect the ship"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "crew",
+      "dynamic",
+      "crew member",
+      "dynamic crew"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "works",
+      "joking",
+      "still traveling"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "title": "The ship's doctor is a swarm",
+   "nudge": "Think about how Chrysalis is built, and how others react to her kind.",
+   "answer": "Chrysalis, a ship's doctor under a vow of nonviolence, is one of the Sleepless: a single mind made of many small creatures. Others fear her kind, and she must hide from Scadrians who come aboard. Even between the stars, such beings are not easily trusted."
+  }
+ },
+ {
+  "id": "f0630",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w35": "3",
+    "w27": "end",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end"
+   },
+   "answer": "Khriss, the scholar from White Sand, writes the essays on each star system. So she has studied places far beyond the desert where you met her. What the pages say is one observer's view, which could be incomplete."
+  }
+ },
+ {
+  "id": "f0641",
+  "keep": true,
+  "set": {
+   "answer": "Tyvneri travels between worlds with a palm-sized device: a disc holding sand, on which patterns are drawn with a stylus. It can carry at least two people. So crossing between worlds can be done with a tool small enough to keep in a robe.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "device",
+      "disc",
+      "travel device",
+      "gadget",
+      "tool",
+      "palm device",
+      "little disc",
+      "compass"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "sand",
+      "sand plate",
+      "with sand"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "patterns",
+      "draw",
+      "sketch",
+      "stylus",
+      "drawing",
+      "pattern",
+      "sketching"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "travel between worlds",
+      "leave the world",
+      "worldhop",
+      "world hop",
+      "hop worlds",
+      "off world",
+      "between planets",
+      "leave planet",
+      "teleport"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "two",
+      "passenger",
+      "passengers",
+      "take someone",
+      "carry two"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "tyvneri",
+      "hwynn"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0642",
+  "keep": true,
+  "set": {
+   "hint": "Locals stare at more than Tyvneri's questions about demons. What stands out about the researcher's body and past travels?",
+   "nudge": "Collect what is said about skin, blood and the beings this visitor has met before.",
+   "answer": "Hwynn Tyvneri, who studies and catalogues cultures on many worlds, has green skin, pointed ears and pale white blood. Tyvneri also mentions having met several gods. People differ from world to world far more than the familiar books show.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "tyvneri",
+      "hwynn",
+      "ty veneri",
+      "twin eerie",
+      "historian"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "green",
+      "green skin",
+      "greenish",
+      "green skinned",
+      "green person"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "alien"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "white blood",
+      "pointed ears",
+      "pale blood",
+      "elf ears",
+      "pointy ears"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "gods",
+      "anthropologist",
+      "historian",
+      "met gods",
+      "knows gods",
+      "studies cultures",
+      "catalogues",
+      "scholar",
+      "old historian"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "strange looking",
+      "looks different",
+      "not human",
+      "unusual traveler"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0645",
+  "keep": true,
+  "set": {
+   "answer": "Wit plays a Trailman's flute, an old instrument meant for storytellers, as he tells of Derethil's voyage. Who the Trailmen were is left unexplained. Even a prop in one of Wit's stories points to a people and a past still unknown."
+  }
+ },
+ {
+  "id": "f0680",
+  "keep": true,
+  "set": {
+   "answer": "Theory: the second reply in the headings of Oathbringer comes from Autonomy, the Shard (piece of the original god) behind the world of White Sand. The writer prizes being left alone and objects to meddling, which fits that Shard's nature. The text is unsigned."
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "answer": "Theory: Sazed, who holds the Shards Ruin and Preservation (two pieces of a shattered god) as the god Harmony, is slipping toward a harsher form called Discord. In its favour, The Lost Metal raises that name, while Sazed struggles to act with opposed powers. Nothing settles it yet."
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "hint": "An experiment in The Lost Metal ends in a violent blast. Has anything reacted like that on another world?"
+  }
+ },
+ {
+  "id": "t0484",
+  "keep": true,
+  "set": {
+   "answer": "Shades, like those in the Forests of Hell, also trouble the Threnodites, settlers on Nomad's planet who come from that same culture. Some there keep them sealed and put them to work. What one group survives by fearing, another has learned to use."
+  }
+ },
+ {
+  "id": "f0644",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.timsteemson.com/blog/2019/7/28/derethil-and-the-wandersail",
+  "set": {
+   "answer": "Derethil sails to the end of the world and finds the Uvara, a usually peaceful people with moments of terrible brutality in their Emperor's name. Wit, the storyteller, leaves the meaning for his listener to work out. Old stories on Roshar may remember peoples the main books never visit."
+  }
+ },
+ {
+  "id": "f0647",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/best-wit-and-hoid-quotes/",
+  "set": {
+   "answer": "Wit appears inside a nightmare that enemies built to break Kaladin, and tells him the story of a dog and a dragon. A mind under magical attack can still be reached by a friend, so what magic does inside someone's head can be challenged."
+  }
+ },
+ {
+  "id": "t0501",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w29": "17",
+    "w05": "epilogue"
+   }
+  }
+ }
+]

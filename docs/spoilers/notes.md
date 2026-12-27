@@ -344,3 +344,10 @@ Points for the second-agent check, by id.
 
 ## f0028
 Marked `only`: two separate searches found no independent source for its key word; the official text of the book is the source.
+
+## Pass 3, g2
+- f0315: the chapter-8 gate now leans on one study-guide search excerpt placing the discovery at chapter 7.
+- f0248: the visitor's identity is inferred from signed art and fan reports of an author statement; wording softened to "appears to be".
+- f0344: the books' novella uses a nickname; that it is the same person rests on combining it with the trilogy (gate includes both).
+- f0232: that the sphere holds the opposite Light rests on in-text evidence and reader analysis.
+- Reactor and Tor pages refused fetches: most Stormlight gates were not re-read at source in this pass.

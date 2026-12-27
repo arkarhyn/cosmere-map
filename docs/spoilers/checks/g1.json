@@ -1,0 +1,209 @@
+[
+ {
+  "id": "f0001",
+  "keep": true,
+  "set": {
+   "answer": "Ten Heralds, deathless champions, held a pact called the Oathpact. Nine of them gave it up and left one to carry it alone. It shows that even legendary champions can tire, lie and quit, and that history may remember them very differently."
+  }
+ },
+ {
+  "id": "t0007",
+  "keep": true,
+  "set": {
+   "answer": "Heralds returned from death again and again to fight, and paid in torment. The Returned come back to be worshipped, and pay by needing a Breath each week. In both books, coming back from death carries a price."
+  }
+ },
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "answer": "Odium names three great powers that matter on Roshar: Odium, Honor and Cultivation. Each is a power far above mortals. So Roshar was never the business of a single god. A world's history can be shaped by several such powers at once."
+  }
+ },
+ {
+  "id": "f0107",
+  "keep": true,
+  "set": {
+   "answer": "Dalinar opens a perpendicularity, a point where three realms join. These are the Physical, Cognitive and Spiritual realms, roughly body, thought and spirit. The opening floods the area with Stormlight, a magical power, and lets people cross over from Shadesmar, the realm of thought. Such points are doorways for travelers between realms."
+  }
+ },
+ {
+  "id": "f0120",
+  "keep": true,
+  "set": {
+   "answer": "Lift can touch Wyndle as if he were solid. Wyndle is her spren, a living idea that mostly exists in Shadesmar, the realm of thought. It seems Lift is partly there herself. So a person can be changed to stand across two realms."
+  }
+ },
+ {
+  "id": "f0141",
+  "keep": true,
+  "set": {
+   "answer": "The speaking cube holds a living ball of light. Wit calls it a seon, a kind of being Shallan has never met. It was shut inside and used to carry messages over great distances. So a living being is being used as a tool, and Wit can name what Shallan cannot."
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "answer": "Roshar has pure tones, and each one belongs to a Shard, a piece of godhood. Two belong to Honor and Cultivation, who made the Sibling, the spren of the tower. The tone of Odium is called an outsider's. So sound is tied to divine power, and magic here works something like physics."
+  }
+ },
+ {
+  "id": "f0149",
+  "keep": true,
+  "set": {
+   "answer": "Taravangian kills Rayse with Szeth's black sword and takes the power called Odium for himself. Odium is a Shard, a piece of godhood, and Rayse was the person holding it. So a god's holder can die and be replaced. The power goes on with a new mind steering it."
+  }
+ },
+ {
+  "id": "f0183",
+  "keep": true,
+  "set": {
+   "answer": "Beyond the physical world and Shadesmar, the realm of thought, lies the Spiritual Realm. It is the deepest layer of reality. There the past can be witnessed, and it is easy to become lost. A layer this deep can keep power hidden for ages."
+  }
+ },
+ {
+  "id": "f0190",
+  "keep": true,
+  "set": {
+   "answer": "The Wind is a spren left over from Adonalsium, the original god that was broken into the Shards. A spren is a living idea. So traces of that first god still live on Roshar, older than Honor, Cultivation or Odium."
+  }
+ },
+ {
+  "id": "t0465",
+  "keep": true,
+  "set": {
+   "answer": "Wit once asked Dalinar about something called Adonalsium. He tells Nomad that he was a boy on Yolen, a distant world, before god died. So Wit is far older than he looks, and his odd questions may reach back to that time."
+  }
+ },
+ {
+  "id": "t0471",
+  "keep": true,
+  "set": {
+   "answer": "Shadesmar near Roshar has ships, ports and traders. Emberdark is a name for the unexplored reaches of Shadesmar, which stretch to other worlds. The sea that the spren sail is just one shore of a far larger road."
+  }
+ },
+ {
+  "id": "f0114",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "end"
+   }
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w16": "end",
+    "w08": "26"
+   }
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "104"
+   }
+  }
+ },
+ {
+  "id": "t0469",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "104",
+    "w31": "prologue"
+   }
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "111",
+    "w08": "108"
+   }
+  }
+ },
+ {
+  "id": "r0956",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "111",
+    "w08": "108",
+    "w35": "4"
+   }
+  }
+ },
+ {
+  "id": "t0511",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "111",
+    "w08": "108",
+    "w30": "7",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "r0100",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w04": "20"
+   }
+  }
+ },
+ {
+  "id": "t0100",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "57",
+    "w06": "113"
+   }
+  }
+ },
+ {
+  "id": "t0443",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "104",
+    "w28": "51"
+   }
+  }
+ },
+ {
+  "id": "t0423",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w01": "end",
+    "w05": "111",
+    "w08": "108"
+   }
+  }
+ }
+]

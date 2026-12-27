@@ -1,0 +1,42 @@
+{
+ "subjects": [
+  {
+   "id": "e0454",
+   "section": "s19"
+  },
+  {
+   "id": "e0417",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "12"
+     },
+     "text": "A curious stranger"
+    }
+   ]
+  },
+  {
+   "id": "e0411",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "epilogue"
+     },
+     "text": "Kelsier, after death"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "40"
+     },
+     "text": "Kelsier, after death"
+    }
+   ]
+  }
+ ]
+}

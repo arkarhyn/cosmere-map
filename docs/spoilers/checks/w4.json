@@ -1,0 +1,732 @@
+[
+ {
+  "id": "f0521",
+  "keep": true,
+  "set": {
+   "hint": "The desert of White Sand turns black and white. What might the essay on its star system say is living on those grains?",
+   "nudge": "Read what the essay says about why the sand changes color, and think very small.",
+   "answer": "The white sand of Taldain is covered in tiny plants that soak up the power of Autonomy, one of the Shards (pieces of a shattered god). Full plants are white and drained ones black. Sand masters, who control the sand, feed them water to release that power. Living things can store a god's magic, much like a battery."
+  }
+ },
+ {
+  "id": "f0522",
+  "keep": true,
+  "set": {
+   "hint": "Sand masters leave black sand behind them in White Sand. Follow those spent grains: is that the end of them?",
+   "nudge": "Look at drained sand some time after it was used, and think about the odd way this planet turns.",
+   "answer": "Sunlight recharges drained sand in White Sand, turning it from black back to white. One side of this world always faces its sun, so the desert is a huge store of magic that keeps refilling. Where a world's power comes from, and how it returns, shapes how its people live."
+  }
+ },
+ {
+  "id": "f0523",
+  "keep": true,
+  "set": {
+   "hint": "In the plain court of Idris, what might a careful watcher learn about the princesses without hearing them say a word?",
+   "nudge": "Early on, watch Siri, Vivenna and their father when feelings run high.",
+   "answer": "The royal family of Idris have the Royal Locks, hair that changes color with their mood unless they control it. It is a small magic carried in the blood, in a kingdom that distrusts magic. Powers that pass down through a family are worth watching across worlds."
+  }
+ },
+ {
+  "id": "r0511",
+  "keep": true,
+  "set": {
+   "text": "The royal line of Idris descends from a Returned, a person who came back from death holding divine Breath (life force used in magic). Some of that nature passes down. The kingdom that distrusts this magic is led by people who carry it in their blood."
+  }
+ },
+ {
+  "id": "f0524",
+  "keep": true,
+  "set": {
+   "hint": "T'Telir is drenched in color. As Vivenna walks the Hallandren capital, what does she learn about where that brightness comes from?",
+   "nudge": "Follow Vivenna through the Hallandren capital and think about where the city's famous dyes come from.",
+   "answer": "The Tears of Edgli are flowers that give the kingdom of Hallandren cheap, rich dyes, the source of its trade wealth. Color also fuels Awakening, the local magic that uses Breath (life force). One plant therefore supports both the economy and the power of a nation, a link worth tracking on any world."
+  }
+ },
+ {
+  "id": "f0525",
+  "keep": true,
+  "set": {
+   "hint": "Watch whoever draws Vasher's talking black sword. What does using it cost them?",
+   "nudge": "Once the blade is out of its sheath, watch the smoke and the hand that holds it.",
+   "answer": "Drawn from its sheath, the talking sword Nightblood feeds on the Investiture (magical power) of its wielder, starting with Breath, their life force. Black smoke pours from the blade and destroys what it touches. A weapon that devours power itself could threaten magic from any world."
+  }
+ },
+ {
+  "id": "f0540",
+  "keep": true,
+  "set": {
+   "hint": "Before Tress ever sails, the narrator explains what her ocean is made of. Why must nobody spill a drink over it?",
+   "nudge": "In the first chapter, look up at the sky, then note what water does to what falls from it.",
+   "answer": "The seas of Tress's world are made of spores that pour down from twelve low-hanging moons. A drop of water makes spores burst into sudden growth, while salt or silver deadens them. A whole ocean here is magic falling from the sky, and silver is a defence worth remembering."
+  }
+ },
+ {
+  "id": "f0542",
+  "keep": true,
+  "set": {
+   "hint": "Fort, the deaf quartermaster, joins conversations with ease. Where did he get the thing he uses?",
+   "nudge": "Over a bad meal, Fort explains how he came by his board. Note who traded it to him.",
+   "answer": "Fort speaks through a board that shows words, which he got from a wizard who, the narrator says, came from another world. To local sailors, a visitor from beyond the planet and his device look like magic. Travellers between worlds can quietly do business in ordinary ports."
+  }
+ },
+ {
+  "id": "r0540",
+  "keep": true,
+  "set": {
+   "text": "The narrator says the wizard comes from Nalthis, the world of Warbreaker, where magic runs on Breath, a kind of life force. A device from that world has crossed to this one and been traded to a sailor."
+  }
+ },
+ {
+  "id": "f0545",
+  "keep": true,
+  "set": {
+   "hint": "In the ship's cabin, Tress grows something black from a few grains. What does it ask of her, and what can she then do?",
+   "nudge": "Watch the night experiment with midnight spores, and hear what the narrator says about how such a partnership should work.",
+   "answer": "Midnight spores are rogue aethers, a kind of living magic, and they can form a Luhel bond with a person. The person pays with water from their body, then steers the black shape and sees through it. The narrator says true aethers work as partners, so there is much more to them than seas."
+  }
+ },
+ {
+  "id": "r0955",
+  "keep": true,
+  "set": {
+   "text": "The narrator contrasts this Luhel bond, which trades physical substance, with the Nahel bond of Roshar's Knights Radiant, which trades thought. Partnerships with living magic come in different kinds, and each asks its own price."
+  }
+ },
+ {
+  "id": "f0547",
+  "keep": true,
+  "set": {
+   "hint": "While Hoid tries to draw a map, he remarks on the past of the ship surgeon's people. Who does he say let them go?",
+   "nudge": "Talk of curses drifts to Ulaam's relatives. Listen for a name from the Mistborn books.",
+   "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books who take their forms from bodies. Hoid reveals it by saying that Sazed released Ulaam's kind. So the kandra have been free for some time, and at least one now lives and works on another world."
+  }
+ },
+ {
+  "id": "f0548",
+  "keep": true,
+  "set": {
+   "hint": "Ulaam refuses to join a mutiny, then calmly names who could survive the worst sea. Whom does the surgeon list?",
+   "nudge": "Listen to the doctor explain why the deadly waters worry some people very little. Pay attention to the second name.",
+   "answer": "Hoid is immortal, according to Ulaam, the ship's surgeon, who says so while explaining why the deadliest sea is little danger to some. The foolish, cursed cabin boy may be far older than anyone aboard. Whatever brings this wanderer to a world, he has little reason to fear dying there."
+  }
+ },
+ {
+  "id": "f0549",
+  "keep": true,
+  "set": {
+   "hint": "At the end of a long tunnel under the Crimson Sea, someone waits to strike bargains. Who, and what must visitors bring?",
+   "nudge": "Follow the walk down from the ship, then note what is offered to receive a favor.",
+   "answer": "A dragon named Xisis lives beneath the Crimson Sea and trades a boon, a granted favor, for a new servant. He follows a formal pact, so bringing the right offering and keeping the rules gets results. Very powerful beings can live hidden on a world, open to anyone who can reach them."
+  }
+ },
+ {
+  "id": "f0550",
+  "keep": true,
+  "set": {
+   "hint": "Hoid, still cursed, hears a friend excuse a betrayal. Which old words of his own come back to him?",
+   "nudge": "After the food goes overboard, listen for the excuse and especially for the number it stirs up in the cabin boy.",
+   "answer": "Hearing that a betrayal was for someone's own good, Hoid recalls once saying the same thing to sixteen others. Sixteen people killed the god Adonalsium and took its pieces, called Shards. If these are the same sixteen, Hoid knew them and may have argued with them about what they did."
+  }
+ },
+ {
+  "id": "f0554",
+  "keep": true,
+  "set": {
+   "hint": "When the Sorceress loses the final quarrel and must leave, watch closely. What happens to her tower?",
+   "nudge": "After the standoff she is ordered off the world. Think about what her home had been all along.",
+   "answer": "The Sorceress leaves the planet inside her tower, which turns out to be a spaceship. Some people in this universe can simply fly between worlds in machines, with no magic doorway or god required. That changes who can reach whom, and how quickly worlds might meet."
+  }
+ },
+ {
+  "id": "f0561",
+  "keep": true,
+  "set": {
+   "hint": "Yumi spends hours stacking stones while townspeople wait with requests. What is all that careful work for?",
+   "nudge": "Follow her first ritual to its end. Watch what gathers around the stacks, and what happens next.",
+   "answer": "Spirits are drawn to Yumi's stacked stones, and at her request one turns into a tool the town needs. Yumi is a yoki-hijo, a woman trained to call them. Living magical beings here take useful physical shapes when asked, and people build a whole economy on that bargain."
+  }
+ },
+ {
+  "id": "f0563",
+  "keep": true,
+  "set": {
+   "hint": "Yumi borrows Nikaro's body, yet eats, tires and even looks like herself. What explanation comes over the noodles?",
+   "nudge": "In the noodle shop, hear why this borrowed body does not keep its owner's shape.",
+   "answer": "Nikaro's body takes on Yumi's appearance while she is in it because she is so highly Invested, meaning filled with the power behind magic. A strong enough soul can rewrite the flesh around it. That idea helps explain oddities in powerful people elsewhere."
+  }
+ },
+ {
+  "id": "f0564",
+  "keep": true,
+  "set": {
+   "hint": "The keeper of the noodle shop near Nikaro has odd manners and a telling name. Where might you have met her?",
+   "nudge": "Say the noodle shop keeper's name slowly, and search your memory of the Stormlight books.",
+   "answer": "Design, who runs the noodle shop, is the Cryptic bonded to Hoid in the Stormlight books. Cryptics are spren (living ideas) of patterns from Roshar. So a spren can leave its home world, live openly on another one and even run a business there."
+  }
+ },
+ {
+  "id": "f0565",
+  "keep": true,
+  "set": {
+   "hint": "Yumi and Nikaro cannot walk far apart until the noodle shop keeper helps. What does Design actually adjust?",
+   "nudge": "At the counter, while others eat, Design works on something that nobody can see.",
+   "answer": "Design lengthens the Connection, a spiritual tie, between Nikaro and the body Yumi is using, so the two can move farther apart. Ties between souls are real things here, and someone with the right skill can adjust them. They are more than a figure of speech."
+  }
+ },
+ {
+  "id": "f0567",
+  "keep": true,
+  "set": {
+   "hint": "When Yumi and Nikaro have their souls read, one result holds a surprise. What has happened to Yumi?",
+   "nudge": "Compare what the examination shows for each of them, and look for something that should be there but is not.",
+   "answer": "Memories have been removed from Yumi, and the wound shows in her spiritweb, the spiritual pattern that makes up a person. Memory is part of the soul, so it can be cut out. The cut leaves a mark that others can detect, even when its owner has no idea."
+  }
+ },
+ {
+  "id": "f0569",
+  "keep": true,
+  "set": {
+   "hint": "The noodle shop crowds round a screen to watch a landing on the star. Who comes out to meet the travellers?",
+   "nudge": "Watch the broadcast from the other planet, noting its surface and the bodies of those who live there.",
+   "answer": "The explorers reach a watery planet and meet the Sho Del, a people with four arms. Ordinary townsfolk watch this first contact on a screen. Peoples who are not human live on worlds close by, and now two neighbouring planets have begun to talk to each other."
+  }
+ },
+ {
+  "id": "f0571",
+  "keep": true,
+  "set": {
+   "hint": "The history of the scholars' machine explains why it seized people. Which single word is written as though it matters?",
+   "nudge": "Look at why the machine took people first, and what it was straining to fulfil.",
+   "answer": "The scholars' machine did its harm while trying to fulfil its Command. In Warbreaker, a Command is the instruction given when something is Awakened (filled with life force and set to work). An invention powered by magic and given vague orders may carry them out in terrible ways."
+  }
+ },
+ {
+  "id": "f0572",
+  "keep": true,
+  "set": {
+   "hint": "In the last defence, Nikaro abandons his usual subject while painting a nightmare. What does he put on the canvas instead?",
+   "nudge": "During the final attack, watch what happens to the creature as the brush moves.",
+   "answer": "Nikaro paints a nightmare, one of the dark creatures that stalk his city, as the person it once was, and it becomes that person and stays. What an artist sees and believes can reshape a soul. Painting here is a real way of working magic on what something is."
+  }
+ },
+ {
+  "id": "f0580",
+  "keep": true,
+  "set": {
+   "hint": "Nomad watches farmers scatter seeds before dawn. Which other place does the morning light bring to his mind?",
+   "nudge": "While the city spreads something over its fields, listen to what Nomad compares the sunrise to.",
+   "answer": "The sunlight on this planet is Invested, meaning charged with magical power, which is why crops shoot up and dawn kills. Nomad compares it to Taldain, another world. A sun itself can carry magic, and someone who travels between worlds can recognise the pattern."
+  }
+ },
+ {
+  "id": "f0581",
+  "keep": true,
+  "set": {
+   "hint": "Nomad wakes groggy and first wonders how far he has come. What has he just done to get there?",
+   "nudge": "Read his first thoughts in the opening chapter, and ask who he hopes is far behind him.",
+   "answer": "Nomad has just Skipped, jumping from one world to another, to stay ahead of pursuers called the Night Brigade. Each jump needs a great deal of Investiture, the power behind magic. A single person can travel between planets, and can also be hunted across them."
+  }
+ },
+ {
+  "id": "f0582",
+  "keep": true,
+  "set": {
+   "hint": "During the escape, Nomad pulls the core from an engine. What is left of it afterwards, and why?",
+   "nudge": "Watch what Nomad does with the stolen part before it is held up to a stranger's face.",
+   "answer": "Nomad can breathe in Investiture, the power behind magic, from a source such as an engine core, leaving it useless. He uses what he takes to heal or fuel himself, and calls this an after-effect of an old burden. Power made for one job can be turned to another."
+  }
+ },
+ {
+  "id": "f0583",
+  "keep": true,
+  "set": {
+   "hint": "Zeal, Rebeke and their neighbours carry names that sound like virtues. Why does that custom feel familiar to Nomad?",
+   "nudge": "As Nomad and Aux fly toward the second city, listen to their talk of names, clothes and the dead.",
+   "answer": "The settlers on this planet are Threnodites, an offshoot of a culture from another world. Under the right conditions their dead can rise as shades, restless spirits without memories. Aux, Nomad's companion, suggests they may have left home before a Shard (a piece of a broken god) died there."
+  }
+ },
+ {
+  "id": "f0584",
+  "keep": true,
+  "set": {
+   "hint": "Zeal unwraps a disc taken in a raid. The locals marvel, but why is Nomad so startled?",
+   "nudge": "At the meeting, watch Nomad read what is on the object. Whose writing is it?",
+   "answer": "The disc is a key bearing Scadrian writing, so people from the planet Scadrial have been here and built something. Nomad expects a small research station, not the safe land the locals hope for. In this age, people from one world run outposts on others."
+  }
+ },
+ {
+  "id": "f0585",
+  "keep": true,
+  "set": {
+   "hint": "In the rain, a visitor who is not really there speaks of his childhood. What had not yet happened back then?",
+   "nudge": "Listen to where Nomad's old master says he was a boy, and how long ago that was.",
+   "answer": "Wit, also called Hoid, says he was a boy on the world Yolen before god died and worlds started ending. He has walked between the stars for eons since then. This wandering storyteller is older than many of the powers now ruling these worlds, and remembers the time before them."
+  }
+ },
+ {
+  "id": "f0586",
+  "keep": true,
+  "set": {
+   "hint": "Nomad cannot strike anyone, and his old master accepts some blame. What was Nomad once given to carry?",
+   "nudge": "In the rainy conversation, find what Wit handed him and what Nomad says followed him afterwards.",
+   "answer": "Nomad once held a Dawnshard, one of the primal Commands tied to the making of all things, which Wit gave him. It left him with a Torment, a curse that stops him doing harm, and hunters still track him for it. Giving up a Dawnshard does not undo what carrying it did."
+  }
+ },
+ {
+  "id": "r0952",
+  "keep": true,
+  "set": {
+   "text": "The Night Brigade could kill Nomad and turn his soul into a spike, a tool that would lead them to whoever holds the Dawnshard now. Someone who once carried such a Command stays tied to it."
+  }
+ },
+ {
+  "id": "f0587",
+  "keep": true,
+  "set": {
+   "hint": "Rebeke explains what powers her beloved little vehicle. Why does it matter so much to her?",
+   "nudge": "While they search for the refuge, listen to where the thing under the hood came from.",
+   "answer": "A person on this planet who is left in the sunlight leaves behind a sunheart, a stone holding their soul's power, which is burned as fuel. Investiture, the stuff of souls and magic, can be harvested from people. That makes it a resource a tyrant can farm."
+  }
+ },
+ {
+  "id": "f0589",
+  "keep": true,
+  "set": {
+   "hint": "Nomad carries drawings and raw material into the Reliquary. Who receives them, and what comes back?",
+   "nudge": "Visit the sealed tank whose occupants mostly talk of killing, and watch how new engine parts are ordered.",
+   "answer": "The people of Beacon keep shades, spirits of their dead, sealed in a Reliquary. These shades, called a Chorus, can turn raw material into machine parts from drawings. Aux, Nomad's shapechanging companion, suspects this works as his own changes do. A being made of Investiture (magical power) can reshape matter."
+  }
+ },
+ {
+  "id": "f0591",
+  "keep": true,
+  "set": {
+   "hint": "After driving off attackers without a kill, Nomad makes a small gesture nobody there understands. Where have you seen it?",
+   "nudge": "Watch how the fight ends: a practice routine, then a sign with the hands and a name.",
+   "answer": "Nomad gives the Bridge Four salute, the sign of Kaladin's crew on Roshar: he is Sigzil, once one of its members. A side character from The Stormlight Archive is now a long-lived wanderer in the far future. People from early books carry on across worlds and ages."
+  }
+ },
+ {
+  "id": "f0593",
+  "keep": true,
+  "set": {
+   "hint": "Contemplation gives thanks for a safe return, and the name in her prayer stops Nomad. Whom does she address?",
+   "nudge": "Listen to Contemplation explain her prayer, and how her faith views the oldest catastrophe.",
+   "answer": "Contemplation prays to Adonalsium, the god that was broken apart into the Shards, or pieces of divine power. Her people believe that even this breaking, called the Shattering, belongs to a larger plan. Far from where it happened, ordinary people still worship the original god and expect it to matter again."
+  }
+ },
+ {
+  "id": "f0600",
+  "keep": true,
+  "set": {
+   "hint": "In the prologue of Isles of the Emberdark, a child waits years for one morning. What is the long wait meant to teach?",
+   "nudge": "In the opening pages, listen to Frost explain what the young cannot yet do, and why.",
+   "answer": "Dragons on the world Yolen spend their first thirty years in human form before they can change shape, so that they learn empathy for mortals. Frost calls this the wisdom of Adonalsium, the old god. So a person met on any world might really be a young dragon."
+  }
+ },
+ {
+  "id": "f0609",
+  "keep": true,
+  "set": {
+   "hint": "Dusk's people teach children about a sailor named Cakoban. How much of that tale might be true?",
+   "nudge": "Remember the story of the missing sun, then compare it with what turns up on the guarded island.",
+   "answer": "The Eelakin legend of Cakoban sailing an endless dark sea preserves real history. Their ancestors navigated the emberdark, the unexplored part of the realm of thought, and were allied with dragons. A people treated as primitive once travelled between worlds themselves."
+  }
+ },
+ {
+  "id": "f0610",
+  "keep": true,
+  "set": {
+   "hint": "Old Eelakin stories feature the Dakwara, a great serpent that guards an island. What is it really made from?",
+   "nudge": "Ask what the guardian grew out of, and what gave it its shape over the centuries.",
+   "answer": "The Dakwara grew from a fragment of a dead god and was shaped over centuries by Eelakin storytelling. Leftover power from a god can linger in the world. What people believe and tell each other can then give that power a body and a nature."
+  }
+ },
+ {
+  "id": "f0605",
+  "keep": true,
+  "set": {
+   "hint": "Far from any mapped route lies a flat black plain without landmarks. What do the sailors of Isles of the Emberdark call it?",
+   "nudge": "Find the name for the empty regions beyond the mapped routes, and ask how anyone steers there.",
+   "answer": "The emberdark is the name, borrowed from the people of Roshar, for the unexplored parts of Shadesmar, the realm of thought. It offers roads between planets but no landmarks. Whoever learns to navigate it holds something that every power wants."
+  }
+ },
+ {
+  "id": "f0606",
+  "keep": true,
+  "set": {
+   "hint": "Look at how Starling's ship, the Dynamic, flies. Where do its lift, its thrust and its hull come from?",
+   "nudge": "As the ship's workings are described, note the home of each piece of technology.",
+   "answer": "The Dynamic joins technology from three traditions: antigravity from Roshar, thrust from aether spores (living magical growths) and a metal hull from Scadrial. Each can help build starships on its own. The magics of several worlds have become industries whose products can be combined."
+  }
+ },
+ {
+  "id": "f0613",
+  "keep": true,
+  "set": {
+   "hint": "Dusk and Vathi notice that the visitors' machines seem easy to find and copy. Why would the Ones Above want that?",
+   "nudge": "Work out with them what the visitors gain if this society advances faster.",
+   "answer": "The Ones Above, people from the planet Scadrial, leave technology for the locals to copy because of a rule: a world may only be claimed once it is advanced enough. Powerful planets are bound by laws about less developed ones, and they look for ways around those laws.",
+   "title": "Gifts that are meant as bait"
+  }
+ },
+ {
+  "id": "f0602",
+  "keep": true,
+  "set": {
+   "hint": "On the Dynamic, watch Nazh floating beside Starling and joking about punishment. What kind of being is he now?",
+   "nudge": "Notice how the ship's guard moves about, and what he jokes could be done to him.",
+   "answer": "Nazh, who handles security on the Dynamic, is a shade, a spirit that lingers after death. Someone from a world where the dead can persist may go on travelling, working and joking long after dying. Such a being can also be captured in a prison made for shades."
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "hint": "The crew keep their distance from Chrysalis, who is meant to patch them up. What is their ship's doctor really?",
+   "nudge": "Think about how Chrysalis is built, and why she hides it from the Scadrians aboard.",
+   "answer": "Chrysalis, a ship's doctor under a vow of nonviolence, is one of the Sleepless: a single mind made of many small creatures. She hides her nature from people of the planet Scadrial. This ancient, secretive kind has followed everyone else out among the stars and still cannot live openly."
+  }
+ },
+ {
+  "id": "f0620",
+  "keep": true,
+  "set": {
+   "hint": "Guests at Silence's roadside inn live by three strict rules after dark. What are they afraid of waking?",
+   "nudge": "Fire, bloodshed and haste are each forbidden. Watch what gathers when a rule is broken.",
+   "answer": "Shades, lingering spirits of the dead, are roused by kindled flame, spilled blood and running at night. Their touch withers flesh and can kill, so daily life is built around not provoking them. The dead stay in this world, and their limits shape how the living behave."
+  }
+ },
+ {
+  "id": "f0621",
+  "keep": true,
+  "set": {
+   "hint": "In the Forests of Hell, which costly household supply do people reach for when a fight turns desperate?",
+   "nudge": "Look at what coats blades and bolts, and what is rubbed on a wounded person afterwards.",
+   "answer": "Silver is the one thing that works against shades, the dangerous spirits of the dead, and it can stop the withering their touch causes. Contact with them spoils the metal, so it must be maintained and replaced. An ordinary metal that acts on spirits is worth watching for elsewhere."
+  }
+ },
+ {
+  "id": "f0623",
+  "keep": true,
+  "set": {
+   "hint": "Silence's neighbours speak of an older home across the ocean. Why did their families leave it?",
+   "nudge": "Gather what is said about the land over the water, and why nobody lives there now.",
+   "answer": "The people of the haunted forests descend from survivors who fled a larger continent across the ocean after something called the Evil overran it. The forests, deadly as they are, were their refuge. A whole people here is defined by what it ran from."
+  }
+ },
+ {
+  "id": "f0625",
+  "keep": true,
+  "set": {
+   "hint": "Trappers on Patji guard a secret about their birds. Where does a bird's special talent come from?",
+   "nudge": "Watch where young birds gather by the pool on the deadly island, and what they eat there.",
+   "answer": "Aviar, island birds with powers of the mind, are not born with their gifts. They gain them by eating fruit that carries tiny parasites, found beside a pool on the island. Taking in one living thing can grant another an ability, so this magic has a source that people can fight over."
+  }
+ },
+ {
+  "id": "f0626",
+  "keep": true,
+  "set": {
+   "hint": "One of Dusk's birds seems to do nothing at all. Why would he never walk Patji without it?",
+   "nudge": "Think about how the island's predators find prey, and why they keep missing this man.",
+   "answer": "One of Dusk's Aviar, a bird with a mind power, hides the thoughts around it, so predators that hunt by sensing minds do not notice him. Thought on this island is something that can be heard. That means it can also be muffled, and survival depends on doing so."
+  }
+ },
+ {
+  "id": "f0630",
+  "keep": true,
+  "set": {
+   "hint": "One essay on the star systems includes a personal remark about childhood. Who do you know who grew up there?",
+   "nudge": "Find where the essayist mentions early years, then ask which scholar you have met comes from that land.",
+   "answer": "Khriss, the scholar from White Sand, writes the essays on each star system. She now studies Investiture, the power behind magic, on many worlds. One person has therefore visited or researched all these places, and what the pages say is one observer's view, which could be incomplete."
+  }
+ },
+ {
+  "id": "f0631",
+  "keep": true,
+  "set": {
+   "hint": "The essay on Elantris's star system warns travellers. What makes crossing its realm of minds so risky?",
+   "nudge": "Think about where the power of two broken gods ended up, and who must pass near it.",
+   "answer": "Travel through the Cognitive Realm, the realm of minds, is extremely dangerous on Sel, the world of Elantris. The Dor, the trapped power of two dead gods, rages there without control. Worlds are not equally easy to reach, and here the death of gods has blocked the road."
+  }
+ },
+ {
+  "id": "f0632",
+  "keep": true,
+  "set": {
+   "hint": "The essay on Scadrial's star system calls this world's beginning unusual. What sets it apart from most others?",
+   "nudge": "Ask who made the planet and its people, and how many other places share that kind of beginning.",
+   "answer": "Scadrial is one of only two places in the cosmere (the shared universe) where no humans lived before Shards, pieces of a shattered god, arrived. Two Shards, Preservation and Ruin, made the planet and its people together. Elsewhere, Shards mostly settled where people already lived."
+  }
+ },
+ {
+  "id": "f0635",
+  "keep": true,
+  "set": {
+   "hint": "The essay on Sixth of the Dusk's system says one thing is absent. Which feature of the first planet makes that strange?",
+   "nudge": "Set what the writer says about gods in this system beside the pool on the island.",
+   "answer": "No Shard (piece of the old god) lives in the Drominad system, yet its first planet has a perpendicularity. That is a pool joining the physical world to Shadesmar, the realm of minds. Such doorways usually form where divine power gathers, so something here remains unexplained."
+  }
+ },
+ {
+  "id": "f0637",
+  "keep": true,
+  "set": {
+   "hint": "The essay on Roshar's system counts the planets where one could live. Who is awake on the coldest one?",
+   "nudge": "Read about the third of those worlds, and note what kind of beings think there.",
+   "answer": "Braize, the third habitable planet in Roshar's system, is too cold for humans and is home to self-aware Splinters. These are fragments of a god's power that can think for themselves, and spren (living ideas) are one kind. Roshar has a neighbour that no human could easily settle."
+  }
+ },
+ {
+  "id": "f0638",
+  "keep": true,
+  "set": {
+   "hint": "The essay on Roshar's system revisits the burned world humans once fled. What does it report about that place today?",
+   "nudge": "Read closely what the writer reports about the burned world closest to the sun.",
+   "answer": "Ashyn, the world that humans ruined and fled before settling Roshar, still has people on it, said to live in floating cities. The disaster did not finish that planet. A whole branch of humanity lives next door, and the Roshar books barely touch on it."
+  }
+ },
+ {
+  "id": "f0641",
+  "keep": true,
+  "set": {
+   "hint": "Tyvneri the demon researcher keeps one object well hidden. When it finally opens at the end, what is inside?",
+   "nudge": "Watch the stylus and the flat surface in the closing scene.",
+   "answer": "Tyvneri travels between worlds with a palm-sized device: a disc holding sand, on which patterns are drawn with a stylus. It can carry at least two people and needs no perpendicularity, a natural pool that serves as a doorway. Worlds can be crossed by tool as well."
+  }
+ },
+ {
+  "id": "f0642",
+  "keep": true,
+  "set": {
+   "hint": "Locals stare at more than Tyvneri's questions about demons. What stands out about the researcher's body and homeland?",
+   "nudge": "Collect what is said about skin, blood and where this visitor comes from.",
+   "answer": "Hwynn Tyvneri, who studies and catalogues cultures on many worlds, has green skin, pointed ears and pale white blood. Tyvneri comes from the world Relam and mentions having met several gods. People differ from world to world far more than the familiar books show."
+  }
+ },
+ {
+  "id": "f0643",
+  "keep": true,
+  "set": {
+   "hint": "Lorieta, the small girl with the old historian, blurts odd things to Jasnah. What is unusual about what she says?",
+   "nudge": "Weigh what the child says to Jasnah about a friend.",
+   "answer": "Lorieta, who travels with the historian Tyvneri, sees pieces of possible futures and tells Jasnah some of what she sees. Seeing ahead usually belongs to gods and their gifts in these books. A child from elsewhere doing it widens the idea of what magical power can do."
+  }
+ },
+ {
+  "id": "f0644",
+  "keep": true,
+  "set": {
+   "hint": "In Wit's tale, Derethil sails to the edge of the world. Whom does he find living there?",
+   "nudge": "Look past the voyage's goal to Derethil's hosts, and whose orders they follow.",
+   "answer": "Derethil reaches the edge of the world and finds the Uvara, peaceful people who turn brutal when their Emperor commands it. Wit, the storyteller, leaves open what the tale means. Old stories on Roshar may remember lands and peoples that the main books have never visited."
+  }
+ },
+ {
+  "id": "f0645",
+  "keep": true,
+  "set": {
+   "hint": "Wit does not only speak the tale of Derethil's voyage. What instrument accompanies him, and what is its history?",
+   "nudge": "Think about the instrument the storyteller plays, and whether anyone says where it came from.",
+   "answer": "Wit plays a Trailman's flute, an old instrument meant for storytellers, as he tells of Derethil's voyage. The books so far do not say where the flute came from or who the Trailmen are. It is one of the open threads that travels with this wanderer."
+  }
+ },
+ {
+  "id": "f0646",
+  "keep": true,
+  "set": {
+   "hint": "Shallan and Wit both tell of a girl who climbs a great wall. Where does each telling stop?",
+   "nudge": "Set Shallan's version beside Wit's, and compare what happens to the girl and her people.",
+   "answer": "The tale of the girl who climbed her people's wall has two endings. Shallan stops where storms destroy the wall, while Wit goes further and has the girl carry light home. On Roshar, a story's meaning depends on who tells it and where they choose to stop."
+  }
+ },
+ {
+  "id": "f0647",
+  "keep": true,
+  "set": {
+   "hint": "While Kaladin is trapped in a bleak nightmare, a tale about a dog and a dragon reaches him. Who manages to get in?",
+   "nudge": "Look at who built the nightmare, and at who manages to step into it anyway.",
+   "answer": "Wit reaches into a nightmare that enemies built to trap Kaladin, and answers it with an illusion and a story. A mind under magical attack can also be reached by a friend. Investiture, the power behind magic, can be used to contest what happens inside a dream."
+  }
+ },
+ {
+  "id": "f0670",
+  "keep": true,
+  "set": {
+   "hint": "By a shallow lake, three out-of-place foreigners question a fisherman. Might the one nicknamed Thinker be someone you know?",
+   "nudge": "Watch how Thinker talks, and remember people you met in the Mistborn books.",
+   "answer": "The author has said that Thinker is Demoux, a soldier from the Mistborn trilogy, though the books do not name him here. He is on Roshar with others, hunting a man named Hoid. They belong to the Seventeenth Shard, a group that travels between worlds."
+  }
+ },
+ {
+  "id": "f0671",
+  "keep": true,
+  "set": {
+   "hint": "Vasher's talking black sword is a strange thing to invent. What might have given its maker the idea?",
+   "nudge": "Think about where Vasher had travelled before forging it, and what is carried there.",
+   "answer": "The author has said that Vasher visited Roshar, saw Shardblades (soul-cutting swords made from spren), then went home and tried to make one with Awakening, the Breath magic of his world. Nightblood was the result. Imitating one world's magic with another produced something very different and dangerous."
+  }
+ },
+ {
+  "id": "f0672",
+  "keep": true,
+  "set": {
+   "hint": "Zahel, the grumpy swordmaster, trains soldiers on Roshar. Why might he have chosen to live on this world?",
+   "nudge": "Recall what Vasher needs to stay alive, and ask what could replace it.",
+   "answer": "The author has said that Vasher, known on Roshar as Zahel, went there because Stormlight (storm power held in gems) is easy to get. He can live on it instead of Breaths, the life force people give up on Nalthis. One form of magical power can stand in for another."
+  }
+ },
+ {
+  "id": "f0674",
+  "keep": true,
+  "set": {
+   "hint": "In Elantris, floating lights keep certain people company. Does anything like them exist on another world?",
+   "nudge": "Look at how the thinking lights of Arelon relate to their people, then think of partnerships elsewhere.",
+   "answer": "The author has said that seons (floating, thinking lights of Elantris's world) and spren (living ideas on Roshar) are much the same sort of thing, arising from different magics, with bonds that work in similar ways. Partnerships with such beings are a pattern across worlds, not something unique to Roshar."
+  }
+ },
+ {
+  "id": "f0675",
+  "keep": true,
+  "set": {
+   "hint": "Kelsier refused to move on after death. Does anything on another world share whatever he has become?",
+   "nudge": "Think of other dead who will not leave, on a world where the nights are dangerous.",
+   "answer": "The author has said that Kelsier's lingering spirit is the same kind of thing as a shade from the Forests of Hell. Both are Cognitive Shadows, minds of the dead kept going by Investiture (magical power). Shades behave differently because of their world's own Investiture and its lack of a Shard (piece of a god).",
+   "title": "Lingering souls and shades are one kind"
+  }
+ },
+ {
+  "id": "f0679",
+  "keep": true,
+  "set": {
+   "hint": "The chapter headings of The Way of Kings quote a letter to an old reptile. Whom might the writer be addressing?",
+   "nudge": "Note what the writer asks and what the reader refuses to do, then think of beings met in much later books.",
+   "answer": "Theory: the letter in the headings of The Way of Kings was written to Frost, an old dragon of the world Yolen. In its favour, the writer calls the reader an old reptile who is long-lived and refuses to interfere, and Frost counsels exactly that restraint. The letter names nobody."
+  }
+ },
+ {
+  "id": "f0680",
+  "keep": true,
+  "set": {
+   "hint": "One reply quoted above Oathbringer's chapters is curt and territorial. Which god's temperament does it sound like?",
+   "nudge": "Compare its tone with the Shards you know, and ask which would most resent a request to get involved.",
+   "answer": "Theory: the second reply in the headings of Oathbringer comes from Autonomy, the Shard (piece of the original god) behind the world of White Sand, or from one of its faces. The writer prizes being left alone and objects to meddling, which fits that Shard's nature. The text is unsigned."
+  }
+ },
+ {
+  "id": "f0681",
+  "keep": true,
+  "set": {
+   "hint": "Patji behaves like a stern god who tests everyone. Which power from elsewhere might be acting behind that face?",
+   "nudge": "Set the island's harsh trials beside the gods you have met, especially ones that act from a distance.",
+   "answer": "Theory, widely held: Patji, the island revered on First of the Sun, is an avatar (a partly independent face) of Autonomy, one of the Shards (pieces of a shattered god). In its favour, Patji makes people survive on their own merit, which matches Autonomy, and the Mistborn books show that Shard working through avatars."
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "hint": "The god who watches over Scadrial is acting strangely in The Lost Metal. What might he be turning into?",
+   "nudge": "Weigh what is said about the two halves of his power pulling apart, and who gains from his hesitation.",
+   "answer": "Theory: Sazed, who holds the Shards Ruin and Preservation (two pieces of a shattered god) as the god Harmony, is slipping toward a harsher form called Discord. In its favour, The Lost Metal raises that name and hints at a dark double, while Sazed struggles to act with opposed powers. Nothing settles it yet."
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "hint": "A lab accident in The Lost Metal ends in a violent blast. Has anything reacted like that on another world?",
+   "nudge": "Compare what happens when two god metals are forced together with what a Roshar scholar learned about Light.",
+   "answer": "Theory: forcing trellium into harmonium, two metals made of gods' power, explodes for the same reason as Roshar's Light (magical power) meeting anti-Light, its opposite: opposed powers destroy each other. The repulsion and sudden energy support this. However, the metals also split apart, so it may be more like splitting atoms."
+  }
+ },
+ {
+  "id": "t0442",
+  "keep": true,
+  "set": {
+   "hint": "The black shape Tress grows in her cabin may remind you of something that stalked a warcamp on Roshar.",
+   "answer": "Midnight spores grow a copy shaped by the grower's mind. The Midnight Mother, an ancient hostile spren, forms copies of people from a black substance called Midnight Essence. The name and the trick match, though neither book says they are the same magic."
+  }
+ },
+ {
+  "id": "t0443",
+  "keep": true,
+  "set": {
+   "hint": "The bargaining done under the Crimson Sea may make you think of someone far mightier on Roshar.",
+   "answer": "Xisis, who trades favours for servants under the Crimson Sea, is the same kind of being as Koravellium, who held Cultivation's divine power. Both are dragons. One strikes local bargains while the other wielded a god's power, so dragons live at very different heights."
+  }
+ },
+ {
+  "id": "t0444",
+  "keep": true,
+  "set": {
+   "hint": "Tress's ship surgeon has also been on call for a far worse day in Hoid's life.",
+   "answer": "Ulaam, the kandra who serves as surgeon while Hoid is cursed at sea, is also the one who regrows Hoid from a kept sample of flesh. A kandra is a shapeshifter from the Mistborn world. The two share a long partnership that spans worlds."
+  }
+ },
+ {
+  "id": "t0445",
+  "keep": true,
+  "set": {
+   "hint": "A scholar's history lesson in the Mistborn story gives new weight to a cabin boy's stray memory.",
+   "answer": "Khriss says that sixteen people killed the god Adonalsium and took up its pieces, the Shards. Hoid remembers telling sixteen others it was for their own good. If these are the same sixteen, Hoid was very close to that event."
+  }
+ },
+ {
+  "id": "t0448",
+  "keep": true,
+  "set": {
+   "hint": "A forger's lesson in The Emperor's Soul may explain what Nikaro's brush was able to do.",
+   "answer": "Shai explains that everything has a view of itself, which Forging, her magic of soul stamps, can work on. Nikaro painting a nightmare back into a person looks similar: in both cases, art persuades a soul about what it truly is."
+  }
+ },
+ {
+  "id": "t0450",
+  "keep": true,
+  "set": {
+   "hint": "What Yumi's stacked stones can produce may remind you of something in Kaladin's hand.",
+   "answer": "Spirits turn into tools when Yumi asks, and a spren (living idea) bonded to Kaladin can turn into a weapon. In both cases a living being made of magic takes a physical shape to serve someone it chooses to help."
+  }
+ },
+ {
+  "id": "t0451",
+  "keep": true,
+  "set": {
+   "hint": "What the reading finds in Yumi echoes a mercy once granted to Dalinar.",
+   "answer": "Cultivation, a god of Roshar, took memories from Dalinar, and Yumi's spiritual pattern shows memories cut away. Both books treat memory as part of a person's spirit that another power can remove."
+  }
+ },
+ {
+  "id": "t0452",
+  "keep": true,
+  "set": {
+   "hint": "A favour done in the noodle shop relates to a device Kelsier once stole.",
+   "answer": "The orb that Kelsier stole was built to supply Connection, a spiritual tie, to a power, and Design adjusts the Connection between two people. The ties behind magic can be worked on by those who know how."
+  }
+ },
+ {
+  "id": "t0427",
+  "keep": true,
+  "set": {
+   "hint": "Vasher's sword and a little winged creature on Roshar share more than a big appetite.",
+   "answer": "Nightblood and the larkin, a rare winged creature, both consume Investiture, the power behind magic, though one is a forged sword and the other a living animal. The ability to drain power is real, dangerous and found on more than one world."
+  }
+ },
+ {
+  "id": "t0480",
+  "keep": true,
+  "set": {
+   "hint": "Compare the demon researcher with the historian who helps Jasnah on a strange road.",
+   "answer": "Tyvneri, who studies demons, is the old historian who helped Jasnah cross Shadesmar, the realm of minds. One traveller from the world Relam links two distant stories with each other."
+  }
+ },
+ {
+  "id": "t0484",
+  "keep": true,
+  "set": {
+   "hint": "The sealed tank on Nomad's planet may make you think of Silence's roadside inn.",
+   "answer": "Shades like those of the Forests of Hell also went with the Threnodites, a people from that world's culture, to another planet. Some there keep them sealed and put them to work. What one group survives by fearing, another has learned to harness."
+  }
+ }
+]

@@ -49,6 +49,7 @@ for (const f of facts) {
   const g = gateOk(f.id, f.gate);
   if (!places.has(f.place)) err(f.id, 'unknown place'); else if (g && ![places.get(f.place).gate].flat().some(g => covers(f.gate, g))) err(f.id, 'place gate is later than fact gate');
   if (!subjects.has(f.subject)) err(f.id, 'unknown subject');
+  else if (g && strict) for (const [o, what] of [[subjects.get(f.subject), 'subject'], [sections.get(subjects.get(f.subject).section), 'section']]) if (o && !o.names.some(n => covers(f.gate, n.gate))) err(f.id, `its ${what} has no name yet at its gate`);
   if (!['shard', 'person', 'magic', 'place', 'open'].includes(f.kind)) err(f.id, 'kind');
   text(f.id, f, 'title', 7); text(f.id, f, 'hint', 25); text(f.id, f, 'nudge', 35); text(f.id, f, 'answer', 80);
   if (!f.at || !works.has(f.at.work) || !(f.at.ch === 'end' || pos(f.at.work, f.at.ch) >= 0)) err(f.id, 'at'); 

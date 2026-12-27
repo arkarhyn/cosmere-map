@@ -1903,7 +1903,7 @@
    "gate": [
     {
      "w01": "end",
-     "w08": "100"
+     "w08": "104"
     },
     {
      "w31": "prologue"
@@ -1957,7 +1957,7 @@
      "gate": {
       "w01": "end",
       "w05": "111",
-      "w08": "104"
+      "w08": "108"
      },
      "text": "Alaswha"
     },
@@ -2567,6 +2567,18 @@
       "w32": "5"
      },
      "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w33": "end"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w34": "end"
+     },
+     "text": "Powers and what fuels them"
     }
    ]
   },
@@ -2772,6 +2784,18 @@
       "w31": "prologue"
      },
      "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w35": "5"
+     },
+     "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w36": "6"
+     },
+     "text": "Other realms"
     }
    ]
   },
@@ -2818,6 +2842,12 @@
     {
      "gate": {
       "w03": "1"
+     },
+     "text": "Peoples and their past"
+    },
+    {
+     "gate": {
+      "w33": "end"
      },
      "text": "Peoples and their past"
     }
@@ -3232,7 +3262,7 @@
      "gate": {
       "w01": "end",
       "w16": "end",
-      "w08": "25"
+      "w08": "26"
      },
      "text": "Felt"
     }
@@ -3258,7 +3288,7 @@
     {
      "gate": {
       "w01": "end",
-      "w08": "100"
+      "w08": "104"
      },
      "text": "Dragons"
     },
@@ -4105,6 +4135,14 @@
       "w21": "epilogue"
      },
      "text": "Kelsier, after death"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "40"
+     },
+     "text": "Kelsier, after death"
     }
    ]
   },
@@ -4199,16 +4237,6 @@
       "w21": "12"
      },
      "text": "A curious stranger"
-    },
-    {
-     "gate": {
-      "w14": "end",
-      "w16": "end",
-      "w27": "end",
-      "w21": "12",
-      "w35": "end"
-     },
-     "text": "Khriss"
     }
    ]
   },
@@ -4386,7 +4414,7 @@
   },
   {
    "id": "e0454",
-   "section": "s04",
+   "section": "s19",
    "names": [
     {
      "gate": {

@@ -21,7 +21,6 @@
     "walked away",
     "gave up",
     "quit",
-    "left",
     "bailed",
     "walked out",
     "deserted",
@@ -37,7 +36,6 @@
     "one man",
     "one of them",
     "left behind",
-    "alone",
     "one guy",
     "one behind",
     "holding it",
@@ -640,7 +638,6 @@
    "any": [
     "words",
     "says the words",
-    "speaks",
     "pledge",
     "means it",
     "commits",
@@ -654,7 +651,6 @@
     "stronger",
     "surge",
     "recite",
-    "saying",
     "declares"
    ]
   },
@@ -1345,7 +1341,6 @@
     "soul",
     "life energy",
     "life",
-    "spirit",
     "essence"
    ]
   },
@@ -1367,7 +1362,6 @@
    "w": 2,
    "any": [
     "colors",
-    "colours",
     "brighter",
     "vivid",
     "sharper senses",
@@ -3076,7 +3070,6 @@
    "any": [
     "tanavast",
     "honor",
-    "refused him",
     "turned on",
     "pushed him away",
     "abandons",
@@ -3178,13 +3171,6 @@
    "w": 1,
    "any": [
     "years"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "time",
-    "clock"
    ]
   }
  ],
@@ -3708,15 +3694,13 @@
     "shadesmar",
     "get places",
     "crossing",
-    "highway",
-    "voyage"
+    "highway"
    ]
   },
   {
    "w": 2,
    "any": [
     "celebrant",
-    "city",
     "port",
     "shades mar"
    ]
@@ -3728,7 +3712,6 @@
     "trade",
     "harbors",
     "docks",
-    "towns",
     "markets"
    ]
   },
@@ -4762,9 +4745,7 @@
   {
    "w": 3,
    "any": [
-    "iyatil",
-    "iya till",
-    "i ya til"
+    "iyatil"
    ]
   },
   {
@@ -6674,7 +6655,6 @@
   {
    "w": 2,
    "any": [
-    "beyond",
     "pass on",
     "move on"
    ]
@@ -6705,8 +6685,7 @@
     "punch",
     "fuzz",
     "instead of dying",
-    "moving on",
-    "the beyond"
+    "moving on"
    ]
   }
  ],
@@ -12812,7 +12791,6 @@
     "sword",
     "ever slaying sword",
     "giant sword",
-    "huge sword",
     "big sword",
     "massive sword"
    ]
@@ -13486,7 +13464,6 @@
   {
    "w": 2,
    "any": [
-    "watered",
     "water makes",
     "adding water",
     "growth",

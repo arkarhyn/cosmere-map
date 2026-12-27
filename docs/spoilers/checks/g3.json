@@ -1,0 +1,154 @@
+[
+ {
+  "id": "f0500",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "Think about the voice telling this tale. Has December ever crossed paths with its owner?",
+   "nudge": "Think back to the people December noticed early on. Watch how the voice telling the tale speaks of one of them.",
+   "answer": "The oddly dressed stranger December noticed at the inn is Hoid, who is telling this tale. Hoid is a storyteller who turns up across the Cosmere, the shared universe of these books. So this fairy tale belongs to that universe, and its narrator played a part in the events.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "hoid",
+      "wit",
+      "wanderer"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "narrator",
+      "storyteller",
+      "who tells the story",
+      "narrating",
+      "telling the story",
+      "telling this",
+      "narrated by",
+      "whos narrating",
+      "fairy tale"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "cosmere",
+      "wider universe",
+      "connected",
+      "same universe",
+      "shared universe",
+      "connected universe",
+      "part of cosmere"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "man at inn",
+      "stranger",
+      "inn"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0504",
+  "keep": true,
+  "set": {
+   "answer": "Amaal warns that complimenting demons feeds them. These beings can be nourished by what people say to them, so even a kind word can be a meal. Across the Cosmere, magical creatures often respond to human thought and feeling."
+  }
+ },
+ {
+  "id": "f0453",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w24": "end"
+   }
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "answer": "Above the city lies a pool of strange liquid. A Hoed, an Elantrian lost to endless pain, is placed in the pool and dissolves away, finally released. So even someone who seemed unable to die has a way out. This strange pool is worth remembering."
+  }
+ },
+ {
+  "id": "f0415",
+  "keep": true,
+  "set": {
+   "answer": "A civilization of masked people lives far to the south of the lands the heroes know. When Harmony remade the world, the south froze, until a mysterious rescuer taught these people to use metalminds (metal that stores traits) and survive. This world has a whole other history."
+  }
+ },
+ {
+  "id": "f0433",
+  "keep": true,
+  "set": {
+   "answer": "Pushing trellium into harmonium, the metals of two rival gods, wrecked the laboratory, because the two repel each other violently. The same effect could be made into a terrible weapon. So the solid power of gods can be turned to destruction."
+  }
+ },
+ {
+  "id": "f0451",
+  "keep": true,
+  "set": {
+   "answer": "Galladon ends questions with \"kolo?\", a habit from the nation of Duladel. In The Way of Kings, one of three foreigners who pay a fisherman to help them find a man called Hoid talks the same way, and is taken to be Galladon. So people from one world can turn up on another."
+  }
+ },
+ {
+  "id": "r0957",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w24": "end",
+    "w01": "I-1",
+    "w28": "end"
+   }
+  }
+ },
+ {
+  "id": "t0409",
+  "keep": true,
+  "set": {
+   "answer": "One of the three foreigners hunting Hoid across the Purelake shares Galladon's way of talking and is taken to be Galladon, of Duladel. So a man from the world of Elantris seems to be working far from home."
+  }
+ },
+ {
+  "id": "t0333",
+  "keep": true,
+  "set": {
+   "answer": "The masked woman among the Ghostbloods, a secret society on Roshar, dresses like the masked people of southern Scadrial, the Mistborn world. The mask is a clue that the ways of one planet's far south may have reached another planet."
+  }
+ },
+ {
+  "id": "t0424",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w08": "end",
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end"
+   }
+  }
+ },
+ {
+  "id": "r0970",
+  "drop": true
+ },
+ {
+  "id": "r0411",
+  "drop": true
+ }
+]

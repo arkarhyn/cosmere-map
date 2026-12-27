@@ -39,3 +39,5 @@ Review round 1 found 2 of 30 gates too early (see `round1/claims.notes.md`); the
 4. If a single detail forces a much later gate, prefer cutting the detail from the text and keeping the earlier gate.
 Never move a gate earlier. Keep at least 100 facts with a named chapter in the whole set, 5 different chapter positions for The Fires of December and 12 The
 Way of Kings facts gated on later Stormlight books. Names of places and subjects (`data/world.json`) need the same check: a name must be known at its own gate.
+5. `node tools/check-data.mjs --names` lists facts whose subject or chronicle section has no name yet at the fact's gate. Fix each in your range: add a neutral,
+   safe name entry with a gate that this fact's gate covers (it must give nothing away), or move the subject to a fitting section. Names later in the list win.

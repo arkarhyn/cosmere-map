@@ -1,0 +1,574 @@
+[
+ {
+  "id": "f0028",
+  "keep": true,
+  "set": {
+   "answer": "Vasher uses the word Investiture for the magical charge that living beings hold, and sorts the things Breath can make or raise into types. It reads like science: there are rules and categories beneath the wonder."
+  }
+ },
+ {
+  "id": "f0102",
+  "keep": true,
+  "set": {
+   "hint": "Above the chapters in Part Two of Oathbringer, a third letter writer sounds gentle and unsure. Have you heard that voice before?",
+   "nudge": "Read the third reply in those headings with the end of The Hero of Ages in mind.",
+   "answer": "The third letter in Oathbringer appears to come from Sazed, a hero of the Mistborn books. He now holds Ruin and Preservation, two Shards (pieces of godhood). His letter discusses events on other worlds. So the great powers of separate series know about each other."
+  }
+ },
+ {
+  "id": "r0433",
+  "keep": true,
+  "set": {
+   "text": "Harmony, as Sazed is now called, is being blinded by another Shard (piece of godhood). He may also be growing weaker as his two powers, Ruin and Preservation, pull against each other. The letter writer has serious troubles at home."
+  }
+ },
+ {
+  "id": "t0103",
+  "keep": true,
+  "set": {
+   "hint": "Set the reply above the chapters of Words of Radiance beside the later letters in Oathbringer.",
+   "answer": "The reply in Words of Radiance was not the only one. A later letter in Oathbringer comes from another writer, who holds two great powers. The sender of the first plea has been asking several godlike beings for help."
+  }
+ },
+ {
+  "id": "t0509",
+  "keep": true,
+  "set": {
+   "hint": "A letter above the Oathbringer chapters and the last pages of The Hero of Ages are worth putting side by side.",
+   "answer": "The writer who answers in the Oathbringer headings holds two great powers. They are the two that Sazed took up at the end of The Hero of Ages. A hero of the Mistborn series is now following events on other worlds."
+  }
+ },
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "hint": "In Oathbringer, a warm, friendly stranger steps into one of Dalinar's visions and wants to talk. Listen to how he sizes up this world.",
+   "nudge": "At the close of Part Two, notice which great powers the speaker says matter on Roshar, and count them.",
+   "answer": "Odium names three great powers that matter on Roshar: Odium, Honor and Cultivation. Each is a Shard, a piece of godhood. So Roshar was never the business of a single god. A world's history can be shaped by several Shards at once."
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "hint": "In an Oathbringer interlude, a passenger named Kaza sails toward Aimia. Notice what she is hiding from those around her.",
+   "nudge": "Follow Kaza between parts. Look at the device she uses, and at her own body.",
+   "answer": "Long use of a Soulcaster slowly turns its user into the things it makes. A Soulcaster is a device that changes one material into another. Kaza is sailing to Aimia, once the source of knowledge about these devices, in search of help. Years of such magic can reshape a person."
+  }
+ },
+ {
+  "id": "f0105",
+  "keep": true,
+  "set": {
+   "hint": "In Oathbringer, Shallan follows reports of strange events deep into Urithiru. What lives down there, and what has it been doing?",
+   "nudge": "Follow Shallan into the heart of the tower near the end of Part One. Watch how the thing behaves, and how she deals with it.",
+   "answer": "A creature deep in the tower city of Urithiru has been watching people and making copies of them. It is Re-Shephir, the Midnight Mother, one of the Unmade. The Unmade are ancient, powerful spren (living ideas) that serve the enemy. Shallan only drives her off, so such beings can be hurt and frightened, yet remain at large."
+  }
+ },
+ {
+  "id": "f0107",
+  "keep": true,
+  "set": {
+   "hint": "At the worst moment of the battle for Thaylen City, Dalinar brings his hands together. Watch what happens to the air.",
+   "answer": "Dalinar opens a perpendicularity, a point where three realms join. These are the Physical, Cognitive and Spiritual realms, roughly body, thought and spirit. The opening floods the area with Stormlight, a magical power, and lets people cross over from Shadesmar, the realm of thought. Such points let travelers skip ordinary distances."
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "hint": "In Oathbringer, a guard captain in Kholinar uses odd sayings and carries an unusual sword. Where did this captain come from?",
+   "answer": "Azure appears to be Vivenna from Warbreaker. She has come to Roshar chasing a man and a weapon that he brought with him. Her sayings about color and her sword training give her away. Travelers between worlds do not only wander: some follow each other across, with unfinished business."
+  }
+ },
+ {
+  "id": "f0111",
+  "keep": true,
+  "set": {
+   "hint": "In Oathbringer, Kaladin, Shallan and Adolin are stranded somewhere strange, far from where they want to be. How do they travel?",
+   "answer": "Shadesmar, the realm of thought, has ships, ports and spren who live and trade there. Spren are living ideas. Travelers can cross Shadesmar to reach far places. That makes it a road between distant points, which matters for anyone who wants to travel far."
+  }
+ },
+ {
+  "id": "t0471",
+  "keep": true,
+  "set": {
+   "hint": "Compare the voyage through Shadesmar in Oathbringer with the travels in Isles of the Emberdark.",
+   "answer": "Shadesmar near Roshar has ships, ports and traders. Emberdark is a Rosharan word for the unexplored reaches of Shadesmar, which stretch to other worlds. The sea that the spren sail is just one shore of a far larger road."
+  }
+ },
+ {
+  "id": "f0114",
+  "keep": true,
+  "set": {
+   "hint": "Near the end of Oathbringer, Moash is given an unusual golden knife. Watch its gem when he uses it.",
+   "nudge": "Follow Moash near the end. Whom does he go to find in the gardens, and what happens to the gem?",
+   "answer": "Moash stabs Jezrien with a golden knife, and its gem appears to capture him. Jezrien, now living as a beggar, is a Herald, one of the deathless champions who should come back after dying. So even the deathless can be held, and someone has made a tool for doing it."
+  }
+ },
+ {
+  "id": "f0116",
+  "keep": true,
+  "set": {
+   "hint": "In the last pages of Oathbringer, Wit searches a damaged palace in Kholinar. What is he looking for?",
+   "answer": "Wit bonds a Cryptic that had been about to bond King Elhokar. A Cryptic is a spren (living idea) made of patterns. The bond makes Wit a Lightweaver, a kind of Radiant (magical knight) who creates illusions. So a man who moves between worlds now holds Roshar's magic too."
+  }
+ },
+ {
+  "id": "t0501",
+  "keep": true,
+  "set": {
+   "hint": "Compare the last pages of Oathbringer with the noodle shop in Yumi and the Nightmare Painter.",
+   "answer": "Wit bonds a Cryptic, a spren of patterns, on Roshar. She is Design, who later runs a noodle shop on the world of Yumi and the Nightmare Painter. So a spren can travel to another world with its partner, keep its own mind and take a job there."
+  }
+ },
+ {
+  "id": "f0120",
+  "keep": true,
+  "set": {
+   "hint": "In Edgedancer, Lift does something with Wyndle on the move that startles him. Which rule does she break?",
+   "answer": "Lift can touch Wyndle as if he were solid. Wyndle is her spren, a living idea that mostly exists in Shadesmar, the realm of thought. It seems Lift is partly there herself, likely because of her visit to the Old Magic, a strange power that grants wishes at a price. So a person can be changed to stand across two realms."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "hint": "Lift has a famous appetite, and Edgedancer keeps returning to it. Is there more to it than hunger?",
+   "nudge": "Compare what Lift can do when she is hungry and after she eats. Ask where her power is coming from.",
+   "answer": "Lift can turn food into Stormlight inside her own body. Stormlight is the magical power that others must draw from gems. Her ability is rare, perhaps unique. It shows that the fuel for magic can be made in other ways, and that a special magical gift can change the usual rules."
+  }
+ },
+ {
+  "id": "f0122",
+  "keep": true,
+  "set": {
+   "hint": "During the storm in Edgedancer, Lift meets a very polite old man beside two bodies. Take a close look at him.",
+   "nudge": "Watch the old man closely as he talks with Lift, especially his skin.",
+   "answer": "Arclo is one of the Sleepless: a single mind made of many small creatures, shaped to look like a man. He says others like him exist and once knew the Radiants, Roshar's oath-bound knights. So old, hidden peoples are watching events, and they can disguise what they are."
+  }
+ },
+ {
+  "id": "t0470",
+  "keep": true,
+  "set": {
+   "hint": "Compare the polite old man Lift meets in Edgedancer with the ship's doctor in Isles of the Emberdark.",
+   "answer": "Arclo and Chrysalis are each a single mind made of many small creatures. The same old people who kept quiet watch on Roshar later live and work among travelers between the stars."
+  }
+ },
+ {
+  "id": "f0141",
+  "keep": true,
+  "set": {
+   "hint": "Near the end of Rhythm of War, Shallan takes a closer look at the talking cube from Mraize.",
+   "nudge": "Watch what happens when Shallan lifts the top off the cube, and what Wit calls the thing she finds.",
+   "answer": "The speaking cube holds a living ball of light. Wit calls it a seon, a kind of being Shallan has never met. It was shut inside and used to carry messages over great distances. So beings from other worlds are being brought to Roshar and used as tools."
+  }
+ },
+ {
+  "id": "r0430",
+  "keep": true,
+  "set": {
+   "text": "In Elendel, a city in the Mistborn books, the Ghostbloods (a secret society) also speak with their leader through a being of this kind. The same living messengers serve on more than one world."
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Mraize lets Shallan see the long game of the Ghostbloods. What do they want that they cannot yet do?",
+   "answer": "The Ghostbloods, a secret society, want to carry Stormlight, a magical power kept in gems, to other worlds. Keeping it in a gem is only half the problem. Investiture, the power behind magic, is tied to its own land by a spiritual link called Connection. Moving magic between worlds would be a huge prize."
+  }
+ },
+ {
+  "id": "r0432",
+  "keep": true,
+  "set": {
+   "text": "In Elendel, Ghostblood agents carry jars of liquid Investiture (magical power). One kind is purified Dor, the power from the world of Elantris. So at least some kinds of power can be moved between worlds."
+  }
+ },
+ {
+  "id": "r0580",
+  "keep": true,
+  "set": {
+   "text": "Far in the future, Scadrians, people from a distant world, keep a jar of Dor on another planet. Dor is purified power from the world of Elantris. By then, at least some Investiture (magical power) can be carried between worlds."
+  }
+ },
+ {
+  "id": "t0503",
+  "keep": true,
+  "set": {
+   "hint": "Compare what Mraize wants in Rhythm of War with something Moonlight carries in The Lost Metal.",
+   "answer": "The Ghostbloods want to move magical power off Roshar, but its spiritual tie to home gets in the way. Moonlight carries bottled Dor, the power from the world of Elantris, far from its source. What cannot yet be done with Stormlight has already been done with Dor."
+  }
+ },
+ {
+  "id": "f0143",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Raboniel sends Navani something to help with her experiments. Look closely at how it behaves.",
+   "answer": "A black sand can measure the strength of magical power. It turns white near Stormlight, the power stored in gems, and changes faster when the power is stronger. No known Rosharan craft makes such a tool. That raises the question of where this useful material came from."
+  }
+ },
+ {
+  "id": "r0140",
+  "keep": true,
+  "set": {
+   "text": "This is sand from the world of White Sand. There too it changes color as power drains out of it or returns. A material from another planet has reached Roshar and ended up on a scholar's table."
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, the Sibling teaches Navani about certain special notes. Ask where each one comes from.",
+   "nudge": "Navani and the Sibling discuss pure tones. Notice what each tone is linked to, and which one is treated as foreign.",
+   "answer": "Roshar has pure tones, and each one belongs to a Shard, a piece of godhood. Two belong to Honor and Cultivation, who made the Sibling, the spren of the tower. The tone of Odium is called an outsider's. Sound can be used to find and handle a god's power, so magic here works something like physics."
+  }
+ },
+ {
+  "id": "f0146",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Navani and Raboniel keep working at one stubborn experiment. What finally makes it succeed?",
+   "nudge": "Watch the two of them over a waiting gemstone. Listen to what each one does.",
+   "answer": "Stormlight and Voidlight, glowing powers from two rival gods, can be blended to fill one gem. The trick is to sing the rhythms of Honor and Odium in harmony. Those two are Shards, pieces of godhood. So divine powers can be joined as well as set against each other."
+  }
+ },
+ {
+  "id": "f0149",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Odium pulls a dying Taravangian aside to gloat. Notice what else comes along.",
+   "nudge": "Watch what Taravangian brings with him into that meeting, and what he does with it.",
+   "answer": "Taravangian kills Rayse with Szeth's black sword and takes the power called Odium for himself. Odium is a Shard, a piece of godhood, and Rayse was its Vessel, the person holding it. So a god's holder can die and be replaced. The power goes on with a new mind steering it."
+  }
+ },
+ {
+  "id": "f0150",
+  "keep": true,
+  "set": {
+   "hint": "In the epilogue of Rhythm of War, Wit has a visitor. Compare what happens with what Wit knows afterward.",
+   "answer": "Wit stores some of his memories in Breaths, the life force that people trade in Warbreaker. The new holder of Odium, a godlike power, tampers with them to hide what passed between the two. So one world's magic can serve as extra memory on another, and even Wit can be outplayed."
+  }
+ },
+ {
+  "id": "t0110",
+  "keep": true,
+  "set": {
+   "hint": "Think of what the people of Hallandren give away, and of what Wit relies on in the epilogue of Rhythm of War.",
+   "answer": "A Breath is a share of life force that people in Hallandren can give away. Wit uses Breaths on Roshar to hold memories. So a power from one world keeps working on another, and can serve purposes that its homeland never showed."
+  }
+ },
+ {
+  "id": "f0153",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Ishar flees and Dalinar's group looks around what he left behind. What have they found?",
+   "answer": "Ishar has been dragging spren into the physical world, where they grow bodies and die. Ishar is a Herald, one of the ancient champions of the Almighty, Roshar's God. Spren are living ideas that normally have no flesh here. So the border between thought and matter can be forced, which hints at what else might cross."
+  }
+ },
+ {
+  "id": "f0154",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Dalinar and Odium bargain over a contest of champions. Ask what keeps either side honest.",
+   "answer": "Odium agrees to a contest of champions and says he cannot break his word. Odium is a Shard, a piece of godhood, and a Shard is bound by the agreements it makes. So careful wording can limit a being that no army could. Any loophole in such a deal matters enormously."
+  }
+ },
+ {
+  "id": "f0155",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, the voice in the tower tells Navani about itself. Listen to where it says it came from.",
+   "answer": "The Sibling, the great spren of the tower city Urithiru, is the child of Honor and Cultivation. A spren is a living idea, and Honor and Cultivation are Shards, pieces of godhood. So two Shards can work together to make a new being. Gods in these books can create a family, not only fight."
+  }
+ },
+ {
+  "id": "f0165",
+  "keep": true,
+  "set": {
+   "hint": "In Dawnshard, Rysn's small winged pet is unwell. Why might certain secretive watchers care so much about such an animal?",
+   "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the magical power stored in gems. The Sleepless, a secretive old people, value larkin and their giant relatives as guardians. An animal that drains magical power can stop those who arrive wielding it."
+  }
+ },
+ {
+  "id": "f0168",
+  "keep": true,
+  "set": {
+   "hint": "In Dawnshard, Rysn and Cord reach a cavern beneath Akinah. Take time over what decorates it.",
+   "answer": "A mural beneath the lost city of Akinah records the Shattering of Adonalsium. This was the breaking of one original godlike power into the Shards, the pieces of godhood. Someone on Roshar thought it worth painting. Events older than any kingdom can survive in art long after people forget their meaning."
+  }
+ },
+ {
+  "id": "t0504",
+  "keep": true,
+  "set": {
+   "hint": "Put the mural under Akinah beside what Khriss teaches in Mistborn: Secret History.",
+   "answer": "The mural in Akinah shows the Shattering, the breaking of the god Adonalsium. Khriss explains it: sixteen people killed that god, and each took a Shard, a piece of its power. Art on Roshar and a lesson given far away describe one event."
+  }
+ },
+ {
+  "id": "t0114",
+  "keep": true,
+  "set": {
+   "hint": "The jester's odd question at a feast and a painted wall in Dawnshard are worth putting side by side.",
+   "answer": "The word Wit once asked Dalinar about, Adonalsium, names an original godlike power. A mural under Akinah shows it breaking into the Shards (pieces of godhood). So Wit was asking about something tied to the very origin of the Shards."
+  }
+ },
+ {
+  "id": "f0169",
+  "keep": true,
+  "set": {
+   "hint": "In Dawnshard, Nikli explains why the thing under Akinah is guarded so fiercely. Listen to what it once did.",
+   "answer": "Dawnshards are four primal Commands, orders so basic that they helped create all things. They were later used to undo Adonalsium, the original godlike power that became the Shards (pieces of godhood). So something exists that can harm even a god. That is why its guardians hide it and why others would hunt it."
+  }
+ },
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "hint": "In Dawnshard, Rysn must strike a hard bargain with Nikli before sailing home. What exactly is Nikli protecting?",
+   "answer": "Rysn has not just picked up a Dawnshard: Rysn now is the Dawnshard. A Dawnshard is one of four primal Commands, orders that helped create all things. Its guardians accept this hiding place on conditions, including that Rysn never become a Radiant (magical knight). So a world-changing power can live in an ordinary mind."
+  }
+ },
+ {
+  "id": "t0460",
+  "keep": true,
+  "set": {
+   "hint": "Compare the bargain Rysn makes under Akinah with the troubles that follow Nomad.",
+   "answer": "A Dawnshard, a primal Command, does not just sit inside its bearer: it changes them. Rysn accepts one under strict conditions. Nomad carried one too, and was left hunted and unable to harm others. The marks can last after the Command itself is gone."
+  }
+ },
+ {
+  "id": "f0180",
+  "keep": true,
+  "set": {
+   "hint": "In the prologue of Wind and Truth, Gavilar talks of the help he has. Who is doing his research?",
+   "nudge": "Listen to what Gavilar says about his researcher, and where that person belongs.",
+   "answer": "Gavilar, the old king, keeps a scholar who comes from another world and belongs to neither secret society. So visitors from elsewhere are not only watching events on Roshar. Their knowledge was helping a king experiment with strange powers before the war even began."
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, Shallan finds a face from Dalinar's camp at a secret gathering. Look twice at who it is.",
+   "answer": "Felt, a soldier and scout from Dalinar's camp, is a spy for the Ghostbloods, a secret society. He is the same Felt who served in the Mistborn trilogy, so he has crossed between worlds. The Ghostbloods quietly place people from elsewhere inside the households that matter."
+  }
+ },
+ {
+  "id": "f0183",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, Wit warns Dalinar before a very unusual journey. Where is Dalinar going, and what could go wrong?",
+   "answer": "Beyond the physical world and Shadesmar, the realm of thought, lies the Spiritual Realm. It is the deepest layer of reality. There the past can be witnessed, and it is easy to become lost. All worlds rest on these layers, so power hidden there can stay hidden for ages."
+  }
+ },
+ {
+  "id": "f0184",
+  "keep": true,
+  "set": {
+   "hint": "In a Wind and Truth interlude, Cultivation shows the new Odium something far beyond Roshar. What does he notice?",
+   "answer": "Most of the other Shards are paying Roshar no attention. Shards are the great divine powers spread across the cosmere, the universe of these books. Cultivation shows them to Odium, and some are still hurt from old fights with Odium. Their neglect of Roshar leaves him an opening."
+  }
+ },
+ {
+  "id": "r0184",
+  "keep": true,
+  "set": {
+   "text": "Once Cultivation is gone, Odium finds that the other Shards, the great divine powers, have turned their attention to him."
+  }
+ },
+ {
+  "id": "t0122",
+  "keep": true,
+  "set": {
+   "hint": "Set the letter in The Way of Kings beside what Cultivation shows Odium in Wind and Truth.",
+   "answer": "The old letter urged someone to stop standing aside. Much later, Cultivation shows that the other Shards, the great divine powers, are still mostly leaving Roshar alone."
+  }
+ },
+ {
+  "id": "f0185",
+  "keep": true,
+  "set": {
+   "hint": "In a Wind and Truth interlude, something is done about Moash's blindness. Does the method remind you of anything?",
+   "answer": "Crystal spikes driven into Moash's eyes let him see Investiture, the raw power behind magic. This closely resembles Hemalurgy, the spike magic of Mistborn, which creates the eyeless Inquisitors. So a technique known from one world seems to be turning up on another."
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, Honor's old memories show a woman arriving to join him. Watch for small remarks about what she is.",
+   "answer": "Koravellium Avast, who holds Cultivation, is a dragon who came from another world. Cultivation is a Shard, one of the pieces of divine power. Dragons are people in the cosmere, the universe of these books, and at least one became a god. That changes how to picture the gods here."
+  }
+ },
+ {
+  "id": "t0469",
+  "keep": true,
+  "set": {
+   "hint": "Compare the arrival in Honor's old memories with the opening of Isles of the Emberdark.",
+   "answer": "Cultivation's holder, Koravellium Avast, is a dragon from another world. The prologue on Yolen shows how dragons grow: they spend decades as humans first and learn empathy. A dragon who takes a Shard, a piece of godhood, likely carries that upbringing along."
+  }
+ },
+ {
+  "id": "f0188",
+  "keep": true,
+  "set": {
+   "hint": "In a late Wind and Truth interlude, a child in her mother's shop learns that it is time to go. Go where?",
+   "answer": "The Iriali move from world to world on what they call the Long Trail. They travel from one Land to the next, hoping at last to rejoin the One, their god. Now they are setting out again. So a whole people treats worlds as stages of one journey, and Roshar is just a stop."
+  }
+ },
+ {
+  "id": "f0189",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, Rysn goes to a meeting and something inside her stirs. Watch who has just walked in.",
+   "answer": "Hoid and Rysn each hold a Dawnshard, and the two pull toward each other when brought close. Dawnshards are primal Commands tied to the breaking of the god Adonalsium. These two nearly join, which is meant never to happen. So these relics are rare and still moving through the worlds."
+  }
+ },
+ {
+  "id": "r0951",
+  "keep": true,
+  "set": {
+   "text": "Hoid hands his Dawnshard to Sigzil, who is sent away through Shadesmar, the realm of thought, to keep it from Odium. These primal Commands can be passed on, and holding one makes the bearer a target."
+  }
+ },
+ {
+  "id": "t0505",
+  "keep": true,
+  "set": {
+   "hint": "Compare Sigzil's departure in Wind and Truth with the man on the run in The Sunlit Man.",
+   "answer": "Near the end of Wind and Truth, Hoid passes a Dawnshard, one of the primal Commands, to Sigzil. In The Sunlit Man, Sigzil goes by Nomad. He has given the Dawnshard up, but still suffers its after effects and is still hunted for it."
+  }
+ },
+ {
+  "id": "f0190",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, Wit gives Kaladin a flute lesson. Pay attention to what comes back after Kaladin plays.",
+   "answer": "The Wind is a spren left over from Adonalsium, the original god that was broken into the Shards. The Stone and the Night are others like it. A spren is a living idea. So traces of that first god still live on Roshar, older than Honor, Cultivation or Odium."
+  }
+ },
+ {
+  "id": "t0123",
+  "keep": true,
+  "set": {
+   "hint": "Set the flute lesson in Wind and Truth beside the wall under Akinah.",
+   "answer": "Both lead back to Adonalsium, the original god. It was broken into the Shards, the pieces of godhood, and traces of it remain in the Wind, an ancient spren on Roshar."
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, one of the old memories shows Honor paying a call on Rayse. Listen to Rayse brag.",
+   "nudge": "Honor goes to call on Rayse. Listen to what Rayse says he has already done.",
+   "answer": "Rayse, who holds Odium, tells Honor that he has eliminated Ambition. Odium and Ambition are both Shards, pieces of an original godlike power. So Odium's attacks on other gods began before the wars on Roshar, and the damage lies out among other worlds."
+  }
+ },
+ {
+  "id": "r0956",
+  "keep": true,
+  "set": {
+   "text": "The fight happened in the Threnodite star system, far from Roshar. Power torn from Ambition twisted its planets and people. The final splintering, or breaking apart, of Ambition happened elsewhere."
+  }
+ },
+ {
+  "id": "t0511",
+  "keep": true,
+  "set": {
+   "hint": "Set Rayse's boast to Honor beside the history of the settlers in The Sunlit Man.",
+   "answer": "Rayse says he has eliminated Ambition, another Shard (piece of the original god). Odium and Ambition fought in the star system of Threnody. The settlers in The Sunlit Man come from the culture of that place. One god's attack marked a whole people."
+  }
+ },
+ {
+  "id": "f0193",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, the last of Honor's memories shows the downfall of Tanavast. Ask who abandons whom.",
+   "nudge": "Watch what Tanavast's own power does, and where a piece of him ends up.",
+   "answer": "The power of Honor rejects Tanavast, the person who held it. It takes part of his soul and memories into the Stormfather, the great spren of the storms that sweep Roshar. So a Shard, a piece of godhood, is not a mere tool. It has its own will and can refuse its holder."
+  }
+ },
+ {
+  "id": "t0124",
+  "keep": true,
+  "set": {
+   "hint": "Watch Honor's last memory in Wind and Truth, and remember who accepted Dalinar's oaths.",
+   "answer": "The Stormfather who bonds Dalinar holds what the power of Honor took from Tanavast, its former holder. That is why part of a dead god's memories lives on in a spren, a living idea."
+  }
+ },
+ {
+  "id": "t0510",
+  "keep": true,
+  "set": {
+   "hint": "Set Honor's last memory beside Kelsier's struggle in Mistborn: Secret History.",
+   "answer": "Honor's power rejects Tanavast, and Preservation will not let Kelsier destroy. In both cases the Shard (a piece of the original god) has a nature of its own. Holding a god's power is not the same as commanding it."
+  }
+ },
+ {
+  "id": "f0195",
+  "keep": true,
+  "set": {
+   "hint": "In the closing chapters of Wind and Truth, Odium begins to go by another name. Ask why.",
+   "answer": "The powers of Honor and Odium are joined in one holder, now called Retribution. Honor and Odium are Shards, pieces of godhood. So Shards can combine into a new god with a new nature. One this strong is a danger to more than Roshar."
+  }
+ },
+ {
+  "id": "r0186",
+  "keep": true,
+  "set": {
+   "text": "Retribution is not the only joined god. Harmony, in Mistborn, also holds two Shards at once. So combining divine powers can happen on more than one world."
+  }
+ },
+ {
+  "id": "t0508",
+  "keep": true,
+  "set": {
+   "hint": "Think about how Wind and Truth ends for Hoid, then about where he turns up in The Fires of December.",
+   "answer": "Once Honor and Odium are joined as Retribution, Hoid needs allies. By the close of Wind and Truth, he means to find Valor, one of the sixteen Shards (pieces of the original god). In The Fires of December, he has gone looking."
+  }
+ },
+ {
+  "id": "t0100",
+  "keep": true,
+  "set": {
+   "hint": "Compare the letter above the chapters in The Way of Kings with Dalinar's friendly visitor in Oathbringer.",
+   "answer": "The old letter warned about Rayse and the dreadful power he holds. In Dalinar's vision that power, Odium, speaks for himself, and politely. So the being in the warning can sound entirely reasonable."
+  }
+ },
+ {
+  "id": "t0102",
+  "keep": true,
+  "set": {
+   "hint": "Compare the sword teacher in the warcamps with the guard captain in Kholinar.",
+   "answer": "The sword teacher Zahel and the guard captain Azure both seem to come from Warbreaker. In that book, one taught the other. Their story did not end there."
+  }
+ },
+ {
+  "id": "t0111",
+  "keep": true,
+  "set": {
+   "hint": "Think about Szeth's black sword, then about the dying man that Odium pulls aside.",
+   "answer": "The black sword from the world of Warbreaker is what kills the holder of Odium, one of the Shards (pieces of godhood). A thing made with one world's magic can kill the holder of a god's power on another."
+  }
+ },
+ {
+  "id": "t0112",
+  "keep": true,
+  "set": {
+   "hint": "Set the Almighty's last message beside the end of Rhythm of War.",
+   "answer": "Odium killed the Almighty, the god of Roshar. Now Rayse, who held Odium, has been killed too. Even godlike beings can die, although the power of Odium lives on in a new holder."
+  }
+ },
+ {
+  "id": "t0465",
+  "keep": true,
+  "set": {
+   "hint": "Set Wit's odd word at the king's feast beside what he tells Nomad in The Sunlit Man.",
+   "answer": "Wit once asked Dalinar about Adonalsium, an original godlike power. He tells Nomad he was a boy on Yolen, a distant world, while that god still lived. So the word is not just scholarship to Wit: it belongs to a time he lived through."
+  }
+ }
+]

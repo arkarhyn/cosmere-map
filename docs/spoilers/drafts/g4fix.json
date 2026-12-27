@@ -1,0 +1,40 @@
+{
+ "addNames": {
+  "s01": [
+   {
+    "gate": {
+     "w33": "end"
+    },
+    "text": "Powers and what fuels them"
+   },
+   {
+    "gate": {
+     "w34": "end"
+    },
+    "text": "Powers and what fuels them"
+   }
+  ],
+  "s19": [
+   {
+    "gate": {
+     "w33": "end"
+    },
+    "text": "Peoples and their past"
+   }
+  ],
+  "s04": [
+   {
+    "gate": {
+     "w35": "5"
+    },
+    "text": "Other realms"
+   },
+   {
+    "gate": {
+     "w36": "6"
+    },
+    "text": "Other realms"
+   }
+  ]
+ }
+}
