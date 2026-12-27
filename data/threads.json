@@ -1337,37 +1337,6 @@
   }
  },
  {
-  "id": "t0448",
-  "a": "f0572",
-  "b": "f0469",
-  "gate": {
-   "w26": "12",
-   "w29": "end"
-  },
-  "title": "Seeing what a thing is",
-  "hint": "A forger's lesson in The Emperor's Soul may explain what a brush can do to a nightmare.",
-  "answer": "Shai explains that everything has a view of itself, which Forging, her magic of soul stamps, can work on. A painting that gives a nightmare back its human shape looks similar: in both cases, art persuades a soul about what it truly is.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.supersummary.com/yumi-and-the-nightmare-painter/summary",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter"
-  }
- },
- {
   "id": "t0450",
   "a": "f0561",
   "b": "f0018",
@@ -1444,7 +1413,7 @@
   },
   "title": "Ties that can be engineered",
   "hint": "A favour done in the noodle shop relates to a device Kelsier once stole.",
-  "answer": "The orb that Kelsier stole was built to supply Connection, a spiritual tie, to a power, and Design adjusts the Connection between two people. The ties behind magic can be worked on by those who know how.",
+  "answer": "The orb that Kelsier stole was built to supply Connection, a spiritual tie, to a god's power, and Design lengthens the Connection between Nikaro and the body Yumi is using. The ties behind magic can be worked on by those who know how.",
   "class": "book",
   "sources": [
    {
@@ -1462,7 +1431,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Noodle_Pupil"
+   "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/"
   }
  },
  {
@@ -1753,7 +1722,7 @@
    "w31": "end"
   },
   "title": "Living magic, from partner to engine",
-  "hint": "Consider what one quiet passenger on a train carries, then what pushes a much later ship.",
+  "hint": "Consider what one companion carries in The Lost Metal, then what pushes a much later ship.",
   "answer": "TwinSoul is bonded to a bud of an aether, a living thing older than the Mistborn world. The Dynamic, a later spaceship, gets its thrust from aether spores (living growths). So one kind of living magic serves as a personal partner and drives a spaceship.",
   "class": "book",
   "sources": [
@@ -1772,8 +1741,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
-   "only": true
+   "url": "https://coppermind.net/wiki/Aetherbound"
   }
  },
  {
@@ -2801,7 +2769,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
   }
  },
  {

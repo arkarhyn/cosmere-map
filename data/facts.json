@@ -530,7 +530,7 @@
      "w08": "124"
     },
     "status": "The fuller reason comes to light",
-    "text": "A vision shows more of what broke the knights. Imprisoning an ancient spren, Ba-Ado-Mishram, did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a vision of a destroyed world.",
+    "text": "A vision shows more of what broke the knights. Imprisoning Ba-Ado-Mishram, an ancient spren (living idea), did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a vision of a destroyed world.",
     "sources": [
      {
       "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
@@ -1546,7 +1546,7 @@
   "title": "Something living inside the cube",
   "hint": "Near the end of Rhythm of War, Shallan takes a closer look at the talking cube from Mraize.",
   "nudge": "Watch what happens when Shallan lifts the top off the cube, and what Wit calls the thing she finds.",
-  "answer": "A living being can be shut in a box and used as a tool. The talking cube holds a living ball of light that Wit calls a seon. The seon was shut inside to carry messages over great distances.",
+  "answer": "The talking cube holds a living ball of light that Wit calls a seon, shut inside to carry messages over great distances. So a living being can be boxed up and used as a tool.",
   "class": "book",
   "sources": [
    {
@@ -1814,7 +1814,7 @@
   "kind": "magic",
   "title": "The gods have their own notes",
   "hint": "In Rhythm of War, the Sibling teaches Navani about certain special notes. Ask where each one comes from.",
-  "nudge": "Navani and the Sibling discuss pure tones. Notice what each tone is linked to, and what Navani suspects has changed.",
+  "nudge": "Navani and the Sibling discuss pure tones. Notice what each tone is linked to, and what a third tone can do.",
   "answer": "Roshar has pure tones, each tied to a Shard, a piece of godhood. Two belong to Honor and Cultivation. Navani finds that a third tone draws Voidlight, the power that comes from Odium, another Shard. So sound is tied to divine power.",
   "class": "book",
   "sources": [
@@ -2150,8 +2150,8 @@
   "subject": "e0153",
   "kind": "magic",
   "title": "A person can carry a Command",
-  "hint": "In Dawnshard, Rysn must strike a hard bargain with Nikli before sailing home. Why do the terms matter so much?",
-  "nudge": "Look at what Rysn agrees to in order to leave alive, and what Nikli says Rysn now is.",
+  "hint": "In Dawnshard, Rysn must strike a hard bargain with Nikli before sailing home. What is really at stake?",
+  "nudge": "Follow the talk about whether Rysn may leave alive, and listen for what Nikli says Rysn now is.",
   "answer": "A world-changing power can live in an ordinary person. A Dawnshard is one of four primal Commands, orders that helped create all things. Rysn has not merely picked one up but has become it. The Sleepless, beings made of many small creatures, let Rysn keep it after hard bargaining and will guard its new bearer.",
   "class": "book",
   "sources": [
@@ -3031,8 +3031,8 @@
   "subject": "e100",
   "kind": "person",
   "title": "An old friend from another series",
-  "hint": "Above the chapters in Part Two of Oathbringer, a third letter answers in a gentle, unsure voice. Listen to what troubles the writer.",
-  "nudge": "Read the third reply in those headings for its manner and its worries, and ask what sort of person would write that way.",
+  "hint": "Above the chapters in Part Two of Oathbringer, a third letter answers in a gentle, unsure voice. Who might write like that?",
+  "nudge": "Read the third reply in those headings for its manner and what it offers, and ask what sort of person would write that way.",
   "answer": "The third letter in Oathbringer appears to come from Sazed, a hero of the Mistborn books. He now holds Ruin and Preservation, two Shards (pieces of godhood). His letter answers a plea for help and invites the recipient to his lands. So the great powers of separate series can hear from each other.",
   "class": "book",
   "sources": [
@@ -3117,7 +3117,7 @@
   "title": "Three gods share one world",
   "hint": "In Oathbringer, a warm, friendly stranger steps into one of Dalinar's visions and wants to talk. Listen to how he sizes up this world.",
   "nudge": "At the close of Part Two, pay attention to which names the visitor brings up when talking about this world.",
-  "answer": "The friendly stranger is Odium, who names three great powers that matter on Roshar: Odium, Honor and Cultivation. Each is a power far above mortals. So Roshar was never the business of a single god. A world's history can be shaped by several such powers at once.",
+  "answer": "The friendly stranger is Odium, who names three great powers that matter on Roshar: Odium, Honor and Cultivation. Each stands far above mortals. So Roshar was never the business of a single god. A world's history can be shaped by several at once.",
   "class": "book",
   "sources": [
    {
@@ -3234,7 +3234,7 @@
   "title": "A captain on a hunt",
   "hint": "In Oathbringer, a guard captain in Kholinar carries an unusual sword. Watch this captain's sword practice and ask where it was learned.",
   "nudge": "Watch how Azure practises the sword, and what Azure says about the reason for this journey.",
-  "answer": "Azure appears to be Vivenna from Warbreaker, someone who came to Roshar hunting for another traveller. Azure fights in the same style as Adolin's sword teacher Zahel, calls Zahel an old friend, and is looking for Zahel, who seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business.",
+  "answer": "Azure appears to be Vivenna from Warbreaker, who came to Roshar hunting for Zahel, Adolin's sword teacher. Azure fights in Zahel's style and calls Zahel an old friend, and Zahel seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business.",
   "class": "book",
   "sources": [
    {
@@ -4601,7 +4601,7 @@
   "title": "Last words for another god",
   "hint": "At the execution, Miles preaches to the very end. Whose name, and which colors, come up?",
   "nudge": "Listen for the divine name Miles uses, then for the colors of those Miles says will come.",
-  "answer": "Another god may have followers on Harmony's world. While dying, Miles preaches about Trell, a name from an old religion that Sazed once studied, and warns of coming rulers, men of gold and red. Who they are is left unexplained. So Miles seems to follow a god other than Harmony, the god who remade this world.",
+  "answer": "While dying, Miles preaches about Trell, a name from an old religion that Sazed once studied, and warns of coming rulers, men of gold and red. Who they are is left unexplained. So another god may have followers on the world that Harmony, its own god, remade.",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Miles_Dagouter",
@@ -4778,7 +4778,7 @@
      "w14": "end",
      "w16": "end",
      "w20": "7",
-     "w23": "26"
+     "w23": "end"
     },
     "status": "Possibly growing weaker",
     "text": "VenDell suggests that Harmony may be hiding a loss of strength, while something darker begins to show.",
@@ -4884,10 +4884,10 @@
      "w16": "end",
      "w18": "end",
      "w20": "epilogue",
-     "w23": "13"
+     "w23": "end"
     },
     "status": "Identified as a god's metal",
-    "text": "Tests show that the unknown metal, called trellium, is a God Metal: the power of a Shard (a piece of godhood) in solid form.",
+    "text": "The unknown metal turns out to be trellium, a God Metal: the power of a Shard (a piece of godhood) in solid form.",
     "sources": [
      {
       "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
@@ -4904,8 +4904,7 @@
      "ok": true,
      "claim": true,
      "gate": true,
-     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-     "only": true
+     "url": "https://coppermind.net/wiki/God_metals"
     }
    }
   ],
@@ -6380,7 +6379,7 @@
   "title": "When two god metals are forced together",
   "hint": "An experiment in Wax's basement reveals something far more dangerous than expected. What has been discovered?",
   "nudge": "Check what Wax is combining, and what the team fears it could become.",
-  "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently and could make a terrible bomb. Wax's experiments bring this to light. The blast also leaves traces of atium, the metal of the god Ruin. So the solid power of gods can destroy, and a blended god metal can partly come apart again.",
+  "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently and could make a terrible bomb. Wax's experiments bring this to light, and also split off a little lerasium, the metal of the god Preservation. So the solid power of gods can destroy, and a blended god metal can partly come apart.",
   "class": "book",
   "sources": [
    {
@@ -6411,7 +6410,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://meta.audiosilo.app/works/the-lost-metal/recap"
+   "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
+   "only": true
   },
   "x": 429
  },
@@ -6485,7 +6485,7 @@
   "title": "A snack from another world",
   "hint": "In one scene Wayne is enjoying a snack. Catch what it is called.",
   "nudge": "Check exactly what Wayne is eating and what Wayne calls it, then think of food in another series.",
-  "answer": "Wayne is eating chouta, a food from another world that readers of The Stormlight Archive will know. So the dish has reached Wayne’s world too. Even food travels between worlds, which hints that ordinary people have been crossing as well.",
+  "answer": "Wayne is eating chouta, a food from the world of The Stormlight Archive. So even a dish can travel between worlds, which hints that ordinary people have been crossing as well.",
   "class": "book",
   "sources": [
    {
@@ -6527,7 +6527,7 @@
   "title": "A magic older than this world",
   "hint": "A newcomer explains what a companion carries. Listen to how far back its story goes.",
   "nudge": "When Moonlight introduces what lets TwinSoul grow solid shapes, note what is said about its age.",
-  "answer": "TwinSoul is an aetherbound, a partner to a bud of a living thing called an aether, which lets TwinSoul grow solid objects. Aethers are ancient beings that existed before this world was made. So this magic is older than the world where it turns up here, and did not begin with it.",
+  "answer": "TwinSoul is an aetherbound, a partner to a bud of a living thing called an aether, which lets TwinSoul grow solid objects. Aethers are ancient beings that existed before this world was made. So this magic is older than the world it appears on in this book, and did not begin there.",
   "class": "book",
   "sources": [
    {
@@ -6551,8 +6551,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
-   "only": true
+   "url": "https://coppermind.net/wiki/Aetherbound"
   },
   "x": 27
  },
@@ -6574,7 +6573,7 @@
   "title": "Who is giving the orders",
   "hint": "The Ghostbloods follow a leader who has stayed out of sight. Why does this leader's identity matter so much?",
   "nudge": "Look for the name the Ghostbloods use for their leader, and ask who that really is.",
-  "answer": "The Ghostbloods on this world are led by Kelsier, the Survivor, still active centuries after dying. Marasi ends up meeting this leader. A dead hero who is worshipped in a religion now runs a secret society that deals with many worlds.",
+  "answer": "The Ghostbloods, a secret society that deals with many worlds, are led on this world by Kelsier, the Survivor, still active centuries after dying. So a dead hero who is worshipped in a religion now secretly runs an organisation that reaches far beyond home.",
   "class": "book",
   "sources": [
    {
@@ -6625,9 +6624,9 @@
   "subject": "e0418",
   "kind": "person",
   "title": "A forger far from home",
-  "hint": "Moonlight has an art that readers of another Cosmere story may recognise. Who is Moonlight really?",
+  "hint": "Moonlight can change objects in an unusual way. Watch closely how it is done, and ask who Moonlight really is.",
   "nudge": "Look at how Moonlight changes things with stamps, and remember a prisoner who once used that art.",
-  "answer": "Moonlight is Shai, the forger from The Emperor's Soul, far from her own world. Shai's art uses carved seals to rewrite a thing's past, and it works here too. The Dor, the power of Elantris's world, also turns up in this book. So power can be carried between worlds and used.",
+  "answer": "Moonlight is Shai, the forger from The Emperor's Soul, far from her own world. Shai's art uses carved seals to rewrite a thing's past, and it works here too. So an art learned on one world can still work on another.",
   "class": "book",
   "sources": [
    {
@@ -6679,7 +6678,7 @@
   "title": "A doorway an army could cross",
   "hint": "Marasi races to stop something from arriving. What is its way in, and what happens to that?",
   "nudge": "Follow Marasi's mission to its end. Look at what the enemy needs in order to get here.",
-  "answer": "Autonomy, a Shard (a piece of godhood), has forces that mean to invade this world, and their way in is a portal, a doorway from elsewhere. Marasi disables it and the invasion is prevented. So an enemy from beyond a world needs a way in, and closing that way can protect everyone there.",
+  "answer": "Autonomy, a Shard (a piece of godhood), has forces that mean to invade this world through a portal, a doorway from elsewhere. Marasi disables it and the invasion is prevented. So even a god's army may depend on a doorway, and shutting it can protect a whole world.",
   "class": "book",
   "sources": [
    {
@@ -7876,7 +7875,7 @@
   "title": "Hoid wants what Elantrians have",
   "hint": "In a scene added to some editions, someone bandaged sits by the pool. What is he hoping to find?",
   "nudge": "In the anniversary edition, watch the man by the water check his hands, and notice what taunts him.",
-  "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian, one of the city's magic users. He has not. A dark floating sphere points this out, and he leaves through the pool. Hoid wanted this world's power, and left without it.",
+  "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian, one of the city's magic users. A dark floating sphere points out that he has not, and he leaves through the pool. So Hoid wanted this world's power for himself.",
   "class": "book",
   "sources": [
    {
@@ -7908,7 +7907,7 @@
      "w28": "end"
     },
     "status": "He wins it later",
-    "text": "Later, Hoid wins a bet with a Sorceress, made under a curse, and is made an Elantrian. Hoid collects powers from world to world on purpose.",
+    "text": "Later, while under a curse, Hoid wins a bet with a Sorceress and is made an Elantrian. Hoid collects powers from world to world on purpose.",
     "sources": [
      {
       "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
@@ -8353,7 +8352,7 @@
      "w30": "end"
     },
     "status": "The wizard came from Nalthis",
-    "text": "The narrator says the wizard was an off-worlder from Nalthis. So a visitor from a world by that name has traded a device to a sailor on this one.",
+    "text": "The narrator says the wizard was an off-worlder from Nalthis. So the visitor's home world has a name, and someone from there has traded a device to a sailor on this one.",
     "sources": [
      {
       "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
@@ -8472,7 +8471,7 @@
   "title": "A kandra far from home",
   "hint": "While Hoid tries to draw a map, he remarks on the past of the ship surgeon's people. Whose name comes up?",
   "nudge": "Talk of curses drifts to Ulaam's relatives. Listen for what has changed for them, and the name attached.",
-  "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve others. Hoid remarks that Sazed, the god also called Harmony, released all of Ulaam's kind. So a great change for a whole Mistborn people is mentioned here, on a quite different world.",
+  "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve others. Hoid remarks that Sazed, the god also called Harmony, released all of Ulaam's kind. So one of this freed Mistborn people now works on a quite different world.",
   "class": "book",
   "sources": [
    {
@@ -8554,7 +8553,7 @@
   "kind": "person",
   "title": "A dragon under the sea",
   "hint": "At the end of a tunnel under the Crimson Sea, someone is waiting. Who is it, and what is the price of help?",
-  "nudge": "Follow the walk down from the ship, and recall what Crow hoped to trade and what she wanted back.",
+  "nudge": "Follow the walk down from the ship, and notice what kind of being waits there and what it asks in return for help.",
   "answer": "Dragons are real, and one lives on this world. Xisis, who lives in the Crimson Sea, offers a boon, a granted favor, in trade for a servant who is not afraid of spores. So ordinary people can seek help from a dragon, such as healing, but the price is another person's service.",
   "class": "book",
   "sources": [
@@ -8697,20 +8696,20 @@
  {
   "id": "f0563",
   "gate": {
-   "w29": "17"
+   "w29": "end"
   },
   "at": {
    "work": "w29",
    "ch": "17"
   },
-  "approx": false,
+  "approx": true,
   "place": "p46",
   "subject": "e0553",
   "kind": "magic",
-  "title": "Strong power reshapes a body",
-  "hint": "Yumi borrows Nikaro's body, yet eats, tires and even looks like herself. What could explain that?",
-  "nudge": "Listen for why this borrowed body does not keep its owner's shape.",
-  "answer": "Nikaro's body takes on Yumi's appearance while she is in it because she is so highly Invested, meaning filled with the power behind magic. A strong enough soul can rewrite the flesh around it.",
+  "title": "A borrowed body changes shape",
+  "hint": "Yumi wakes in a life that is not hers. Notice what happens to the body she is borrowing.",
+  "nudge": "Watch whether Nikaro's body keeps its own form while Yumi is in it.",
+  "answer": "When Yumi is in Nikaro's body, that body changes into Yumi's shape, so Nikaro seems to have vanished from his own life. On this world, moving into another person's body is not a simple swap, because the flesh itself can change.",
   "class": "book",
   "sources": [
    {
@@ -8724,8 +8723,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Yumi",
-   "only": true
+   "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter"
   },
   "x": 1260
  },
@@ -8854,7 +8852,7 @@
   "title": "Riding light to a neighbouring world",
   "hint": "On a night round, Nikaro stops over an unfinished painting. What news inspired it?",
   "nudge": "Read what the painting shows, what telescopes have revealed about it, and how scientists mean to get there.",
-  "answer": "The star over Nikaro's city is really a planet, probably with people on it. Scientists plan a trip there in a special vessel, using a pair of hion lines, the city's lines of glowing power, launched an enormous distance. So the power that lights homes here may also carry people from one world to another.",
+  "answer": "The news behind the painting is that the star over Nikaro's city is really a planet, probably with people on it. Scientists plan a trip there in a special vessel, using a pair of hion lines, the city's lines of glowing power, launched an enormous distance. So the power that lights homes here may also carry people from one world to another.",
   "class": "book",
   "sources": [
    {
@@ -8895,7 +8893,7 @@
   "title": "A machine under a Command",
   "hint": "The narrator draws a warning from the scholars' machine. What must be chosen with great care?",
   "nudge": "Look at what the machine was made to do, and what was given to it to make it act on its own.",
-  "answer": "The scholars' machine was Awakened, or given a kind of life, with Commands (instructions), an idea familiar from Warbreaker. It was to draw Investiture, the power behind magic, from spirits and to protect itself, and it did terrible harm. So on any world, magic given an order may carry it out in dreadful ways.",
+  "answer": "The scholars' machine was Awakened, or given a kind of life, with Commands (instructions), an idea familiar from Warbreaker. It was to draw Investiture, the power behind magic, from spirits and to protect itself, and it did terrible harm. So an order given to magic must be chosen with great care.",
   "class": "book",
   "sources": [
    {
@@ -9300,9 +9298,9 @@
   "subject": "e0581",
   "kind": "person",
   "title": "A member of a bridge crew",
-  "hint": "Nomad's past keeps slipping out. Which person from an earlier series might have ended up this far away? The place is approximate.",
+  "hint": "Nomad's past keeps slipping out in small ways. Listen near the end, and ask who Nomad used to be. The place is approximate.",
   "nudge": "Near the end, listen for two words from Nomad's old life, and think of who used them.",
-  "answer": "Nomad is Sigzil, once a member of Bridge Four, Kaladin's crew on Roshar. He was also an apprentice of Hoid, the wanderer who turns up across many books. So a side character from The Stormlight Archive goes on to travel between worlds, far from home.",
+  "answer": "Nomad is Sigzil, once a member of Bridge Four, Kaladin's crew on Roshar. So a side character from The Stormlight Archive goes on to travel between worlds, far from home.",
   "class": "book",
   "sources": [
    {
@@ -9955,7 +9953,7 @@
   "title": "Magic paid for in water",
   "hint": "Kenton pushes hard with the sand. Keep an eye on how Kenton is holding up.",
   "nudge": "Notice how Kenton feels as the run goes on, and look back at the sand Kenton has already used.",
-  "answer": "Sand mastery, the control of white sand with the mind, drains water from the user's body and leaves the used sand discolored. So the price of this magic shows both in the user’s body and in the sand. It is a clear example of magic that runs on a physical cost.",
+  "answer": "Sand mastery, the control of white sand with the mind, drains water from the user's body and leaves the used sand discolored. So this magic has a physical price, and it shows both in the user's body and in the sand.",
   "class": "book",
   "sources": [
    {
@@ -11533,7 +11531,7 @@
   "kind": "open",
   "title": "A myth of where storms came from",
   "hint": "The story of the girl and the wall seems to be about courage. What in Roshar's everyday life might it also try to explain?",
-  "nudge": "Notice when the tale is said to happen. Then compare how Shallan's own telling of it ends in Oathbringer.",
+  "nudge": "Follow what happens to the girl and the wall. Then compare how Shallan's own telling of it ends in Oathbringer.",
   "answer": "One telling of a Rosharan folk tale touches on where highstorms come from. These are the great storms that carry a magical power called Stormlight. In Shallan's version, a girl steals light from beyond a wall and brings it home. Then storms come and the wall is destroyed. So a story of this world ties its storms to a theft.",
   "class": "book",
   "sources": [
@@ -12708,7 +12706,7 @@
   "title": "Strain can stretch a gift",
   "hint": "Kenton keeps using sand while running dangerously short of water. What is a sand master risking by doing that?",
   "nudge": "Look at what Kenton can do with the sand once recovered from the worst of the thirst.",
-  "answer": "Overmastery means pushing sand mastery, the control of sand with the mind, until the body runs dangerously dry. It can burn the gift out. Yet Kenton comes back from it able to control more ribbons of sand than before. So the limit of a magic is not always fixed: the strain that can destroy a power can also enlarge it.",
+  "answer": "Overmastery means pushing sand mastery, the control of sand with the mind, past safe limits until the body runs badly short of water. It can kill. Yet it can also raise the number of ribbons of sand a master can control, and Kenton grows in power this way. So the limit of a magic is not always fixed.",
   "class": "book",
   "sources": [
    {
@@ -12728,7 +12726,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://storytellingdb.com/taldain/"
+   "url": "https://coppermind.net/wiki/Sand_mastery",
+   "only": true
   }
  },
  {
@@ -12745,8 +12744,8 @@
   "subject": "e0504",
   "kind": "magic",
   "title": "Sand answers a Darksider",
-  "hint": "Late in the story, the sand gives a surprising answer. Whom does it surprise, and why?",
-  "nudge": "Khriss means to study this magic. Watch who handles the sand, and what her people have always assumed.",
+  "hint": "Late in the story, watch who handles the sand and how it responds. What common belief does that upset?",
+  "nudge": "Khriss means to study this magic. Watch who else handles the sand, and what people here have always assumed about who can use it.",
   "answer": "A common belief says that people from Darkside, the dim half of this planet, cannot master sand. Yet Baon, a Darksider, turns out to have a strong gift for it. So the gift is not limited to one people. What people here believed about who can use this magic was wrong.",
   "class": "book",
   "sources": [

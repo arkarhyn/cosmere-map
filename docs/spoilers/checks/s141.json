@@ -1,0 +1,230 @@
+[
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Aetherbound"
+   }
+  }
+ },
+ {
+  "id": "f0444",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0445",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0569",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-three",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0563",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w29": "end"
+   },
+   "approx": true,
+   "title": "A borrowed body changes shape",
+   "hint": "Yumi wakes in a life that is not hers. Notice what happens to the body she is borrowing.",
+   "nudge": "Watch whether Nikaro's body keeps its own form while Yumi is in it.",
+   "answer": "When Yumi is in Nikaro's body, that body changes into Yumi's shape, so Nikaro seems to have vanished from his own life. On this world, moving into another person's body is not a simple swap, because the flesh itself can change.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter"
+   }
+  }
+ },
+ {
+  "id": "f0571",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Warbreaker"
+   }
+  }
+ },
+ {
+  "id": "f0572",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net:443/wiki/Nightmare",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0843",
+  "keep": true,
+  "set": {
+   "answer": "Overmastery means pushing sand mastery, the control of sand with the mind, past safe limits until the body runs badly short of water. It can kill. Yet it can also raise the number of ribbons of sand a master can control, and Kenton grows in power this way. So the limit of a magic is not always fixed.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Sand_mastery",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0433",
+  "keep": true,
+  "set": {
+   "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently and could make a terrible bomb. Wax's experiments bring this to light, and also split off a little lerasium, the metal of the god Preservation. So the solid power of gods can destroy, and a blended god metal can partly come apart.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0953",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "7",
+    "w23": "end"
+   },
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "r0436",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "end",
+    "w20": "epilogue",
+    "w23": "end"
+   },
+   "text": "The unknown metal turns out to be trellium, a God Metal: the power of a Shard (a piece of godhood) in solid form.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/God_metals"
+   }
+  }
+ },
+ {
+  "id": "t0452",
+  "keep": true,
+  "set": {
+   "answer": "The orb that Kelsier stole was built to supply Connection, a spiritual tie, to a god's power, and Design lengthens the Connection between Nikaro and the body Yumi is using. The ties behind magic can be worked on by those who know how.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/"
+   }
+  }
+ },
+ {
+  "id": "t0472",
+  "keep": true,
+  "set": {
+   "hint": "Consider what one companion carries in The Lost Metal, then what pushes a much later ship.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Aetherbound"
+   }
+  }
+ },
+ {
+  "id": "t0543",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/dawnshard-novella-explained/"
+   }
+  }
+ },
+ {
+  "id": "t0448",
+  "keep": true,
+  "set": {
+   "title": "Art that changes what things are",
+   "hint": "Set a forger's lesson in The Emperor's Soul beside what a brush can do to a nightmare.",
+   "answer": "Shai explains that how a thing sees itself is one layer of reality, and her art of Forging reaches below the surface. On Yumi's world, a painting can give a nightmare back its human shape. In both, an artist's work changes what something is.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net:443/wiki/Nightmare"
+   }
+  }
+ },
+ {
+  "id": "t0552",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+   }
+  }
+ }
+]

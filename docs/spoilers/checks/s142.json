@@ -1,0 +1,179 @@
+[
+ {
+  "id": "r0181",
+  "keep": true,
+  "set": {
+   "text": "A vision shows more of what broke the knights. Imprisoning Ba-Ado-Mishram, an ancient spren (living idea), did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a vision of a destroyed world."
+  }
+ },
+ {
+  "id": "f0141",
+  "keep": true,
+  "set": {
+   "answer": "The talking cube holds a living ball of light that Wit calls a seon, shut inside to carry messages over great distances. So a living being can be boxed up and used as a tool."
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "nudge": "Navani and the Sibling discuss pure tones. Notice what each tone is linked to, and what a third tone can do."
+  }
+ },
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "hint": "In Dawnshard, Rysn must strike a hard bargain with Nikli before sailing home. What is really at stake?",
+   "nudge": "Follow the talk about whether Rysn may leave alive, and listen for what Nikli says Rysn now is."
+  }
+ },
+ {
+  "id": "f0102",
+  "keep": true,
+  "set": {
+   "hint": "Above the chapters in Part Two of Oathbringer, a third letter answers in a gentle, unsure voice. Who might write like that?",
+   "nudge": "Read the third reply in those headings for its manner and what it offers, and ask what sort of person would write that way."
+  }
+ },
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "answer": "The friendly stranger is Odium, who names three great powers that matter on Roshar: Odium, Honor and Cultivation. Each stands far above mortals. So Roshar was never the business of a single god. A world's history can be shaped by several at once."
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "answer": "Azure appears to be Vivenna from Warbreaker, who came to Roshar hunting for Zahel, Adolin's sword teacher. Azure fights in Zahel's style and calls Zahel an old friend, and Zahel seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business."
+  }
+ },
+ {
+  "id": "f0379",
+  "keep": true,
+  "set": {
+   "answer": "While dying, Miles preaches about Trell, a name from an old religion that Sazed once studied, and warns of coming rulers, men of gold and red. Who they are is left unexplained. So another god may have followers on the world that Harmony, its own god, remade."
+  }
+ },
+ {
+  "id": "f0437",
+  "keep": true,
+  "set": {
+   "answer": "Wayne is eating chouta, a food from the world of The Stormlight Archive. So even a dish can travel between worlds, which hints that ordinary people have been crossing as well."
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "answer": "TwinSoul is an aetherbound, a partner to a bud of a living thing called an aether, which lets TwinSoul grow solid objects. Aethers are ancient beings that existed before this world was made. So this magic is older than the world it appears on in this book, and did not begin there."
+  }
+ },
+ {
+  "id": "f0440",
+  "keep": true,
+  "set": {
+   "answer": "The Ghostbloods, a secret society that deals with many worlds, are led on this world by Kelsier, the Survivor, still active centuries after dying. So a dead hero who is worshipped in a religion now secretly runs an organisation that reaches far beyond home."
+  }
+ },
+ {
+  "id": "f0442",
+  "keep": true,
+  "set": {
+   "hint": "Moonlight can change objects in an unusual way. Watch closely how it is done, and ask who Moonlight really is.",
+   "answer": "Moonlight is Shai, the forger from The Emperor's Soul, far from her own world. Shai's art uses carved seals to rewrite a thing's past, and it works here too. So an art learned on one world can still work on another."
+  }
+ },
+ {
+  "id": "f0444",
+  "keep": true,
+  "set": {
+   "answer": "Autonomy, a Shard (a piece of godhood), has forces that mean to invade this world through a portal, a doorway from elsewhere. Marasi disables it and the invasion is prevented. So even a god's army may depend on a doorway, and shutting it can protect a whole world."
+  }
+ },
+ {
+  "id": "f0460",
+  "keep": true,
+  "set": {
+   "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian, one of the city's magic users. A dark floating sphere points out that he has not, and he leaves through the pool. So Hoid wanted this world's power for himself."
+  }
+ },
+ {
+  "id": "r0957",
+  "keep": true,
+  "set": {
+   "text": "Later, while under a curse, Hoid wins a bet with a Sorceress and is made an Elantrian. Hoid collects powers from world to world on purpose."
+  }
+ },
+ {
+  "id": "r0540",
+  "keep": true,
+  "set": {
+   "text": "The narrator says the wizard was an off-worlder from Nalthis. So the visitor's home world has a name, and someone from there has traded a device to a sailor on this one."
+  }
+ },
+ {
+  "id": "f0547",
+  "keep": true,
+  "set": {
+   "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve others. Hoid remarks that Sazed, the god also called Harmony, released all of Ulaam's kind. So one of this freed Mistborn people now works on a quite different world."
+  }
+ },
+ {
+  "id": "f0549",
+  "keep": true,
+  "set": {
+   "nudge": "Follow the walk down from the ship, and notice what kind of being waits there and what it asks in return for help."
+  }
+ },
+ {
+  "id": "f0569",
+  "keep": true,
+  "set": {
+   "answer": "The news behind the painting is that the star over Nikaro's city is really a planet, probably with people on it. Scientists plan a trip there in a special vessel, using a pair of hion lines, the city's lines of glowing power, launched an enormous distance. So the power that lights homes here may also carry people from one world to another."
+  }
+ },
+ {
+  "id": "f0571",
+  "keep": true,
+  "set": {
+   "answer": "The scholars' machine was Awakened, or given a kind of life, with Commands (instructions), an idea familiar from Warbreaker. It was to draw Investiture, the power behind magic, from spirits and to protect itself, and it did terrible harm. So an order given to magic must be chosen with great care."
+  }
+ },
+ {
+  "id": "f0591",
+  "keep": true,
+  "set": {
+   "hint": "Nomad's past keeps slipping out in small ways. Listen near the end, and ask who Nomad used to be. The place is approximate.",
+   "answer": "Nomad is Sigzil, once a member of Bridge Four, Kaladin's crew on Roshar. So a side character from The Stormlight Archive goes on to travel between worlds, far from home."
+  }
+ },
+ {
+  "id": "f0514",
+  "keep": true,
+  "set": {
+   "answer": "Sand mastery, the control of white sand with the mind, drains water from the user's body and leaves the used sand discolored. So this magic has a physical price, and it shows both in the user's body and in the sand."
+  }
+ },
+ {
+  "id": "f0767",
+  "keep": true,
+  "set": {
+   "nudge": "Follow what happens to the girl and the wall. Then compare how Shallan's own telling of it ends in Oathbringer."
+  }
+ },
+ {
+  "id": "f0844",
+  "keep": true,
+  "set": {
+   "hint": "Late in the story, watch who handles the sand and how it responds. What common belief does that upset?",
+   "nudge": "Khriss means to study this magic. Watch who else handles the sand, and what people here have always assumed about who can use it."
+  }
+ },
+ {
+  "id": "t0448",
+  "drop": true
+ }
+]
