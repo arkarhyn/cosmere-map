@@ -147,6 +147,12 @@ The reader watches the build chat, so lore must never appear in anything it disp
   visitors for an identification ours does not send; f0200, f0641, f0737 and t0530 cite pages opened before that was noticed, and it is blocked since.
 - Tabs: Reread, Find and Save share the Chronicle panel. The "Outside the books" switch sits on the Books screen. A place label names at most two books.
 - Not yet possible: ticking only Arcanum Unbounded or only A Demon Ethnography lights nothing, since their facts need another book; the app says so.
+- Review round 4 failed on coverage (4 of 40) and writing (7 of 40): the texts often left the wider point unsaid. Every fact got its own card, 150 were reworded and all of
+  those checked by a second agent. Round 5 passed on coverage and writing and failed on claims: 2 claims and 5 gates not confirmed, none found wrong. So the evidence of every
+  other fact was looked at again. A chapter nobody could see named became the end of the book, and a detail nobody could see supported was cut.
+- A single status ("So far: ...") no longer shows on a card. Only entries that change later have one, so the label itself said that more was to come. Now a status appears
+  with the first change, next to the earlier one. The tests for criterion 5 were tightened to catch this. This is the one place where a card differs from the approved sample.
+- Threads resting on the author's word join only when "Outside the books" is on. Three threads were dropped when their facts no longer supported a link.
 - Before the first push the unpublished history is rewritten once so that the public repo carries no real name or private email.
 
 ## Status (filled in during the run)

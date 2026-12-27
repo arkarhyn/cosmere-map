@@ -1,0 +1,215 @@
+[
+ {
+  "id": "f0141",
+  "keep": true,
+  "set": {
+   "answer": "A living being can be shut in a box and used as a tool. The talking cube holds a living ball of light that Wit calls a seon. The seon was shut inside to carry messages over great distances."
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "answer": "The Ghostbloods, a secret society, are searching for ways to carry Stormlight, a magical power kept in gems, away from Roshar to other worlds. So one world's magic could matter far beyond that world, if someone finds a way to move it."
+  }
+ },
+ {
+  "id": "f0143",
+  "keep": true,
+  "set": {
+   "answer": "A black sand can detect magical power. Navani asks for a way to measure the strength of Stormlight, the power stored in gems. Raboniel provides this sand, which turns white when exposed to such power. So the power behind magic is something a scholar can test."
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "answer": "Roshar has pure tones, each tied to a Shard, a piece of godhood. Two belong to Honor and Cultivation, who made the Sibling, the spren (living idea) of the tower city. Navani suggests that Odium, another Shard, may now have a tone too. So sound is tied to divine power.",
+   "nudge": "Navani and the Sibling discuss pure tones. Notice what each tone is linked to, and what Navani suspects has changed."
+  }
+ },
+ {
+  "id": "f0154",
+  "keep": true,
+  "set": {
+   "answer": "Odium agrees to a contest of champions on fixed terms. Odium is a Shard, a piece of godhood, and Dalinar relies on the fact that such a god cannot afford to break its word. So careful wording can limit a being that no army could."
+  }
+ },
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "answer": "A world-changing power can live in an ordinary mind. A Dawnshard is one of four primal Commands, orders that helped create all things. Rysn has not merely picked one up but has become it. Its guardians accept Rysn as its protector on conditions. One is that Rysn never bond a spren (living idea), as Radiant knights do."
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "title": "A scout from another world",
+   "answer": "Felt, a scout from Dalinar's camp, comes from the world of the Mistborn books, so this man has crossed between worlds. Felt spies for the Ghostbloods, a secret society. So the society had quietly placed someone from another world inside Dalinar's camp."
+  }
+ },
+ {
+  "id": "f0183",
+  "keep": true,
+  "set": {
+   "answer": "Besides the physical world and Shadesmar, the realm of thought, there is a third: the Spiritual Realm. Honor's power waits there, and someone can go there to learn about the past. The place is considered dangerous. So reality has more layers than the ones people see."
+  }
+ },
+ {
+  "id": "f0184",
+  "keep": true,
+  "set": {
+   "hint": "In a Wind and Truth interlude, Cultivation shows the new Odium something far beyond Roshar. What is he being shown?",
+   "answer": "Cultivation shows the new holder of Odium the other Shards, great divine powers spread across the cosmere, the universe of these books. So the struggle on Roshar is only one corner of a universe that holds many such powers."
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "title": "One god had already killed another",
+   "answer": "Honor's old memories show that Rayse, then the holder of Odium, did away with Ambition. Odium and Ambition are both Shards, pieces of an original godlike power. So Odium's attacks on other gods began before the wars on Roshar."
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "hint": "In Jasnah's short story, Shadesmar holds a historian. Where else might that scholar turn up?",
+   "nudge": "Remember the name Tyvneri, then look for it in a set of field notes. What is being studied there?",
+   "answer": "Tyvneri, a historian met in Jasnah's short story, turns up again among the beings called demons, studying them to learn whether they have a culture. So at least one scholar of the cosmere, the universe of these books, travels from one strange land to another to study how others live."
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "answer": "Azure appears to be Vivenna from Warbreaker. One clue is that Azure's sword training matches that of someone Adolin knows. Azure has come to Roshar chasing a man and a weapon tied to that man. So travelers between worlds do not only wander: some follow each other across, with unfinished business."
+  }
+ },
+ {
+  "id": "f0114",
+  "keep": true,
+  "set": {
+   "nudge": "Follow Moash near the end. What is Moash handed, whom does Moash go to in the gardens, and what does the gem do?",
+   "answer": "Moash stabs Jezrien, now living as a beggar, with a golden knife set with a sapphire. The sapphire starts to glow, as if it has drawn something in. Jezrien is a Herald, a champion who came back from earlier deaths, but this death appears final. So even the deathless can be ended, and someone has made a tool for it."
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "answer": "A Herald's condition is not unique. Restares is really Kalak, one of the ten immortal Heralds. Mraize, of a secret society called the Ghostbloods, explains that the society's leader has a condition like Kalak's and wants to learn about Kalak to avoid Kalak's fate. So what afflicts an immortal here may afflict others too."
+  }
+ },
+ {
+  "id": "f0236",
+  "keep": true,
+  "set": {
+   "answer": "The first Voidbringers, the feared invaders of legend, were humans. Their old world was destroyed and they came to Roshar, where the ancestors of the parshmen, a servant people, already lived. Humans were given the land of Shinovar to live in. So humans are the newcomers to Roshar, and legend has history backwards."
+  }
+ },
+ {
+  "id": "f0249",
+  "keep": true,
+  "set": {
+   "answer": "A woman of the Ghostbloods wears a mask like those of a people from the far south of the world in the Mistborn books. Their custom has turned up on Roshar inside this secret society, which collects rare curiosities. So the society's reach crosses worlds."
+  }
+ },
+ {
+  "id": "f0251",
+  "keep": true,
+  "set": {
+   "answer": "When a powder goes into a drink, Wit may be swallowing metal. Metal is the fuel of Allomancy, the magic of the Mistborn books, where swallowed metals grant powers such as nudging emotions. If so, Hoid, as Wit is also known, has an ability from another world and quietly keeps it supplied on Roshar."
+  }
+ },
+ {
+  "id": "f0379",
+  "keep": true,
+  "set": {
+   "answer": "Another god may have followers on Harmony's world. While dying, Miles preaches about Trell, a name from an old religion that Sazed once studied, and warns of coming rulers, men of gold and red. Who they are is left unexplained. So Miles seems to follow a god other than Harmony, the god who remade this world."
+  }
+ },
+ {
+  "id": "f0384",
+  "keep": true,
+  "set": {
+   "nudge": "When Wax puts the earring in, notice what the object is and who Wax then hears."
+  }
+ },
+ {
+  "id": "f0385",
+  "keep": true,
+  "set": {
+   "nudge": "Listen to Harmony explain why help is needed to deal with the killer.",
+   "answer": "Even a god has limits. Harmony has trouble finding the killer, a servant who goes about with only one of the two metal spikes such servants carry. Holding two opposed godly powers also keeps Harmony from simply stepping in. So even someone who holds a Shard, a piece of godhood, needs people to act."
+  }
+ },
+ {
+  "id": "f0391",
+  "keep": true,
+  "set": {
+   "title": "A metal unknown even to Harmony",
+   "answer": "One spike taken from the killer is made of a metal that even the god Harmony has never seen. Metals are the basis of magic on this world. So an unknown metal suggests that something is at work here that even this world's god does not know."
+  }
+ },
+ {
+  "id": "f0330",
+  "keep": true,
+  "set": {
+   "answer": "When Rashek, the man who became the Lord Ruler, took up the power at the Well of Ascension, Rashek suddenly knew things nobody had taught Rashek, such as how the metal magics work. Some of this came with the power itself. Some was whispered by Ruin, the god of destruction. So a god's power can bring knowledge along, and not all of that knowledge comes from a friend."
+  }
+ },
+ {
+  "id": "f0333",
+  "keep": true,
+  "set": {
+   "title": "Metal spikes belong to Ruin"
+  }
+ },
+ {
+  "id": "f0336",
+  "keep": true,
+  "set": {
+   "answer": "Preservation and Ruin, the two gods of this world, struck a bargain. Ruin agreed to work with Preservation to create life, and in return Preservation promised that Ruin could one day destroy what they made. So even gods make deals, and a deal between gods can set the rules a whole world lives under."
+  }
+ },
+ {
+  "id": "f0342",
+  "keep": true,
+  "set": {
+   "answer": "Rashek, who became the Lord Ruler, used the power at the Well of Ascension and shoved the planet too close to its sun. Then Rashek raised the Ashmounts, great volcanoes, to cool the air. So a god's power in human hands can reshape a planet, mistakes and all."
+  }
+ },
+ {
+  "id": "f0344",
+  "keep": true,
+  "set": {
+   "answer": "A pool of godly power can be a doorway between the place where Kelsier lingers after death and the living world. At one such pool, the Well of Ascension, Hoid beats Kelsier in a scuffle, steps in, crosses over and takes a bead of metal. So at least one traveller knows how to use this route."
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "answer": "Guards at the Ire fortress wonder about a glimpsed figure, but doubt that someone from a place called Threnody could have come so far. Their general says nobody from there is within a day's march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near."
+  }
+ },
+ {
+  "id": "f0350",
+  "keep": true,
+  "set": {
+   "answer": "The power of Preservation will not destroy, even in angry hands. Holding that power, Kelsier at once tries to destroy Ruin, the god of destruction, and cannot. So a godly power can have its own nature, which limits whoever holds it, however clever or angry that person is."
+  }
+ },
+ {
+  "id": "f0353",
+  "keep": true,
+  "set": {
+   "title": "The legendary metal holds Ruin's substance",
+   "answer": "The Eleventh Metal is malatium, a metal mixture made with atium, and it shows a person's past. Atium is a rare metal that is really the substance of Ruin, the god of destruction. So the hopeful legend that drives Kelsier rests on a piece of a destructive god."
+  }
+ }
+]

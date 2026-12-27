@@ -125,8 +125,8 @@
    "w03": "prologue"
   },
   "title": "Weapons that reach past flesh",
-  "hint": "Each story has an early blade worth a second look.",
-  "answer": "Shardblades sever the soul, and Nightblood has a mind and a voice. Each story has an early sword that is far more than sharp steel, a hint that weapons in these tales can reach past the body.",
+  "hint": "Put the two prologues side by side.",
+  "answer": "Shardblades, the great magic swords of The Way of Kings, sever the soul. Nightblood, a sword in Warbreaker, has a mind and a voice. Each story shows early on a sword that is far more than sharp steel, a hint that weapons here can reach past the body.",
   "class": "book",
   "sources": [
    {
@@ -237,7 +237,7 @@
   },
   "title": "More than mortal, at a price",
   "hint": "Two kinds of people, looked up to in two different stories.",
-  "answer": "Heralds are deathless champions, bound by a pact that most of them gave up. The Returned die, come back to be worshipped, and need a Breath each week. In both books, being more than mortal carries a burden.",
+  "answer": "Heralds are deathless champions, bound by a pact that most of them gave up. The Returned are people who died, came back and are worshipped. Each needs a Breath from someone else every week. In both books, being more than mortal carries a burden.",
   "class": "book",
   "sources": [
    {
@@ -276,7 +276,7 @@
   },
   "title": "Two times the protectors quit",
   "hint": "Compare two moments, ages apart, from the same land.",
-  "answer": "Most of the Heralds left their pact, and much later the knights left their oaths. Both were guardians who walked away. The history of this world is shaped by promises that failed.",
+  "answer": "Nine of the ten Heralds, deathless champions, gave up their pact. Much later the Knights Radiant, sworn protectors, walked away too. The history of this world is shaped by promises that failed.",
   "class": "book",
   "sources": [
    {
@@ -485,9 +485,9 @@
    "w01": "end",
    "w08": "I-4"
   },
-  "title": "Gods who stand aside",
+  "title": "Powers beyond one world",
   "hint": "Set the letter in The Way of Kings beside what Cultivation shows Odium in Wind and Truth.",
-  "answer": "The old letter urged someone to stop standing aside. Much later, Cultivation shows the new Odium the other Shards, the great divine powers that exist beyond Roshar.",
+  "answer": "The old letter urged someone to stop standing aside, a sign that people knew of powers on a vast scale. Much later, Cultivation shows the new holder of Odium the other Shards (great divine powers). Roshar's struggle is only one corner of their universe.",
   "class": "book",
   "sources": [
    {
@@ -514,7 +514,7 @@
   },
   "title": "Where the remnant came from",
   "hint": "Watch Honor's last memory in Wind and Truth, and remember who accepted Dalinar's oaths.",
-  "answer": "The Stormfather who bonds Dalinar carries part of Tanavast, who once held Honor. That remnant went into the Stormfather when the power turned away from Tanavast. So part of a dead god lives on in a spren, a living idea.",
+  "answer": "The Stormfather who bonds Dalinar is a remnant of Tanavast, who once held Honor. The power of Honor turned away from Tanavast, yet something of this dead god lives on in a spren, a living idea.",
   "class": "book",
   "sources": [
    {
@@ -574,7 +574,7 @@
   },
   "title": "Two from one world",
   "hint": "Compare the sword teacher in the warcamps with the guard captain in Kholinar.",
-  "answer": "The sword teacher Zahel and the guard captain Azure both seem to come from Warbreaker, and their sword training is linked. Two travellers from one world have turned up on Roshar.",
+  "answer": "The sword teacher Zahel and the guard captain Azure both seem to come from Warbreaker, and their sword training is linked. So two travellers from one world seem to have turned up on Roshar.",
   "class": "book",
   "sources": [
    {
@@ -607,7 +607,7 @@
   },
   "title": "More than one writer",
   "hint": "Set the reply above the chapters of Words of Radiance beside the later letters in Oathbringer.",
-  "answer": "The reply in Words of Radiance was not the only letter from far off. A later letter in Oathbringer appears to come from Sazed, who holds two great powers. More than one knowing figure is writing across worlds.",
+  "answer": "The reply in Words of Radiance was not the only letter from far off. A later letter in Oathbringer appears to come from Sazed, who holds two Shards (pieces of godhood). So more than one knowing figure is writing across worlds.",
   "class": "book",
   "sources": [
    {
@@ -637,8 +637,8 @@
    "w06": "end"
   },
   "title": "What an oath breaker did next",
-  "hint": "An old walk away and a much later errand have something in common.",
-  "answer": "Kalak was one of those who walked away from the Oathpact, the pact binding the Heralds. Ages later, as Restares, that same Herald interests a secret society. So a figure from the very start of the story still matters now.",
+  "hint": "Set the opening of The Way of Kings beside an errand in Rhythm of War.",
+  "answer": "Kalak, one of the deathless Heralds, walked away from their pact, the Oathpact. Ages later, under the name Restares, Kalak interests a secret society. So a figure from the very first pages of the story still matters.",
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
@@ -765,7 +765,7 @@
   },
   "title": "Sixteen keeps turning up",
   "hint": "Two careful counts, taken in very different places, are worth setting side by side.",
-  "answer": "A dying voice on one world speaks of a few rulers out of sixteen, and on another the mists strike down exactly sixteen in a hundred. So the number seems built into things that reach beyond either world.",
+  "answer": "A dying voice on one world speaks of a few rulers out of sixteen. On another, the mists make exactly sixteen people in a hundred fall sick. So the number sixteen seems to matter beyond any one world.",
   "class": "book",
   "sources": [
    {
@@ -851,9 +851,9 @@
    "w08": "end",
    "w15": "epilogue"
   },
-  "title": "Pools that are doorways",
+  "title": "Pools that hold power",
   "hint": "Set a chamber under Luthadel beside a glow beneath a house in Bilming.",
-  "answer": "A god's power can gather as a liquid, as at the Well of Ascension. The glowing pool under Bilming is a doorway, held open by power that can be burned away. On this world, a pool of power is worth watching.",
+  "answer": "A god's power can gather as a liquid, as at the Well of Ascension. The glowing pool under Bilming also holds power: it keeps a doorway open, and that power can be used up. So on this world, a pool can be far more than water.",
   "class": "book",
   "sources": [
    {
@@ -974,7 +974,7 @@
    "w01": "end",
    "w06": "115"
   },
-  "title": "A light from here, caged there",
+  "title": "A living light, far from home",
   "hint": "Think about a speaking cube, then remember Ashe and what Ashe can do.",
   "answer": "The living light inside the speaking cube is what Wit calls a seon, the same kind of thinking light that serves people in Elantris. Someone has carried seons to Roshar and uses them to pass messages.",
   "class": "book",
@@ -1273,7 +1273,7 @@
   },
   "title": "Kin beneath the sea",
   "hint": "The bargaining done under the Crimson Sea may make you think of someone far mightier on Roshar.",
-  "answer": "Xisis, who trades favours for servants under the Crimson Sea, is the same kind of being as the one who holds Cultivation's divine power. Both are dragons. One strikes local bargains while the other wields a god's power, so dragons live at very different heights.",
+  "answer": "Xisis, who trades favours for servants under the Crimson Sea, is the same kind of being as the one who holds Cultivation's divine power. Both are dragons. So a dragon may be a local dealmaker or the wielder of a god's power.",
   "class": "book",
   "sources": [
    {
@@ -1537,9 +1537,9 @@
    "w30": "28",
    "w07": "end"
   },
-  "title": "Spikes that do things",
+  "title": "Spikes and souls, far from home",
   "hint": "One world's cruel craft and a hunting party's plan on another are worth comparing.",
-  "answer": "On the Mistborn world, metal spikes steal and move powers. The Night Brigade, hunters chasing Nomad, could make a spike from Nomad's soul to lead them to the Dawnshard, a primal Command, that he once held. So spikes can work on souls far from that world.",
+  "answer": "On the Mistborn world, metal spikes steal and move powers. The Night Brigade, hunters chasing Nomad, could make a spike from Nomad's soul to lead them to the Dawnshard (a primal Command) that Nomad once held. So the craft of spikes can reach souls far from that world.",
   "class": "book",
   "sources": [
    {
@@ -1643,7 +1643,7 @@
   },
   "title": "The same Nazh, much later",
   "hint": "Look at who wrote on the Roshar art, then at who serves aboard the Dynamic.",
-  "answer": "Nazh, who signed notes on drawings in Words of Radiance, appears much later aboard the ship Dynamic as a shade, a lingering spirit. So a familiar name can outlast a lifetime, and even death.",
+  "answer": "Nazh, who signed notes on drawings in Words of Radiance, appears much later aboard the ship Dynamic as a shade, a lingering spirit. So death need not end a career of travel between worlds.",
   "class": "book",
   "sources": [
    {
@@ -1676,7 +1676,7 @@
   },
   "title": "What a god once was",
   "hint": "Compare the arrival in Honor's old memories with the opening of Isles of the Emberdark.",
-  "answer": "The one who holds Cultivation is a dragon from another world. Dragons grow up in human form, spending decades as people first to learn empathy. A dragon who takes a Shard, a piece of godhood, may carry that upbringing along.",
+  "answer": "The one who holds Cultivation is a dragon from another world. Dragons grow up in human form, spending their first decades as people to learn empathy. So a god who is a dragon may once have grown up as a person.",
   "class": "book",
   "sources": [
    {
@@ -1772,9 +1772,9 @@
    "w23": "42",
    "w31": "end"
   },
-  "title": "The same living magic, industrialised",
+  "title": "Living magic, from partner to engine",
   "hint": "Consider what one quiet passenger on a train carries, then what pushes a much later ship.",
-  "answer": "TwinSoul bonds a bud of an aether, a living thing older than the breaking of the original god. The Dynamic, a later spaceship, gets its thrust from aether spores. A rare personal bond has a much later echo in space travel.",
+  "answer": "TwinSoul is bonded to a bud of an aether, a living thing older than the breaking of the original god. The Dynamic, a later spaceship, gets its thrust from aether spores (living growths). So one kind of living magic serves as a personal partner and drives a spaceship.",
   "class": "book",
   "sources": [
    {
@@ -1806,8 +1806,8 @@
    "w06": "89"
   },
   "title": "The same strange sand",
-  "hint": "Watch what color sand turns in two very different places.",
-  "answer": "The black sand that turns white near Stormlight, Roshar's magical light, behaves like the sand of this desert world, which changes color when its power is spent. The sand appears to have been carried from one world to another and used as a meter.",
+  "hint": "Set Navani's new measuring tool beside what sand mastery leaves behind.",
+  "answer": "The black sand that turns white near Stormlight, Roshar's magical light, behaves like the sand of sand mastery, which discolors when its power is used up. The sand appears to have been carried from one world to another and used as a meter.",
   "class": "book",
   "sources": [
    {
@@ -1903,7 +1903,7 @@
   },
   "title": "What became of Ambition",
   "hint": "Set an old boast by the god Odium beside the creatures of a river kingdom.",
-  "answer": "Ambition, a Shard (a piece of the original god) that Odium did away with, appears to be the source of the demons here. Its death set loose magical creatures, and this kingdom has built its life around some of that power.",
+  "answer": "Ambition, a Shard (a piece of the original god) that Odium did away with, appears to be the source of the demons in December's world. So one god's old attack still shapes daily life in December's kingdom.",
   "class": "book",
   "sources": [
    {
@@ -1965,7 +1965,7 @@
   },
   "title": "Minds in the third realm",
   "hint": "Where does December's mind go at her request, and who else has stood there?",
-  "answer": "December's visions happen in the Spiritual Realm, a third realm beside the physical world and the realm of thought, where Honor's power waits and the past can be learned. Possible futures can be lived there too.",
+  "answer": "December's visions happen in the Spiritual Realm, a third realm beside the physical world and the realm of thought. Honor's power waits in that same realm, and the past can be learned there. Possible futures can be lived there too.",
   "class": "book",
   "sources": [
    {
@@ -1997,9 +1997,9 @@
    "w14": "end",
    "w16": "end"
   },
-  "title": "A spike by another name",
+  "title": "A spike far from home",
   "hint": "Look closely at what the great sword in a giant demon is made from.",
-  "answer": "The sword holding the demon down includes a metal spike used in a way related to Hemalurgy, the Mistborn books' craft of moving power with spikes. So the principles of that craft work far from their home.",
+  "answer": "The Ever-Slaying Sword, which holds down the giant demon Megalith, includes a metal spike used in a way related to Hemalurgy, the Mistborn books' craft of moving power with spikes. So the principles of that craft work far from their home.",
   "class": "book",
   "sources": [
    {
@@ -2067,7 +2067,7 @@
    "w02": "43",
    "w21": "end"
   },
-  "title": "The message finds its man",
+  "title": "Orders from another world",
   "hint": "A mask at a secret meeting and a face shown from far away belong side by side.",
   "answer": "The masked woman on Roshar works for the Ghostbloods, a secret society that Kelsier leads. The same group operates on the Mistborn world. So a man who died in one series gives orders that reach into another.",
   "class": "book",
@@ -2104,9 +2104,9 @@
    "w26": "end",
    "w23": "54"
   },
-  "title": "A way around the problem",
+  "title": "One power already travels",
   "hint": "Compare what Mraize wants in Rhythm of War with something Moonlight carries in The Lost Metal.",
-  "answer": "The Ghostbloods are still looking for ways to move Stormlight off Roshar. Moonlight carries bottled Dor, the power from the world of Elantris, far from its source. What the society wants for one power has already been done with another.",
+  "answer": "The Ghostbloods, a secret society, are still looking for ways to move Stormlight, Roshar's stored magic, off its world. Moonlight carries bottled Dor, the power from the world of Elantris, far from its source. What the society wants for one power has already been done with another.",
   "class": "book",
   "sources": [
    {
@@ -2243,7 +2243,7 @@
   },
   "title": "The power has a say",
   "hint": "Set Honor's last memory beside Kelsier's struggle in Mistborn: Secret History.",
-  "answer": "Honor's power rejects Tanavast, and Preservation will not let Kelsier destroy. In both cases the Shard (a piece of the original god) has a nature of its own. Holding a god's power is not the same as commanding it.",
+  "answer": "The power of Honor rejects Tanavast, and the power of Preservation will not let Kelsier destroy. In both cases the Shard (a piece of the original god) has a nature of its own. Holding a god's power is not the same as commanding it.",
   "class": "book",
   "sources": [
    {
@@ -2276,9 +2276,9 @@
    "w30": "7",
    "w35": "end"
   },
-  "title": "The battlefield they came from",
+  "title": "A battlefield in the settlers' past",
   "hint": "Set Rayse's boast to Honor beside the history of the settlers in The Sunlit Man.",
-  "answer": "Rayse says he has eliminated Ambition, another Shard (piece of the original god). Odium and Ambition fought in the star system of Threnody. The settlers in The Sunlit Man come from a culture of that place. One god's attack scarred the world their culture comes from.",
+  "answer": "Rayse, who holds Odium, says he has eliminated Ambition, another Shard (piece of the original god). The two fought in the star system of Threnody. So one god's attack scarred the home of the culture that the settlers in The Sunlit Man come from.",
   "class": "book",
   "sources": [
    {
@@ -2347,9 +2347,9 @@
    "w23": "42",
    "w28": "31"
   },
-  "title": "The seas and the passenger",
-  "hint": "Compare what TwinSoul builds on a train with what grows when a certain sea gets wet.",
-  "answer": "TwinSoul carries a bud of an aether, a living thing older than the Shattering (the breaking of the original god). Midnight spores, from a spore sea, are a rogue form of aether. Both are the same kind of living magic: one a partner, one run wild.",
+  "title": "One living magic on two worlds",
+  "hint": "Compare what TwinSoul grows on a train with what sprouts when a certain sea's spores get wet.",
+  "answer": "TwinSoul carries a bud of an aether, a living thing older than the Shattering (the breaking of the original god). Midnight spores, from a spore sea, are a rogue form of aether. So one kind of living magic appears on two worlds, and can partner a person on both.",
   "class": "book",
   "sources": [
    {
@@ -2384,7 +2384,7 @@
   },
   "title": "What broken gods leave",
   "hint": "Set the force behind written magic beside the creatures of a river kingdom.",
-  "answer": "The Dor is the crammed remains of Devotion and Dominion, two destroyed Shards (pieces of the original god). The demons of December's world appear to come from Ambition, another destroyed Shard. A god's death leaves behind power that keeps shaping life, as raw force or living things.",
+  "answer": "The Dor, the force behind Elantris's magic, is the crammed remains of Devotion and Dominion, two destroyed Shards (pieces of the original god). The demons of December's world appear to come from Ambition, another destroyed Shard. So a dead god's power can keep shaping life, as raw force or living things.",
   "class": "book",
   "sources": [
    {
@@ -2447,7 +2447,7 @@
   },
   "title": "The jester's old word",
   "hint": "The jester's odd question at a feast and a guardian's warning in Dawnshard belong together.",
-  "answer": "The word Wit once asked Dalinar about, Adonalsium, names the original godlike power. Dawnshard reveals that primal Commands were used to undo it. So Wit was asking a highprince about the being whose end lies behind the Shards, the pieces of godhood.",
+  "answer": "The word Wit once asked Dalinar about, Adonalsium, names the original godlike power. Dawnshard reveals that primal Commands were used to undo it. So Wit was asking about the very being whose undoing left the Shards, the pieces of godhood.",
   "class": "book",
   "sources": [
    {
@@ -2514,7 +2514,7 @@
   },
   "title": "What the breaking left behind",
   "hint": "Set the flute lesson in Wind and Truth beside the thing guarded under Akinah.",
-  "answer": "Both reach back to Adonalsium, the original god. The Dawnshards, primal Commands, were used to break it into the Shards (pieces of godhood). The Wind, an ancient spren on Roshar, is a trace left from that same god.",
+  "answer": "The Dawnshards, primal Commands, were used to break Adonalsium, the original god, into the Shards (pieces of godhood). The Wind, an ancient spren (living idea) on Roshar, is something that same god left behind.",
   "class": "book",
   "sources": [
    {
@@ -2612,7 +2612,7 @@
   },
   "title": "The same scholar, two roads",
   "hint": "Consider who gathers field notes among demons, and who appears in Jasnah's own short story.",
-  "answer": "Tyvneri, who coaxes a demon into talking about itself, is also the historian who appears in Jasnah's short story. One traveller links two very distant tales.",
+  "answer": "Tyvneri, who coaxes a demon into talking about itself, is also the historian who appears in Jasnah's short story. So at least one scholar travels very far to study how others live.",
   "class": "book",
   "sources": [
    {
@@ -2778,9 +2778,9 @@
    "w16": "end",
    "w23": "64"
   },
-  "title": "Doors held by power",
-  "hint": "Two worlds, two places where someone can step across, and travellers who depend on them.",
-  "answer": "On Roshar and in the Mistborn books alike, there are fixed doorways that travellers from elsewhere use. One in the mountains is tied to a god, and one in Bilming lasts only while its power does. Such doors depend on what feeds them.",
+  "title": "Doorways tied to power",
+  "hint": "Compare how Azure reached Roshar with what lies beneath a house in Bilming.",
+  "answer": "Roshar and the Mistborn world both have fixed doorways that travellers from elsewhere use. One, in the mountains, is tied to the god Cultivation. Another, in Bilming, lasts only while its power does. So a doorway between places can rest on a power behind it.",
   "class": "book",
   "sources": [
    {

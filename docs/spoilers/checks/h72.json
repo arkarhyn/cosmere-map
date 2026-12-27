@@ -1,0 +1,203 @@
+[
+ {
+  "id": "f0300",
+  "keep": true,
+  "set": {
+   "answer": "Worlds can differ in what seems natural. On this world, plants are brown, not green, and ash falls from the sky, yet the people living there treat all of it as perfectly normal."
+  }
+ },
+ {
+  "id": "f0302",
+  "keep": true,
+  "set": {
+   "answer": "Religions older than the Lord Ruler's empire have not been wholly forgotten. Sazed, who collects lost beliefs, tells Vin about one that honored a god called Trell, pictured with a thousand eyes. So this world's past held other ideas about its gods."
+  }
+ },
+ {
+  "id": "f0311",
+  "keep": true,
+  "set": {
+   "answer": "This world has a buried history. The empire wiped out many religions that existed before it. Sazed belongs to the Keepers, a sect of Terris people who preserve the memory of those faiths. So something of the world before the empire survives in the Keepers' care."
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "answer": "A magic system can hold more than its users know. Allomancy is the magic of swallowed metals, and Vin’s crew had not heard of one of its metals, duralumin. So even after many centuries of use, knowledge of this art was still incomplete."
+  }
+ },
+ {
+  "id": "f0416",
+  "keep": true,
+  "set": {
+   "answer": "Allik's people speak of Herr and Frue, siblings who are also spouses. They are that people’s version of Ruin and Preservation, the two god powers behind this world. Cultures that never met remember the same powers in different shapes, so a local religion may echo real godly powers."
+  }
+ },
+ {
+  "id": "f0419",
+  "keep": true,
+  "set": {
+   "answer": "Harmony, a god who holds two godly powers, has been holding off an outside threat, shown as a red haze around this world. Something powerful may be reaching in from beyond the planet, so even so great a god can be forced onto the defensive."
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "title": "A magic older than the Shattering"
+  }
+ },
+ {
+  "id": "f0500",
+  "keep": true,
+  "set": {
+   "title": "The narrator is inside the story"
+  }
+ },
+ {
+  "id": "f0505",
+  "keep": true,
+  "set": {
+   "title": "A sword that works as a prison"
+  }
+ },
+ {
+  "id": "f0509",
+  "keep": true,
+  "set": {
+   "answer": "Hoid, the travelling storyteller, carries magic that can show a person a possible future, lived as a whole lifetime. Facing a threat she cannot yet handle, December asks him for another such lifetime, and she learns about demons there. So Hoid had the power to cause the long life she lived earlier."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "answer": "This world's demons appear to come from Ambition, a Shard (a piece of the original god) that was destroyed. When it died, magical creatures were set loose into the wider universe. So a war between gods long ago still shapes daily life in December's kingdom."
+  }
+ },
+ {
+  "id": "f0514",
+  "keep": true,
+  "set": {
+   "answer": "Sand mastery, the control of white sand with the mind, drains water from the user's body and leaves the used sand discolored. So the price of this magic shows both in the user’s body and in the sand. It is a clear example of magic that runs on a physical cost."
+  }
+ },
+ {
+  "id": "f0520",
+  "keep": true,
+  "set": {
+   "hint": "Pair this desert story with the essay on its star system. Which godly power watches over this place, and how does it treat outsiders?"
+  }
+ },
+ {
+  "id": "f0521",
+  "keep": true,
+  "set": {
+   "answer": "The white sand of Taldain is covered in tiny plants that soak up the power of Autonomy, one of the Shards (pieces of a shattered god). Plants full of power are white and drained ones are black. Water sets off a burst of energy in them, which sand masters use to control the sand. So living things can store a god's magic, much like a battery."
+  }
+ },
+ {
+  "id": "f0524",
+  "keep": true,
+  "set": {
+   "answer": "Awakening, the magic that runs on Breath (life force), drains color from things around it. Flowers called the Tears of Edgli give Hallandren cheap, rich dyes, so the kingdom has both wealth and a ready stock of color. A magic's raw materials can shape a nation's trade and wealth."
+  }
+ },
+ {
+  "id": "f0542",
+  "keep": true,
+  "set": {
+   "answer": "Fort speaks through a board that shows words. He got it from a wizard, and the narrator says that wizard came from another world. So travellers between worlds can quietly do business here, and their devices can end up in local hands."
+  }
+ },
+ {
+  "id": "f0561",
+  "keep": true,
+  "set": {
+   "answer": "Spirits are drawn to Yumi's stacked stones, and at her request one turns into a tool the town needs. Yumi is a yoki-hijo, a woman trained to call spirits. Living magical beings on this world take useful physical shapes when asked, and people rely on that bargain."
+  }
+ },
+ {
+  "id": "f0572",
+  "keep": true,
+  "set": {
+   "answer": "Nikaro paints a nightmare, one of the dark creatures that stalk his city, as the person it once was. The creature then becomes that person and stays. What an artist sees in someone can reshape a soul. So on this world, painting is a real way of working magic."
+  }
+ },
+ {
+  "id": "f0605",
+  "keep": true,
+  "set": {
+   "answer": "The emberdark is the name, borrowed from the people of Roshar, for the unexplored parts of Shadesmar, the realm of thought. It offers roads between planets but no landmarks. So the skill of steering through it is something other powers need.",
+   "title": "The unmapped dark between worlds"
+  }
+ },
+ {
+  "id": "f0609",
+  "keep": true,
+  "set": {
+   "answer": "Dusk’s people, the Eelakin, tell of Cakoban sailing an endless dark sea, and this legend preserves real history. Their ancestors navigated the emberdark, the unexplored part of the realm of thought, and were allied with dragons. A people treated as primitive once travelled between worlds themselves."
+  }
+ },
+ {
+  "id": "f0620",
+  "keep": true,
+  "set": {
+   "answer": "Shades, lingering spirits of the dead, are roused by kindled flame, spilled blood and running at night. They are deadly, so daily life is built around not provoking them. The dead stay in this world, and the rules for avoiding them shape how the living behave."
+  }
+ },
+ {
+  "id": "f0621",
+  "keep": true,
+  "set": {
+   "title": "A metal that works against the dead",
+   "hint": "In the Forests of Hell, which material do people trust when spirits threaten them? The place is approximate."
+  }
+ },
+ {
+  "id": "f0623",
+  "keep": true,
+  "set": {
+   "title": "A lost continent on a scarred world"
+  }
+ },
+ {
+  "id": "f0679",
+  "keep": true,
+  "set": {
+   "nudge": "Note what the writer asks and what the person addressed refuses to do, then think of beings met in much later books.",
+   "answer": "Theory: the letter in the headings of The Way of Kings was written to Frost, an old dragon of the world Yolen. The writer appeals to someone who will not step in, and Frost is known for urging that very restraint. If the theory holds, someone is urging a dragon on another world to act."
+  }
+ },
+ {
+  "id": "f0680",
+  "keep": true,
+  "set": {
+   "title": "Did Autonomy send the second reply?"
+  }
+ },
+ {
+  "id": "f0681",
+  "keep": true,
+  "set": {
+   "answer": "Theory: Patji, the island revered on the planet First of the Sun, is an avatar (a partly independent face) of Autonomy, one of the Shards (pieces of a shattered god). Two things favour this. Patji is a harsh place where survival is earned, which suits Autonomy's belief in strength through struggle. The Mistborn books also show that Shard working through avatars."
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "title": "A weapon recipe kept secret",
+   "nudge": "Read the swordmaster’s advice on choosing, and set it beside anything you know about the swordmaster’s past.",
+   "answer": "Some dangerous magic is buried on purpose. Zahel appears to be Vasher of Warbreaker. Vasher killed Shashara, a fellow scholar, to stop more swords like Nightblood, a talking black blade, from being made. Zahel advises Kaladin to choose whatever will let him sleep at night. That advice may come from this history. Travellers can carry such knowledge between worlds."
+  }
+ },
+ {
+  "id": "f0768",
+  "keep": true,
+  "set": {
+   "title": "Scripture that hides magical clues"
+  }
+ }
+]
