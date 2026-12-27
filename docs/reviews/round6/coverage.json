@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0842",
+   "ok": true,
+   "reason": "Hemalurgy can supply selfhood itself, creating or unmaking a thinking being."
+  },
+  {
+   "id": "f0189",
+   "ok": true,
+   "reason": "Dawnshards attract one another and are meant never to join, a rule beyond any one book."
+  },
+  {
+   "id": "f0352",
+   "ok": true,
+   "reason": "A Shard reaching into Kelsier's past: Ruin steering events before the first trilogy."
+  },
+  {
+   "id": "f0345",
+   "ok": true,
+   "reason": "The core history: sixteen people broke Adonalsium, tying Scadrial's gods to all others."
+  },
+  {
+   "id": "f0230",
+   "ok": true,
+   "reason": "Links an immortal Herald's affliction to the Ghostbloods' leader, a cross-series clue."
+  },
+  {
+   "id": "f0004",
+   "ok": true,
+   "reason": "Early evidence of outsiders travelling to Roshar in pursuit of Hoid."
+  },
+  {
+   "id": "f0452",
+   "ok": true,
+   "reason": "What seons are and how their bond ties to a person, a form of living magic."
+  },
+  {
+   "id": "f0512",
+   "ok": true,
+   "reason": "A possible Warbreaker traveller in another book, clearly marked as theory."
+  },
+  {
+   "id": "f0469",
+   "ok": true,
+   "reason": "The three Realms, the basic structure behind magic everywhere."
+  },
+  {
+   "id": "f0011",
+   "ok": true,
+   "reason": "The rule that sincere oaths and a spren bond drive Radiant power."
+  },
+  {
+   "id": "f0582",
+   "ok": true,
+   "reason": "Investiture can be drawn from one source and put to another use."
+  },
+  {
+   "id": "f0572",
+   "ok": true,
+   "reason": "A distinct magic system: art can reshape a soul."
+  },
+  {
+   "id": "f0643",
+   "ok": true,
+   "reason": "The in-world meaning of the word cosmere and that Shadesmar links its worlds."
+  },
+  {
+   "id": "f0638",
+   "ok": true,
+   "reason": "Ashyn is still inhabited, history that reframes the Roshar system."
+  },
+  {
+   "id": "f0311",
+   "ok": false,
+   "reason": "duplicate of f0302: Sazed and the Keepers preserving the faiths from before the empire is already taught there."
+  },
+  {
+   "id": "f0029",
+   "ok": true,
+   "reason": "How a Returned's single great Breath works and hints at why they come back."
+  },
+  {
+   "id": "f0870",
+   "ok": false,
+   "reason": "duplicate of f0456 (with f0453): that Elantris magic failed at the channel while its power remained is already taught."
+  },
+  {
+   "id": "f0511",
+   "ok": true,
+   "reason": "A dead Shard's remains are the likely source of another world's demons."
+  },
+  {
+   "id": "f0468",
+   "ok": true,
+   "reason": "Places The Emperor's Soul on the world of Elantris, with a different art there."
+  },
+  {
+   "id": "f0195",
+   "ok": true,
+   "reason": "Two Shards can merge into a new god, a threat beyond Roshar."
+  },
+  {
+   "id": "f0301",
+   "ok": true,
+   "reason": "The basic physical rule limiting Allomantic Pushes and Pulls."
+  },
+  {
+   "id": "f0378",
+   "ok": true,
+   "reason": "A first-trilogy figure survives centuries later, bearing one era on the other."
+  },
+  {
+   "id": "f0670",
+   "ok": true,
+   "reason": "Identifies a Mistborn character travelling on Roshar with a worldhopping group."
+  },
+  {
+   "id": "f0583",
+   "ok": true,
+   "reason": "Threnody's people and shades turn up as settlers on another planet."
+  },
+  {
+   "id": "f0605",
+   "ok": true,
+   "reason": "The emberdark: unmapped Shadesmar as the route between planets."
+  },
+  {
+   "id": "f0107",
+   "ok": true,
+   "reason": "Defines a perpendicularity, the doorway between Realms used by travellers."
+  },
+  {
+   "id": "f0392",
+   "ok": true,
+   "reason": "How Mistborn history became religion, shaping what later people believe."
+  },
+  {
+   "id": "f0517",
+   "ok": true,
+   "reason": "A natural substance can block sand mastery, a limit on that world's magic."
+  },
+  {
+   "id": "f0377",
+   "ok": true,
+   "reason": "Aluminum resists Allomancy, a material limit on magic."
+  },
+  {
+   "id": "f0690",
+   "ok": true,
+   "reason": "Dangerous magic knowledge deliberately suppressed, and why it matters to a Roshar scene."
+  },
+  {
+   "id": "f0442",
+   "ok": true,
+   "reason": "A character from another book on Scadrial, carrying the power of Sel off world."
+  },
+  {
+   "id": "f0242",
+   "ok": true,
+   "reason": "The Unmade: a god's servant acting through a nation's emotions."
+  },
+  {
+   "id": "f0461",
+   "ok": true,
+   "reason": "The Dor is the trapped power of two dead Shards."
+  },
+  {
+   "id": "f0641",
+   "ok": true,
+   "reason": "A concrete method of travel between worlds."
+  },
+  {
+   "id": "f0603",
+   "ok": true,
+   "reason": "The Sleepless also live and work far from Roshar."
+  },
+  {
+   "id": "f0416",
+   "ok": true,
+   "reason": "Other cultures remember the same Shards under different names."
+  },
+  {
+   "id": "f0165",
+   "ok": true,
+   "reason": "A creature that drains Stormlight, showing magic has living counters."
+  },
+  {
+   "id": "f0110",
+   "ok": true,
+   "reason": "A Warbreaker character has crossed to Roshar in pursuit of another."
+  },
+  {
+   "id": "f0111",
+   "ok": true,
+   "reason": "Shadesmar has societies and serves as a road between places."
+  },
+  {
+   "id": "f0122",
+   "ok": true,
+   "reason": "Introduces the Sleepless, hidden old watchers who can pass as human."
+  }
+ ]
+}

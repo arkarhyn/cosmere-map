@@ -1,0 +1,187 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0202",
+   "claim": null,
+   "too_early": null,
+   "support": "fetched fan guide https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/ ; search excerpts: coppermind.net Hoid page, Reactor reread of the relevant chapter",
+   "note": "Part of the claim is only a likely reading in the excerpts and one detail of the later performance was not confirmed; knowability at the gate could not be judged. The fact's own first source is a site barred to this check."
+  },
+  {
+   "id": "f0591",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched https://parapith.weebly.com/book-summaries/the-sunlit-man , goodreads reader highlights, winteriscoming article, https://parapith.weebly.com/book-summaries/the-way-of-kings"
+  },
+  {
+   "id": "f0338",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched author annotation https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-eight/ and goodreads reader highlights"
+  },
+  {
+   "id": "f0238",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched readingseconds chapter summary, dalinar.com Oathbringer article, Wikipedia"
+  },
+  {
+   "id": "f0254",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: coppermind.net chapter summary https://www.coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_85 ; fetched Wikipedia"
+  },
+  {
+   "id": "f0582",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched author preview https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/"
+  },
+  {
+   "id": "f0806",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched https://parapith.weebly.com/book-summaries/the-sunlit-man , goodreads reader highlights, goral.net.pl encyclopedia"
+  },
+  {
+   "id": "f0195",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched dalinar.com and whathappened.fyi articles"
+  },
+  {
+   "id": "f0120",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: Stormlight wiki (fandom) page and Edgedancer excerpt, Reactor reread"
+  },
+  {
+   "id": "f0018",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched Wikipedia and https://parapith.weebly.com/book-summaries/words-of-radiance"
+  },
+  {
+   "id": "f0765",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched manatoastmedia article; search excerpts: coppermind.net epigraphs page, chapter discussion of the carriage scene"
+  },
+  {
+   "id": "f0844",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched https://parapith.weebly.com/book-summaries/white-sand"
+  },
+  {
+   "id": "f0625",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: coppermind.net and TV Tropes pages; fetched goral.net.pl encyclopedia"
+  },
+  {
+   "id": "f0009",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: Stormlight wiki, coppermind.net and Reactor on the three chapters"
+  },
+  {
+   "id": "f0452",
+   "claim": true,
+   "too_early": true,
+   "support": "fetched author annotation and glossary, https://parapith.weebly.com/book-summaries/elantris , storytellingdb, goodreads highlights of the essays; search excerpt: wob (author Q&A) seen in search results only",
+   "note": "Revision r0450: one attribution in it rests on the author's Q&A, and neither the essay highlights nor the search excerpts show the gated books stating it. The base fact is clean."
+  },
+  {
+   "id": "f0313",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched author annotations (Mistborn 2 chapter 8, Mistborn 3 chapter 55)"
+  },
+  {
+   "id": "f0610",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched summaryhive and booksthatslay summaries"
+  },
+  {
+   "id": "f0862",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched author preview of the prelude, winteriscoming article, goodreads highlights, Wikipedia"
+  },
+  {
+   "id": "f0437",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched https://parapith.weebly.com/book-summaries/the-lost-metal ; search excerpt: coppermind.net food page"
+  },
+  {
+   "id": "f0545",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea"
+  },
+  {
+   "id": "f0324",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched Wikipedia and author annotation of the epilogue; search excerpts"
+  },
+  {
+   "id": "f0023",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched author preview https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  },
+  {
+   "id": "f0440",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched https://parapith.weebly.com/book-summaries/the-lost-metal and Wikipedia"
+  },
+  {
+   "id": "f0343",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched meta.audiosilo.app recap and https://parapith.weebly.com/book-summaries/mistborn-secret-histories"
+  },
+  {
+   "id": "f0831",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched manatoastmedia article"
+  },
+  {
+   "id": "f0303",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched author annotation (Mistborn chapter 13)"
+  },
+  {
+   "id": "f0469",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: coppermind.net summary of the novella; fetched chakeira and whathappened.fyi pages"
+  },
+  {
+   "id": "f0603",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched summaryhive, booksthatslay and https://parapith.weebly.com/book-summaries/edgedancer"
+  },
+  {
+   "id": "f0606",
+   "claim": true,
+   "too_early": false,
+   "support": "fetched goodreads reader highlights"
+  },
+  {
+   "id": "f0189",
+   "claim": true,
+   "too_early": false,
+   "support": "search excerpt: coppermind.net and Reactor on the interlude and chapter 146; fetched dalinar.com"
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+[
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w03": "end",
+    "w05": "end",
+    "w02": "end"
+   },
+   "answer": "Azure appears to be Vivenna from Warbreaker. Azure's talk of colors matches how people swear in that book. Azure also fights in the same style as Adolin's sword teacher Zahel, calls Zahel an old friend, and has come looking for Zahel, who seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business.",
+   "sources": [
+    {
+     "url": "https://medium.com/@alifewellread/cosmere-connections-in-oathbringer-7b321b82ca18",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/62912-ob-how-do-we-know-who-the-azure-is/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookworm.wiki/stormlight-archive/characters/azure",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0120",
+  "keep": true,
+  "set": {
+   "hint": "Watch Lift and Wyndle, her spren companion, in Edgedancer. Which ordinary rule for spren does Lift seem to break? The place is approximate.",
+   "nudge": "Look for a physical moment between the two, and think about where a spren's body really is."
+  }
+ },
+ {
+  "id": "f0154",
+  "keep": true,
+  "set": {
+   "nudge": "Watch how much care Dalinar and Odium put into the exact wording of the deal.",
+   "answer": "Odium agrees to a contest of champions on fixed terms. Odium is a Shard, a piece of godhood, and Dalinar relies on the fact that such a god cannot afford to break its word: a broken promise would cost the god dearly. So careful wording can limit a being that no army could."
+  }
+ },
+ {
+  "id": "f0165",
+  "keep": true,
+  "set": {
+   "hint": "In Dawnshard, Rysn's small winged pet is ailing. What kind of creature is it, and what sets it apart?",
+   "nudge": "Watch Chiri-Chiri's colour and energy, and how they change with what is close by."
+  }
+ },
+ {
+  "id": "f0180",
+  "keep": true,
+  "set": {
+   "hint": "In the prologue of Wind and Truth, Gavilar mentions the help behind his experiments. What does he let slip about that person?",
+   "nudge": "Listen closely to how Gavilar refers to the one doing his research.",
+   "answer": "Gavilar, the old king, keeps a scholar who comes from another world. So knowledge from elsewhere in the Cosmere, the universe of these books, was feeding a Rosharan king's experiments with strange powers even before the war began."
+  }
+ },
+ {
+  "id": "f0184",
+  "keep": true,
+  "set": {
+   "hint": "In a Wind and Truth interlude, Cultivation visits the new Odium and shows him something. What does he take in?",
+   "nudge": "Follow what Cultivation wants Odium to understand about his own position."
+  }
+ },
+ {
+  "id": "f0193",
+  "keep": true,
+  "set": {
+   "nudge": "Watch how Tanavast behaves near the end, and whether those actions fit the name of the power Tanavast holds."
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "hint": "Elsecaller, Jasnah's short story, introduces a historian in Shadesmar. Take note of the name and of what this scholar cares about.",
+   "nudge": "The historian is called Tyvneri. Think about which other story follows someone of that name, and what is being studied there.",
+   "answer": "Tyvneri is a historian who appears in Jasnah's short story Elsecaller. The same historian is at the centre of A Demon Ethnography, studying creatures called demons to learn whether they have a culture. So learned people in the Cosmere, the universe of these books, travel widely to study how others live."
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "title": "A Herald behind a secret society",
+   "nudge": "Shallan is sent after a man called Restares. Think about which society he led, and who he turns out to be.",
+   "answer": "Restares, who led the secret Sons of Honor, turns out to be Kalak, one of the ten immortal Heralds who walked away from their pact. That society wanted the return of the Voidbringers, an ancient enemy. So the Heralds did not simply leave history: one was still steering people's plans thousands of years later."
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "title": "An odd saying marks an outsider",
+   "hint": "On the practice grounds, Zahel grumbles about having to say things twice. Listen to exactly how it is put.",
+   "nudge": "Hear the end of that grumble. Would anyone born on Roshar put it that way?",
+   "answer": "Travellers between worlds can learn a local language and still carry odd turns of speech. Zahel, a swordmaster in the army camps, grumbles that having to repeat things makes him eat the wrong flower, a saying unlike anything from Roshar. So a strange expression is worth noticing: it can mark someone from somewhere else."
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "title": "A game from another court?",
+   "answer": "Readers suggest that Zahel's colored stones are a small version of tarachin, a ball game from the divine court in Warbreaker. The book does not say. If the guess is right, travellers carry their pastimes with them: a game of one world's living gods can turn up in a Roshar practice yard."
+  }
+ },
+ {
+  "id": "f0251",
+  "keep": true,
+  "set": {
+   "answer": "In this scene Wit may be using another world's magic. Wit puts a powder into a drink, and the powder may be metal. Swallowed metal is the fuel of Allomancy, the magic of the Mistborn books, which can nudge emotions, among other powers. If so, Hoid, as Wit is also known, carries that fuel along on Roshar."
+  }
+ },
+ {
+  "id": "f0300",
+  "keep": true,
+  "set": {
+   "title": "A world that was once green",
+   "answer": "This world has not always looked as it does. Plants are brown, not green, and ash falls from the sky, which people treat as normal. Yet Kelsier speaks of plants once being green. So something changed the whole world long ago: the very nature of a planet can be altered."
+  }
+ },
+ {
+  "id": "f0311",
+  "keep": true,
+  "set": {
+   "title": "A people bred to serve",
+   "hint": "Watch how Sazed behaves as a steward. Ask why a Terrisman is so practised at it.",
+   "nudge": "Think about how Terris stewards are produced, and who decided that they should serve.",
+   "answer": "The Lord Ruler's empire shaped people as well as land. Sazed, a steward from Terris, belongs to a servant people who were deliberately bred to be humble and obedient, and it was the Lord Ruler who directed that breeding. So a ruler with godlike power can remake a whole people to suit an empire."
+  }
+ },
+ {
+  "id": "f0313",
+  "keep": true,
+  "set": {
+   "answer": "A god can be broken and still linger. The figure of mist that watches Vin is what remains of Preservation, one of this world's two gods. Preservation gave up most of its mind to build a prison for Ruin, the other god. What is left can no longer use Preservation's power. So a god's mind and power can come apart."
+  }
+ },
+ {
+  "id": "f0330",
+  "keep": true,
+  "set": {
+   "answer": "When Rashek, later the Lord Ruler, took up the power at the Well of Ascension, he suddenly knew things that nobody had taught him, such as how the metal magics work. Some of that knowledge came with the power itself. Some was whispered by Ruin, the god of destruction. So a god's power can bring knowledge with it, and not all of that knowledge comes from a friend."
+  }
+ },
+ {
+  "id": "f0385",
+  "keep": true,
+  "set": {
+   "answer": "Even a god has limits. The killer is a kandra, one of the shapeshifting people who serve the god Harmony. Kandra normally carry two metal spikes, but this one goes about with only one, and Harmony has trouble finding such a servant. Holding two opposed godly powers also keeps Harmony from simply stepping in. So even someone who holds a Shard, a piece of godhood, needs people to act."
+  }
+ },
+ {
+  "id": "f0391",
+  "keep": true,
+  "set": {
+   "hint": "After the chase, MeLaan reports on the spikes taken from the killer. Listen for what does not add up."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "answer": "A coin unlike any that Wax knows is a clue to something beyond his experience: it bears unfamiliar writing and a face with a spike through one eye. The beggar who throws it to Wax as change is taken to be Hoid, a wanderer between worlds. So this odd gift may be no accident."
+  }
+ },
+ {
+  "id": "f0415",
+  "keep": true,
+  "set": {
+   "hint": "In The Bands of Mourning, Allik tells Marasi about life back home. Listen for what happened there long ago."
+  }
+ },
+ {
+  "id": "f0417",
+  "keep": true,
+  "set": {
+   "hint": "In The Bands of Mourning, Allik shows Marasi the workings of the airship. What makes the thing run?"
+  }
+ },
+ {
+  "id": "f0453",
+  "keep": true,
+  "set": {
+   "hint": "Raoden dreams of Elantris as it was, with characters of light drawn in the air. Watch what each one does."
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "title": "A power that did not fail",
+   "answer": "The drawn magic of Elantris has failed, yet a pool above the city still has power. A suffering Elantrian, lost to endless pain, is lowered into its strange liquid, dissolves and is released. So this world holds another source of magic that did not break with the first, and it can free someone who seemed unable to die."
+  }
+ },
+ {
+  "id": "f0458",
+  "keep": true,
+  "set": {
+   "hint": "In Teod, Raoden draws an Aon. Compare the result with what the same art did back home."
+  }
+ },
+ {
+  "id": "f0468",
+  "keep": true,
+  "set": {
+   "title": "A world larger than Arelon",
+   "answer": "The Emperor's Soul is set on the same world as Elantris. Here is a vast empire with its own peoples and rulers, and Shai, from one of them, uses Svordish, the language of a country named in Elantris, as a picture of something hard to read. So one world can hold civilisations that barely appear in each other's stories."
+  }
+ },
+ {
+  "id": "f0510",
+  "keep": true,
+  "set": {
+   "answer": "Hoid, the narrator, is hunting for Valor, a Shard (a piece of godhood). He learns that he died by walking into Valor's forbidden temple, whose protections set him on fire, and then rebuilt himself. The temple's artwork narrows the hunt to three worlds once ruled by dragons, ancient and powerful beings. So a Shard's defences can bring down even Hoid."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "hint": "Witches in The Fires of December draw power from demons. What could have left such beings loose? Wind and Truth may help.",
+   "answer": "Wind and Truth tells how Odium destroyed Ambition, a Shard (a piece of the original god), long ago. The demons that supply magic in The Fires of December appear to be beings set loose by that death. So an old war between gods, remembered on Roshar, still shapes daily life on another world."
+  }
+ },
+ {
+  "id": "f0547",
+  "keep": true,
+  "set": {
+   "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve buyers. Hoid remarks that Sazed, the god also called Harmony, released all of Ulaam's kind. So a kandra is now free to live and work on another world."
+  }
+ },
+ {
+  "id": "f0583",
+  "keep": true,
+  "set": {
+   "answer": "The settlers are Threnodites, an offshoot of a culture from the world Threnody. Names that sound like virtues are a Threnodite custom, so Nomad has met the style before. Under the right conditions their dead can also rise as shades, restless spirits without memories. So a people can carry its customs, and the strange fate of its dead, to a new planet."
+  }
+ },
+ {
+  "id": "f0587",
+  "keep": true,
+  "set": {
+   "hint": "Rebeke is fond of her little vehicle. Listen to what she says keeps it running, and where that came from."
+  }
+ },
+ {
+  "id": "f0589",
+  "keep": true,
+  "set": {
+   "answer": "Spirits of the dead are not only a danger: they can be builders. The people of Beacon keep shades sealed in a Reliquary. These shades, called a Chorus, turn raw material into machine parts from drawings. Nomad's shapechanging companion Aux suspects it is much the same trick as Aux's own shape changing. So what survives death can still reshape the physical world."
+  }
+ },
+ {
+  "id": "f0600",
+  "keep": true,
+  "set": {
+   "answer": "Dragons, one of the peoples of the Cosmere, grow up in human form. They spend their first thirty years that way before they can change shape, so that they learn empathy for mortals. The child's uncle Frost, an ancient dragon, treats this as an old and deliberate wisdom."
+  }
+ },
+ {
+  "id": "f0606",
+  "keep": true,
+  "set": {
+   "answer": "The starship Dynamic joins technology from three places: antigravity from Roshar, the world of the Stormlight books; thrust from aether spores (living magical growths) of the Dhatri family of planets; and a metal hull from Scadrial, the Mistborn world. So the magics of separate worlds have become industries whose products can be bolted together."
+  }
+ },
+ {
+  "id": "f0672",
+  "keep": true,
+  "set": {
+   "hint": "In Zahel's interlude, notice what this swordmaster makes of the highstorm. Why would a storm interest someone like that?"
+  }
+ },
+ {
+  "id": "f0732",
+  "keep": true,
+  "set": {
+   "hint": "In The Alloy of Law, back in the city, Wax switches on the lights in a study and marvels. What crosses his mind?",
+   "nudge": "Notice which old writings Wax's thoughts go to, and who left them.",
+   "answer": "Wax knows that the Words of Founding had given hints about electricity. These writings were left by Sazed, who became the god Harmony, and they preserve knowledge of the old world, including science and many religions. So a god did more than remake the land: Sazed chose what knowledge to pass down.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Founding",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Harmony",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0762",
+  "keep": true,
+  "set": {
+   "hint": "The flute tune from the tale of the Wandersail is heard in Wind and Truth. Learn what its rhythm once did. The place is approximate."
+  }
+ },
+ {
+  "id": "f0765",
+  "keep": true,
+  "set": {
+   "answer": "Wax's new coachman is Hoid, a wanderer between worlds. A letter printed in Oathbringer, apparently from Harmony to Hoid, invites Hoid to come to Harmony's lands. So while Wax talks with Harmony, Hoid sits close by. Major players from different series seem to be in touch."
+  }
+ },
+ {
+  "id": "f0802",
+  "keep": true,
+  "set": {
+   "hint": "In Oathbringer, stranded companions plan the way home from Shadesmar. Listen to each proposal, and which places on Roshar get named."
+  }
+ },
+ {
+  "id": "f0804",
+  "keep": true,
+  "set": {
+   "answer": "Ba-Ado-Mishram, one of the Unmade (ancient, mighty spren, or living ideas), was Connected, tied in spirit, to all the singers, the native people of Roshar, and gave them powerful forms. When humans captured Mishram, the singers lost part of themselves. So a spiritual tie can reach a whole people, and cutting it can damage them deeply."
+  }
+ },
+ {
+  "id": "f0807",
+  "keep": true,
+  "set": {
+   "hint": "Nomad and Aux talk about leaving this planet behind. Notice what Nomad says must happen before they can go."
+  }
+ },
+ {
+  "id": "f0810",
+  "keep": true,
+  "set": {
+   "hint": "Find out who owns this crew's ship. You may have heard that name before, when someone sailed a sea of spores."
+  }
+ },
+ {
+  "id": "t0102",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w03": "end",
+    "w05": "end"
+   }
+  }
+ }
+]

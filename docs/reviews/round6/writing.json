@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0254",
+   "ok": true,
+   "reason": "Hint points at the headings without saying what the question is about; answer explains its terms."
+  },
+  {
+   "id": "f0341",
+   "ok": true,
+   "reason": "Hint points at the moment without saying what the study produces; answer is clear."
+  },
+  {
+   "id": "f0416",
+   "ok": true,
+   "reason": "Specific scene and question, no telling; answer clear."
+  },
+  {
+   "id": "f0511",
+   "ok": false,
+   "reason": "Answer drops an unexplained name for the kingdom and gives the reader no basis for the link; the hint is thin next to the sample."
+  },
+  {
+   "id": "f0548",
+   "ok": true,
+   "reason": "Points at the speech without naming the person or the claim."
+  },
+  {
+   "id": "f0149",
+   "ok": true,
+   "reason": "Points at the scene without telling the outcome; terms explained."
+  },
+  {
+   "id": "f0249",
+   "ok": true,
+   "reason": "Points at the mask without naming its origin; answer clear."
+  },
+  {
+   "id": "f0255",
+   "ok": true,
+   "reason": "Points at the art pages without telling what is there; answer clear."
+  },
+  {
+   "id": "f0606",
+   "ok": false,
+   "reason": "Answer names home worlds for only some of the three parts, so the three-worlds point is unclear, and one world name is unexplained."
+  },
+  {
+   "id": "f0762",
+   "ok": false,
+   "reason": "Hint refers to a tale as \"this\" with nothing before it, so a reader of the hint alone cannot tell what is meant."
+  },
+  {
+   "id": "f0419",
+   "ok": true,
+   "reason": "Asks about the sight without giving it away; answer clear."
+  },
+  {
+   "id": "f0190",
+   "ok": true,
+   "reason": "Specific pointer with no telling; terms explained."
+  },
+  {
+   "id": "f0196",
+   "ok": true,
+   "reason": "Points at one remark without revealing it; answer clear."
+  },
+  {
+   "id": "f0313",
+   "ok": true,
+   "reason": "Good indirect pointer; answer explains the idea within length."
+  },
+  {
+   "id": "f0377",
+   "ok": true,
+   "reason": "Question does not name the material; answer explains the magic."
+  },
+  {
+   "id": "f0155",
+   "ok": true,
+   "reason": "Points at the conversation without telling the origin; terms explained."
+  },
+  {
+   "id": "f0317",
+   "ok": true,
+   "reason": "Specific scene, nothing given away; answer clear though dense."
+  },
+  {
+   "id": "f0334",
+   "ok": true,
+   "reason": "Suggests a way to think without saying which art is which; answer clear."
+  },
+  {
+   "id": "f0470",
+   "ok": true,
+   "reason": "Concrete detail and question; terms explained."
+  },
+  {
+   "id": "f0188",
+   "ok": true,
+   "reason": "Points at the scene without telling the destination; answer clear."
+  },
+  {
+   "id": "f0841",
+   "ok": true,
+   "reason": "Specific question, method not given away; terms explained."
+  },
+  {
+   "id": "f0550",
+   "ok": true,
+   "reason": "Points at the moment without quoting the words; answer clear."
+  },
+  {
+   "id": "f0107",
+   "ok": true,
+   "reason": "Concrete pointer, nothing told; terms explained."
+  },
+  {
+   "id": "f0445",
+   "ok": true,
+   "reason": "Specific and not telling; answer clear."
+  },
+  {
+   "id": "f0625",
+   "ok": true,
+   "reason": "Asks for the source without implying it; answer clear."
+  },
+  {
+   "id": "f0250",
+   "ok": true,
+   "reason": "Points without telling; answer marks the uncertainty and explains terms."
+  },
+  {
+   "id": "f0569",
+   "ok": true,
+   "reason": "Specific scene and question; answer clear."
+  },
+  {
+   "id": "f0643",
+   "ok": true,
+   "reason": "Points at the explanation without giving the word; answer clear."
+  },
+  {
+   "id": "f0169",
+   "ok": true,
+   "reason": "Points at the explanation without telling it; terms explained."
+  },
+  {
+   "id": "f0245",
+   "ok": true,
+   "reason": "Points at a sound without saying what it means; answer acceptably clear."
+  },
+  {
+   "id": "f0589",
+   "ok": true,
+   "reason": "Specific question, outcome not told; answer understandable."
+  },
+  {
+   "id": "f0111",
+   "ok": true,
+   "reason": "Asks how without saying; answer clear."
+  },
+  {
+   "id": "f0434",
+   "ok": true,
+   "reason": "Points at the exchange without giving the name; terms explained."
+  },
+  {
+   "id": "f0766",
+   "ok": true,
+   "reason": "Points at the other account without naming the cause; answer clear."
+  },
+  {
+   "id": "f0681",
+   "ok": true,
+   "reason": "Invites comparison without naming the other god; answer labels theory and explains terms."
+  },
+  {
+   "id": "f0230",
+   "ok": false,
+   "reason": "Answer never says what the shared condition or trouble is, so the point is unclear and circular."
+  },
+  {
+   "id": "f0344",
+   "ok": true,
+   "reason": "Specific pointer, nothing told; answer clear."
+  },
+  {
+   "id": "f0690",
+   "ok": true,
+   "reason": "Points at the remark without telling its history; answer explains names."
+  },
+  {
+   "id": "f0610",
+   "ok": true,
+   "reason": "Asks for the origin without implying it; answer clear."
+  },
+  {
+   "id": "f0110",
+   "ok": false,
+   "reason": "Answer is vague where it should be concrete (unnamed person, man and weapon) and never resolves what the hint asks the reader to listen to."
+  }
+ ]
+}

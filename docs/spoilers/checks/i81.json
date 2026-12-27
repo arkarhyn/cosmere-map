@@ -1,0 +1,336 @@
+[
+ {
+  "id": "r0100",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w04": "20"
+   }
+  }
+ },
+ {
+  "id": "r0180",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "end"
+   }
+  }
+ },
+ {
+  "id": "r0183",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "end"
+   },
+   "status": "Rayse had attacked another Shard"
+  }
+ },
+ {
+  "id": "r0101",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "end"
+   }
+  }
+ },
+ {
+  "id": "r0181",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "124"
+   },
+   "text": "A vision shows more of what broke the knights. Imprisoning an ancient spren, Ba-Ado-Mishram, did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a vision of a destroyed world.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-86-and-87-interludes-13-and-14/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0102",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "I-5",
+    "w05": "end"
+   }
+  }
+ },
+ {
+  "id": "r0950",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w05": "end"
+   }
+  }
+ },
+ {
+  "id": "r0580",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0140",
+  "keep": true,
+  "set": {
+   "status": "Sand like that of White Sand"
+  }
+ },
+ {
+  "id": "r0951",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-144-146/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/1738a7d5-66df-45c6-b8a2-c29b35a28312",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0433",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w01": "end",
+    "w05": "57",
+    "w20": "7",
+    "w23": "26"
+   }
+  }
+ },
+ {
+  "id": "r0410",
+  "keep": true,
+  "set": {
+   "text": "The coin is a coppermind, a piece of metal that stores memories. Through it, the beggar gave Wax a way to see through another person's eyes."
+  }
+ },
+ {
+  "id": "r0412",
+  "keep": true,
+  "set": {
+   "text": "The metal that runs Allik's ship is really harmonium, a God Metal, meaning a god's power in solid form. It comes from Harmony, so the southern ships fly on a piece of a god."
+  }
+ },
+ {
+  "id": "r0971",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "end"
+   },
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=connection",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0450",
+  "keep": true,
+  "set": {
+   "status": "Splinters of living magical power",
+   "text": "Seons are Splinters, small self-aware pieces of magical power, and so are beings called skaze. On this world, two Shards (godly powers), Devotion and Dominion, were broken.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Splinter",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0451",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w24": "end",
+    "w14": "end",
+    "w22": "end",
+    "w35": "end"
+   },
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0957",
+  "keep": true,
+  "set": {
+   "text": "Later, Hoid bets a Sorceress that he can enter her tower while cursed, wins, and is made an Elantrian. He collects powers from world to world on purpose."
+  }
+ },
+ {
+  "id": "r0453",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w26": "12",
+    "w01": "end",
+    "w05": "end"
+   }
+  }
+ },
+ {
+  "id": "r0540",
+  "keep": true,
+  "set": {
+   "text": "The narrator says the wizard was an off-worlder from Nalthis. So a visitor from a world by that name has traded a device to a sailor on this one."
+  }
+ },
+ {
+  "id": "f0202",
+  "keep": true,
+  "set": {
+   "answer": "Wit could make illusions for storytelling before ever bonding Design, a spren (living idea) of patterns. With the bond, Wit can also paint whole scenes with Stormlight, Roshar's stored storm power. So the same art can come from more than one source, and bonds like those of the Radiants, Roshar's magical knights, are not the only road to it.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+   }
+  }
+ },
+ {
+  "id": "f0767",
+  "keep": true,
+  "set": {
+   "answer": "Roshar has a folk tale set before its storms. In it, a wall keeps a girl's village in darkness until she climbs over, finds God's light on the far side and brings it back. It is a tale, not a record of what happened, yet it pictures a time when people had to go looking for light.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/74291-two-accounts-of-the-girl-who-looked-up/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ }
+]
