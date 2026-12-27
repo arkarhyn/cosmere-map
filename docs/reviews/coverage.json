@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0230",
+   "ok": false,
+   "reason": "duplicate of f0237: that immortal Heralds still walk among people is already taught there; the added search is intrigue, not a new lesson"
+  },
+  {
+   "id": "f0013",
+   "ok": true,
+   "reason": "History: the return of Radiant powers began years before the main story"
+  },
+  {
+   "id": "f0700",
+   "ok": true,
+   "reason": "Magic: a material limit on Roshar's soul-cutting weapons"
+  },
+  {
+   "id": "f0806",
+   "ok": true,
+   "reason": "Magic across worlds: a shared unit for measuring power, implying one underlying substance"
+  },
+  {
+   "id": "f0242",
+   "ok": true,
+   "reason": "Shards: a god's ancient servant acts on people through their emotions"
+  },
+  {
+   "id": "f0021",
+   "ok": true,
+   "reason": "Shards and history: a dead god's remnant still bonds and grants power"
+  },
+  {
+   "id": "f0145",
+   "ok": true,
+   "reason": "Magic and Shards: sound is tied to particular Shards"
+  },
+  {
+   "id": "f0739",
+   "ok": true,
+   "reason": "Travellers: the jester's stories carry things from other worlds (a slim but distinct clue)"
+  },
+  {
+   "id": "f0471",
+   "ok": true,
+   "reason": "Travellers and book links: Hoid had a part in the events of The Emperor's Soul"
+  },
+  {
+   "id": "f0524",
+   "ok": true,
+   "reason": "Worlds: a magic's raw material shapes a nation's trade, beyond the colour cost taught elsewhere"
+  },
+  {
+   "id": "f0249",
+   "ok": true,
+   "reason": "Travellers: a custom from the Mistborn world appears inside a society on Roshar"
+  },
+  {
+   "id": "f0248",
+   "ok": true,
+   "reason": "Travellers: a person from Threnody is working on Roshar"
+  },
+  {
+   "id": "f0170",
+   "ok": true,
+   "reason": "Magic: a primal Command can reside in a person"
+  },
+  {
+   "id": "f0417",
+   "ok": true,
+   "reason": "Magic and worlds: a reactive metal drives technology on the Mistborn world"
+  },
+  {
+   "id": "f0006",
+   "ok": true,
+   "reason": "Shards: people argue about god-level powers and their holders"
+  },
+  {
+   "id": "f0150",
+   "ok": true,
+   "reason": "Magic across worlds: one world's power serves as memory storage on another"
+  },
+  {
+   "id": "f0122",
+   "ok": true,
+   "reason": "Worlds and history: an ancient hidden people is watching events"
+  },
+  {
+   "id": "f0191",
+   "ok": true,
+   "reason": "Shards and history: one Shard destroyed another before the Roshar wars"
+  },
+  {
+   "id": "f0509",
+   "ok": true,
+   "reason": "Travellers: a kind of magic Hoid can use on others"
+  },
+  {
+   "id": "f0003",
+   "ok": true,
+   "reason": "Magic: people have a spiritual side that magic can reach"
+  },
+  {
+   "id": "f0550",
+   "ok": true,
+   "reason": "History: Hoid may have known those who broke the original god"
+  },
+  {
+   "id": "f0625",
+   "ok": true,
+   "reason": "Magic: a power source carried by a tiny living thing"
+  },
+  {
+   "id": "f0184",
+   "ok": true,
+   "reason": "Shards: how the other gods regard Roshar and Odium"
+  },
+  {
+   "id": "f0735",
+   "ok": false,
+   "reason": "duplicate of f0456: the failure and repair of this magic is already taught there; one character's healing is plot"
+  },
+  {
+   "id": "f0434",
+   "ok": true,
+   "reason": "Shards: identifies the god behind a mystery and how it acts on another world"
+  },
+  {
+   "id": "f0511",
+   "ok": true,
+   "reason": "Shards and book links: a destroyed Shard's remains shape another world"
+  },
+  {
+   "id": "f0347",
+   "ok": true,
+   "reason": "Travellers and Shards: outsiders try to take a world's godly power"
+  },
+  {
+   "id": "f0015",
+   "ok": true,
+   "reason": "Travellers and book links: a Warbreaker figure appears on Roshar"
+  },
+  {
+   "id": "f0017",
+   "ok": true,
+   "reason": "Magic: oaths can be broken at the cost of the power"
+  },
+  {
+   "id": "f0307",
+   "ok": true,
+   "reason": "Magic: metals are not the only fuel for Allomancy"
+  },
+  {
+   "id": "f0523",
+   "ok": true,
+   "reason": "Magic: a hereditary form of it in one royal line"
+  },
+  {
+   "id": "f0243",
+   "ok": true,
+   "reason": "Magic and Shards: a source of foresight tied to Odium"
+  },
+  {
+   "id": "f0737",
+   "ok": true,
+   "reason": "Magic: living power can gain a self through contact with people"
+  },
+  {
+   "id": "f0621",
+   "ok": true,
+   "reason": "Magic: a material that resists the spirits of the dead"
+  },
+  {
+   "id": "f0731",
+   "ok": true,
+   "reason": "Travellers: a sighting of one does not always signal a larger plan"
+  },
+  {
+   "id": "f0456",
+   "ok": true,
+   "reason": "Magic: its form depends on the geography of its land"
+  },
+  {
+   "id": "f0802",
+   "ok": true,
+   "reason": "Worlds and travel: where a standing crossing point on Roshar lies"
+  },
+  {
+   "id": "f0453",
+   "ok": true,
+   "reason": "Magic: how Elantris's drawn magic draws on an outside force"
+  },
+  {
+   "id": "f0679",
+   "ok": true,
+   "reason": "History and travellers: a theory linking a letter to a dragon on another world"
+  },
+  {
+   "id": "f0505",
+   "ok": true,
+   "reason": "Magic: an object can imprison a vast living power"
+  }
+ ]
+}

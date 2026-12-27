@@ -80,3 +80,15 @@ later). `f0001` to `f0030` are the approved sample: change them only for a real 
    or move the gate later, never earlier.
 3. Hint and nudge: read them without the answer first. Do they tell it, or half of it? Would they fit another fact of that book?
 4. Answer: 25 to 80 words, special words explained, every sentence clear at one reading, the wider point stated plainly and not as a stock phrase tacked on the end.
+
+## Pass 6: evidence sweep (blocks `g61` to `g66`)
+An outside checker could not confirm 2 of 30 claims and 5 of 30 chapter gates. So every fact gets its evidence looked at again. For each id in `tmp/sweep-<block>.json`:
+1. Gate. A gate earlier than the end of a work needs a page or search excerpt YOU saw in this pass that places this content at or before that chapter. The guided tour's chapter (docs/spoilers/tour-map.json)
+   counts as naming the chapter. Not seen: move that part of the gate to `end` and mark the place approximate the way docs/DATA.md says. Never move a gate earlier. `at` may stay if the content
+   is known to be about there; it must not be later than the gate. Same for the gates of `revisions`. Threads and places that hang on the fact must still pass the checker.
+2. Claim. Each part of title and answer needs a page or excerpt you saw. A part without one: cut it, or say it more weakly if that is what the evidence says. Keep the wider point, 25 to 80 words, plain sentences.
+   If the main claim itself has no support: propose a drop, do not merge it.
+3. Record in `second` what you saw (docs/DATA.md), and add a better source to `sources` where you found one.
+Evidence: the fact's sources, cached pages in `tmp/pages`, `node tools/fetch.mjs <url>`, WebSearch. Search-result excerpts of coppermind.net, wob.coppermind.net and 17thshard.com are allowed as evidence
+(`via: search`); opening those sites is not, in any way. Never use dragonsteelbooks.com, dragonsteelnexus.com, polygon.com, se7en.ws, grokipedia.com, kurt-anderson.com, reddit.com or copies of book text. Never work around a refusal.
+No `keys` changes, no hint or nudge changes unless a gate or claim change makes them wrong.

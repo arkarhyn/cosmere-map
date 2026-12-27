@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0195",
+   "ok": true,
+   "reason": "Points to a change of name without saying what caused it; answer is clear and explains its term."
+  },
+  {
+   "id": "f0353",
+   "ok": true,
+   "reason": "Points to the metal's makeup without telling it; terms explained."
+  },
+  {
+   "id": "f0605",
+   "ok": true,
+   "reason": "Specific pointer and clear answer, though the hint's wording leans a little on the unexplored idea."
+  },
+  {
+   "id": "f0582",
+   "ok": true,
+   "reason": "Specific question that does not reveal the mechanism; answer explains the term."
+  },
+  {
+   "id": "f0843",
+   "ok": true,
+   "reason": "Asks about the risk while holding back the surprising result; clear."
+  },
+  {
+   "id": "f0324",
+   "ok": true,
+   "reason": "Points to a comparison without giving the outcome's meaning; answer clear enough."
+  },
+  {
+   "id": "f0254",
+   "ok": true,
+   "reason": "Pointer is specific and the takeaway is clear."
+  },
+  {
+   "id": "f0637",
+   "ok": true,
+   "reason": "Specific question, answer explains its terms."
+  },
+  {
+   "id": "f0831",
+   "ok": true,
+   "reason": "Points at a figure without naming it; speculation is marked as such."
+  },
+  {
+   "id": "f0390",
+   "ok": true,
+   "reason": "Asks what made them without saying how; terms explained."
+  },
+  {
+   "id": "f0202",
+   "ok": true,
+   "reason": "Comparison is prompted, not told; terms explained."
+  },
+  {
+   "id": "f0580",
+   "ok": true,
+   "reason": "Specific pointer; the point about sunlight is not given away."
+  },
+  {
+   "id": "f0672",
+   "ok": true,
+   "reason": "Open question specific to the character; answer explains terms."
+  },
+  {
+   "id": "f0305",
+   "ok": true,
+   "reason": "Points to a name without stating it."
+  },
+  {
+   "id": "f0762",
+   "ok": true,
+   "reason": "Specific to the tune and tale; does not reveal where the rhythm led."
+  },
+  {
+   "id": "f0730",
+   "ok": false,
+   "reason": "Answer never addresses the specific person or detail the hint asks about, so the question is left unclear."
+  },
+  {
+   "id": "f0344",
+   "ok": true,
+   "reason": "Points to the newcomer's actions only; clear answer."
+  },
+  {
+   "id": "f0505",
+   "ok": false,
+   "reason": "Hint carries an editorial note about approximate placement that the location label already shows; not sample-quality writing."
+  },
+  {
+   "id": "f0392",
+   "ok": true,
+   "reason": "Asks the reader to connect names without naming them."
+  },
+  {
+   "id": "f0540",
+   "ok": true,
+   "reason": "Open question about the seas; answer clear."
+  },
+  {
+   "id": "f0332",
+   "ok": true,
+   "reason": "Points to a heading without giving the source of power; terms explained."
+  },
+  {
+   "id": "f0440",
+   "ok": true,
+   "reason": "Asks about a reaction without naming the leader; clear."
+  },
+  {
+   "id": "f0626",
+   "ok": true,
+   "reason": "Good puzzle pointer, not told; answer clear."
+  },
+  {
+   "id": "f0104",
+   "ok": true,
+   "reason": "Points at something hidden without saying what; term explained."
+  },
+  {
+   "id": "f0433",
+   "ok": true,
+   "reason": "Specific question that does not tell the cause; clear."
+  },
+  {
+   "id": "f0842",
+   "ok": true,
+   "reason": "Asks why without giving the mechanism; dense but clear and within length."
+  },
+  {
+   "id": "f0348",
+   "ok": true,
+   "reason": "Points to the guards' talk without the conclusion; terms explained."
+  },
+  {
+   "id": "f0767",
+   "ok": true,
+   "reason": "Points at an absence without naming it."
+  },
+  {
+   "id": "f0373",
+   "ok": true,
+   "reason": "Points at a robber without saying what is unusual."
+  },
+  {
+   "id": "f0738",
+   "ok": true,
+   "reason": "Points at a parting request without naming the person."
+  },
+  {
+   "id": "f0439",
+   "ok": true,
+   "reason": "Asks the age without giving it; terms explained."
+  },
+  {
+   "id": "f0122",
+   "ok": true,
+   "reason": "Points at the man without revealing his nature."
+  },
+  {
+   "id": "f0800",
+   "ok": true,
+   "reason": "Specific aside pointed to; term explained."
+  },
+  {
+   "id": "f0765",
+   "ok": true,
+   "reason": "Points at the driver without naming him."
+  },
+  {
+   "id": "f0302",
+   "ok": false,
+   "reason": "Hint's night-sky steer leans toward the answer, and the answer is a bare name with no takeaway, below the sample."
+  },
+  {
+   "id": "f0190",
+   "ok": true,
+   "reason": "Points at the echo without identifying it; terms explained."
+  },
+  {
+   "id": "f0610",
+   "ok": true,
+   "reason": "Asks what the creature is made from without telling."
+  },
+  {
+   "id": "f0521",
+   "ok": true,
+   "reason": "Asks for the essay's reason without giving it; terms explained."
+  },
+  {
+   "id": "f0514",
+   "ok": true,
+   "reason": "Asks the cost without stating it; clear."
+  },
+  {
+   "id": "f0735",
+   "ok": true,
+   "reason": "Points at what to watch without stating the principle."
+  }
+ ]
+}

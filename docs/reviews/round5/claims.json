@@ -1,0 +1,190 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0184",
+   "claim": null,
+   "too_early": null,
+   "support": "search: \"Wind and Truth I-4 other Shards\" (read-along and recap excerpts); https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth (fan article)",
+   "note": "One detail of the answer not confirmed; could not confirm the order of events that the revision relies on at its gate."
+  },
+  {
+   "id": "f0190",
+   "claim": true,
+   "too_early": null,
+   "support": "search: \"Wind and Truth the Wind remnant of Adonalsium\" (wiki-summary and reread excerpts); https://en.wikipedia.org/wiki/Wind_and_Truth (encyclopedia)",
+   "note": "Fact supported by excerpts, but could not confirm that all of it is knowable by the gate chapter."
+  },
+  {
+   "id": "f0245",
+   "claim": true,
+   "too_early": false,
+   "support": "search: \"listeners Rhythms mood keep time\" (reread and fan wiki excerpts); https://readingseconds.com/the-way-of-kings-chapter-summary/ (chapter summary)"
+  },
+  {
+   "id": "f0831",
+   "claim": true,
+   "too_early": false,
+   "support": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/ (fan article)"
+  },
+  {
+   "id": "f0116",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/ (fan guide)"
+  },
+  {
+   "id": "f0468",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt (author excerpt); https://en.wikipedia.org/wiki/Elantris"
+  },
+  {
+   "id": "f0418",
+   "claim": true,
+   "too_early": false,
+   "support": "search: \"Bands of Mourning chapter 3 and medallion swap\" (publisher excerpt and summary excerpts); https://parapith.weebly.com/book-summaries/the-bands-of-mourning (summary)"
+  },
+  {
+   "id": "f0202",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/ (fan guide); search: \"Dog and the Dragon Lightweaving\" (reread excerpts)"
+  },
+  {
+   "id": "f0348",
+   "claim": true,
+   "too_early": null,
+   "support": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories (summary); search: \"Ire guards Threnody\" (excerpts)",
+   "note": "Content supported; no source seen that fixes the gate chapter."
+  },
+  {
+   "id": "f0014",
+   "claim": true,
+   "too_early": false,
+   "support": "search: \"Words of Radiance I-5 and Oathbringer I-6\" (fan wiki, recap and reread excerpts)"
+  },
+  {
+   "id": "f0378",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/the-alloy-of-law and /the-lost-metal (summaries); search: \"Alloy of Law epilogue Ironeyes\" (excerpts)"
+  },
+  {
+   "id": "f0675",
+   "claim": true,
+   "too_early": false,
+   "support": "https://theoryland.com/intvsresults.php?kwt=%27Cognitive+Shadows%27 (author interview database)"
+  },
+  {
+   "id": "f0807",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/the-sunlit-man (summary)"
+  },
+  {
+   "id": "f0349",
+   "claim": true,
+   "too_early": false,
+   "support": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/ (recap); https://en.wikipedia.org/wiki/Mistborn:_Secret_History; search: \"Ire orb Connection\" (excerpts)"
+  },
+  {
+   "id": "f0635",
+   "claim": true,
+   "too_early": false,
+   "support": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/ (review); search: \"First of the Sun perpendicularity pool\" (essay excerpt and fan pages)"
+  },
+  {
+   "id": "f0319",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-four/ (author annotation)"
+  },
+  {
+   "id": "f0820",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december (author preview chapters)"
+  },
+  {
+   "id": "f0029",
+   "claim": true,
+   "too_early": false,
+   "support": "https://en.wikipedia.org/wiki/Warbreaker; search: \"Returned divine Breath Lightsong\" (excerpts)"
+  },
+  {
+   "id": "f0549",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea (summary); https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+  },
+  {
+   "id": "f0861",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-123-summary and /the-way-of-kings/chapter-24-summary (chapter summaries)"
+  },
+  {
+   "id": "f0305",
+   "claim": true,
+   "too_early": false,
+   "support": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/ (fan article); search: \"Interlude I-1 Ishikk Hoid\" (excerpts)"
+  },
+  {
+   "id": "f0013",
+   "claim": true,
+   "too_early": false,
+   "support": "search: \"Words of Radiance prologue Jasnah Shadesmar\" (summary and reread excerpts)"
+  },
+  {
+   "id": "f0421",
+   "claim": true,
+   "too_early": false,
+   "support": "https://en.wikipedia.org/wiki/Mistborn:_The_Bands_of_Mourning; https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/ (recap)"
+  },
+  {
+   "id": "f0189",
+   "claim": true,
+   "too_early": false,
+   "support": "search: \"Wind and Truth I-15 and chapter 146 Dawnshard\" (reread, summary and fan guide excerpts)"
+  },
+  {
+   "id": "f0240",
+   "claim": true,
+   "too_early": false,
+   "support": "search: \"Cryptics Lightweaving lies truths\" (fan wiki and reread excerpts); https://readingseconds.com/the-way-of-kings-chapter-summary/"
+  },
+  {
+   "id": "f0505",
+   "claim": true,
+   "too_early": false,
+   "support": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/ (recap); https://www.insta.page/the-fires-of-december-themes (summary)"
+  },
+  {
+   "id": "f0767",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.goodreads.com/book/show/245001554-the-girl-who-looked-up (blurb and reader reviews)"
+  },
+  {
+   "id": "f0385",
+   "claim": null,
+   "too_early": null,
+   "support": "https://parapith.weebly.com/book-summaries/shadows-of-self and /the-lost-metal (summaries); https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/ (book notes)",
+   "note": "Last sentence of the revision not found in any source seen."
+  },
+  {
+   "id": "f0006",
+   "claim": true,
+   "too_early": false,
+   "support": "search: \"Way of Kings Part Two epigraph letter; Rayse Ambition chapter 100\" (fan wiki and reread excerpts)"
+  },
+  {
+   "id": "f0332",
+   "claim": true,
+   "too_early": null,
+   "support": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2 (reader highlights of the book text)",
+   "note": "Text confirmed; exact gate chapter only inferred from the highlight position in the ebook."
+  }
+ ]
+}
