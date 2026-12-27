@@ -1,0 +1,30 @@
+[
+ {
+  "id": "f0586",
+  "keep": true,
+  "set": {
+   "hint": "Nomad and an old teacher talk in the rain about their past. Listen for what still follows Nomad because of it."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "hint": "Where could the demons in The Fires of December have come from? Something in Wind and Truth may help."
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "answer": "Zahel's game may be tarachin, which the Returned, people worshipped as living gods, play in Warbreaker. Vasher, a swordsman in that book, is secretly Returned. If the game is a clue that Zahel is Vasher, then someone who counts as a god on one world works here as an ardent, a religious servant, and by his own account not a good one."
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "answer": "Zahel's grumble ends in a saying about eating the wrong flower, which sounds foreign here, yet Zahel speaks with ease. This hints at a magical shortcut. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. A medallion, metal holding a stored trait, lets Allik talk with Wax's friends. So a fluent speaker need not be local."
+  }
+ }
+]

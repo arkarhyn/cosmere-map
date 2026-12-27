@@ -1717,8 +1717,8 @@
      "w30": "end",
      "w24": "end"
     },
-    "status": "Far later, bottled power travels",
-    "text": "Far in the future, Scadrians, people from a distant world, keep a jar of Dor on another planet. The Dor is the power behind the magic of the world of Elantris. By then, at least some Investiture (magical power) can be carried between worlds.",
+    "status": "Far later, stored power travels",
+    "text": "Far in the future, Scadrians, people from a distant world, have a supply of Dor on another planet. The Dor is the power behind the magic of the world of Elantris. By then, at least some Investiture (magical power) can be carried between worlds.",
     "sources": [
      {
       "url": "https://www.17thshard.com/forums/topic/165702-investiture-on-the-research-ship/",
@@ -1728,6 +1728,11 @@
      {
       "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
       "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/User:Limbrogger/Scadrian_research_facility",
+      "via": "search",
       "names_chapter": false
      }
     ],
@@ -3020,7 +3025,7 @@
   "title": "One art, two sources",
   "hint": "As Wit tells the story of the dog and the dragon, watch the pictures. Then remember Wit's much earlier performances.",
   "nudge": "Wit paints scenes for Kaladin with light. Compare this with how Wit brought stories to life for earlier listeners.",
-  "answer": "Wit could make illusions for storytelling before ever bonding Design, a spren (living idea) of patterns. With the bond, Wit can also paint whole scenes with Stormlight, Roshar's stored storm power. So the same art can come from more than one source, and bonds like those of the Radiants, Roshar's magical knights, are not the only road to it.",
+  "answer": "Wit could already make smoke take the shape of a story before ever bonding Design, a spren (living idea) of patterns. With the bond, Wit can also paint whole scenes with Stormlight, Roshar's stored storm power. So similar wonders can come from more than one source, and bonds like those of the Radiants, Roshar's magical knights, are not the only road to them.",
   "class": "book",
   "sources": [
    {
@@ -3030,6 +3035,11 @@
    },
    {
     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.dalinar.com/best-wit-and-hoid-quotes/",
     "via": "fetched",
     "names_chapter": false
    }
@@ -3896,7 +3906,7 @@
   "title": "A language can come by magic",
   "hint": "On the practice grounds, Zahel grumbles about having to say things twice. Listen to how the grumble ends.",
   "nudge": "Ask whether the saying sounds local. Then think back to Dalinar's talk with the Azish, and to Allik among Wax's friends.",
-  "answer": "Zahel's grumble ends in a saying about eating the wrong flower, which sounds foreign here, yet Zahel speaks with ease. A language can be had by magic, without study. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. A medallion, metal holding a stored trait, lets Allik talk with Wax's friends. So a fluent speaker need not be local.",
+  "answer": "Zahel's grumble ends in a saying about eating the wrong flower, which sounds foreign here, yet Zahel speaks with ease. This hints at a magical shortcut. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. A medallion, metal holding a stored trait, lets Allik talk with Wax's friends. So a fluent speaker need not be local.",
   "revisions": [],
   "sources": [
    {
@@ -4041,7 +4051,7 @@
   "title": "A god abroad is just a teacher",
   "hint": "While Zahel is training Kaladin, notice how this odd instructor passes the time.",
   "nudge": "Look closely at the game this instructor plays. Who played something like it in Warbreaker, and how does their standing there compare with this man's here?",
-  "answer": "Zahel's game may be tarachin, which the Returned, people worshipped as living gods, play in Warbreaker. Vasher, a swordsman in that book, is secretly one of them. If the game is a clue that Zahel is Vasher, a god there is only an ardent, a religious servant, here, and by his own account not a good one.",
+  "answer": "Zahel's game may be tarachin, which the Returned, people worshipped as living gods, play in Warbreaker. Vasher, a swordsman in that book, is secretly Returned. If the game is a clue that Zahel is Vasher, then someone who counts as a god on one world works here as an ardent, a religious servant, and by his own account not a good one.",
   "revisions": [],
   "sources": [
    {
@@ -5701,7 +5711,7 @@
   "title": "The power will not destroy",
   "hint": "Late in Secret History, watch Kelsier's first move once he holds what he was saving for someone else.",
   "nudge": "Kelsier swings at his old enemy with vast new strength. Watch closely how that goes.",
-  "answer": "The power of Preservation will not destroy, even in angry hands. Holding that power, Kelsier at once tries to destroy Ruin, the god of destruction, and cannot. So a godly power can have its own nature, which limits whoever holds it, however clever or angry that person is.",
+  "answer": "The power of Preservation will not destroy. Holding that power, Kelsier at once tries to destroy Ruin, the god of destruction, and cannot. So a godly power can have its own nature, which limits whoever holds it, however much that person wants otherwise.",
   "class": "book",
   "sources": [
    {
@@ -8754,7 +8764,7 @@
   "kind": "magic",
   "title": "A spiritual tie can be stretched",
   "hint": "Yumi and Nikaro can only walk so far apart. Watch what Design does at the counter about that.",
-  "nudge": "While others eat, listen to Design explain the work, and note the word used for what is being changed.",
+  "nudge": "Listen to Design explain the work, and note the word used for what is being changed.",
   "answer": "Design, the keeper of the noodle shop, lengthens the Connection, a spiritual tie, between Nikaro and the body Yumi is using, so the two can move farther apart. Ties between souls are real things here, and someone with the right skill can adjust them. They are more than a figure of speech.",
   "class": "book",
   "sources": [
@@ -9121,7 +9131,7 @@
   "subject": "e0153",
   "kind": "magic",
   "title": "A Command casts a long shadow",
-  "hint": "Nomad cannot strike anyone, and his old master accepts some of the blame. For what, exactly?",
+  "hint": "Nomad and an old teacher talk in the rain about their past. Listen for what still follows Nomad because of it.",
   "nudge": "In the rainy conversation, follow what Wit and Nomad say about their shared past.",
   "answer": "Something Wit once did to Nomad involved a Dawnshard, one of the primal Commands tied to the making of all things. Now hunters called the Night Brigade chase Nomad over it. Nomad also bears a Torment, a curse from Wit that stops Nomad doing harm. So such a power can mark a life long afterward.",
   "class": "book",
@@ -9804,7 +9814,7 @@
   "subject": "e0501",
   "kind": "magic",
   "title": "Where the demons may come from",
-  "hint": "Where could the demons of December's land have come from? Something in Wind and Truth may help.",
+  "hint": "Where could the demons in The Fires of December have come from? Something in Wind and Truth may help.",
   "nudge": "Think about the magic these creatures carry, and recall what Wind and Truth tells of Odium's past.",
   "answer": "Wind and Truth tells how Odium, the god of hatred, long ago destroyed Ambition, a Shard (a piece of godhood). The demons that supply magic in The Fires of December appear to be beings set loose by that death. So an old war between gods, remembered on Roshar, still shapes daily life on another world.",
   "class": "book",
@@ -10693,6 +10703,11 @@
     "url": "https://coppermind.net/wiki/Silver",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://newbookrecommendation.com/summary-of-shadows-for-silence-in-the-forests-of-hell-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": 1865,
@@ -10859,7 +10874,7 @@
   "title": "A White Sand scholar studies the stars",
   "hint": "The collection gives each star system its own essay. Whose observations are these, and which world is that writer from?",
   "nudge": "The same scholar writes the appendices on magic found in other books. Ask which world that writer calls home.",
-  "answer": "The essays on each star system in this collection are written by Khriss, the scholar from White Sand. So someone from that desert world has studied places far beyond it, and each essay is one observer's view.",
+  "answer": "The essays on each star system in this collection are written by Khriss, the scholar from White Sand. So someone from the world of White Sand has studied places far beyond it, and each essay is one observer's view.",
   "class": "book",
   "sources": [
    {
@@ -10904,7 +10919,7 @@
   "title": "The hardest realm to cross",
   "hint": "Read the essay on Elantris's star system. What does it say about travelling there by way of the realm of minds?",
   "nudge": "Look for the part about the Cognitive Realm, and how it differs there from elsewhere.",
-  "answer": "Travel through the Cognitive Realm, the realm of minds, is extremely dangerous on Sel, the world of Elantris. The Dor, the trapped power of two dead gods, rages there without control. Worlds are not equally easy to reach, and here the death of gods has blocked the road.",
+  "answer": "Travel through the Cognitive Realm, the realm of minds, is extremely dangerous on Sel, the world of Elantris. The Dor, the trapped power of two dead gods, rages there without control. Worlds are not equally easy to reach, and here the death of gods has made the road perilous.",
   "class": "book",
   "sources": [
    {
@@ -11773,6 +11788,11 @@
     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://www.coppermind.net/wiki/Axehound",
+    "via": "search",
+    "names_chapter": false
    }
   ],
   "x": -265,
@@ -12589,7 +12609,7 @@
   "title": "Strain can stretch a gift",
   "hint": "After Kenton survives pushing far too hard, count the ribbons of sand Kenton can command.",
   "nudge": "Compare how many ribbons Kenton can manage before and after the worst of the thirst.",
-  "answer": "Overmastery means pushing sand mastery, the control of sand with the mind, past safe limits until the body runs badly short of water. It can kill. Yet it can also raise the number of ribbons of sand a master can control, and Kenton grows in power this way. So the limit of a magic is not always fixed.",
+  "answer": "Overmastery means pushing sand mastery, the control of sand with the mind, past safe limits until the body runs badly short of water. It is dangerous, yet it can also raise the number of ribbons of sand a master can control, and Kenton grows in power this way. So the limit of a magic is not always fixed.",
   "class": "book",
   "sources": [
    {
@@ -12601,6 +12621,11 @@
     "url": "https://coppermind.net/wiki/Special:MobileDiff/124183",
     "via": "search",
     "names_chapter": false
+   },
+   {
+    "url": "https://storytellingdb.com/taldain/",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "x": 1151,
@@ -12609,8 +12634,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Sand_mastery",
-   "only": true
+   "url": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/WhiteSand"
   }
  },
  {

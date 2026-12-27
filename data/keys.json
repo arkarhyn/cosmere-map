@@ -95,16 +95,6 @@
    ]
   },
   {
-   "w": 2,
-   "any": [
-    "heal",
-    "mend",
-    "fix wounds",
-    "recover",
-    "regrow"
-   ]
-  },
-  {
    "w": 1,
    "any": [
     "fuel",
@@ -121,10 +111,13 @@
   {
    "w": 1,
    "any": [
-    "lashing",
+    "fall",
+    "falling",
     "gravity",
-    "stick things",
-    "walk on walls"
+    "stick",
+    "sticking",
+    "walk on walls",
+    "change which way is down"
    ]
   },
   {
@@ -925,6 +918,19 @@
     "sword teacher",
     "trainer"
    ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "another world",
+    "other world",
+    "different world",
+    "warbreaker",
+    "world hopper",
+    "crossed worlds",
+    "kept his power",
+    "life force"
+   ]
   }
  ],
  "f0016": [
@@ -1625,19 +1631,23 @@
    ]
   },
   {
-   "w": 2,
+   "w": 1,
    "any": [
-    "sand",
-    "history story",
-    "performance",
+    "history",
+    "knows history",
+    "old man",
+    "queen",
     "stories"
    ]
   },
   {
    "w": 1,
    "any": [
-    "siri",
-    "lightsong"
+    "foreigners",
+    "three strangers",
+    "chasing",
+    "looking for",
+    "searching for"
    ]
   }
  ],
@@ -4796,14 +4806,14 @@
   {
    "w": 2,
    "any": [
-    "loitering",
-    "loiterer",
-    "hanging around",
-    "lurking",
-    "lingering nearby",
-    "suspicious guy",
-    "war camps",
-    "warcamp"
+    "bridge crew",
+    "bridge four",
+    "barracks",
+    "shooed away",
+    "chased off",
+    "rock",
+    "wanted to draw",
+    "sketch the crew"
    ]
   },
   {
@@ -4877,13 +4887,17 @@
    ]
   },
   {
-   "w": 3,
+   "w": 2,
    "any": [
+    "just an ardent",
+    "only an ardent",
+    "just a servant",
+    "only a teacher",
+    "not a good one",
+    "bad ardent",
     "godhood does not travel",
-    "god on one world",
-    "nobody there",
-    "worshipped at home",
-    "godhood is local"
+    "not worshipped here",
+    "nobody here"
    ]
   },
   {
@@ -5132,13 +5146,16 @@
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
+    "many worlds",
+    "other worlds",
+    "studying worlds",
+    "studies roshar",
     "scholar",
     "collector",
     "off world",
-    "observer",
-    "visitor"
+    "outsider"
    ]
   }
  ],
@@ -6957,7 +6974,10 @@
   {
    "w": 2,
    "any": [
-    "let him hold"
+    "kelsier",
+    "preservation",
+    "survivor",
+    "take up preservation"
    ]
   }
  ],
@@ -7269,16 +7289,14 @@
    ]
   },
   {
-   "w": 2,
+   "w": 1,
    "any": [
     "wax",
     "waxillium",
-    "foreign",
-    "another land",
-    "far away land",
-    "beyond known lands",
-    "new people",
-    "other culture"
+    "never seen before",
+    "doesnt recognize",
+    "something unknown",
+    "unfamiliar"
    ]
   }
  ],
@@ -9067,8 +9085,9 @@
    "any": [
     "mist spirit",
     "mist figure",
-    "mistwraith",
-    "shape in the mist"
+    "shape in the mist",
+    "figure in the mist",
+    "ghost in the mist"
    ]
   },
   {
@@ -12563,15 +12582,14 @@
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
-    "vow",
-    "hiding",
-    "pacifist",
-    "nonviolence",
-    "secret",
-    "hiding from",
-    "scadrians"
+    "roshar",
+    "stormlight archive",
+    "stormlight",
+    "far from home",
+    "far beyond",
+    "another world"
    ]
   },
   {
@@ -12580,13 +12598,6 @@
     "feared",
     "scary",
     "crew afraid"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "on the ship",
-    "dynamic crew"
    ]
   }
  ],
@@ -13301,10 +13312,11 @@
   {
    "w": 2,
    "any": [
-    "water makes",
-    "adding water",
-    "growth",
-    "burst of energy"
+    "autonomy",
+    "shard",
+    "shards",
+    "gods power",
+    "power of a god"
    ]
   },
   {
@@ -15332,9 +15344,9 @@
   {
    "w": 3,
    "any": [
+    "koloss",
     "koloss tribe",
-    "koloss clan",
-    "koloss society"
+    "koloss clan"
    ]
   },
   {
@@ -15357,6 +15369,7 @@
    "w": 2,
    "any": [
     "spikes",
+    "survivors treasure",
     "treasure",
     "chest"
    ]
@@ -15366,7 +15379,10 @@
    "any": [
     "free people",
     "own customs",
-    "live in tribes",
+    "no longer ruled",
+    "no master",
+    "not commanded",
+    "choose who joins",
     "make more koloss"
    ]
   }
@@ -15659,14 +15675,6 @@
   {
    "w": 2,
    "any": [
-    "sword",
-    "blade",
-    "sword commands"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
     "hidden",
     "secret instructions",
     "encoded",
@@ -15677,12 +15685,14 @@
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
     "giant demon",
+    "demon prison",
+    "imprisoned demon",
+    "keeps the demon",
     "binds",
-    "amaal",
-    "rules"
+    "amaal"
    ]
   }
  ],
@@ -16188,12 +16198,6 @@
     "bad idea",
     "broke the deal",
     "few kept"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "old friend"
    ]
   }
  ],

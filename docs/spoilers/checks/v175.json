@@ -1,0 +1,155 @@
+[
+ {
+  "id": "r0580",
+  "keep": true,
+  "set": {
+   "status": "Far later, stored power travels",
+   "text": "Far in the future, Scadrians, people from a distant world, have a supply of Dor on another planet. The Dor is the power behind the magic of the world of Elantris. By then, at least some Investiture (magical power) can be carried between worlds.",
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/165702-investiture-on-the-research-ship/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/User:Limbrogger/Scadrian_research_facility",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0631",
+  "keep": true,
+  "set": {
+   "answer": "Travel through the Cognitive Realm, the realm of minds, is extremely dangerous on Sel, the world of Elantris. The Dor, the trapped power of two dead gods, rages there without control. Worlds are not equally easy to reach, and here the death of gods has made the road perilous."
+  }
+ },
+ {
+  "id": "f0565",
+  "keep": true,
+  "set": {
+   "nudge": "Listen to Design explain the work, and note the word used for what is being changed."
+  }
+ },
+ {
+  "id": "f0843",
+  "keep": true,
+  "set": {
+   "answer": "Overmastery means pushing sand mastery, the control of sand with the mind, past safe limits until the body runs badly short of water. It is dangerous, yet it can also raise the number of ribbons of sand a master can control, and Kenton grows in power this way. So the limit of a magic is not always fixed.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sand_mastery",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Special:MobileDiff/124183",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/WhiteSand",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/WhiteSand"
+   }
+  }
+ },
+ {
+  "id": "f0350",
+  "keep": true,
+  "set": {
+   "answer": "The power of Preservation will not destroy. Holding that power, Kelsier at once tries to destroy Ruin, the god of destruction, and cannot. So a godly power can have its own nature, which limits whoever holds it, however much that person wants otherwise."
+  }
+ },
+ {
+  "id": "f0630",
+  "keep": true,
+  "set": {
+   "answer": "The essays on each star system in this collection are written by Khriss, the scholar from White Sand. So someone from the world of White Sand has studied places far beyond it, and each essay is one observer's view."
+  }
+ },
+ {
+  "id": "f0739",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.coppermind.net/wiki/Axehound",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0202",
+  "keep": true,
+  "set": {
+   "answer": "Wit could already make smoke take the shape of a story before ever bonding Design, a spren (living idea) of patterns. With the bond, Wit can also paint whole scenes with Stormlight, Roshar's stored storm power. So similar wonders can come from more than one source, and bonds like those of the Radiants, Roshar's magical knights, are not the only road to them.",
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/best-wit-and-hoid-quotes/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0621",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Silver",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://newbookrecommendation.com/summary-of-shadows-for-silence-in-the-forests-of-hell-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ }
+]
