@@ -847,18 +847,23 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w23": "64",
+   "w23": "end",
    "w01": "end",
    "w08": "end",
    "w15": "epilogue"
   },
   "title": "Pools that hold power",
-  "hint": "Set a chamber under Luthadel beside a glow beneath a house in Bilming.",
-  "answer": "A god's power can gather as a liquid, as at the Well of Ascension. The glowing pool under Bilming also holds power: it keeps a doorway open, and that power can be used up. So on this world, a pool can be far more than water.",
+  "hint": "Set a chamber under Luthadel beside what Allomancers destroy in Bilming.",
+  "answer": "A god's power can gather as a liquid, as at the Well of Ascension. Such a place can also serve as a doorway between realms. In Bilming, an artificial doorway of this kind is made, and Allomancers destroy it. So a doorway built on power need not last.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-nine/",
     "via": "fetched",
     "names_chapter": true
    },
@@ -1005,24 +1010,24 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w23": "54",
+   "w23": "end",
    "w26": "end",
    "w24": "end"
   },
   "title": "The same craft, far from home",
-  "hint": "Set Shai's way of working beside the last resort of a cornered Moonlight.",
+  "hint": "Set Shai's way of working beside something Moonlight can do in The Lost Metal.",
   "answer": "Moonlight's soulstamps are Forging, the art that Shai practises. This craft depends on knowing an object's past, and it has been carried to the Mistborn world, where it still works.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "second": {
@@ -1271,7 +1276,7 @@
   "gate": {
    "w01": "end",
    "w08": "end",
-   "w28": "51"
+   "w28": "end"
   },
   "title": "Kin beneath the sea",
   "hint": "The bargaining done under the Crimson Sea may make you think of someone far mightier on Roshar.",
@@ -1279,21 +1284,21 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+   "url": "https://goral.net.pl/post/cosmere-encyclopedia/"
   }
  },
  {
@@ -1307,29 +1312,29 @@
    "w01": "end",
    "w21": "end",
    "w08": "epilogue",
-   "w28": "42"
+   "w28": "end"
   },
   "title": "The same physician on call",
   "hint": "Tress's ship surgeon has also been on call for a far worse day in Hoid's life.",
-  "answer": "Ulaam, the kandra who serves as surgeon while Hoid is cursed at sea, is also the one who regrows Hoid from a kept sample of flesh. A kandra is a shapeshifter from the Mistborn world. The two share a long partnership that spans worlds.",
+  "answer": "Ulaam, the kandra who serves as surgeon while Hoid is cursed at sea, is also the one who regrows Hoid from a kept sample of flesh. A kandra is a shapeshifter from the Mistborn world. So the same helper serves Hoid on two different worlds.",
   "class": "book",
   "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   },
    {
     "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+   "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
   }
  },
  {
@@ -1341,21 +1346,26 @@
    "w15": "end",
    "w16": "end",
    "w22": "end",
-   "w28": "56"
+   "w28": "end"
   },
   "title": "The number behind the excuse",
   "hint": "A scholar's history lesson in the Mistborn story gives new weight to a cabin boy's stray memory.",
-  "answer": "Khriss says that sixteen people killed the god Adonalsium and took up its pieces, the Shards. Hoid remembers telling sixteen others it was for their own good. If these are the same sixteen, Hoid was very close to that event.",
+  "answer": "Khriss says that sixteen people killed the god Adonalsium and took up its pieces, the Shards. Hoid remembers using the excuse 'for your own good' along with sixteen other people. If both point to the same deed, Hoid was very close to that event.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    },
    {
     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
     "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+    "via": "fetched",
     "names_chapter": false
    }
   ],
@@ -1372,7 +1382,7 @@
   "b": "f0469",
   "gate": {
    "w26": "12",
-   "w29": "40"
+   "w29": "end"
   },
   "title": "Seeing what a thing is",
   "hint": "A forger's lesson in The Emperor's Soul may explain what Nikaro's brush was able to do.",
@@ -1380,12 +1390,12 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
+    "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+    "via": "search",
+    "names_chapter": false
    },
    {
-    "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+    "url": "https://www.supersummary.com/yumi-and-the-nightmare-painter/summary",
     "via": "search",
     "names_chapter": false
    }
@@ -1394,8 +1404,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
-   "only": true
+   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter"
   }
  },
  {
@@ -1413,7 +1422,7 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four",
     "via": "fetched",
     "names_chapter": true
    },
@@ -1427,7 +1436,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four"
+   "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter"
   }
  },
  {
@@ -1437,17 +1446,17 @@
   "gate": {
    "w01": "end",
    "w05": "end",
-   "w29": "32"
+   "w29": "end"
   },
   "title": "Memories can be pruned",
-  "hint": "What the reading finds in Yumi echoes a mercy once granted to Dalinar.",
-  "answer": "Cultivation, a god of Roshar, took memories from Dalinar, and Yumi's spiritual pattern shows memories cut away. Both books treat memory as part of a person's spirit that another power can remove.",
+  "hint": "A trouble with Yumi's memory echoes a mercy once granted to Dalinar.",
+  "answer": "Cultivation, a god of Roshar, took memories from Dalinar. Yumi, it turns out, has been losing memories too, night after night, so as to keep her from acting. Both books treat memory as something another power can take from a person.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    },
    {
     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-and-twelve-one-hundred-and-thirteen-and-venli-interlude/",
@@ -1459,7 +1468,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Aura_fabrial"
+   "url": "https://www.dalinar.com/oathbringer-ending-explained/"
   }
  },
  {
@@ -1471,18 +1480,13 @@
    "w15": "end",
    "w16": "end",
    "w22": "end",
-   "w29": "21"
+   "w29": "end"
   },
   "title": "Ties that can be engineered",
   "hint": "A favour done in the noodle shop relates to a device Kelsier once stole.",
   "answer": "The orb that Kelsier stole was built to supply Connection, a spiritual tie, to a power, and Design adjusts the Connection between two people. The ties behind magic can be worked on by those who know how.",
   "class": "book",
   "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
-   },
    {
     "url": "https://coppermind.net/wiki/Ire",
     "via": "search",
@@ -1493,8 +1497,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
-   "only": true
+   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter"
   }
  },
  {
@@ -1512,13 +1515,18 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-ten",
     "via": "fetched",
     "names_chapter": true
    },
    {
-    "url": "https://coppermind.net/wiki/Torment",
-    "via": "search",
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-three",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.dalinar.com/dawnshard-novella-explained/",
+    "via": "fetched",
     "names_chapter": false
    }
   ],
@@ -1526,7 +1534,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+   "url": "https://goral.net.pl/post/cosmere-encyclopedia/"
   }
  },
  {
@@ -1536,7 +1544,7 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w30": "28",
+   "w30": "end",
    "w07": "end"
   },
   "title": "Spikes and souls, far from home",
@@ -1545,9 +1553,9 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    },
    {
     "url": "https://coppermind.net/wiki/Hemalurgy",
@@ -1559,7 +1567,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+   "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-ten"
   }
  },
  {
@@ -1612,13 +1620,18 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-seven",
     "via": "fetched",
     "names_chapter": true
    },
    {
     "url": "https://coppermind.net/wiki/Threnody",
     "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
     "names_chapter": false
    }
   ],
@@ -2038,13 +2051,18 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/",
-    "via": "search",
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
     "names_chapter": true
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-five",
     "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/",
+    "via": "search",
     "names_chapter": true
    }
   ],
@@ -2052,8 +2070,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/",
-   "only": true
+   "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
   }
  },
  {
@@ -2065,12 +2082,12 @@
    "w06": "end",
    "w14": "end",
    "w16": "end",
-   "w23": "40",
+   "w23": "end",
    "w02": "43",
    "w21": "end"
   },
   "title": "Orders from another world",
-  "hint": "A mask at a secret meeting and a face shown from far away belong side by side.",
+  "hint": "A mask at a secret meeting may belong with someone giving orders in The Lost Metal.",
   "answer": "The masked woman on Roshar works for the Ghostbloods, a secret society that Kelsier leads. The same group operates on the Mistborn world. So a man who died in one series gives orders that reach into another.",
   "class": "book",
   "sources": [
@@ -2080,9 +2097,9 @@
     "names_chapter": true
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    }
   ],
   "second": {
@@ -2099,16 +2116,16 @@
   "gate": {
    "w01": "end",
    "w06": "end",
-   "w30": "45",
+   "w30": "end",
    "w24": "end",
    "w14": "end",
    "w16": "end",
    "w26": "end",
-   "w23": "54"
+   "w23": "end"
   },
   "title": "One power already travels",
-  "hint": "Compare what Mraize wants in Rhythm of War with something Moonlight carries in The Lost Metal.",
-  "answer": "The Ghostbloods, a secret society, are still looking for ways to move Stormlight, Roshar's stored magic, off its world. Moonlight carries bottled Dor, the power from the world of Elantris, far from its source. What the society wants for one power has already been done with another.",
+  "hint": "Compare what Mraize wants in Rhythm of War with a power that turns up in The Lost Metal.",
+  "answer": "The Ghostbloods, a secret society, are still looking for ways to move Stormlight, Roshar's stored magic, off its world. In The Lost Metal, purified Dor, the power from the world of Elantris, turns up far from its source. Such power can be carried between worlds, so the wish is not hopeless.",
   "class": "book",
   "sources": [
    {
@@ -2117,17 +2134,16 @@
     "names_chapter": false
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    }
   ],
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Ghostbloods",
-   "only": true
+   "url": "https://goral.net.pl/post/cosmere-encyclopedia/"
   }
  },
  {
@@ -2346,23 +2362,28 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w23": "42",
-   "w28": "31"
+   "w23": "end",
+   "w28": "end"
   },
   "title": "One living magic on two worlds",
-  "hint": "Compare what TwinSoul grows on a train with what sprouts when a certain sea's spores get wet.",
-  "answer": "TwinSoul carries a bud of an aether, a living thing older than the Shattering (the breaking of the original god). Midnight spores, from a spore sea, are a rogue form of aether. So one kind of living magic appears on two worlds, and can partner a person on both.",
+  "hint": "Compare what TwinSoul can grow with what sprouts when a certain sea's spores get wet.",
+  "answer": "TwinSoul, on the Mistborn world, uses the magic of an aether, a living thing that bonds with a person. The spores that fill the seas of Tress's world are aethers too, ones grown wild. Even there, a person can form a bond with midnight essence. So one kind of living magic appears on two worlds.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
+   },
+   {
+    "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "second": {
@@ -2414,21 +2435,26 @@
   "b": "f0589",
   "gate": {
    "w33": "end",
-   "w30": "22"
+   "w30": "end"
   },
   "title": "The dead, feared and employed",
-  "hint": "The sealed tank on Nomad's planet may make you think of Silence's roadside inn.",
-  "answer": "Shades, lingering spirits of the dead, are deadly in the Forests of Hell. On Nomad's planet there are shades too, kept sealed and put to work by the people of Beacon. What one group survives by fearing, another has learned to use.",
+  "hint": "Whatever builds parts for Nomad's hosts may make you think of Silence's roadside inn.",
+  "answer": "Shades, lingering spirits of the dead, are deadly in the Forests of Hell. On Nomad's planet, people of the same background put spirits called the Chorus to work, making the objects they need. What one group survives by fearing, another has learned to use.",
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2",
+    "via": "fetched",
+    "names_chapter": false
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-seven",
     "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+    "via": "search",
     "names_chapter": true
    }
   ],
@@ -2546,29 +2572,34 @@
    "w16": "end",
    "w01": "end",
    "w07": "end",
-   "w23": "42"
+   "w23": "end"
   },
   "title": "Older than the breaking",
-  "hint": "Weigh what TwinSoul says on a train against what Nikli guards.",
-  "answer": "The aether TwinSoul carries dates from before the Shattering, when one god broke into Shards. The Dawnshards are Commands that helped create all things and later undid that god. Some powers in these books are older than any Shard.",
+  "hint": "Weigh what TwinSoul's magic is against what Nikli guards.",
+  "answer": "TwinSoul uses aether magic, and aethers seem to date from before the Shattering, when one god broke into Shards. The Dawnshards are Commands that helped create all things and were later used to undo that god. So some powers in these books may be older than any Shard.",
   "class": "book",
   "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
    {
     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/"
+   "url": "https://www.dalinar.com/dawnshard-novella-explained/"
   }
  },
  {
@@ -2712,7 +2743,7 @@
    "w05": "end",
    "w14": "end",
    "w16": "end",
-   "w23": "19"
+   "w23": "end"
   },
   "title": "A promise and a trespasser",
   "hint": "Set what the gods once agreed beside who is meddling in the city of Elendel.",
@@ -2725,9 +2756,9 @@
     "names_chapter": false
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    }
   ],
   "second": {
@@ -2775,30 +2806,30 @@
   "b": "f0444",
   "gate": {
    "w01": "end",
-   "w05": "93",
+   "w05": "end",
    "w14": "end",
    "w16": "end",
    "w23": "64"
   },
   "title": "Doorways tied to power",
-  "hint": "Compare how Azure reached Roshar with what lies beneath a house in Bilming.",
-  "answer": "Roshar and the Mistborn world both have fixed doorways that travellers from elsewhere use. One, in the mountains, is tied to the god Cultivation. Another, in Bilming, lasts only while its power does. So a doorway between places can rest on a power behind it.",
+  "hint": "Compare the route Azure would prefer with one of the things at stake in Bilming.",
+  "answer": "Roshar and the Mistborn world both have doorways between realms. One, in Roshar's mountains, is tied to the god Cultivation, and Azure would rather travel by it. Another, in Bilming, was made on purpose and was destroyed by Allomancers. So a doorway can be tied to a god, and not every one lasts.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-109-summary",
     "via": "fetched",
     "names_chapter": true
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Oathbringer",
+    "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
     "via": "fetched",
     "names_chapter": false
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "url": "https://www.dalinar.com/dawnshard-novella-explained/",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    }
   ],
   "second": {
@@ -2825,11 +2856,6 @@
    {
     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
     "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
     "names_chapter": false
    },
    {
@@ -2864,11 +2890,6 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
     "via": "fetched",
     "names_chapter": false
@@ -2877,6 +2898,11 @@
     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-one",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "second": {
@@ -2949,22 +2975,27 @@
   "b": "f0450",
   "gate": {
    "w24": "end",
-   "w27": "epilogue"
+   "w27": "end"
   },
   "title": "Who is allowed to have magic",
-  "hint": "Compare the people the Shaod passes over with a test aboard a ship.",
+  "hint": "Compare the people the Shaod passes over with a late discovery in White Sand.",
   "answer": "The Shaod, the change that once made Elantrians, takes only people from in or near one land. On the world of white sand, a belief that one people cannot master sand proves false. Each magic sets its own limits, and local belief is not proof of where they lie.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/white-sand",
+    "url": "https://storytellingdb.com/taldain/",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    },
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-prologue",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://www.goodreads.com/book/show/39298848-white-sand-volume-3",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "second": {

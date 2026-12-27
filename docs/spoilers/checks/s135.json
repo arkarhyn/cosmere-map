@@ -1,0 +1,37 @@
+[
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "answer": "The friendly stranger is Odium, who names three great powers that matter on Roshar: Odium, Honor and Cultivation. Each is a power far above mortals. So Roshar was never the business of a single god. A world's history can be shaped by several such powers at once."
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "answer": "The woman who arrives to join Honor holds Cultivation, and she is a dragon who came from another world. Cultivation is a Shard, one of the pieces of divine power. So a god on Roshar can be a person from elsewhere, and not even a human one."
+  }
+ },
+ {
+  "id": "f0245",
+  "keep": true,
+  "set": {
+   "answer": "At the Tower, the dying Parshendi are still singing. The Parshendi, who call themselves listeners, live by Rhythms. A listener takes up a Rhythm such as Awe or Praise, and it carries a mood that can spread through a whole crowd. On Roshar, sound and rhythm are built into a people, and shape what they feel together."
+  }
+ },
+ {
+  "id": "f0457",
+  "keep": true,
+  "set": {
+   "hint": "Someone moves Sarene's crates over the wall at night. What name does that helper go by?"
+  }
+ },
+ {
+  "id": "f0841",
+  "keep": true,
+  "set": {
+   "hint": "Before questioning a prisoner, Wax tests the metal bands on the man's arms. What is Wax checking for, and how?"
+  }
+ }
+]

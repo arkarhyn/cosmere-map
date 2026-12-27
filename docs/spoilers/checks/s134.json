@@ -1,0 +1,605 @@
+[
+ {
+  "id": "r0540",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.pluggedin.com/book-reviews/tress-of-the-emerald-sea-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
+   }
+  }
+ },
+ {
+  "id": "f0545",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://goral.net.pl/post/cosmere-encyclopedia/"
+   }
+  }
+ },
+ {
+  "id": "r0955",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
+   }
+  }
+ },
+ {
+  "id": "f0547",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/"
+   },
+   "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve others. Hoid remarks that Sazed, the god also called Harmony, released all of Ulaam's kind. So a great change for a whole Mistborn people is mentioned here, on a quite different world."
+  }
+ },
+ {
+  "id": "f0548",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/hoid-cosmere/"
+   }
+  }
+ },
+ {
+  "id": "f0549",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://booksthatslay.com/tress-of-the-emerald-sea-summary-characters-and-themes/"
+   },
+   "hint": "At the end of a tunnel under the Crimson Sea, someone is waiting. Who is it, and what is the price of help?",
+   "nudge": "Follow the walk down from the ship, and recall what Crow hoped to trade and what she wanted back.",
+   "answer": "Dragons are real, and one lives on this world. Xisis, who lives in the Crimson Sea, offers a boon, a granted favor, in trade for a servant who is not afraid of spores. So ordinary people can seek help from a dragon, such as healing, but the price is another person's service."
+  }
+ },
+ {
+  "id": "f0550",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Cosmere",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.pluggedin.com/book-reviews/tress-of-the-emerald-sea-brandon-sanderson/"
+   }
+  }
+ },
+ {
+  "id": "f0554",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+   }
+  }
+ },
+ {
+  "id": "f0801",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/hoid-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/"
+   }
+  }
+ },
+ {
+  "id": "f0561",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/book/show/63068360"
+   }
+  }
+ },
+ {
+  "id": "f0564",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-five",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/hoid-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://krenzcreative.org/cosmere/hoid"
+   }
+  }
+ },
+ {
+  "id": "f0565",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Noodle_Pupil"
+   }
+  }
+ },
+ {
+  "id": "f0567",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Noodle_Pupil"
+   }
+  }
+ },
+ {
+  "id": "f0583",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-seven",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1"
+   }
+  }
+ },
+ {
+  "id": "f0584",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/The_Sunlit_Man"
+   },
+   "answer": "The disc is a key with a symbol that Nomad can read, and it points to Scadrians, people from the planet Scadrial. Nomad never expected to find anything of theirs here. The locals hope it leads to something they have long sought. So people from one world have been busy on others, leaving things behind."
+  }
+ },
+ {
+  "id": "f0586",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-ten",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/152435602-loolaw-reads"
+   }
+  }
+ },
+ {
+  "id": "r0952",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+   },
+   "gate": {
+    "w30": "end",
+    "w07": "end"
+   },
+   "text": "The Night Brigade could use Nomad to make a way of tracking the Dawnshard, wherever it is now. So someone who once carried such a Command stays tied to it, even after giving it away."
+  }
+ },
+ {
+  "id": "f0587",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Sunlit_Man",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/152435602-loolaw-reads"
+   },
+   "gate": {
+    "w30": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "Rebeke is fond of her little vehicle. Listen to what she says keeps it running, and where that came from. The place is approximate.",
+   "nudge": "When Rebeke speaks of her cycle, listen for where the thing that powers it came from.",
+   "answer": "A person on this planet who is left in the sunlight leaves behind a sunheart, a stone holding power, and these stones run the settlers' machines. The power is Investiture, the stuff of souls and magic. That makes people themselves a source of fuel that others can take."
+  }
+ },
+ {
+  "id": "f0589",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/152435602-loolaw-reads"
+   },
+   "gate": {
+    "w30": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "end"
+   },
+   "approx": true,
+   "title": "Spirits that build things",
+   "hint": "Nomad asks how these people make new things without any factories. Listen closely to the answer. The place is approximate.",
+   "nudge": "Find the talk about salvaging and repair, and notice who is said to create what is needed.",
+   "answer": "Spirits can be builders. Asked about factories, the settlers explain that they use the Chorus, spirits who create the objects they need, much like the spirit that follows Nomad. The Chorus also holds the people's history. So on this world, beings without ordinary bodies can still make solid things."
+  }
+ },
+ {
+  "id": "f0591",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/the-sunlit-man-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/hoid-cosmere/"
+   },
+   "gate": {
+    "w30": "end",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "end"
+   },
+   "approx": true,
+   "title": "A member of a bridge crew",
+   "hint": "Nomad's past keeps slipping out. Which person from an earlier series might have ended up this far away? The place is approximate.",
+   "nudge": "Near the end, listen for two words from Nomad's old life, and think of who used them.",
+   "answer": "Nomad is Sigzil, once a member of Bridge Four, Kaladin's crew on Roshar. He was also an apprentice of Hoid, the wanderer who turns up across many books. So a side character from The Stormlight Archive goes on to travel between worlds, far from home."
+  }
+ },
+ {
+  "id": "f0806",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-three",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://goral.net.pl/post/cosmere-encyclopedia/"
+   }
+  }
+ },
+ {
+  "id": "f0807",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/the-sunlit-man-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-three"
+   }
+  }
+ },
+ {
+  "id": "f0810",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+   }
+  }
+ }
+]

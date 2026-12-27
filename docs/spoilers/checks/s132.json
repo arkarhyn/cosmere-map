@@ -1,0 +1,723 @@
+[
+ {
+  "id": "f0252",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_59",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-ars-arcanum",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27"
+   },
+   "answer": "A side gift of one world's magic travels with whoever holds it. Wit tunes with ease thanks to Breaths, units of life force from the world of Warbreaker; holding about two hundred gives perfect pitch. Wit is on Roshar, far from that world, so the gift works even where Breath is not native."
+  }
+ },
+ {
+  "id": "r0433",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/the-lost-metal/recap",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/preservation-ruin-harmony/"
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w01": "end",
+    "w05": "57",
+    "w20": "end",
+    "w23": "end"
+   },
+   "text": "Harmony, as Sazed is now called, is being blinded by another Shard (piece of godhood). His two powers, Ruin and Preservation, also struggle against each other inside him."
+  }
+ },
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-seven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-61-summary"
+   }
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-interlude-four-kaza/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-62-summary"
+   }
+  }
+ },
+ {
+  "id": "f0107",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-nineteen/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-134-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://booksofbrilliance.com/2026/11/29/oathbringer-recap/"
+   }
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://bookworm.wiki/stormlight-archive/characters/azure",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-77-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/62912-ob-how-do-we-know-who-the-azure-is/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/nalthis-cosmere/"
+   },
+   "answer": "Azure appears to be Vivenna from Warbreaker, someone who came to Roshar hunting for another traveller. Azure fights in the same style as Adolin's sword teacher Zahel, calls Zahel an old friend, and is looking for Zahel, who seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business."
+  }
+ },
+ {
+  "id": "f0111",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-ninety-nine/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-114-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-111-summary"
+   }
+  }
+ },
+ {
+  "id": "f0114",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-136-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summaryer.com/story/oathbringer/oathbringer-121-ideals/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.tor.com/2020/04/02/oathbringer-reread-chapter-one-hundred-twenty-one/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://booksofbrilliance.com/2026/11/29/oathbringer-recap/"
+   },
+   "answer": "Moash stabs Jezrien, now a broken madman, with a golden knife set with a sapphire. Jezrien is a Herald, an ancient champion who has come back from death before, but this death appears to be final. So even the deathless can be ended, and someone has made a tool for it."
+  }
+ },
+ {
+  "id": "f0116",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-138-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/dbd2f91a-c50f-4c10-90c9-01905367139e",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Design",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.17thshard.com/forums/topic/62936-ob-weve-seen-this-spren-before/"
+   },
+   "title": "A spren finds new company",
+   "answer": "A spren (living idea) that loses its intended partner is not lost. A Cryptic, a spren of patterns, was bonding King Elhokar. After Elhokar dies, Wit, a jester with secrets, takes it into hiding and speaks words of the Radiants' oath. Cryptics make Lightweavers, Radiants (magical knights) who create illusions, so a new one may arise."
+  }
+ },
+ {
+  "id": "f0802",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-114-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-109-summary"
+   },
+   "gate": {
+    "w01": "end",
+    "w05": "end"
+   },
+   "approx": true,
+   "answer": "Azure knows of Cultivation's Perpendicularity, a place in the Horneater Peaks where one can cross from Shadesmar, the realm of thought, back to the physical world. So the mountains hold a doorway between realms, apart from the old magical gates, and it bears the name of the god Cultivation."
+  }
+ },
+ {
+  "id": "f0803",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-61-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://miscellanyoffiction.com/summaries/the-way-of-kings/"
+   },
+   "gate": {
+    "w01": "end",
+    "w05": "end"
+   },
+   "approx": true,
+   "at": {
+    "work": "w05",
+    "ch": "end"
+   }
+  }
+ },
+ {
+  "id": "f0809",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Oathbringer",
+    "only": true
+   },
+   "answer": "The Oathgate that Shallan tries to use is one of an old network of magical gates tended by spren (living ideas). The spren at this gate refuse to let people out of Shadesmar, the realm of thought, because of oaths they swore to Honor, a god now dead. An oath to a god can bind long after that god is gone."
+  }
+ },
+ {
+  "id": "r0430",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Survivor_of_Hathsin",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ghostbloods",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TheLostMetal"
+   },
+   "status": "Also used beyond Roshar",
+   "text": "In the Mistborn books, the Ghostbloods (a secret society) speak with their leader through a seon, a living companion that floats like a globe. Living messengers serve on more than one world."
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-twenty-four/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/6214063-nathan/d2b9046d-74f3-4813-9ebe-c7dbabeef5b5",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Mraize",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Ghostbloods"
+   }
+  }
+ },
+ {
+  "id": "r0432",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Dor",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ghostbloods",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html"
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w01": "end",
+    "w06": "end",
+    "w24": "end",
+    "w26": "end",
+    "w23": "end"
+   },
+   "text": "The Ghostbloods, a secret society in the Mistborn books, have purified Dor, the power from the world of Elantris. Purified Dor can be carried between worlds in containers. So at least some kinds of power can be moved."
+  }
+ },
+ {
+  "id": "r0580",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/165702-investiture-on-the-research-ship/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/The_Dor"
+   },
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w30": "end",
+    "w24": "end"
+   }
+  }
+ },
+ {
+  "id": "f0143",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty-four/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-sixty-one/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-99-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-86-summary"
+   }
+  }
+ },
+ {
+  "id": "r0140",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-99-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/White_Sand_(graphic_novel)"
+   }
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.tor.com/2022/02/17/rhythm-of-war-reread-chapter-sixty-nine/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-76-summary"
+   },
+   "answer": "Roshar has pure tones, each tied to a Shard, a piece of godhood. Two belong to Honor and Cultivation. Navani finds that a third tone draws Voidlight, the power that comes from Odium, another Shard. So sound is tied to divine power."
+  }
+ },
+ {
+  "id": "f0146",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-seventy-six/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-86-summary"
+   }
+  }
+ },
+ {
+  "id": "f0149",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-thirteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-126-summary"
+   }
+  }
+ },
+ {
+  "id": "f0150",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-epilogue/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-131-summary"
+   }
+  }
+ },
+ {
+  "id": "f0153",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-eleven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-124-summary"
+   }
+  }
+ },
+ {
+  "id": "f0155",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-forty-two/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-76-summary"
+   }
+  }
+ },
+ {
+  "id": "f0739",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/en/book/show/245001446-the-dog-and-the-dragon"
+   }
+  }
+ },
+ {
+  "id": "f0804",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-83-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-six/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/the-unmade-explained-all-nine/"
+   }
+  }
+ },
+ {
+  "id": "f0165",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=%27larkin%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/dawnshard-reread-prologue-and-chapters-1-7/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/dawnshard-novella-explained/"
+   }
+  }
+ },
+ {
+  "id": "t0552",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w14": "end",
+    "w16": "end",
+    "w23": "64"
+   }
+  }
+ }
+]

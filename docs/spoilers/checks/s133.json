@@ -1,0 +1,736 @@
+[
+ {
+  "id": "f0169",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/dawnshards-explained-four-commands-of-creation/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/dawnshard-novella-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dawnshard",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/dawnshard-reread-chapter-15-epilogue/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://meta.audiosilo.app/works/dawnshard/recap"
+   }
+  }
+ },
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/dawnshards-explained-four-commands-of-creation/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/dawnshard-novella-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.supersummary.com/dawnshard/chapter-16-epilogue-summary/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Dawnshard_(novella)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://meta.audiosilo.app/works/dawnshard/recap"
+   },
+   "answer": "A world-changing power can live in an ordinary person. A Dawnshard is one of four primal Commands, orders that helped create all things. Rysn has not merely picked one up but has become it. The Sleepless, beings made of many small creatures, let Rysn keep it after hard bargaining and will guard its new bearer."
+  }
+ },
+ {
+  "id": "f0767",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/61819-ob-the-girl-who-looked-up/page/2/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/book/show/245001554-the-girl-who-looked-up",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/The_Girl_Who_Looked_Up",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/The_Girl_Who_Looked_Up"
+   },
+   "answer": "One telling of a Rosharan folk tale touches on where highstorms come from. These are the great storms that carry a magical power called Stormlight. In Shallan's version, a girl steals light from beyond a wall and brings it home. Then storms come and the wall is destroyed. So a story of this world ties its storms to a theft."
+  }
+ },
+ {
+  "id": "f0202",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/hoid-cosmere/"
+   }
+  }
+ },
+ {
+  "id": "r0437",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+    "only": true
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "epilogue",
+    "w23": "end"
+   },
+   "text": "Marsh's supply of atium, a rare metal that keeps Marsh alive, is all but gone. Without it that very long life will end."
+  }
+ },
+ {
+  "id": "r0434",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://meta.audiosilo.app/works/the-lost-metal/characters"
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "epilogue",
+    "w23": "end"
+   },
+   "text": "Autonomy, one of the godly powers, has an army of men of gold and red from beyond this world and means to invade with it."
+  }
+ },
+ {
+  "id": "r0412",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/"
+   }
+  }
+ },
+ {
+  "id": "f0433",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://meta.audiosilo.app/works/the-lost-metal/recap"
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true,
+   "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently. Wax's experiments bring this to light, and it could be made into a terribly destructive bomb. So the solid power of gods can be turned to destruction.",
+   "hint": "An experiment in Wax's basement reveals something far more dangerous than expected. What has been discovered?",
+   "nudge": "Check what Wax is combining, and what the team fears it could become."
+  }
+ },
+ {
+  "id": "f0434",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapter-nineteen/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://meta.audiosilo.app/works/the-lost-metal/characters"
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "f0437",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Chouta",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+    "only": true
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w02": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true,
+   "title": "A snack from another world",
+   "hint": "In one scene Wayne is enjoying a snack. Catch what it is called.",
+   "answer": "Wayne is eating chouta, a food that readers of The Stormlight Archive will know from Roshar. So the dish has reached Wayne’s world too. Even food travels between worlds, which hints that ordinary people have been crossing as well."
+  }
+ },
+ {
+  "id": "f0440",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/the-lost-metal/characters",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html"
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "The Ghostbloods follow a leader who has stayed out of sight. Why does this leader's identity matter so much?",
+   "nudge": "Look for the name the Ghostbloods use for their leader, and ask who that really is.",
+   "answer": "The Ghostbloods on this world are led by Kelsier, the Survivor, still active centuries after dying. Marasi ends up meeting this leader. A dead hero who is worshipped in a religion now runs a secret society that deals with many worlds."
+  }
+ },
+ {
+  "id": "f0442",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Emperor%27s_Soul",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/pages/elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+    "only": true
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w24": "end",
+    "w26": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "Moonlight has an art that readers of another Cosmere story may recognise. Who is Moonlight really?",
+   "nudge": "Look at how Moonlight changes things with stamps, and remember a prisoner who once used that art.",
+   "answer": "Moonlight is Shai, the forger from The Emperor's Soul, far from her own world. Shai's art uses carved seals to rewrite a thing's past, and it works here too. The Dor, the power of Elantris's world, also turns up in this book. So power can be carried between worlds and used."
+  }
+ },
+ {
+  "id": "f0445",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+    "only": true
+   },
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true,
+   "title": "A note with a strange stamp",
+   "hint": "In the closing pages, MeLaan gets a note. Look closely at what is stamped on it.",
+   "nudge": "Find out who wrote to MeLaan, and which company's name is on the message.",
+   "answer": "At the end MeLaan travels into Shadesmar, the realm of thought beside the physical one. A note from Harmony to MeLaan is stamped Silverlight Mercantile, a name that points to a place called Silverlight. So messages and business seem to reach beyond any single world."
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/193570-harmony-vs-discord/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html"
+   }
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/114049-god-metal-effects/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/112913-ettemetal-trelliumm-explosion-questions/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/"
+   }
+  }
+ },
+ {
+  "id": "r0957",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/hoid-cosmere/"
+   },
+   "text": "Later, Hoid wins a bet with a Sorceress, made under a curse, and is made an Elantrian. Hoid collects powers from world to world on purpose."
+  }
+ },
+ {
+  "id": "f0514",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/White_Sand",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/taldain/",
+    "only": true
+   },
+   "gate": {
+    "w27": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "Kenton pushes hard with the sand. Keep an eye on how Kenton is holding up."
+  }
+ },
+ {
+  "id": "f0517",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_mastery",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/taldain/",
+    "only": true
+   },
+   "gate": {
+    "w27": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "title": "A shell that switches magic off",
+   "hint": "Assassins who target sand masters have a trick against the sand. What makes it fail?",
+   "nudge": "Read what is learned about how the attackers protect themselves, and pay attention to any unfamiliar name.",
+   "answer": "Assassins who coat themselves with terken, a paste made from the shell of a native creature, cannot be touched by sand mastery, the control of sand with the mind. Sand that meets it turns black and stops obeying. So this world's own wildlife supplies a natural defence against magic."
+  }
+ },
+ {
+  "id": "f0844",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/book/show/39298848-white-sand-volume-3",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://storytellingdb.com/taldain/"
+   },
+   "gate": {
+    "w27": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "Late in the story, the sand gives a surprising answer. Whom does it surprise, and why?",
+   "nudge": "Khriss means to study this magic. Watch who handles the sand, and what her people have always assumed.",
+   "answer": "A common belief says that people from Darkside, the dim half of this planet, cannot master sand. Yet Baon, a Darksider, turns out to have a strong gift for it. So the gift is not limited to one people. What people here believed about who can use this magic was wrong."
+  }
+ },
+ {
+  "id": "f0540",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/tress-chapter-one",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
+   }
+  }
+ },
+ {
+  "id": "f0542",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.pluggedin.com/book-reviews/tress-of-the-emerald-sea-brandon-sanderson/"
+   },
+   "answer": "Fort speaks through a board that shows words. Fort traded for it with a wizard, and the narrator explains that the wizard came from another world. So travellers between worlds can quietly do business here, and their devices can end up in local hands."
+  }
+ }
+]

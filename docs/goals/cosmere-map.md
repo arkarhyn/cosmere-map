@@ -162,6 +162,13 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - f0016 and f0022 belong to the approved sample. The coverage judge would drop both; they keep their point because the reader approved them.
 - f0311 and f0455 now make another point but keep their typing keys, because those are frozen by the held-out test. The other facts with a new point got new keys.
 - khanlist.com carried a copy of another site's article: blocked, and nothing cites it.
+- Review round 7: coverage 2 of 40, writing 3 of 40 and leaks 0 passed; claims failed because 3 claims and 2 gates could not be confirmed (none was wrong). Every
+  fact without an outside confirmation (231) then got the claims exam; what nobody could see in a page or excerpt was cut or gated later.
+- Review round 8: claims 30 of 30 with no gate too early, coverage 1 of 40, leaks 0; writing failed 7 of 40, every fault about a hint. All 246 hints got a pass of their
+  own (101 sharpened); a judge of the whole set then failed 5 of 246, repaired with the judge's text.
+- Eight cited fan pages turned out to be copies of the wiki that is closed to agents (found by the round 8 claims reviewer). They were removed from the cache, a page that
+  says it copies the wiki is now refused by tools/fetch.mjs, and the 108 records citing them got other sources, were cut, or were gated to the end of the book.
+- A second record that repeats a page of the first sources is split mechanically; where one page is all there is, it is marked as the only one.
 
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
