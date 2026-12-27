@@ -3752,6 +3752,12 @@
    "names": [
     {
      "gate": {
+      "w14": "13"
+     },
+     "text": "A rare metal"
+    },
+    {
+     "gate": {
       "w14": "end"
      },
      "text": "Atium"

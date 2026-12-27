@@ -351,3 +351,17 @@ Marked `only`: two separate searches found no independent source for its key wor
 - f0344: the books' novella uses a nickname; that it is the same person rests on combining it with the trilogy (gate includes both).
 - f0232: that the sphere holds the opposite Light rests on in-text evidence and reader analysis.
 - Reactor and Tor pages refused fetches: most Stormlight gates were not re-read at source in this pass.
+
+## Pass 3, g5 (weakest chapter gates)
+Pages below were read as WebSearch excerpts unless marked "local" (saved in tmp/pages/). Reactor and the fandom wiki refuse the fetcher.
+- f0120: no readable page placed the reveal by chapter 4. Gate and "at" moved to the end of w04, marked approximate.
+- f0122: kept (ch 18). https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_18 ; https://coppermind.net/wiki/Summary:Edgedancer
+- f0190: kept (ch 51, well after the reveal). https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-chapters-3-and-4/ ; https://reactormag.com/wind-and-truth-reread-chapters-49-51/
+- f0232: kept. The prologue itself (local): https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue ; the other work is already gated at its end.
+- f0248: kept (ch 31). https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_31 ; https://reactormag.com/words-of-radiance-reread-chapter-31/
+- f0315: kept (ch 8). https://www.17thshard.com/blogs/entry/172-the-well-of-ascension-chapters-8-9/ ; https://coppermind.net/wiki/Summary:The_Well_of_Ascension . Chapter numbers differ a little between summaries; none seen places it after 8.
+- f0344: kept. No chapter gate (every work already at its end); "at" 2-1 rests on the Guided Tour line.
+- f0336: kept (ch 53). https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs
+- f0638: kept (ch 6, the last essay). https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/ (local, "the final section").
+- f0345, t0504: kept (w22 3-2). https://coppermind.net/wiki/Summary:Mistborn:_Secret_History ; for the w07 side https://coppermind.net/wiki/Summary:Dawnshard (ch 16, before the gate at 19).
+- e0303: added a neutral name at the gate of f0303, which failed check-data before this pass.

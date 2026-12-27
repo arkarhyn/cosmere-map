@@ -3295,18 +3295,18 @@
   "id": "f0120",
   "gate": {
    "w01": "end",
-   "w04": "4"
+   "w04": "end"
   },
   "at": {
    "work": "w04",
-   "ch": "4"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p01",
   "subject": "e108",
   "kind": "magic",
   "title": "Halfway into the other side",
-  "hint": "In Edgedancer, Lift does something with Wyndle on the move that startles him. Which rule does she break?",
+  "hint": "Somewhere in Edgedancer, exact spot uncertain, Lift does something with Wyndle on the move that startles him. Which rule does she break?",
   "nudge": "Watch Lift and Wyndle on the move. What can she do with him that surprises even him?",
   "answer": "Lift can touch Wyndle as if he were solid. Wyndle is her spren, a living idea that mostly exists in Shadesmar, the realm of thought. It seems Lift is partly there herself. So a person can be changed to stand across two realms.",
   "class": "book",

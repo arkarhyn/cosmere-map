@@ -1,0 +1,4 @@
+[
+ {"id":"f0120","keep":true,"set":{"gate":{"w01":"end","w04":"end"},"at":{"work":"w04","ch":"end"},"approx":true,"hint":"Somewhere in Edgedancer, exact spot uncertain, Lift does something with Wyndle on the move that startles him. Which rule does she break?"}},
+ {"id":"e0303","keep":true,"set":{"names":[{"gate":{"w14":"13"},"text":"A rare metal"},{"gate":{"w14":"end"},"text":"Atium"}]}}
+]
