@@ -841,46 +841,6 @@
   }
  },
  {
-  "id": "t0332",
-  "a": "f0444",
-  "b": "f0323",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w23": "end",
-   "w01": "end",
-   "w08": "end",
-   "w15": "epilogue"
-  },
-  "title": "Pools that hold power",
-  "hint": "Set a chamber under Luthadel beside what Allomancers destroy in Bilming.",
-  "answer": "A god's power can gather as a liquid, as at the Well of Ascension. Such a place can also serve as a doorway between realms. In Bilming, an artificial doorway of this kind is made, and Allomancers destroy it. So a doorway built on power need not last.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-nine/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://theoryland.com/intvsresults.php?kwt=shardpool"
-  }
- },
- {
   "id": "t0333",
   "a": "f0415",
   "b": "f0249",
@@ -1044,7 +1004,7 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w23": "54",
+   "w23": "end",
    "w24": "end",
    "w26": "end"
   },
@@ -1385,8 +1345,8 @@
    "w29": "end"
   },
   "title": "Seeing what a thing is",
-  "hint": "A forger's lesson in The Emperor's Soul may explain what Nikaro's brush was able to do.",
-  "answer": "Shai explains that everything has a view of itself, which Forging, her magic of soul stamps, can work on. Nikaro painting a nightmare back into a person looks similar: in both cases, art persuades a soul about what it truly is.",
+  "hint": "A forger's lesson in The Emperor's Soul may explain what a brush can do to a nightmare.",
+  "answer": "Shai explains that everything has a view of itself, which Forging, her magic of soul stamps, can work on. A painting that gives a nightmare back its human shape looks similar: in both cases, art persuades a soul about what it truly is.",
   "class": "book",
   "sources": [
    {
@@ -1491,13 +1451,18 @@
     "url": "https://coppermind.net/wiki/Ire",
     "via": "search",
     "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+    "via": "search",
+    "names_chapter": true
    }
   ],
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter"
+   "url": "https://coppermind.net/wiki/Noodle_Pupil"
   }
  },
  {
@@ -1784,12 +1749,12 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w23": "42",
+   "w23": "end",
    "w31": "end"
   },
   "title": "Living magic, from partner to engine",
   "hint": "Consider what one quiet passenger on a train carries, then what pushes a much later ship.",
-  "answer": "TwinSoul is bonded to a bud of an aether, a living thing older than the breaking of the original god. The Dynamic, a later spaceship, gets its thrust from aether spores (living growths). So one kind of living magic serves as a personal partner and drives a spaceship.",
+  "answer": "TwinSoul is bonded to a bud of an aether, a living thing older than the Mistborn world. The Dynamic, a later spaceship, gets its thrust from aether spores (living growths). So one kind of living magic serves as a personal partner and drives a spaceship.",
   "class": "book",
   "sources": [
    {
@@ -1816,7 +1781,7 @@
   "a": "f0514",
   "b": "f0143",
   "gate": {
-   "w27": "1",
+   "w27": "end",
    "w01": "end",
    "w06": "89"
   },
@@ -1852,7 +1817,7 @@
    "w35": "end",
    "w14": "end",
    "w16": "end",
-   "w23": "19"
+   "w23": "end"
   },
   "title": "One god, two worlds",
   "hint": "Ask who shuts visitors out of a desert world, then think about Wax's enemies.",
@@ -1877,7 +1842,7 @@
   "a": "f0517",
   "b": "f0377",
   "gate": {
-   "w27": "10",
+   "w27": "end",
    "w26": "2",
    "w14": "end",
    "w16": "end",
@@ -2574,9 +2539,9 @@
    "w07": "end",
    "w23": "end"
   },
-  "title": "Older than the breaking",
+  "title": "Older than a world",
   "hint": "Weigh what TwinSoul's magic is against what Nikli guards.",
-  "answer": "TwinSoul uses aether magic, and aethers seem to date from before the Shattering, when one god broke into Shards. The Dawnshards are Commands that helped create all things and were later used to undo that god. So some powers in these books may be older than any Shard.",
+  "answer": "TwinSoul uses aether magic, and aethers existed before the Mistborn world was made. The Dawnshards are Commands that helped create all things and were later used to undo the original god. So some powers in these books reach back further than the worlds where we first meet them.",
   "class": "book",
   "sources": [
    {
@@ -2809,11 +2774,11 @@
    "w05": "end",
    "w14": "end",
    "w16": "end",
-   "w23": "64"
+   "w23": "end"
   },
   "title": "Doorways tied to power",
-  "hint": "Compare the route Azure would prefer with one of the things at stake in Bilming.",
-  "answer": "Roshar and the Mistborn world both have doorways between realms. One, in Roshar's mountains, is tied to the god Cultivation, and Azure would rather travel by it. Another, in Bilming, was made on purpose and was destroyed by Allomancers. So a doorway can be tied to a god, and not every one lasts.",
+  "hint": "Compare the route Azure would prefer with the way in that Marasi works to close.",
+  "answer": "Roshar and the Mistborn world can both be entered by special doorways. One, in Roshar's mountains, is tied to the god Cultivation, and Azure would rather travel by it. Another is an enemy's portal in The Lost Metal, which is disabled. So doorways between worlds differ: one bears a god's name, and another can be closed.",
   "class": "book",
   "sources": [
    {

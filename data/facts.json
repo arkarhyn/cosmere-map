@@ -4548,7 +4548,7 @@
     "gate": {
      "w14": "end",
      "w16": "end",
-     "w18": "epilogue",
+     "w18": "end",
      "w23": "end"
     },
     "status": "Running out of what sustains him",
@@ -4642,7 +4642,7 @@
     "gate": {
      "w14": "end",
      "w16": "end",
-     "w18": "epilogue",
+     "w18": "end",
      "w23": "end"
     },
     "status": "Autonomy's invading army",
@@ -4784,11 +4784,6 @@
     "text": "VenDell suggests that Harmony may be hiding a loss of strength, while something darker begins to show.",
     "sources": [
      {
-      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-      "via": "fetched",
-      "names_chapter": true
-     },
-     {
       "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
       "via": "search",
       "names_chapter": true
@@ -4798,7 +4793,7 @@
      "ok": true,
      "claim": true,
      "gate": true,
-     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
      "only": true
     }
    }
@@ -4900,16 +4895,16 @@
       "names_chapter": true
      },
      {
-      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-      "via": "fetched",
-      "names_chapter": true
+      "url": "https://coppermind.net/wiki/Trell_(Trellism)",
+      "via": "search",
+      "names_chapter": false
      }
     ],
     "second": {
      "ok": true,
      "claim": true,
      "gate": true,
-     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
      "only": true
     }
    }
@@ -6385,12 +6380,22 @@
   "title": "When two god metals are forced together",
   "hint": "An experiment in Wax's basement reveals something far more dangerous than expected. What has been discovered?",
   "nudge": "Check what Wax is combining, and what the team fears it could become.",
-  "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently. Wax's experiments bring this to light, and it could be made into a terribly destructive bomb. So the solid power of gods can be turned to destruction.",
+  "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently and could make a terrible bomb. Wax's experiments bring this to light. The blast also leaves traces of atium, the metal of the god Ruin. So the solid power of gods can destroy, and a blended god metal can partly come apart again.",
   "class": "book",
   "sources": [
    {
     "url": "https://booksthatslay.com/the-lost-metal-summary-characters-and-themes/",
     "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/God_metals",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Harmonium",
+    "via": "search",
     "names_chapter": false
    },
    {
@@ -6400,37 +6405,7 @@
    }
   ],
   "status": "A new and terrible weapon",
-  "revisions": [
-   {
-    "id": "r0420",
-    "gate": {
-     "w14": "end",
-     "w16": "end",
-     "w23": "epilogue 4"
-    },
-    "status": "The blast split harmonium",
-    "text": "Dust of atium, Ruin's metal, was found in the laboratory, so the blast had split harmonium. Harmony's merged metal can be taken apart into the separate metals of its two godly powers, Ruin and Preservation.",
-    "sources": [
-     {
-      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-      "via": "search",
-      "names_chapter": true
-     },
-     {
-      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-      "via": "fetched",
-      "names_chapter": true
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-     "only": true
-    }
-   }
-  ],
+  "revisions": [],
   "y": -1786,
   "second": {
    "ok": true,
@@ -6510,7 +6485,7 @@
   "title": "A snack from another world",
   "hint": "In one scene Wayne is enjoying a snack. Catch what it is called.",
   "nudge": "Check exactly what Wayne is eating and what Wayne calls it, then think of food in another series.",
-  "answer": "Wayne is eating chouta, a food that readers of The Stormlight Archive will know from Roshar. So the dish has reached Wayne’s world too. Even food travels between worlds, which hints that ordinary people have been crossing as well.",
+  "answer": "Wayne is eating chouta, a food from another world that readers of The Stormlight Archive will know. So the dish has reached Wayne’s world too. Even food travels between worlds, which hints that ordinary people have been crossing as well.",
   "class": "book",
   "sources": [
    {
@@ -6539,31 +6514,36 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w23": "42"
+   "w23": "end"
   },
   "at": {
    "work": "w23",
-   "ch": "42"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e0414",
   "kind": "magic",
-  "title": "A magic older than the Shattering",
-  "hint": "On the train, TwinSoul explains how his shapes are possible. Listen to where the ability comes from.",
-  "nudge": "Listen to TwinSoul describe what he carries, and note which event he mentions when talking about it.",
-  "answer": "TwinSoul is an aetherbound: he carries a bud of a living thing called an aether, which lets him grow solid objects. The aether is older than the Shattering, when one god broke into many pieces. So some magic did not begin with any of those pieces.",
+  "title": "A magic older than this world",
+  "hint": "A newcomer explains what a companion carries. Listen to how far back its story goes.",
+  "nudge": "When Moonlight introduces what lets TwinSoul grow solid shapes, note what is said about its age.",
+  "answer": "TwinSoul is an aetherbound, a partner to a bud of a living thing called an aether, which lets TwinSoul grow solid objects. Aethers are ancient beings that existed before this world was made. So this magic is older than the world where it turns up here, and did not begin with it.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "url": "https://www.goodreads.com/notes/59797676-the-lost-metal/52417659-shubham-gupta/b47572be-16f2-40c2-99c6-0e21aac1afd2",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    },
    {
     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
     "via": "search",
-    "names_chapter": true
+    "names_chapter": false
    }
   ],
   "y": -1038,
@@ -6571,7 +6551,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+   "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
    "only": true
   },
   "x": 27
@@ -6686,31 +6666,31 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w23": "64"
+   "w23": "end"
   },
   "at": {
    "work": "w23",
-   "ch": "64"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e104",
   "kind": "magic",
-  "title": "Draining a pool to shut a door",
-  "hint": "Marasi puts many Allomancers to work on a glowing pool beneath a house. What are they doing?",
-  "nudge": "Watch what Marasi asks the metal users to do with the liquid while troops wait on the far side.",
-  "answer": "The glowing pool is a doorway that enemy troops from elsewhere can cross. Allomancers, people who fuel magic by swallowing metals, draw on the power in the pool and burn it until it is spent, which closes the way. So a gateway is not permanent: the power holding it open can be used up.",
+  "title": "A doorway an army could cross",
+  "hint": "Marasi races to stop something from arriving. What is its way in, and what happens to that?",
+  "nudge": "Follow Marasi's mission to its end. Look at what the enemy needs in order to get here.",
+  "answer": "Autonomy, a Shard (a piece of godhood), has forces that mean to invade this world, and their way in is a portal, a doorway from elsewhere. Marasi disables it and the invasion is prevented. So an enemy from beyond a world needs a way in, and closing that way can protect everyone there.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    },
    {
     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
     "via": "search",
-    "names_chapter": true
+    "names_chapter": false
    }
   ],
   "y": -1030,
@@ -6718,7 +6698,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
    "only": true
   },
   "x": -168
@@ -7924,7 +7904,7 @@
     "id": "r0957",
     "gate": {
      "w24": "end",
-     "w01": "I-1",
+     "w01": "end",
      "w28": "end"
     },
     "status": "He wins it later",
@@ -8728,20 +8708,15 @@
   "subject": "e0553",
   "kind": "magic",
   "title": "Strong power reshapes a body",
-  "hint": "Yumi borrows Nikaro's body, yet eats, tires and even looks like herself. What explanation comes over the noodles?",
-  "nudge": "In the noodle shop, hear why this borrowed body does not keep its owner's shape.",
+  "hint": "Yumi borrows Nikaro's body, yet eats, tires and even looks like herself. What could explain that?",
+  "nudge": "Listen for why this borrowed body does not keep its owner's shape.",
   "answer": "Nikaro's body takes on Yumi's appearance while she is in it because she is so highly Invested, meaning filled with the power behind magic. A strong enough soul can rewrite the flesh around it.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
     "url": "https://coppermind.net/wiki/Yumi",
     "via": "search",
-    "names_chapter": false
+    "names_chapter": true
    }
   ],
   "y": 805,
@@ -8749,7 +8724,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+   "url": "https://coppermind.net/wiki/Yumi",
    "only": true
   },
   "x": 1260
@@ -8870,22 +8845,27 @@
   },
   "at": {
    "work": "w29",
-   "ch": "30"
+   "ch": "3"
   },
   "approx": false,
   "place": "p47",
   "subject": "e0550",
-  "kind": "person",
-  "title": "A non-human people next door",
-  "hint": "The noodle shop crowds round a screen to watch a landing on the star. What do the travellers find there?",
-  "nudge": "Watch the broadcast to the end. Notice what the star turns out to be like, and what appears on screen.",
-  "answer": "The explorers reach a watery planet and meet the Sho Del, a people with four arms. Ordinary townsfolk watch this first contact on a screen. Peoples who are not human live on worlds close by, and now two neighbouring planets have begun to talk to each other.",
+  "kind": "magic",
+  "title": "Riding light to a neighbouring world",
+  "hint": "On a night round, Nikaro stops over an unfinished painting. What news inspired it?",
+  "nudge": "Read what the painting shows, what telescopes have revealed about it, and how scientists mean to get there.",
+  "answer": "The star over Nikaro's city is really a planet, probably with people on it. Scientists plan a trip there in a special vessel, using a pair of hion lines, the city's lines of glowing power, launched an enormous distance. So the power that lights homes here may also carry people from one world to another.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-three",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": 2318,
@@ -8893,7 +8873,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+   "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-three",
    "only": true
   },
   "x": 1174
@@ -8901,27 +8881,32 @@
  {
   "id": "f0571",
   "gate": {
-   "w29": "39",
+   "w29": "end",
    "w03": "end"
   },
   "at": {
    "work": "w29",
-   "ch": "39"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p46",
   "subject": "e0557",
   "kind": "magic",
   "title": "A machine under a Command",
-  "hint": "The history of the scholars' machine explains why it seized people. Which single word is written as though it matters?",
-  "nudge": "Look at why the machine took people first, and what it was straining to fulfil.",
-  "answer": "A Command, an idea familiar from Warbreaker, is at work on this world too. In Warbreaker, a Command is the instruction given when something is Awakened (filled with life force and set to work). The scholars' machine did its harm while trying to fulfil its own Command. Magic given an order may carry it out in terrible ways.",
+  "hint": "The narrator draws a warning from the scholars' machine. What must be chosen with great care?",
+  "nudge": "Look at what the machine was made to do, and what was given to it to make it act on its own.",
+  "answer": "The scholars' machine was Awakened, or given a kind of life, with Commands (instructions), an idea familiar from Warbreaker. It was to draw Investiture, the power behind magic, from spirits and to protect itself, and it did terrible harm. So on any world, magic given an order may carry it out in dreadful ways.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
+    "url": "https://coppermind.net/wiki/Father_machine",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+    "via": "search",
+    "names_chapter": false
    }
   ],
   "y": 818,
@@ -8936,26 +8921,26 @@
  {
   "id": "f0572",
   "gate": {
-   "w29": "40"
+   "w29": "end"
   },
   "at": {
    "work": "w29",
-   "ch": "40"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p46",
   "subject": "e0558",
   "kind": "magic",
   "title": "Painting gives a shape back",
-  "hint": "In the last defence, Nikaro abandons his usual subject while painting a nightmare. What does he put on the canvas instead?",
-  "nudge": "During the final attack, watch what happens to the creature as the brush moves.",
-  "answer": "Nikaro paints a nightmare, one of the dark creatures that stalk his city, as the person it once was. The creature then becomes that person and stays. What an artist sees in someone can reshape a soul. So on this world, painting is a real way of working magic.",
+  "hint": "Painters use brushwork against nightmares. Watch for a very different kind of picture, and what it does.",
+  "nudge": "Late in the book, notice whose likeness goes onto the canvas, and watch the creature.",
+  "answer": "A painter can paint a nightmare, one of the dark creatures that stalk the city, as the person it used to be. The creature takes back that human shape, though not flesh and blood. The closer the likeness, the more power the painter has. So on this world, painting is a real way of working magic.",
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
+    "url": "https://coppermind.net:443/wiki/Nightmare",
+    "via": "search",
+    "names_chapter": false
    }
   ],
   "y": 696,
@@ -8963,7 +8948,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+   "url": "https://coppermind.net:443/wiki/Nightmare",
    "only": true
   },
   "x": 1460
@@ -9093,7 +9078,7 @@
   "title": "Another world left its key",
   "hint": "Zeal unwraps a disc taken in a raid. The locals marvel, but why is Nomad so startled?",
   "nudge": "At the meeting, watch Nomad read what is on the object. Whose writing is it?",
-  "answer": "The disc is a key with a symbol that Nomad can read, and it points to Scadrians, people from the planet Scadrial. Nomad never expected to find anything of theirs here. The locals hope it leads to something they have long sought. So people from one world have been busy on others, leaving things behind.",
+  "answer": "The disc is a key with a symbol that Nomad can read, and it points to Scadrians, people from another world. Nomad never expected to find anything of theirs here. The locals hope it leads to something they have long sought. So people from one world have been busy on others, leaving things behind.",
   "class": "book",
   "sources": [
    {
@@ -9204,7 +9189,7 @@
      "w07": "end"
     },
     "status": "Still linked to it",
-    "text": "The Night Brigade could use Nomad to make a way of tracking the Dawnshard, wherever it is now. So someone who once carried such a Command stays tied to it, even after giving it away.",
+    "text": "The Night Brigade, who hunt Nomad, could use Nomad to make a way of tracking the Dawnshard, wherever it is now. So someone who once carried such a Command stays tied to it, even after giving it away.",
     "sources": [
      {
       "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
@@ -9242,7 +9227,7 @@
   "kind": "magic",
   "title": "Souls that power the engines",
   "hint": "Rebeke is fond of her little vehicle. Listen to what she says keeps it running, and where that came from. The place is approximate.",
-  "nudge": "When Rebeke speaks of her cycle, listen for where the thing that powers it came from.",
+  "nudge": "Connect what powers the cycle with what the sunlight does to people on this world.",
   "answer": "A person on this planet who is left in the sunlight leaves behind a sunheart, a stone holding power, and these stones run the settlers' machines. The power is Investiture, the stuff of souls and magic. That makes people themselves a source of fuel that others can take.",
   "class": "book",
   "sources": [
@@ -12710,13 +12695,13 @@
  {
   "id": "f0843",
   "gate": {
-   "w27": "16"
+   "w27": "end"
   },
   "at": {
    "work": "w27",
-   "ch": "16"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p41",
   "subject": "e0504",
   "kind": "magic",
@@ -12727,9 +12712,14 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/white-sand",
-    "via": "fetched",
-    "names_chapter": true
+    "url": "https://coppermind.net/wiki/Sand_mastery",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Special:MobileDiff/124183",
+    "via": "search",
+    "names_chapter": false
    }
   ],
   "x": 1151,

@@ -7918,15 +7918,14 @@
   {
    "w": 2,
    "any": [
-    "before the shattering",
+    "older than the world",
     "older than",
     "older",
     "ancient",
     "predates",
-    "before god broke",
-    "no shard",
+    "before the world",
     "very old",
-    "before the gods"
+    "before creation"
    ]
   },
   {
@@ -8079,52 +8078,51 @@
   {
    "w": 3,
    "any": [
-    "pool",
-    "well",
-    "glowing pool",
-    "the pool"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
     "portal",
     "doorway",
     "gateway",
     "perpendicularity",
-    "doorway pool",
     "gate"
    ]
   },
   {
-   "w": 2,
+   "w": 3,
    "any": [
-    "use up",
-    "drain",
-    "burn",
-    "used up",
-    "burn it away",
-    "burned it up",
-    "drained",
-    "draining",
-    "use the power",
-    "spend it",
-    "empty it"
+    "invasion",
+    "invade",
+    "invading army",
+    "army",
+    "enemy troops",
+    "invaders"
    ]
   },
   {
    "w": 2,
    "any": [
-    "allomancers",
-    "metal burners",
-    "burning metal"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
+    "disable",
+    "shut",
+    "close",
+    "closed",
+    "destroy the portal",
     "seal off",
-    "block the way"
+    "block the way",
+    "stop the invasion"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "autonomy",
+    "trell"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "marasi",
+    "other world",
+    "another world",
+    "from beyond"
    ]
   }
  ],
@@ -11138,66 +11136,48 @@
   {
    "w": 3,
    "any": [
-    "four arms",
-    "four armed",
-    "4 arms",
-    "extra arms",
-    "multiple arms"
+    "hion",
+    "hion lines",
+    "lines of light",
+    "glowing lines"
    ]
   },
   {
    "w": 3,
    "any": [
-    "sho del",
-    "show del",
-    "shadow el"
+    "the star",
+    "travel to the star",
+    "star is a planet",
+    "another planet"
    ]
   },
   {
    "w": 2,
    "any": [
-    "first contact",
-    "aliens",
-    "alien",
-    "meet aliens",
-    "first meeting",
-    "new species",
-    "non human",
-    "not human people"
+    "voyage",
+    "trip",
+    "space travel",
+    "spaceship",
+    "vessel",
+    "space flight",
+    "fly there"
    ]
   },
   {
    "w": 2,
    "any": [
-    "watery",
-    "water planet",
-    "ocean world",
-    "water world",
-    "ocean planet",
-    "waterworld"
+    "between worlds",
+    "reach another world",
+    "neighbouring world",
+    "other world"
    ]
   },
   {
    "w": 1,
    "any": [
-    "broadcast",
-    "landing",
-    "spaceship",
-    "television",
-    "tv",
-    "screen",
-    "watch live",
-    "explorers",
-    "land on"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "another planet",
-    "other world",
-    "nearby planet",
-    "far world"
+    "telescope",
+    "scientists",
+    "painting"
    ]
   }
  ],
@@ -11307,11 +11287,11 @@
   {
    "w": 1,
    "any": [
-    "liyun",
     "art",
     "art magic",
-    "her art",
-    "artists"
+    "artists",
+    "likeness",
+    "portrait"
    ]
   },
   {
