@@ -14,5 +14,8 @@ if (set === '--freeze') { writeFileSync(at, JSON.stringify({ frozen: new Date().
 if (set === '--frozen') { const a = JSON.parse(readFileSync(at, 'utf8')), b = now(), moved = Object.keys(b.keys).filter(i => a.keys[i] !== b.keys[i]).length, ok = a.code === b.code && a.phrases === b.phrases && !moved; console.log(ok ? `matcher, phrases and keys unchanged since the freeze (${a.frozen})` : `changed since the freeze: ${a.code !== b.code ? 'matcher ' : ''}${a.phrases !== b.phrases ? 'phrases ' : ''}${moved ? moved + ' keys' : ''}`); process.exit(ok ? 0 : 1); }
 const p = j(`tests/phrases.${set}.json`), miss = [], none = []; let top1 = 0;
 for (const { id, text } of p.on) { const m = match(cards, text).map(x => x.id); if (m[0] === id) top1++; if (!m.includes(id)) (m.length ? miss : none).push(id); }
-const off = p.off.map((t, i) => match(cards, t).length ? i : -1).filter(i => i >= 0);
+// an off-topic line is a string or { id, text }; anything else would quietly match nothing and look like a pass
+const words = t => { const x = typeof t === 'string' ? t : t?.text; if (typeof x !== 'string' || !x.trim()) throw new Error('a phrase without text in ' + set); return x; };
+p.on.forEach(words);
+const off = p.off.map((t, i) => match(cards, words(t)).length ? i : -1).filter(i => i >= 0);
 console.log(`${set}: in top 3 ${p.on.length - miss.length - none.length}/${p.on.length}, first ${top1}, wrong offers ${miss.join(' ') || '-'}, nothing offered ${none.join(' ') || '-'}; off-topic matched ${off.length}/${p.off.length} (${off.join(' ')})`);

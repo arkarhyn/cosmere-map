@@ -1,0 +1,661 @@
+[
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "answer": "A world-changing power can live in an ordinary person. A Dawnshard is one of four primal Commands, orders that helped create all things. Rysn has not merely picked one up but has become it. The Sleepless, beings made of many small creatures, bargain hard, then let Rysn keep it and promise to guard Rysn."
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "answer": "The woman who arrives to join the god Honor holds Cultivation, and she is a dragon who came from another world. Cultivation is a Shard, one of the pieces of divine power. So a god on Roshar can be a person from elsewhere, and not even a human one."
+  }
+ },
+ {
+  "id": "f0245",
+  "keep": true,
+  "set": {
+   "answer": "At the Tower, dying Parshendi, the enemy people who call themselves listeners, are still singing. They live by Rhythms, shared beats that each carry a mood, such as Awe or Praise. A mood can spread through a whole crowd. On Roshar, sound and rhythm are built into a people and shape what they feel together."
+  }
+ },
+ {
+  "id": "f0375",
+  "keep": true,
+  "set": {
+   "answer": "Miles heals almost any wound by compounding, which means using two metal arts on the same metal, gold. He stores health in gold, then swallows and burns that charged gold, which multiplies what was stored. So this trick, which made the old emperor, the Lord Ruler, seem immortal, can now come by birth to an ordinary lawbreaker."
+  }
+ },
+ {
+  "id": "f0390",
+  "keep": true,
+  "set": {
+   "answer": "The attackers are new creatures made with Hemalurgy, the craft of moving power with metal spikes, once tied to Ruin, a destructive god now dead. So a dead god's old craft can still be used to design new kinds of beings."
+  }
+ },
+ {
+  "id": "f0334",
+  "keep": true,
+  "set": {
+   "hint": "Set the Terris people's art beside the two other metal arts in The Hero of Ages. What sets it apart? The place is approximate."
+  }
+ },
+ {
+  "id": "f0342",
+  "keep": true,
+  "set": {
+   "hint": "Why is the world of The Hero of Ages so harsh? Look for answers in the headings about Rashek. The place is approximate.",
+   "answer": "Rashek, who became the emperor called the Lord Ruler, used the power at the Well of Ascension and shoved the planet too close to its sun. Then Rashek raised the Ashmounts, great volcanoes, to cool the air. So a god's power in human hands can reshape a planet, mistakes and all."
+  }
+ },
+ {
+  "id": "f0349",
+  "keep": true,
+  "set": {
+   "answer": "The Ire, a group of outsiders, built an orb that supplies Connection, a spiritual tie, to a god's power. With it, someone who lacks that tie can take the power up. Kelsier steals the orb and uses it to take up the power of Preservation, one of this world's two gods. So who may hold a god's power depends on ties that can be engineered."
+  }
+ },
+ {
+  "id": "f0302",
+  "keep": true,
+  "set": {
+   "nudge": "Stay with Sazed's offer of a religion to Vin. Catch the god's name and appearance, and ask what such old faiths say about this world's past."
+  }
+ },
+ {
+  "id": "f0569",
+  "keep": true,
+  "set": {
+   "answer": "The news behind the painting is that the star over Nikaro's city is really a planet, probably with people on it. Scientists plan to launch a pair of hion lines, the city's lines of glowing power, an enormous distance, and travel there in a special vessel. So the power that lights homes here may also carry people between worlds."
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "answer": "Chrysalis, the ship's doctor, is one of the Sleepless: each is a single mind made of many small creatures, and others fear the kind. This people was met on Roshar, so one tending a crew out here shows they work far beyond that world."
+  }
+ },
+ {
+  "id": "f0861",
+  "keep": true,
+  "set": {
+   "nudge": "In the vision where Dalinar defends a village, watch the two knights after the fight. Note how their armor looks, and ask what it is made from.",
+   "answer": "A knight's Shardplate, the famous magic armor, can be made of living beings. In the vision, the knights' armor glows. Rhythm of War shows such armor forming on Kaladin as thousands of windspren, tiny living spirits of the wind, gather onto him. So the armor can be a living crowd, not just a crafted object."
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "answer": "A language can be had by magic, without study. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. A medallion, metal holding a stored trait, lets Allik talk with Wax's friends. So an easy speaker need not be local. Zahel talks with ease, yet his grumble ends in a saying about eating the wrong flower that sounds foreign here."
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "nudge": "Follow the plan's author into Rhythm of War. Think about where that one brilliant day came from, and who might gain from it.",
+   "answer": "Taravangian wrote the Diagram, a great plan, on a day of brilliance that came from the Old Magic, an ancient power that grants boons. Cultivation, who holds a Shard (a piece of godhood), had been shaping Taravangian to take up Odium, a rival Shard. So a god can prepare, years ahead, who will hold another god's power."
+  }
+ },
+ {
+  "id": "f0391",
+  "keep": true,
+  "set": {
+   "answer": "One spike taken from the killer, a piece of metal driven into a body to give powers, is made of a metal that even the god Harmony has never seen. Metals are the basis of magic on this world. So something may be at work here that even this world's god does not know."
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "answer": "Rashek, later the Lord Ruler, took a god's power at the Well of Ascension and used it. About a thousand years later, power had gathered there again for Vin to find. So one place of divine power can shape history more than once."
+  }
+ },
+ {
+  "id": "f0514",
+  "keep": true,
+  "set": {
+   "hint": "When Kenton works the white sand, watch for two changes: one in the sand itself, and one in Kenton."
+  }
+ },
+ {
+  "id": "f0679",
+  "keep": true,
+  "set": {
+   "nudge": "Note what the writer asks, and what the one addressed will not do. Which being you know of holds back like that?"
+  }
+ },
+ {
+  "id": "f0621",
+  "keep": true,
+  "set": {
+   "answer": "Silver is a strong weapon against shades, the dangerous spirits of the dead that haunt the forests of this world. So which metal you carry can matter enormously when you face the supernatural."
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "answer": "Zahel appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, to stop more swords like Nightblood, a talking black blade, from being made. Zahel's advice, to choose what will let Kaladin sleep at night, may come from that history. Some dangerous magic is buried on purpose."
+  }
+ },
+ {
+  "id": "f0800",
+  "keep": true,
+  "set": {
+   "answer": "Virtuosity, a Shard (a piece of an original god), Splintered herself, or broke into smaller parts, close to this world. The narrator suspects that is why one star can shine through the dark shroud over the city. So a Shard can shatter itself, and the results can linger over a world."
+  }
+ },
+ {
+  "id": "f0154",
+  "keep": true,
+  "set": {
+   "answer": "Odium agrees to a contest of champions on fixed terms. Odium is a Shard, a piece of godhood, and such a god pays dearly for breaking its word. Dalinar relies on that. So careful wording can limit a being that no army could."
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "answer": "Felt, a scout from Dalinar's camp, comes from the world of the Mistborn books and has crossed between worlds. Felt also spies for the Ghostbloods, a secret society. So that society had quietly placed a traveller from another world close to Dalinar."
+  }
+ },
+ {
+  "id": "f0197",
+  "keep": true,
+  "set": {
+   "nudge": "In the last epilogue, listen for what had been saved ahead of time for Hoid, and who was looking after it."
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "answer": "Long use of a Soulcaster, a device that changes one material into another, is slowly turning Kaza into smoke. Kaza is sailing to Aimia in the hope of finding a cure. So this magic can remake the very person who wields it."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "answer": "Lift turns food into Stormlight, the glowing power behind Roshar's magic, inside her own body, while others draw it from gems. So even a basic rule about where magic gets its fuel can have an exception."
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "answer": "The ardent, a member of Roshar's religious order, wanted to draw the bridge crew and appears to be Nazh, whose signed notes turn up on this book's art pages. Nazh comes from Threnody, the world of Shadows for Silence, where the dead linger as shades. So a visitor from that world is quietly at work in Roshar's war camps."
+  }
+ },
+ {
+  "id": "f0255",
+  "keep": true,
+  "set": {
+   "answer": "A scholar is studying many worlds, and Roshar is one of them. Handwritten notes on some of the art are signed by Nazh, who gathers material for this scholar. So the pictures are not mere decoration: they carry an outsider's comments on Roshar."
+  }
+ },
+ {
+  "id": "f0378",
+  "keep": true,
+  "set": {
+   "answer": "The figure called Ironeyes, spoken of as Death, is Marsh, Kelsier's brother and an Inquisitor (a servant changed by metal spikes). Still alive centuries later, Marsh hands Marasi a book for Wax. So a figure of legend can be a living witness to the old history."
+  }
+ },
+ {
+  "id": "f0392",
+  "keep": true,
+  "set": {
+   "answer": "Within a few centuries, history has turned into religion. Kelsier is worshipped as the Survivor and Vin as the Ascendant Warrior, alongside a faith in the god Harmony. These rival faiths are touchy enough to be stirred into riots."
+  }
+ },
+ {
+  "id": "f0336",
+  "keep": true,
+  "set": {
+   "answer": "Preservation and Ruin, the two gods of this world, struck a bargain. Ruin agreed to work with Preservation to create life, and in return Preservation promised that Ruin could one day destroy what they made. So even gods bargain, and their terms can set the rules a whole world lives under."
+  }
+ },
+ {
+  "id": "f0433",
+  "keep": true,
+  "set": {
+   "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently and could make a terrible bomb. Wax's experiments also split a little lerasium, the metal of the god Preservation, out of harmonium. So metal made from divine power can destroy, and can even give up another god's metal."
+  }
+ },
+ {
+  "id": "f0444",
+  "keep": true,
+  "set": {
+   "answer": "Kelsier, leader of the Ghostbloods, a secret society reaching across many worlds, lives on as a Cognitive Shadow, a mind that lingers after death. Such a soul is tied to its planet and cannot simply leave for another. So lingering after death can have a price: a world may hold its ghosts close."
+  }
+ },
+ {
+  "id": "f0317",
+  "keep": true,
+  "set": {
+   "answer": "The kandra, shape-taking creatures bound to human masters by an agreement called the Contract, also keep a hidden hoard of atium. This rare metal is the solid body of Ruin, the god of destruction. So while seeming only to serve, the kandra keep part of Ruin's power out of Ruin's reach."
+  }
+ },
+ {
+  "id": "f0451",
+  "keep": true,
+  "set": {
+   "answer": "People from one world can turn up on another. Galladon of Elantris comes from Duladel, where people end questions with \"kolo?\". In The Way of Kings, three foreigners have a fisherman help them hunt a man called Hoid, and one of them has the same habit. That one is taken to be Galladon."
+  }
+ },
+ {
+  "id": "f0586",
+  "keep": true,
+  "set": {
+   "answer": "Nomad once held a Dawnshard, one of the primal Commands tied to the making of all things, which Wit gave him. Nomad has since given it up, yet it left him with a Torment, a curse that stops him doing harm, and hunters still track him. Letting go of such a power does not undo what carrying it did."
+  }
+ },
+ {
+  "id": "f0605",
+  "keep": true,
+  "set": {
+   "hint": "A flat black plain appears in this story. Give some thought to it, and to those who venture out there."
+  }
+ },
+ {
+  "id": "f0505",
+  "keep": true,
+  "set": {
+   "answer": "The Ever-Slaying Sword, fixed in the heart of the giant demon Megalith, is no mere relic. It has held that vast creature of magical power down for centuries. So on this world, a made weapon can serve as a prison for living magic."
+  }
+ },
+ {
+  "id": "f0517",
+  "keep": true,
+  "set": {
+   "hint": "Assassins sent after sand masters seem strangely hard to touch. Find out what protects them."
+  }
+ },
+ {
+  "id": "f0670",
+  "keep": true,
+  "set": {
+   "nudge": "Set the three foreigners' errand beside the other worlds you know. Could the one called Thinker be someone you have met before?"
+  }
+ },
+ {
+  "id": "f0623",
+  "keep": true,
+  "set": {
+   "answer": "An essay on Threnody, home of the haunted forests, says an ancient war between gods took a heavy toll on the planet. One of its two continents has been abandoned to something called the Evil, and on the other, people live among shades, the restless spirits of the dead."
+  }
+ },
+ {
+  "id": "f0694",
+  "keep": true,
+  "set": {
+   "answer": "December is a witch, someone who draws power from a demon, a magical creature, through a bond with it. She can pour that power out as heat, enough to melt the lock on a cell, but the supply runs down and spending it leaves her weak. On this world, witchcraft is strength borrowed from a living being."
+  }
+ },
+ {
+  "id": "f0768",
+  "keep": true,
+  "set": {
+   "answer": "The mandata, holy sayings of the Prophet that the priestess Amaal treasures, carry clues to the Commands for a sword that binds a giant demon. A Command is a spoken order that magic obeys. So words kept as scripture can hide clues to working magic."
+  }
+ },
+ {
+  "id": "f0738",
+  "keep": true,
+  "set": {
+   "answer": "Hoid, the storyteller also called Wit, once had an apprentice: Sigzil of Bridge Four, who trained as a Worldsinger, someone who carries tales and customs from one people to another. On leaving, Wit asks Kaladin to look after Sigzil. So a pupil of this odd traveller can be hiding in plain sight."
+  }
+ },
+ {
+  "id": "f0183",
+  "keep": true,
+  "set": {
+   "answer": "Besides the physical world and Shadesmar, the realm of thought, there is a third: the Spiritual Realm. The power of Honor, a god, waits there, and a visitor can learn about the past. The place is considered dangerous. So reality has more layers than the ones people see."
+  }
+ },
+ {
+  "id": "f0249",
+  "keep": true,
+  "set": {
+   "hint": "Shallan meets Mraize in a room of curiosities. Elsewhere this collector carries something alive on one shoulder. What is it?",
+   "answer": "Mraize collects rare things, and one of them is alive: a green bird, called a chicken on Roshar. It is an Aviar, one of the birds from the world First of the Sun that can carry powers of the mind. So magical creatures, not only people and objects, have already been carried between worlds."
+  }
+ },
+ {
+  "id": "f0330",
+  "keep": true,
+  "set": {
+   "hint": "Find the Hero of Ages headings about Rashek taking the power at the Well. What else came with it? The place is approximate."
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "answer": "Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel talks to himself and knows things about Kelsier's past that are hard to explain otherwise. So a hero's teacher may have been serving a god all along, and a troubled mind may be how that god reaches in."
+  }
+ },
+ {
+  "id": "f0434",
+  "keep": true,
+  "set": {
+   "answer": "Trell, the god worshipped by a secret group called the Set, is really Autonomy, a god from elsewhere who wants this world. Autonomy acts through avatars, meaning chosen vessels or guises of its own. So a god can reach into a world that has its own god, and old local gods may be its masks."
+  }
+ },
+ {
+  "id": "f0307",
+  "keep": true,
+  "set": {
+   "answer": "Vin draws in the mists, the strange fog of this world's nights, and uses them to fuel Allomancy, a magic that normally runs on swallowed metals. So the mists are far more than weather: something in them can take the place of metal."
+  }
+ },
+ {
+  "id": "f0452",
+  "keep": true,
+  "set": {
+   "hint": "Floating lights attend certain people. Read the memory that opens this chapter, and ask what can go wrong for one."
+  }
+ },
+ {
+  "id": "f0459",
+  "keep": true,
+  "set": {
+   "answer": "Elantrians, the magic users of the city Elantris, are not the only ones who reach the Dor, this world's magical force. The Dakhor monks of Fjorden use it through changes to their own bodies, and ChayShan, a fighting dance from JinDo, hints at it through motion. Very different cultures can shape one power into very different arts."
+  }
+ },
+ {
+  "id": "f0547",
+  "keep": true,
+  "set": {
+   "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve others. Hoid remarks that Sazed, by then a god, released all of Ulaam's kind. So one of these freed shapeshifters now works on a quite different world."
+  }
+ },
+ {
+  "id": "f0580",
+  "keep": true,
+  "set": {
+   "answer": "The sunlight on this planet is Invested, meaning charged with magical power, which is why crops shoot up and dawn kills. It reminds Nomad of Taldain, another world with charged sunlight. So a sun itself can carry magic, and a traveller between worlds can recognise the pattern."
+  }
+ },
+ {
+  "id": "f0509",
+  "keep": true,
+  "set": {
+   "answer": "Hoid, the travelling storyteller, carries magic that can show a person a possible future, lived as a whole lifetime. Facing a threat she cannot yet handle, December asks for one, and learns about demons there. December has lived a long life like this before, so Hoid had the power to cause it."
+  }
+ },
+ {
+  "id": "f0671",
+  "keep": true,
+  "set": {
+   "answer": "The author has said that Vasher had been to Roshar before making Nightblood, the talking black sword, and meant it as a Shardblade (a soul-cutting sword) built with Awakening, the Breath magic of Vasher's own world. Vasher did not know how Shardblades were made. Copying one world's magic with another produced something very different and dangerous."
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "answer": "In Jak's boastful account, a tribe of koloss, huge brutes made with metal spikes, offers to make Jak one of them. They prize the Survivor's Treasure, a chest of the spikes that create more koloss. The Lord Ruler, who once ruled the empire, no longer commands them. So a people first made as weapons choose who may join and seek the means to continue."
+  }
+ },
+ {
+  "id": "f0730",
+  "keep": true,
+  "set": {
+   "answer": "A god can choose to hold back. The author says the metal spikes in Miles would let Harmony, the god Sazed became, influence Miles directly. Yet Harmony believes people need free will, and takes direct control only of those who have given themselves to Harmony, as most kandra (a shapeshifting people) have. Even then, Harmony usually just nudges."
+  }
+ },
+ {
+  "id": "f0146",
+  "keep": true,
+  "set": {
+   "answer": "Stormlight and Voidlight are glowing powers from two rival gods, Honor and Odium. These gods are Shards, pieces of godhood. Yet the two Lights can be blended in one gemstone. The trick is to sing their two rhythms until they harmonize."
+  }
+ },
+ {
+  "id": "f0184",
+  "keep": true,
+  "set": {
+   "answer": "Cultivation, a goddess active on Roshar, shows the new holder of Odium, the god of hatred, the other Shards. These are great divine powers like theirs, spread across the cosmere, the universe of these books. Roshar's struggle is only one corner of it."
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "answer": "The old memories of Honor, a god of Roshar, show that Rayse, then the holder of Odium, killed Ambition. Odium and Ambition are both Shards, pieces of an original godlike power. So Odium's attacks on other gods began before the wars on Roshar."
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "nudge": "Look closely at the game this instructor plays. Who played something like it in Warbreaker, and how does their standing there compare with this man's here?",
+   "answer": "Zahel's game may be tarachin, which the Returned play in Warbreaker. The Returned are people worshipped as living gods, and Vasher, a swordsman in that book, is secretly one. If Zahel is Vasher, a god there is only an ardent here, a religious servant, and by his own account not a good one."
+  }
+ },
+ {
+  "id": "f0384",
+  "keep": true,
+  "set": {
+   "hint": "Wax reaches for the earring again. Look past the faith it stands for, and ask what that little piece of metal actually is."
+  }
+ },
+ {
+  "id": "f0332",
+  "keep": true,
+  "set": {
+   "hint": "In The Hero of Ages, a chapter heading stops to examine how burning metals really works. Read it slowly. The place is approximate."
+  }
+ },
+ {
+  "id": "f0353",
+  "keep": true,
+  "set": {
+   "answer": "The legendary metal Kelsier seeks does not simply strike a ruler down. It shows a person's past. Vin burns it, using the magic of swallowed metals, before the Lord Ruler, worshipped as a god. She sees an ordinary man of the Terris people. Even a living god here has a mortal history."
+  }
+ },
+ {
+  "id": "f0311",
+  "keep": true,
+  "set": {
+   "answer": "Sazed, a steward from Terris, belongs to a people whom the Lord Ruler, the godlike emperor, had deliberately bred to be docile servants. His polished service has a grim source. This empire shaped living people as well as the land."
+  }
+ },
+ {
+  "id": "f0322",
+  "keep": true,
+  "set": {
+   "hint": "At the Well, Vin makes her choice about the power. Then think back over the strange things that troubled her on the way there."
+  }
+ },
+ {
+  "id": "f0548",
+  "keep": true,
+  "set": {
+   "answer": "Explaining why the deadliest sea is little danger to some, Ulaam, the ship's surgeon, says that Hoid is immortal. So the foolish, cursed cabin boy may be far older than anyone aboard, with little reason to fear dying on any world."
+  }
+ },
+ {
+  "id": "f0582",
+  "keep": true,
+  "set": {
+   "nudge": "Watch Nomad closely with the stolen core, and check what state it is in afterwards."
+  }
+ },
+ {
+  "id": "f0613",
+  "keep": true,
+  "set": {
+   "answer": "The Ones Above, people from the planet Scadrial, want the locals to copy their machines. A rule says a world may be claimed only once it is advanced enough, so the gifts are bait. Powerful planets are bound by laws about less developed ones, and look for ways around them."
+  }
+ },
+ {
+  "id": "f0510",
+  "keep": true,
+  "set": {
+   "answer": "Hoid, the narrator, is hunting for Valor, a Shard (a piece of godhood). He works out that when he walked into Valor's forbidden temple, its defences burned him to death, though he came back. The temple's artwork narrows the hunt to three worlds once ruled by dragons, ancient and powerful beings."
+  }
+ },
+ {
+  "id": "f0626",
+  "keep": true,
+  "set": {
+   "answer": "The quiet bird hides thoughts. On Patji, an island, predators hunt by sensing minds, so this Aviar, a bird with mental powers, keeps Dusk alive. The Ones Above, people from another planet, want what Aviar can give. A local survival trick becomes a prize between worlds."
+  }
+ },
+ {
+  "id": "f0762",
+  "keep": true,
+  "set": {
+   "answer": "In Wind and Truth, Wit teaches Kaladin the flute, and Kaladin plays the first line of the Wandersail tune. Wit says this rhythm once guided humans across the void between worlds to Roshar. A simple tune still carries the memory of how people arrived."
+  }
+ },
+ {
+  "id": "f0701",
+  "keep": true,
+  "set": {
+   "answer": "The first writer complains that the Shards, pieces of godhood, agreed not to interfere with one another, yet few have kept to it. The same writer warns that no good comes of two Shards settling in one place."
+  }
+ },
+ {
+  "id": "f0842",
+  "keep": true,
+  "set": {
+   "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. The killer is a kandra using only one spike at a time, so pulling that one would leave a mistwraith, a mindless creature. Hemalurgy, the craft of moving power with spikes, can supply selfhood itself."
+  }
+ },
+ {
+  "id": "f0193",
+  "keep": true,
+  "set": {
+   "answer": "The power of Honor rejects Tanavast, the person who held it, and so Tanavast falls. Honor is a Shard, one of the pieces of godhood. So holding a god's power is not the same as owning it."
+  }
+ },
+ {
+  "id": "f0111",
+  "keep": true,
+  "set": {
+   "answer": "They go by ship. Shadesmar, the realm of thought, has ships, ports and spren (living ideas) who live and trade there. So this other side is no empty wilderness. It has its own societies, and someone who crosses it can reach far places."
+  }
+ },
+ {
+  "id": "f0232",
+  "keep": true,
+  "set": {
+   "answer": "Gavilar's black sphere appears to have held anti-Voidlight, the opposite of Voidlight, the power of Odium, the god of hatred. When the two meet, Voidlight is destroyed. So beings who depend on it, once thought to return forever, can truly end. Investiture, the magical power in these books, can be cancelled."
+  }
+ },
+ {
+  "id": "f0243",
+  "keep": true,
+  "set": {
+   "answer": "The death rattles, strange words spoken by dying people, are caused by Moelach, one of the Unmade, ancient and mighty spren (living ideas) tied to the god Odium. It moves about and gives the dying glimpses of the future. So seeing ahead has a source here, and that source may not be trustworthy."
+  }
+ },
+ {
+  "id": "f0251",
+  "keep": true,
+  "set": {
+   "answer": "Wit, also known as Hoid, puts a powder into a drink, and the powder may be metal. Swallowed metal is the fuel of Allomancy, the magic of the Mistborn books, which can nudge emotions, among other powers. So Wit may be using another world's magic here on Roshar."
+  }
+ },
+ {
+  "id": "f0374",
+  "keep": true,
+  "set": {
+   "answer": "Wayne speaks of a God Beyond, a god of everything who stands above Harmony, the god of Wayne's world. So even where people know their god by name, some believe in a greater one, and whether it is real is an open question."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "answer": "A beggar, taken to be the wanderer Hoid, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So the beggar has left Wax a clue to something Wax knows nothing about."
+  }
+ },
+ {
+  "id": "f0418",
+  "keep": true,
+  "set": {
+   "answer": "A person can store more than strength or speed in metal. Rare metals can save Identity (what marks you as you), Connection (your tie to people and places), Fortune (a kind of luck) and even the raw power behind magic. Borrowed Connection, through medallions (discs that grant powers), can let a stranger speak another people's language."
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "answer": "TwinSoul is an aetherbound: TwinSoul carries a living bud of an aether, and that partnership lets TwinSoul grow solid objects. The aethers are beings that existed before this world was made. So not every magic found on this world was born with it."
+  }
+ },
+ {
+  "id": "f0549",
+  "keep": true,
+  "set": {
+   "answer": "Dragons are real. One called Xisis lives beneath the Crimson Sea and grants a boon, a favor such as healing, in trade for a servant who is not afraid of spores, the dangerous dust that fills the seas here. So ordinary people can get help from a dragon, but the price is another person's service."
+  }
+ },
+ {
+  "id": "f0567",
+  "keep": true,
+  "set": {
+   "answer": "An examination of Yumi's spiritweb, the spiritual pattern that makes up a person, finds a wound suggesting that memories have been cut out. So here memory is part of the soul, and losing it can leave damage that a skilled examiner may detect."
+  }
+ },
+ {
+  "id": "f0583",
+  "keep": true,
+  "set": {
+   "answer": "The settlers are an offshoot of a culture from another world, one that Nomad knows, and virtue names are one of its customs. Nomad recalls that its people can rise after death as shades, restless spirits without memories, and wonders whether these settlers' dead do too. So peoples move between worlds and take their customs along."
+  }
+ },
+ {
+  "id": "f0600",
+  "keep": true,
+  "set": {
+   "answer": "The child is a young dragon, waiting to change shape for the first time. Dragons spend their first thirty years in human form, so that they learn empathy for mortals. The child's uncle Frost, an ancient dragon, treats this long wait as old and deliberate wisdom."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "nudge": "Think about the magic these creatures carry, and recall what Wind and Truth tells of Odium's past.",
+   "answer": "Wind and Truth tells how Odium, the god of hatred, long ago destroyed Ambition, a Shard (a piece of godhood). The demons that supply magic in The Fires of December appear to be beings set loose by that death. So an old war between gods, remembered on Roshar, still shapes daily life on another world."
+  }
+ },
+ {
+  "id": "f0674",
+  "keep": true,
+  "set": {
+   "hint": "In Elantris, Sarene talks things over with a floating ball of light. Does that companionship remind you of anything from another world?",
+   "nudge": "Think of other thinking beings that bond with a person, and compare how each pair depends on each other."
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "answer": "Theory: trellium and harmonium, two metals made of gods' power, explode when forced together for the same reason Roshar's Light (magical power) does on meeting anti-Light, its opposite: opposed powers destroy each other. The violence and sudden energy support this. However, the harmonium also split into two other metals, so it may be more like splitting atoms."
+  }
+ },
+ {
+  "id": "f0860",
+  "keep": true,
+  "set": {
+   "answer": "The black creatures in the vision, called Midnight Essence, come from Re-Shephir, the Midnight Mother. She is one of the Unmade, ancient, mighty spren (living ideas) tied to the god Odium. Her creatures copy people and beasts, a clumsy attempt to understand humanity. So a being of pure magic can study people by making solid, deadly imitations."
+  }
+ },
+ {
+  "id": "f0843",
+  "keep": true,
+  "set": {
+   "hint": "After Kenton survives pushing far too hard, count the ribbons of sand Kenton can command.",
+   "nudge": "Compare how many ribbons Kenton can manage before and after the worst of the thirst."
+  }
+ }
+]
