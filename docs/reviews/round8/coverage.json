@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0623",
+   "ok": true,
+   "reason": "History: a war between gods can leave a world scarred long afterwards"
+  },
+  {
+   "id": "f0600",
+   "ok": true,
+   "reason": "A Cosmere people: how dragons grow up and why"
+  },
+  {
+   "id": "f0671",
+   "ok": true,
+   "reason": "Book link: the black sword was an attempt to copy another world's magic weapon"
+  },
+  {
+   "id": "f0643",
+   "ok": true,
+   "reason": "Worlds: the shared universe and the road between them are known in-world"
+  },
+  {
+   "id": "f0338",
+   "ok": true,
+   "reason": "Shards and magic: a god's trace in people helps explain who can use power"
+  },
+  {
+   "id": "f0120",
+   "ok": true,
+   "reason": "Magic and realms: a person can be altered to stand partly in the realm of thought"
+  },
+  {
+   "id": "f0007",
+   "ok": true,
+   "reason": "Realms: first look at the second side of reality and its tie to a magic"
+  },
+  {
+   "id": "f0008",
+   "ok": true,
+   "reason": "Shards and history: ties Tanavast and Honor to the Heralds and their pact"
+  },
+  {
+   "id": "f0009",
+   "ok": true,
+   "reason": "History: the Radiants abandoned their oaths and relics, with later stages giving the causes"
+  },
+  {
+   "id": "f0416",
+   "ok": true,
+   "reason": "History and Shards: separate cultures remember the same two powers in different shapes"
+  },
+  {
+   "id": "f0564",
+   "ok": true,
+   "reason": "Travellers and book link: a spren from one world lives openly on another"
+  },
+  {
+   "id": "f0183",
+   "ok": true,
+   "reason": "Realms: beyond the earlier three-realm facts, adds that this one can be entered and holds a Shard's power and the past"
+  },
+  {
+   "id": "f0303",
+   "ok": true,
+   "reason": "Magic: seeing ahead is possible through a metal, at a price"
+  },
+  {
+   "id": "f0806",
+   "ok": true,
+   "reason": "Magic: a common measure across worlds suggests one underlying substance"
+  },
+  {
+   "id": "f0768",
+   "ok": true,
+   "reason": "Magic: spoken Commands work on this world too, and scripture can preserve them"
+  },
+  {
+   "id": "f0563",
+   "ok": true,
+   "reason": "Magic: a highly Invested soul can reshape the body around it"
+  },
+  {
+   "id": "f0569",
+   "ok": true,
+   "reason": "Worlds: a non-human people on a neighbouring planet and contact between them"
+  },
+  {
+   "id": "f0440",
+   "ok": true,
+   "reason": "Travellers and book link: who leads a society working across many worlds"
+  },
+  {
+   "id": "f0461",
+   "ok": true,
+   "reason": "Shards and magic: what this world's power source is made of"
+  },
+  {
+   "id": "f0345",
+   "ok": true,
+   "reason": "Shards: the core account of where the god powers came from"
+  },
+  {
+   "id": "f0104",
+   "ok": true,
+   "reason": "Magic: long use of a device can physically remake its user"
+  },
+  {
+   "id": "f0196",
+   "ok": true,
+   "reason": "Worlds and book link: one world's time now runs slow relative to the others"
+  },
+  {
+   "id": "f0870",
+   "ok": false,
+   "reason": "duplicate of f0456: a failed magic being a blocked one, not a lost one, already follows from why it failed there (with f0453 on the outside force)"
+  },
+  {
+   "id": "f0565",
+   "ok": true,
+   "reason": "Magic: the spiritual tie called Connection can be stretched by a skilled hand"
+  },
+  {
+   "id": "f0844",
+   "ok": true,
+   "reason": "Magic: ability in this art is not limited to one people, against local belief"
+  },
+  {
+   "id": "f0561",
+   "ok": true,
+   "reason": "Magic: how this world's spirits take useful physical form on request"
+  },
+  {
+   "id": "f0821",
+   "ok": true,
+   "reason": "Worlds and history: the tale's audience has modern learning, which adds to the narrator facts"
+  },
+  {
+   "id": "f0322",
+   "ok": true,
+   "reason": "Shards and history: a vast being held at the Well was released, changing that world's course"
+  },
+  {
+   "id": "f0739",
+   "ok": true,
+   "reason": "Travellers: an unfamiliar word in a story is a trace of another world"
+  },
+  {
+   "id": "f0681",
+   "ok": true,
+   "reason": "Shards and book link: theory tying a revered island to a Shard's avatar"
+  },
+  {
+   "id": "f0122",
+   "ok": true,
+   "reason": "Travellers and history: a hidden old people who knew the Radiants are watching"
+  },
+  {
+   "id": "f0019",
+   "ok": true,
+   "reason": "Magic: a second route to the same powers without bond or oath"
+  },
+  {
+   "id": "f0457",
+   "ok": true,
+   "reason": "Travellers and book link: the wanderer appears on this world and takes sides"
+  },
+  {
+   "id": "f0375",
+   "ok": true,
+   "reason": "Magic: how two metal arts combine, which explains an earlier ruler's apparent immortality"
+  },
+  {
+   "id": "f0683",
+   "ok": true,
+   "reason": "Book link: theory connecting reactions of opposed powers on two worlds"
+  },
+  {
+   "id": "f0374",
+   "ok": true,
+   "reason": "Shards: whether anything stands above the known gods"
+  },
+  {
+   "id": "f0626",
+   "ok": true,
+   "reason": "Worlds and history: a local magic becomes a prize in dealings between planets"
+  },
+  {
+   "id": "f0154",
+   "ok": true,
+   "reason": "Shards: a Shard is bound by its word, which limits it"
+  },
+  {
+   "id": "f0377",
+   "ok": true,
+   "reason": "Magic: a material that resists Allomancy"
+  },
+  {
+   "id": "f0027",
+   "ok": true,
+   "reason": "Travellers and book link: the wanderer's name appears on a second world"
+  }
+ ]
+}

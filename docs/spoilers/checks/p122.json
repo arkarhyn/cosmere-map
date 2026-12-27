@@ -1,0 +1,230 @@
+[
+ {
+  "id": "f0305",
+  "keep": true,
+  "set": {
+   "nudge": "The seller claims poor eyesight. Take note of his name, and think back over the interludes of The Way of Kings."
+  }
+ },
+ {
+  "id": "f0311",
+  "keep": true,
+  "set": {
+   "nudge": "Listen for what is said about the Terris people under the Lord Ruler, and how a Terrisman comes to be a steward."
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "hint": "Vin travels to the same Well where the Lord Ruler once rose to power. Set the two visits side by side. The place is approximate."
+  }
+ },
+ {
+  "id": "f0317",
+  "keep": true,
+  "set": {
+   "hint": "Listen to Vin quizzing her dog-bodied companion about its people and their Contract. Notice where the answers stop."
+  }
+ },
+ {
+  "id": "f0323",
+  "keep": true,
+  "set": {
+   "nudge": "Think about what each of them is made of, and what else in this world might belong with them."
+  }
+ },
+ {
+  "id": "f0324",
+  "keep": true,
+  "set": {
+   "answer": "Sazed's copy of an old warning no longer matches the original cut in steel. The unnamed being imprisoned at the Well of Ascension had been altering writing, bending the Terris prophecies so that someone would free it. So a mighty being can change what people write and believe."
+  }
+ },
+ {
+  "id": "f0330",
+  "keep": true,
+  "set": {
+   "nudge": "Follow what Rashek managed to do on taking the power, and ask how someone with no training could manage it."
+  }
+ },
+ {
+  "id": "f0332",
+  "keep": true,
+  "set": {
+   "hint": "In The Hero of Ages, a heading does sums on swallowed metals: how much goes in, and how much comes out. The place is approximate."
+  }
+ },
+ {
+  "id": "f0335",
+  "keep": true,
+  "set": {
+   "nudge": "Read what the writer says about searching the distant past, and note the single thing recovered."
+  }
+ },
+ {
+  "id": "f0336",
+  "keep": true,
+  "set": {
+   "hint": "Around chapter fifty-seven of The Hero of Ages, ask why Ruin, bent on destruction, would ever have helped to create anything.",
+   "nudge": "Watch what Vin comes to understand about the time before any people lived, and what each god wanted then."
+  }
+ },
+ {
+  "id": "f0338",
+  "keep": true,
+  "set": {
+   "nudge": "Read the headings after the middle of the book, and compare what Preservation and Ruin each gave to the first people."
+  }
+ },
+ {
+  "id": "f0341",
+  "keep": true,
+  "set": {
+   "hint": "After the last clash in The Hero of Ages, think again about all those religions Sazed studied for so long.",
+   "nudge": "Sazed picks up what is left. Notice what Sazed turns to when deciding what to do with it."
+  }
+ },
+ {
+  "id": "f0342",
+  "keep": true,
+  "set": {
+   "hint": "Gather The Hero of Ages headings where Rashek, holding the Well's power, blunders and tries to patch things up. The place is approximate.",
+   "nudge": "Follow the order of what Rashek changed, and ask what trouble each change was meant to answer."
+  }
+ },
+ {
+  "id": "f0370",
+  "keep": true,
+  "set": {
+   "nudge": "Notice how Wax moves, falls and lands during the fight, and think back to the metal arts of the first trilogy."
+  }
+ },
+ {
+  "id": "f0384",
+  "keep": true,
+  "set": {
+   "hint": "Watch closely what happens when Wax puts in his earring."
+  }
+ },
+ {
+  "id": "f0385",
+  "keep": true,
+  "set": {
+   "hint": "In the carriage, Wax asks why Harmony does not just deal with the killer. Listen to the reply.",
+   "nudge": "Listen for what Harmony says about the killer, and then about Harmony's own situation."
+  }
+ },
+ {
+  "id": "f0392",
+  "keep": true,
+  "set": {
+   "hint": "Watch the religious unrest in Elendel, and listen to the titles people pray to and swear by.",
+   "nudge": "Pick out each title the faithful use, and ask who might once have earned it."
+  }
+ },
+ {
+  "id": "f0842",
+  "keep": true,
+  "set": {
+   "nudge": "Think about what kandra carry inside them, and what this killer does differently with it."
+  }
+ },
+ {
+  "id": "f0414",
+  "keep": true,
+  "set": {
+   "nudge": "Watch who is given a disc and what it lets them do, then compare that with what they could do before."
+  }
+ },
+ {
+  "id": "f0415",
+  "keep": true,
+  "set": {
+   "hint": "Allik explains to Marasi where the masked folk come from. Listen for the disaster in that story.",
+   "nudge": "Listen to Allik on the old days, and place that time against events you know from The Hero of Ages."
+  }
+ },
+ {
+  "id": "f0416",
+  "keep": true,
+  "set": {
+   "nudge": "Listen to the beliefs of Allik's people, and notice how the two named figures are related and what each stands for."
+  }
+ },
+ {
+  "id": "f0343",
+  "keep": true,
+  "set": {
+   "hint": "In the opening chapters of Secret History, watch the other people who arrive after dying, and where they go.",
+   "nudge": "Notice how Kelsier differs from those around, and what Kelsier is told about why."
+  }
+ },
+ {
+  "id": "f0345",
+  "keep": true,
+  "set": {
+   "nudge": "In the third part, listen to Khriss explain where Preservation and Ruin came from."
+  }
+ },
+ {
+  "id": "f0350",
+  "keep": true,
+  "set": {
+   "nudge": "Kelsier swings at his old enemy with vast new strength. Watch closely how that goes."
+  }
+ },
+ {
+  "id": "f0434",
+  "keep": true,
+  "set": {
+   "hint": "Wax asks Harmony point blank about the god the Set worships. Listen carefully to the reply.",
+   "nudge": "Note what Harmony says about who Trell is and what this god wants."
+  }
+ },
+ {
+  "id": "f0437",
+  "keep": true,
+  "set": {
+   "hint": "Outside the broadsheet office, Wayne is enjoying a snack. Catch what it is called."
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "hint": "On the train, TwinSoul explains how his shapes are possible. Listen to where the ability comes from.",
+   "nudge": "Listen to TwinSoul describe what he carries, and note which event he mentions when talking about it."
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "hint": "When Wax deals with Harmony in The Lost Metal, Harmony struggles to act. What might lie behind that hesitation?",
+   "nudge": "Think about the two powers Harmony holds, and any old Terris words that might bear on them."
+  }
+ },
+ {
+  "id": "f0451",
+  "keep": true,
+  "set": {
+   "hint": "Galladon has a memorable way of checking that you follow him. Fix that habit of speech in your ear.",
+   "nudge": "Note the word Galladon tacks onto questions, then think back to the interludes of The Stormlight Archive."
+  }
+ },
+ {
+  "id": "f0456",
+  "keep": true,
+  "set": {
+   "nudge": "Look again at what every Aon has in common, then think about what else changed around the time the magic failed."
+  }
+ },
+ {
+  "id": "f0458",
+  "keep": true,
+  "set": {
+   "nudge": "Recall what changed when the city woke again, and think about where Raoden is standing now."
+  }
+ }
+]

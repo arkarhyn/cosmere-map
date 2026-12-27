@@ -5,6 +5,8 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 const DENY = /(^|\.)(coppermind\.net|17thshard\.com|dragonsteelbooks\.com|dragonsteelnexus\.com|kurt-anderson\.com|khanlist\.com|grokipedia\.com|se7en\.ws|reddit\.com|redd\.it)$/i, UA = 'cosmere-map-research/1.0', BOTS = ['*', 'claudebot', 'claude-user', 'claude-web', 'claude-searchbot', 'anthropic-ai', 'cosmere-map-research'];
 const dir = new URL('../tmp/pages/', import.meta.url); mkdirSync(dir, { recursive: true });
+// a page that says its text was taken from the wiki is that wiki's text, so it is closed to us too
+const COPY = /(summar(y|ies)|text|article|plot|content|this)[^.\n]{0,40}\b(comes?|is|are|taken|copied|borrowed|adapted)?\s*from:?\s+(the\s+)?coppermind|^[\s\S]{0,1500}\bfrom:? coppermind/i;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 export function robotsAllow(txt, path) {
   const groups = []; let cur = null, inAgents = false;
@@ -22,6 +24,6 @@ async function one(u) {
   const f = new URL(createHash('sha1').update(u).digest('hex').slice(0, 12) + '.txt', dir); if (existsSync(f)) return `CACHED tmp/pages/${f.pathname.split('/').at(-1)}`;
   const rf = new URL('robots-' + url.hostname + '.txt', dir); if (!existsSync(rf)) { try { const r = await get(url.origin + '/robots.txt'); if (r.s >= 500 || r.s === 403 || r.s === 429) return `REFUSED ${url.hostname}: robots.txt answered ${r.s}`; writeFileSync(rf, r.s === 200 ? r.t : ''); } catch { return `FAILED ${url.hostname}: no answer`; } }
   if (!robotsAllow(readFileSync(rf, 'utf8'), url.pathname + url.search)) return `REFUSED ${url.hostname}: robots.txt`;
-  try { const r = await get(u); if (denied(r.url)) return `REFUSED ${url.hostname}: redirects to a blocked site`; if (r.s !== 200) return `FAILED ${url.hostname}: ${r.s} (do not retry, use another source)`; const t = plain(r.t); writeFileSync(f, `SOURCE ${r.url}\n${t}`); return `OK tmp/pages/${f.pathname.split('/').at(-1)} ${t.length} characters`; } catch { return `FAILED ${url.hostname}: no answer`; }
+  try { const r = await get(u); if (denied(r.url)) return `REFUSED ${url.hostname}: redirects to a blocked site`; if (r.s !== 200) return `FAILED ${url.hostname}: ${r.s} (do not retry, use another source)`; const t = plain(r.t); if (COPY.test(t)) return `REFUSED ${url.hostname}: a copy of the wiki`; writeFileSync(f, `SOURCE ${r.url}\n${t}`); return `OK tmp/pages/${f.pathname.split('/').at(-1)} ${t.length} characters`; } catch { return `FAILED ${url.hostname}: no answer`; }
 }
 const urls = process.argv.slice(2); for (const [i, u] of urls.entries()) { if (i) await sleep(700); console.log(await one(u)); }

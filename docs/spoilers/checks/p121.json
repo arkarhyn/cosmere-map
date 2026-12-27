@@ -1,0 +1,155 @@
+[
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Shallan's mission leads to a man called Restares. Pay close attention to who is actually waiting.",
+   "nudge": "Find out what Restares once led, what it hoped for, and what history Restares carries."
+  }
+ },
+ {
+  "id": "f0670",
+  "keep": true,
+  "set": {
+   "nudge": "Watch how Thinker talks. Does the manner remind you of anyone you have read before?"
+  }
+ },
+ {
+  "id": "f0738",
+  "keep": true,
+  "set": {
+   "hint": "Listen to what Wit says on leaving, after the tale in the chasm. One request is easy to pass over.",
+   "nudge": "Wit asks for somebody to be looked after. Who could that be, and what have you heard about that person's past?"
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "hint": "On the practice grounds, Zahel grumbles about having to say things twice. Listen to how the grumble ends.",
+   "nudge": "Ask whether the saying sounds local. Then think back to Dalinar's talk with the Azish, and to Allik among Wax's friends."
+  }
+ },
+ {
+  "id": "f0249",
+  "keep": true,
+  "set": {
+   "nudge": "Notice what Iyatil wears over her face. Ask where you have read of people who keep their faces covered."
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "hint": "While Zahel is training Kaladin, notice how this odd instructor passes the time.",
+   "nudge": "Watch for the game Zahel plays, and picture how it is played. Does it bring any other pastime to mind?"
+  }
+ },
+ {
+  "id": "f0672",
+  "keep": true,
+  "set": {
+   "nudge": "Recall how Zahel stayed alive in an earlier life. Then think about what the storms bring to Roshar."
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "hint": "Zahel's advice to Kaladin about a hard choice turns on sleeping at night. What might lie behind it?"
+  }
+ },
+ {
+  "id": "f0671",
+  "keep": true,
+  "set": {
+   "nudge": "Watch what the black sword does when drawn. Have you read of any other blade with a deadly trick of its own?"
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "hint": "In Edgedancer, Lift sometimes runs out of what she calls her awesomeness. Watch what comes just before it returns."
+  }
+ },
+ {
+  "id": "f0102",
+  "keep": true,
+  "set": {
+   "hint": "Above the chapters in Part Two of Oathbringer, a third letter answers in a gentle, unsure voice. Listen to what troubles the writer."
+  }
+ },
+ {
+  "id": "f0146",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Navani and Raboniel fail again and again to fill one gemstone. Watch what changes when they succeed."
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "nudge": "Get that person's name, and think about what you really know of this scout's past."
+  }
+ },
+ {
+  "id": "f0185",
+  "keep": true,
+  "set": {
+   "hint": "In a Wind and Truth interlude, something is done about Moash's blindness. Look closely at the method."
+  }
+ },
+ {
+  "id": "f0189",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, Rysn sits in on a meeting. Pay attention to how she feels when someone walks in.",
+   "nudge": "Keep in mind what Rysn brought home from Akinah, then watch the meeting closely."
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, Honor's old memories reach a god called Ambition. Watch what becomes of that god. The place is approximate.",
+   "nudge": "Follow the memories around Tanavast, and note what news of other gods reaches Honor."
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "nudge": "The historian is called Tyvneri. Ask what this scholar studies, and where such study might take a person."
+  }
+ },
+ {
+  "id": "f0643",
+  "keep": true,
+  "set": {
+   "hint": "In Elsecaller, Jasnah's short story, listen when someone explains the strange land she is crossing."
+  }
+ },
+ {
+  "id": "f0762",
+  "keep": true,
+  "set": {
+   "nudge": "Kaladin practises the tune early in Wind and Truth. Listen to what Wit says about its history."
+  }
+ },
+ {
+  "id": "f0202",
+  "keep": true,
+  "set": {
+   "nudge": "Wit paints scenes for Kaladin with light. Compare this with how Wit brought stories to life for earlier listeners."
+  }
+ },
+ {
+  "id": "f0301",
+  "keep": true,
+  "set": {
+   "hint": "In an early lesson, Vin learns to Push and Pull with swallowed metals. Listen closely to the teacher's explanation."
+  }
+ }
+]

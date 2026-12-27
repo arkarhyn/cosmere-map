@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0196",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0252",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0237",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0522",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0674",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0341",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0451",
+   "ok": false,
+   "reason": "Hint asks where else the character might turn up, which implies the crossover that is the answer."
+  },
+  {
+   "id": "f0232",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0609",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0440",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0317",
+   "ok": false,
+   "reason": "Hint names only a companion being asked personal questions; it points at no subject in the answer and would fit other facts about that companion."
+  },
+  {
+   "id": "f0625",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0821",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0336",
+   "ok": false,
+   "reason": "Hint is a generic 'watch what is learned about these two' with no concrete detail, restates book and chapter, and could head another fact about the pair."
+  },
+  {
+   "id": "f0801",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0739",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0694",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0315",
+   "ok": false,
+   "reason": "Hint's question ('how can both happen there') is muddled, so the reader cannot tell what puzzle to think about."
+  },
+  {
+   "id": "f0351",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0682",
+   "ok": false,
+   "reason": "Hint points at no scene or detail ('acting strangely') and would fit other facts about this figure."
+  },
+  {
+   "id": "f0572",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0421",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0542",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0245",
+   "ok": false,
+   "reason": "Answer never says what reaches the listener's ears in the hinted scene, so hint and title are left unresolved."
+  },
+  {
+   "id": "f0731",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0442",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0584",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0313",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0343",
+   "ok": false,
+   "reason": "Answer never addresses the act or recipient the hint tells the reader to watch, so the hinted puzzle is not resolved."
+  },
+  {
+   "id": "f0456",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0348",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0300",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0391",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0511",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0800",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0195",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0760",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0243",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0809",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  },
+  {
+   "id": "f0842",
+   "ok": true,
+   "reason": "Hint points without telling; answer is within length, clear and at the sample's level."
+  }
+ ]
+}
