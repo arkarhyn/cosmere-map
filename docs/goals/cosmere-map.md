@@ -190,6 +190,10 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - All 83 threads were read against what their facts say now: 31 tightened, one gate moved later. All facts and stages were read for passing states told as current though the finished book
   overtakes them: 41 reworded and seen by a second checker. Round 13 failed on claims (2 of 30 could not be confirmed); both were mended and a new sample was drawn.
 - A leak reader's doubt that a judge cannot settle is treated as a leak: the gate moves later (f0862) or the sentence goes (f0351).
+- Criterion 1, "after ticking one book": tested with the first Stormlight book. 13 of 36 works light something when ticked alone; with the offered tap for "the ones before it", 34 of 36.
+  Arcanum Unbounded's essays (w35) and A Demon Ethnography (w36) light nothing alone, since every fact in them builds on another book. Lighting them would need earlier gates, so they stay.
+- An outside verifier ran the whole command (16 of 16 PASS) and named places where a check is narrower than the text above: unlit map attributes are not scanned for non-empty profiles
+  (the verifier scanned them: 0 hits), links are not measured for 44 px, and saved tallies cannot prove that a reviewer was independent.
 
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
