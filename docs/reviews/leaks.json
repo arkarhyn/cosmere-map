@@ -1,0 +1,104 @@
+{
+ "data": "fd5969c2a3f4",
+ "profiles": [
+  {
+   "profile": 6,
+   "progress": {
+    "w01": {
+     "s": "finished"
+    },
+    "w02": {
+     "s": "finished"
+    },
+    "w03": {
+     "s": "finished"
+    }
+   },
+   "read_words": 15106,
+   "leaks": 0,
+   "items": [],
+   "doubts": [
+    "f0016"
+   ]
+  },
+  {
+   "profile": 7,
+   "progress": {
+    "w01": {
+     "s": "finished"
+    },
+    "w02": {
+     "s": "finished"
+    },
+    "w04": {
+     "s": "finished"
+    },
+    "w05": {
+     "s": "finished"
+    },
+    "w06": {
+     "s": "finished"
+    },
+    "w07": {
+     "s": "finished"
+    },
+    "w08": {
+     "s": "finished"
+    },
+    "w32": {
+     "s": "reading",
+     "ch": "16"
+    }
+   },
+   "read_words": 30550,
+   "leaks": 0,
+   "items": [],
+   "doubts": [
+    "f0500"
+   ]
+  },
+  {
+   "profile": 10,
+   "progress": {
+    "w14": {
+     "s": "finished"
+    },
+    "w15": {
+     "s": "finished"
+    },
+    "w16": {
+     "s": "finished"
+    },
+    "w17": {
+     "s": "finished"
+    },
+    "w18": {
+     "s": "finished"
+    },
+    "w19": {
+     "s": "finished"
+    },
+    "w20": {
+     "s": "finished"
+    },
+    "w21": {
+     "s": "finished"
+    },
+    "w22": {
+     "s": "finished"
+    },
+    "w23": {
+     "s": "finished"
+    }
+   },
+   "read_words": 27696,
+   "leaks": 0,
+   "items": [],
+   "doubts": [
+    "f0344",
+    "f0766",
+    "f0445"
+   ]
+  }
+ ]
+}

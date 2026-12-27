@@ -1,0 +1,32 @@
+[
+ {
+  "id": "f0445",
+  "keep": true,
+  "set": {
+   "answer": "At the end, MeLaan travels into the Cognitive Realm, a realm of thought beside the physical one. A note from Harmony to MeLaan is stamped Silverlight Mercantile. So the people of this series can go beyond the physical world."
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "hint": "A historian in Jasnah's short story Elsecaller has a name worth remembering. Think about where else you have met it.",
+   "nudge": "The historian is called Tyvneri. Which other work follows a scholar of that name, and what is being studied there?",
+   "answer": "Tyvneri is a historian who appears in Jasnah's short story Elsecaller. The same historian is at the centre of A Demon Ethnography, studying creatures called demons to learn whether they have a culture. So one scholar links a Stormlight story to another work of the Cosmere, the universe these books share."
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "hint": "Vin's long search ends at a place you have heard about before. Think back to why it mattered."
+  }
+ },
+ {
+  "id": "t0530",
+  "keep": true,
+  "set": {
+   "answer": "Tyvneri, who sets out to learn whether demons have a culture, is also the historian who appears in Jasnah's short story. So one scholar links that story to the study of demons."
+  }
+ }
+]

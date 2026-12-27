@@ -176,11 +176,19 @@ The reader watches the build chat, so lore must never appear in anything it disp
   prologue and interludes were checked against the books' own numbering: none was wrong.
 - A fact may be dropped when nothing distinct can honestly be said; counts stay above every minimum, and no trivia is added to replace it.
 
+- Round 10: coverage 1 of 40, leaks 0/0/0 passed; writing 6 of 40, claims 2 gates unclear, typing 78 of 100 failed. The typing scorer had a fault: off-topic lines
+  written as objects were never really tested, so the "0 of 30" noted for round 9 meant nothing. The scorer now refuses a line without text.
+- The matcher works in two steps now: first whether the phrase is about these books at all (how much of it the best card explains), then which cards. Its weights were
+  fitted on opened phrase sets and 400 new off-topic lines (`tests/phrases.offtopic.json`), of which 12 still get an offer. A bare name still finds its fact.
+- "The hint says the place is approximate" (criterion 11): the app says it next to the hint, for all 123 such facts. Before, only 36 hints had the sentence.
+- All facts not yet seen by a claims reviewer got the same exam in batches; so did the writing of all facts, twice for changed ones. What nobody could see was cut.
+- f0249 rested on an identification made only outside the books. It is rebuilt on what the book shows, since the Guided Tour names its chapter.
+- f0016 and f0022 belong to the approved sample; some judges would drop or doubt them. They stay, since the reader approved the sample.
+
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
-- Checks: `node --test tests/*.test.mjs` 14 of 14, `node tools/uibot.mjs` all pass at 1366x768 and 390x844.
-- Typing, held-out phrases: 26 of 30 in the top 3; 2 of 15 off-topic phrases still get an offer (bar for the full run: 0 of 30).
-  The held-out set was scored twice and the matcher changed in between, so write a new one for the full run.
-- To re-check in the full run: f0004, f0005, f0010, f0022 and t0001 were reworded after their second check. Term gates in
-  docs/spoilers/terms.json are weak (251 of 418 unsure); 8 terms are excused in every profile.
-- Not in the sample: reread mode, search, export and import, offline use, author-said switch.
+- Full run, 2026-12-27: 272 facts, 83 threads, 36 works, on branch `full-run`. `node tools/verify.mjs` checks all 16 criteria.
+- Round 11 (current tallies in `docs/reviews/`): coverage 1 of 40 rejected, writing 2 of 40 failed (f0200, f0315), leaks 0/0/0,
+  typing 87 of 100 in the top 3 and 0 of 30 off-topic, scored once after the freeze. Earlier rounds: `docs/reviews/round1` to `round10`.
+- CLAIMS_LINE
+- Not proven by a tool: pinch zoom and home-screen install on a real iPhone.

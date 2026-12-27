@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0013",
+   "ok": true,
+   "reason": "Roshar history: the powers began returning well before the main story"
+  },
+  {
+   "id": "f0459",
+   "ok": true,
+   "reason": "One magical force on Sel is reached through very different cultural arts"
+  },
+  {
+   "id": "f0512",
+   "ok": true,
+   "reason": "A labelled theory that a traveller has reached a further world, linking two books"
+  },
+  {
+   "id": "f0417",
+   "ok": true,
+   "reason": "Metal magic on Scadrial also drives machines and weapons, not only people's powers"
+  },
+  {
+   "id": "f0238",
+   "ok": true,
+   "reason": "A Shard can directly reshape one mortal's mind"
+  },
+  {
+   "id": "f0322",
+   "ok": true,
+   "reason": "A Shard's fading remnant can act and be mistaken for a threat"
+  },
+  {
+   "id": "f0121",
+   "ok": true,
+   "reason": "Investiture can come from an unusual fuel source, an exception to the usual rule"
+  },
+  {
+   "id": "f0637",
+   "ok": true,
+   "reason": "Another world in Roshar's system holds self-aware fragments of divine power"
+  },
+  {
+   "id": "f0844",
+   "ok": true,
+   "reason": "Sand mastery is not restricted to one people, correcting a belief about who can hold it"
+  },
+  {
+   "id": "f0630",
+   "ok": true,
+   "reason": "Names who studies the wider star systems and frames the essays as one observer's view"
+  },
+  {
+   "id": "f0232",
+   "ok": true,
+   "reason": "Investiture has an opposite that destroys it, so seemingly endless beings can end"
+  },
+  {
+   "id": "f0766",
+   "ok": true,
+   "reason": "A lingering mind can influence the living, and one book changes how a scene in another reads"
+  },
+  {
+   "id": "f0150",
+   "ok": true,
+   "reason": "Magic from one world can serve as memory storage on another"
+  },
+  {
+   "id": "f0641",
+   "ok": true,
+   "reason": "A concrete tool for crossing between worlds"
+  },
+  {
+   "id": "f0623",
+   "ok": true,
+   "reason": "A war among gods physically scarred a planet, explaining its present state"
+  },
+  {
+   "id": "f0605",
+   "ok": true,
+   "reason": "The uncharted part of Shadesmar offers planetary routes and makes navigators valuable"
+  },
+  {
+   "id": "f0635",
+   "ok": true,
+   "reason": "A doorway between realms exists where no Shard lives, against the usual pattern"
+  },
+  {
+   "id": "f0674",
+   "ok": true,
+   "reason": "Bonded thinking beings are a related pattern across worlds"
+  },
+  {
+   "id": "f0022",
+   "ok": false,
+   "reason": "duplicate of f0010: repeats that the jester knows things those around him do not"
+  },
+  {
+   "id": "f0391",
+   "ok": true,
+   "reason": "An unknown metal signals a power foreign to Scadrial's own god"
+  },
+  {
+   "id": "f0444",
+   "ok": true,
+   "reason": "A limit on lingering souls: they are tied to their planet"
+  },
+  {
+   "id": "f0470",
+   "ok": true,
+   "reason": "A religion from one book has spread into the setting of another"
+  },
+  {
+   "id": "f0190",
+   "ok": true,
+   "reason": "A remnant of the original god still exists on Roshar"
+  },
+  {
+   "id": "f0145",
+   "ok": true,
+   "reason": "Each Shard is tied to a tone, linking sound to divine power"
+  },
+  {
+   "id": "f0690",
+   "ok": true,
+   "reason": "One book's past gives weight to advice in another, about magic deliberately suppressed"
+  },
+  {
+   "id": "f0107",
+   "ok": true,
+   "reason": "Points joining the three Realms can be opened and used for travel"
+  },
+  {
+   "id": "f0821",
+   "ok": true,
+   "reason": "Advanced science exists elsewhere in the Cosmere alongside fairy-tale kingdoms"
+  },
+  {
+   "id": "f0625",
+   "ok": true,
+   "reason": "A magic system where powers come from a living organism taken into the body"
+  },
+  {
+   "id": "f0804",
+   "ok": true,
+   "reason": "Spiritual Connection can bind a whole people and damage them when cut"
+  },
+  {
+   "id": "f0587",
+   "ok": true,
+   "reason": "Investiture is tied to souls and can be harvested from people as fuel"
+  },
+  {
+   "id": "f0461",
+   "ok": true,
+   "reason": "Sel's magic source is the remains of two broken Shards"
+  },
+  {
+   "id": "f0303",
+   "ok": true,
+   "reason": "A Scadrian metal grants sight of the near future, showing foresight is possible"
+  },
+  {
+   "id": "f0500",
+   "ok": true,
+   "reason": "The storyteller is inside the tale and tells it to an audience beyond that world"
+  },
+  {
+   "id": "f0154",
+   "ok": true,
+   "reason": "Shards are bound by their word, a limit mortals can use"
+  },
+  {
+   "id": "f0323",
+   "ok": true,
+   "reason": "A Shard's power takes gas, liquid and solid forms"
+  },
+  {
+   "id": "f0027",
+   "ok": true,
+   "reason": "A named traveller shows up on a second world, linking the books"
+  },
+  {
+   "id": "f0842",
+   "ok": true,
+   "reason": "Hemalurgy can supply a creature's mind, not only extra powers"
+  },
+  {
+   "id": "f0571",
+   "ok": true,
+   "reason": "Command-based Awakening recurs on another world and shows the danger of poor Commands"
+  },
+  {
+   "id": "f0584",
+   "ok": true,
+   "reason": "People of Scadrial have left things on other worlds"
+  },
+  {
+   "id": "f0675",
+   "ok": true,
+   "reason": "Two books' lingering dead are the same kind of being, with local differences"
+  }
+ ]
+}
