@@ -4839,43 +4839,57 @@
   {
    "w": 3,
    "any": [
-    "aviar",
-    "island bird",
-    "first of the sun"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
+    "green chicken",
     "chicken",
+    "bird",
     "parrot",
-    "green bird",
-    "bird"
+    "aviar"
    ]
   },
   {
    "w": 2,
    "any": [
-    "pet",
+    "collector",
+    "collection",
+    "collects",
+    "trophies",
+    "trophy",
+    "curios",
+    "keepsakes",
+    "treasures"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "vial of sand",
+    "pale sand",
+    "sand"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
     "shoulder",
-    "keeps a bird"
+    "pet",
+    "companion",
+    "creature"
    ]
   },
   {
    "w": 2,
    "any": [
     "another world",
-    "other planet",
-    "off world",
-    "brought from"
+    "other worlds",
+    "between worlds",
+    "offworld"
    ]
   },
   {
    "w": 1,
    "any": [
-    "collector",
-    "collection",
-    "trophies"
+    "ghostbloods",
+    "secret society"
    ]
   }
  ],

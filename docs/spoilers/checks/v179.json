@@ -1,0 +1,72 @@
+[
+ {
+  "id": "f0249",
+  "keep": true,
+  "set": {
+   "title": "A collector of rare things",
+   "hint": "Shallan follows a lead into a hidden room full of keepsakes. Look past the comforts: what does its owner gather, and from how far?",
+   "nudge": "Look over Mraize's trophies, small vial and all. Then recall what he carries on his shoulder later, and ask where such a creature might come from.",
+   "answer": "Mraize, of the Ghostbloods (a secret society), keeps trophies, among them a vial of pale sand. Later a green bird, called a chicken on Roshar, rides on his shoulder. These scenes do not name its kind, but readers of Sixth of the Dusk may wonder if it is an Aviar, a bird with powers of the mind. If so, living creatures, not just curios, are being carried between worlds.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Mraize%27s_Aviar",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-49-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookworm.wiki/stormlight-archive/characters/mraize",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://the-last-punbender.tumblr.com/post/158617195644/mraizes-trophies-from-words-of-radiance-chapter",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Ghostbloods"
+   },
+   "subject": "e0149",
+   "kind": "person"
+  }
+ },
+ {
+  "id": "t0333",
+  "keep": true,
+  "set": {
+   "title": "From a small island to a collector",
+   "hint": "One small island has a secret, and one collector has a companion. What might they share?",
+   "answer": "Aviar, the birds of Patji, gain their powers of the mind from a tiny worm they take in. Mraize, on Roshar, keeps a green bird of a kind left unnamed. If it is an Aviar, a gift that starts on one small island has reached another world.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Ghostbloods"
+   }
+  }
+ },
+ {
+  "id": "t0502",
+  "keep": true,
+  "set": {
+   "title": "One society, two worlds",
+   "hint": "Think about which group the bird keeper belongs to, and who leads a group so named.",
+   "answer": "Mraize, keeper of the green bird, belongs to the Ghostbloods. On the Mistborn world, Kelsier, a hero long dead, leads that secret society, which deals with many worlds. So a man who died in one series may well stand behind a collector in another.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Ghostbloods"
+   }
+  }
+ }
+]

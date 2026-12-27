@@ -851,9 +851,9 @@
    "w05": "end",
    "w06": "end"
   },
-  "title": "From a small island to a spy",
-  "hint": "One small island has a secret, and one collector has a companion. What do they share?",
-  "answer": "Aviar, the birds of Patji, gain their powers of the mind from a tiny worm they take in. Mraize, on Roshar, keeps one of these birds. So a gift that starts on one small island has travelled to another world.",
+  "title": "From a small island to a collector",
+  "hint": "One small island has a secret, and one collector has a companion. What might they share?",
+  "answer": "Aviar, the birds of Patji, gain their powers of the mind from a tiny worm they take in. Mraize, on Roshar, keeps a green bird of a kind left unnamed. If it is an Aviar, a gift that starts on one small island has reached another world.",
   "class": "book",
   "sources": [
    {
@@ -876,7 +876,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Mraize"
+   "url": "https://coppermind.net/wiki/Ghostbloods"
   }
  },
  {
@@ -2029,9 +2029,9 @@
    "w05": "end",
    "w34": "end"
   },
-  "title": "Orders from another world",
-  "hint": "Think about who the bird keeper works for, and who leads that group.",
-  "answer": "Mraize, keeper of the green bird, belongs to the Ghostbloods, a secret society that Kelsier leads. The same group operates on the Mistborn world. So a man who died in one series gives orders that reach into another.",
+  "title": "One society, two worlds",
+  "hint": "Think about which group the bird keeper belongs to, and who leads a group so named.",
+  "answer": "Mraize, keeper of the green bird, belongs to the Ghostbloods. On the Mistborn world, Kelsier, a hero long dead, leads that secret society, which deals with many worlds. So a man who died in one series may well stand behind a collector in another.",
   "class": "book",
   "sources": [
    {

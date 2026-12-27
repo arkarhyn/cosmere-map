@@ -3999,12 +3999,12 @@
   },
   "approx": false,
   "place": "p01",
-  "subject": "e0592",
-  "kind": "magic",
-  "title": "A bird from another world",
-  "hint": "Shallan meets Mraize in a room of curiosities. Elsewhere this collector carries something alive on one shoulder. What is it?",
-  "nudge": "The collector gathers things from far away. Notice the companion that looks like an ordinary Roshar \"chicken\", and ask where birds with gifts come from.",
-  "answer": "Mraize collects rare things, and one of them is alive: a green bird, called a chicken on Roshar. It is an Aviar, one of the birds from the world First of the Sun that can carry powers of the mind. So magical creatures, not only people and objects, have already been carried between worlds.",
+  "subject": "e0149",
+  "kind": "person",
+  "title": "A collector of rare things",
+  "hint": "Shallan follows a lead into a hidden room full of keepsakes. Look past the comforts: what does its owner gather, and from how far?",
+  "nudge": "Look over Mraize's trophies, small vial and all. Then recall what he carries on his shoulder later, and ask where such a creature might come from.",
+  "answer": "Mraize, of the Ghostbloods (a secret society), keeps trophies, among them a vial of pale sand. Later a green bird, called a chicken on Roshar, rides on his shoulder. These scenes do not name its kind, but readers of Sixth of the Dusk may wonder if it is an Aviar, a bird with powers of the mind. If so, living creatures, not just curios, are being carried between worlds.",
   "revisions": [],
   "sources": [
    {
@@ -4021,6 +4021,11 @@
     "url": "https://bookworm.wiki/stormlight-archive/characters/mraize",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://the-last-punbender.tumblr.com/post/158617195644/mraizes-trophies-from-words-of-radiance-chapter",
+    "via": "search",
+    "names_chapter": true
    }
   ],
   "class": "book",
@@ -4029,7 +4034,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Mraize"
+   "url": "https://coppermind.net/wiki/Ghostbloods"
   },
   "x": 563
  },
