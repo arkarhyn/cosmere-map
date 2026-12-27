@@ -149,7 +149,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/"
+   "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
   },
   "third": {
    "ok": true,
@@ -184,7 +184,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+   "url": "https://reactormag.com/prelude-to-the-stormlight-archive/"
   },
   "third": {
    "ok": true,
@@ -224,7 +224,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+   "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-78-summary"
   }
  },
  {
@@ -338,7 +338,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46"
+   "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
   },
   "third": {
    "ok": true,
@@ -1558,7 +1558,7 @@
   },
   "title": "One name on two worlds",
   "hint": "A man sought on one side, a man selling gossip on the other.",
-  "answer": "Hoid is wanted by foreigners on Roshar and sells rumours to Kelsier on the Mistborn world. These are separate planets, so he has a way to travel between them.",
+  "answer": "Hoid is wanted by foreigners on Roshar, and a Hoid sells rumours to Kelsier on the Mistborn world. These are separate planets, so if it is one man, he has a way to travel between them.",
   "class": "book",
   "sources": [
    {
@@ -1602,36 +1602,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn"
-  }
- },
- {
-  "id": "t0302",
-  "a": "f0323",
-  "b": "f0147",
-  "gate": {
-   "w01": "end",
-   "w06": "97",
-   "w14": "end",
-   "w15": "end",
-   "w16": "end"
-  },
-  "title": "Gods leave metal behind",
-  "hint": "Compare a small bead with the point of a weapon.",
-  "answer": "Both are a god's power made solid: lerasium from Preservation, raysium from Odium. Shards, the pieces of a shattered god, can take solid form as metals.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/God_Metal",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Preservation"
+   "url": "https://parapith.weebly.com/book-summaries/mistborn-the-final-empire"
   }
  },
  {
@@ -1746,7 +1717,7 @@
   },
   "title": "Borrowing the glow",
   "hint": "A city of fallen gods, and someone who puts that nature on like a coat.",
-  "answer": "Shay-I stamps her past so that she is an Elantrian, gaining the powers of the once godlike people of Elantris. Forging from one part of Sel borrows the gift of another.",
+  "answer": "Shay-I stamps her past so that she is an Elantrian, gaining the powers of the once godlike people of Elantris. Forging, from one corner of that world, borrows the gift of another.",
   "class": "book",
   "sources": [
    {
@@ -1878,7 +1849,7 @@
   },
   "title": "The metal that says no",
   "hint": "One keeps a thief in her cell, the other gets past metal pushing gunfighters.",
-  "answer": "Ralkalest is aluminum. It blocks Forging on Sel just as it defeats Allomantic Pushes on Scadrial: one metal resisting magic on world after world.",
+  "answer": "Ralkalest is aluminum. It blocks Forging in The Emperor's Soul just as it defeats Allomantic Pushes on Scadrial: one metal resisting magic on world after world.",
   "class": "book",
   "sources": [
    {
@@ -1945,7 +1916,7 @@
    "w24": "end"
   },
   "title": "He travels by pool",
-  "hint": "The same man, the same kind of exit.",
+  "hint": "Two departures, in two different books, are worth comparing.",
   "answer": "Hoid leaves Elantris by dropping into its pool, and he crossed the pool on the Mistborn world too. These pools are roads for someone who knows how to use them.",
   "class": "book",
   "sources": [
@@ -1976,7 +1947,7 @@
    "w24": "1"
   },
   "title": "One of the three searchers",
-  "hint": "A grumbling foreigner by a lake has an old life somewhere else.",
+  "hint": "A grumbling foreigner by a lake has a habit of speech worth remembering.",
   "answer": "Among the three foreigners hunting Hoid through the Purelake is Galladon of Duladel. A friend from a fallen city is now working far from his own world.",
   "class": "book",
   "sources": [
@@ -2075,7 +2046,7 @@
    "w28": "31"
   },
   "title": "Two kinds of midnight",
-  "hint": "Black shapes that imitate what somebody knows turn up in two very different places.",
+  "hint": "A black shape in a ship's cabin may put you in mind of something far darker elsewhere.",
   "answer": "The Midnight Mother shapes Midnight Essence into copies of people, and midnight spores grow a copy from the grower's mind. The name and the trick match, though neither book says they are one thing.",
   "class": "book",
   "sources": [
@@ -2474,7 +2445,7 @@
    "w30": "16"
   },
   "title": "One city, post and guidebooks",
-  "hint": "A delivery in one book and some reading matter in another share an address.",
+  "hint": "A delivery in one book and some reading matter in another are worth a second look.",
   "answer": "The courier company that reaches MeLaan and the guidebook the Cinder King read both come from Silverlight. A place in the realm of thought supplies travelers on many worlds with practical services, and its traces turn up far from home.",
   "class": "book",
   "sources": [
@@ -2509,7 +2480,7 @@
    "w30": "44"
   },
   "title": "Power in a jar",
-  "hint": "A forger in disguise and a buried research ship keep the same kind of supply.",
+  "hint": "Compare what powers a forger's desperate change with what a buried ship keeps in storage.",
   "answer": "Shai draws on bottled Dor in Elendel, and Scadrian researchers later keep a jar of it on a sunburnt world. The power of the world of Elantris can be packaged, carried and spent far from where it belongs.",
   "class": "book",
   "sources": [
@@ -2575,7 +2546,7 @@
    "w30": "7"
   },
   "title": "Borrowing a mother tongue",
-  "hint": "A medallion and a hungry companion solve the same problem in the same way.",
+  "hint": "Set a masked man's change of medallion beside what a hungry companion does for a stranded traveller.",
   "answer": "A masked visitor uses a metal medallion to speak a new language; Aux does it for Nomad with raw power. Both work through Connection, the spiritual tie to a place. Different tools are pulling the same hidden lever.",
   "class": "book",
   "sources": [
@@ -2839,7 +2810,7 @@
    "w31": "end"
   },
   "title": "The same living crystal, industrialised",
-  "hint": "One man's unusual companion is related to what pushes a whole ship along.",
+  "hint": "Consider what one quiet passenger carries, then look at what pushes a much later ship.",
   "answer": "TwinSoul bonds a bud of an aether, an entity older than the Shattering. The Dynamic runs on aether spores bought through a planetary network. What was a rare personal bond on one visit has become fuel for space travel.",
   "class": "book",
   "sources": [
@@ -3034,7 +3005,7 @@
   },
   "title": "One of the sixteen",
   "hint": "Count again what a traveller once explained about the gods.",
-  "answer": "Valor, the one Hoid hunts, is one of the sixteen pieces of the original god that a knowledgeable traveller describes on Scadrial's side of things. A local goddess turns out to be a peer of Ruin and Preservation.",
+  "answer": "Valor, the one Hoid hunts, is one of the sixteen pieces of the original god that a knowledgeable traveller describes in the Mistborn books. A local goddess turns out to be a peer of Ruin and Preservation.",
   "class": "book",
   "sources": [
    {
@@ -3095,7 +3066,7 @@
   },
   "title": "A spike by another name",
   "hint": "Look closely at what an old weapon is made from.",
-  "answer": "The sword holding the demon is a metal spike used in a way related to Hemalurgy, the spike craft tied to Ruin on Scadrial. Its principles work far from their home.",
+  "answer": "The sword holding the demon is a metal spike used in a way related to Hemalurgy, the spike craft tied to Ruin in the Mistborn books. Its principles work far from their home.",
   "class": "book",
   "sources": [
    {
@@ -3196,7 +3167,7 @@
    "w29": "17"
   },
   "title": "A change of career",
-  "hint": "A companion who helps with illusions turns up much later, wearing an apron.",
+  "hint": "An apron on one world and a storyteller's helper on another are worth comparing.",
   "answer": "Design, the Cryptic (pattern spren) bonded to Hoid on Roshar, later runs a noodle shop on the world of the hion lines. A spren can cross worlds with its partner, keep its own mind and take a job far from the Shards that shaped it.",
   "class": "book",
   "sources": [
@@ -3231,7 +3202,7 @@
    "w23": "40"
   },
   "title": "The message finds its man",
-  "hint": "A message passed along on Roshar was meant for someone you already knew.",
+  "hint": "A name on a parting message may ring differently after another series.",
   "answer": "The Thaidakar who Wit sends a message to is Kelsier, who leads the Ghostbloods. The same secret society works on Roshar and on the Mistborn world, so a man who died in one series gives orders in another.",
   "class": "book",
   "sources": [
@@ -3264,7 +3235,7 @@
    "w24": "end"
   },
   "title": "The problem gets solved",
-  "hint": "What one secret society dreams of carrying, a later research crew keeps in a jar.",
+  "hint": "Compare a society's ambition in one book with something a research crew owns in a later one.",
   "answer": "The Ghostbloods want to move magical power off Roshar, but its Connection (spiritual tie) to its home gets in the way. Far in the future, Scadrians carry purified Dor, the power of the world of Elantris, in a jar. Shipping power between worlds goes from scheme to supply.",
   "class": "book",
   "sources": [
@@ -3300,7 +3271,7 @@
    "w16": "end"
   },
   "title": "The picture and the lesson",
-  "hint": "An old wall painting shows what a visiting scholar later explains in words.",
+  "hint": "A wall on one world and a lesson on another are worth putting side by side.",
   "answer": "The mural in Akinah shows the Shattering of Adonalsium, and Khriss explains it: sixteen people killed that god and each took a Shard, a piece of its power. Art kept on Roshar and a lesson given far away describe one event.",
   "class": "book",
   "sources": [
@@ -3334,7 +3305,7 @@
    "w30": "10"
   },
   "title": "The other end of a gift",
-  "hint": "A man running for his life in one book was handed his burden in another.",
+  "hint": "A man on the run and a hurried handover may be worth thinking about together.",
   "answer": "Hoid passes his Dawnshard, a primal Command, to Sigzil near the end of Wind and Truth. In The Sunlit Man, Sigzil, now called Nomad, has given it up but still suffers its after effects and is still hunted for it.",
   "class": "book",
   "sources": [
@@ -3607,7 +3578,7 @@
    "w28": "31"
   },
   "title": "The seas and the passenger",
-  "hint": "A crystal-growing partner in a city has wild relatives that fill an ocean.",
+  "hint": "Compare what a quiet man builds on a train with what grows when a certain sea gets wet.",
   "answer": "TwinSoul carries a bud of an aether, a living thing older than the Shattering (the breaking of the original god). The spore seas are rogue aethers. Both are the same ancient kind of living magic, one as a partner, one run wild.",
   "class": "book",
   "sources": [
@@ -3636,10 +3607,13 @@
   "gate": {
    "w24": "end",
    "w35": "end",
-   "w32": "end"
+   "w32": "end",
+   "w01": "end",
+   "w05": "111",
+   "w08": "104"
   },
   "title": "What broken gods leave",
-  "hint": "A power that fuels city magic and the demons of a distant kingdom have a similar sad origin.",
+  "hint": "A force behind written magic and the creatures of a river kingdom are worth setting side by side.",
   "answer": "The Dor is the crammed remains of Devotion and Dominion, two destroyed Shards (pieces of the original god). The demons of December's world come from Ambition, another destroyed Shard. A god's death leaves power behind that keeps shaping life, as raw force or as living things.",
   "class": "book",
   "sources": [
@@ -3775,7 +3749,7 @@
    "w18": "10"
   },
   "title": "One name for what lies above",
-  "hint": "A believer in a haunted forest and a lawman's friend in a city reach for the same words.",
+  "hint": "Listen to what a believer in a haunted forest says about the powers above, then think of a lawman's friend.",
   "answer": "People on two different planets speak of a God Beyond, a god above the powers they know. Either the idea travels between worlds, or both are reaching for something real.",
   "class": "book",
   "sources": [
@@ -3837,7 +3811,9 @@
   "gate": {
    "w35": "4",
    "w05": "111",
-   "w32": "end"
+   "w32": "end",
+   "w01": "end",
+   "w08": "104"
   },
   "title": "Pieces of a god, far apart",
   "hint": "Set the essay on a haunted system beside what another kingdom says about its demons.",
@@ -3871,7 +3847,7 @@
    "w30": "22"
   },
   "title": "The dead who came along",
-  "hint": "Spirits you were told to avoid turn up somewhere else, put to work.",
+  "hint": "A sealed tank on one world may make you think of a roadside inn on another.",
   "answer": "The shades of the haunted forests also follow Threnodites to another planet, where some keep them sealed and use them. What one group survives by fearing, another has learned to harness.",
   "class": "book",
   "sources": [
@@ -3965,7 +3941,7 @@
    "w24": "16"
   },
   "title": "Living power on two worlds",
-  "hint": "A researcher lists other thinking kinds they have catalogued. One of them floats and glows.",
+  "hint": "A researcher's list of earlier studies is worth a slow read.",
   "answer": "Tyvneri compares demons with seons: both are Investiture, magical power, that can think. Minds made of power arise on more than one world.",
   "class": "book",
   "sources": [

@@ -1,0 +1,121 @@
+[
+ {
+  "id": "r0181",
+  "keep": true,
+  "set": {
+   "text": "A vision shows what broke the knights: an ancient spren, Ba-Ado-Mishram, was imprisoned with terrible harm to the singers (the people humans call parshmen), and Honor showed them a future where Radiants destroy Roshar."
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "answer": "Long use of a Soulcaster, a device that turns one material into another, slowly changes the user into what they make. Kaza is sailing for Aimia, once the source of knowledge about these devices. Holding this much magic for long reshapes a person."
+  }
+ },
+ {
+  "id": "f0106",
+  "keep": true,
+  "set": {
+   "answer": "Dalinar draws the Thrill, the battle rage caused by Nergaoul, one of the Unmade (ancient spren serving Odium), into a large ruby and traps it there. Gemstones can hold more than light: even an ancient, mighty spren can be caught and kept. That is a weapon, and a warning."
+  }
+ },
+ {
+  "id": "f0140",
+  "keep": true,
+  "set": {
+   "hint": "Once the lecture notes above the chapters end, something more personal takes their place."
+  }
+ },
+ {
+  "id": "f0153",
+  "keep": true,
+  "set": {
+   "answer": "Ishar, one of the Heralds, has been dragging spren into the physical world, where they grow bodies and die. Spren are living ideas that normally have no flesh here. The border between the world of thought and the world of matter can be forced, which hints at what else might be made to cross."
+  }
+ },
+ {
+  "id": "f0181",
+  "keep": true,
+  "set": {
+   "answer": "Curtains are Awakened against Kalak, a Herald: they were given Breath, the life force used as magic on the world of Warbreaker, and an order to follow. Another world's magic still works on Roshar, so visitors can carry their tools with them."
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "hint": "Honor's old memories bring in a second arrival. Do not pass over the small remarks about her past and her nature."
+  }
+ },
+ {
+  "id": "f0190",
+  "keep": true,
+  "set": {
+   "hint": "During a music lesson, a teacher lets slip that the student was not the only one playing."
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "hint": "In a very old memory, listen closely to a host's boast during an awkward visit."
+  }
+ },
+ {
+  "id": "f0195",
+  "keep": true,
+  "set": {
+   "hint": "Near the very end, a name that has hung over the whole series stops being the right one."
+  }
+ },
+ {
+  "id": "f0196",
+  "keep": true,
+  "set": {
+   "answer": "Roshar is wrapped in a slowness bubble: time passes far more slowly inside than outside, like the time bubbles of later Mistborn books on a vast scale. Many years may pass elsewhere while few pass here, which changes when Roshar can rejoin other worlds."
+  }
+ },
+ {
+  "id": "f0197",
+  "keep": true,
+  "set": {
+   "answer": "Hoid was destroyed on Roshar, but Ulaam, a shapeshifting kandra from the Mistborn world, had kept a sample of his flesh and grew him again from it on another world. Hoid prepares for death across worlds, with help waiting far from where he falls."
+  }
+ },
+ {
+  "id": "t0501",
+  "keep": true,
+  "set": {
+   "hint": "An apron on one world and a storyteller's helper on another are worth comparing."
+  }
+ },
+ {
+  "id": "t0502",
+  "keep": true,
+  "set": {
+   "hint": "A name on a parting message may ring differently after another series."
+  }
+ },
+ {
+  "id": "t0503",
+  "keep": true,
+  "set": {
+   "hint": "Compare a society's ambition in one book with something a research crew owns in a later one."
+  }
+ },
+ {
+  "id": "t0504",
+  "keep": true,
+  "set": {
+   "hint": "A wall on one world and a lesson on another are worth putting side by side."
+  }
+ },
+ {
+  "id": "t0505",
+  "keep": true,
+  "set": {
+   "hint": "A man on the run and a hurried handover may be worth thinking about together."
+  }
+ }
+]

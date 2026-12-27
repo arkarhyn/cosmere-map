@@ -1,51 +1,436 @@
 {
-  "on": [
-    { "id": "f0001", "text": "nine of the Harolds walked off and abandoned their oath pact" },
-    { "id": "f0002", "text": "guy in white drains the lamps and then he can heal himself" },
-    { "id": "f0003", "text": "those giant swords cut rock but don't make people bleed" },
-    { "id": "f0004", "text": "strangers who talk funny are looking for a white haired man" },
-    { "id": "f0005", "text": "a deathbed quote about sixteen and a broken one ruling" },
-    { "id": "f0006", "text": "little notes above each chapter beg an old friend to do something about Rayce" },
-    { "id": "f0007", "text": "Shallon ends up in shades more when those symbol head things show up" },
-    { "id": "f0008", "text": "the storm calls Cal a din a child of honor" },
-    { "id": "f0009", "text": "that flashback dream where the knights just dump their armor and walk off" },
-    { "id": "f0010", "text": "the king's jester says his other name is Hoyd at the feast" },
-    { "id": "f0011", "text": "on the battlefield Kaladen swears the words and starts glowing like crazy" },
-    { "id": "f0012", "text": "Dollanar realizes God got killed by some dude called Odeum" },
-    { "id": "f0013", "text": "Jasna notices her shadow is wrong and ends up with the beads" },
-    { "id": "f0014", "text": "the parshendy change bodies by catching a spren during a storm" },
-    { "id": "f0015", "text": "the sword master guy is probably Vashir hiding out on this planet" },
-    { "id": "f0016", "text": "the second book epigraphs are a reply from the letter's recipient" },
-    { "id": "f0017", "text": "his spren gets all weak when he breaks his promise" },
-    { "id": "f0018", "text": "during the sky fight Cyl becomes a weapon in his hand" },
-    { "id": "f0019", "text": "turns out Seth was using a harold sword the whole time" },
-    { "id": "f0020", "text": "Zeth wakes up and gets handed night blood in a silver sheath" },
-    { "id": "f0021", "text": "what's left of the dead god becomes the high prince's spren" },
-    { "id": "f0022", "text": "Jazz nah shows up with news and the fool isn't even surprised" },
-    { "id": "f0023", "text": "in war breaker having more breaths makes colors look brighter" },
-    { "id": "f0024", "text": "awakening stuff with a command sucks the color out of things nearby" },
-    { "id": "f0025", "text": "the guard opens the bag and Nightblud messes with his head" },
-    { "id": "f0026", "text": "the returned gods basically live off people's breaths and leave them drab" },
-    { "id": "f0027", "text": "same name as the guy from way of kings shows up telling stories" },
-    { "id": "f0028", "text": "Vasher gets all professor like and calls the magic stuff investiture" },
-    { "id": "f0029", "text": "the lazy god finally uses his one miracle to heal someone and dies" },
-    { "id": "f0030", "text": "Vashir has been alive for hundreds of years and helped discover breath stuff" }
-  ],
-  "off": [
-    "did you feed the dog this morning",
-    "the ending was way better than I expected",
-    "there's a lot of talking about oaths and stuff",
-    "a hobbit leaves home with a bunch of dwarves to fight a dragon",
-    "I can never remember all these weird names",
-    "what time does the pharmacy close",
-    "the winter is coming and the king in the north",
-    "some character had a cool sword I think",
-    "I fell asleep during that chapter so no idea",
-    "turn the volume down a little please",
-    "the red headed kid plays lute and tells his life story at an inn",
-    "my favorite part is the world building",
-    "they travel for a long time and argue about it",
-    "put milk and eggs on the grocery list",
-    "a farm boy learns to use a laser sword from an old hermit"
-  ]
+ "on": [
+  {
+   "id": "f0374",
+   "text": "Wayne's God Beyond, is there really something above all the Shards"
+  },
+  {
+   "id": "f0238",
+   "text": "it was cultivation herself who wiped dolly nar's memory of his wife"
+  },
+  {
+   "id": "f0121",
+   "text": "lift turns her snacks straight into storm light, nobody else does that"
+  },
+  {
+   "id": "f0472",
+   "text": "that blood sealer can hunt shy down with her own blood on the door"
+  },
+  {
+   "id": "f0389",
+   "text": "ten soon is still alive after all this time and remembers vin"
+  },
+  {
+   "id": "f0181",
+   "text": "the curtains attacked because somebody awakened them with breath, on ro shar"
+  },
+  {
+   "id": "f0122",
+   "text": "arc low is actually a bunch of little bugs pretending to be a guy"
+  },
+  {
+   "id": "f0611",
+   "text": "the birds only have talents because of those glowing worm parasites"
+  },
+  {
+   "id": "f0437",
+   "text": "why is wayne eating chew ta, that's from herd as"
+  },
+  {
+   "id": "f0341",
+   "text": "say zed takes both ruin and preservation and remakes everything"
+  },
+  {
+   "id": "f0585",
+   "text": "wit says he was a kid on yo len before god died"
+  },
+  {
+   "id": "f0503",
+   "text": "wait is Hoid actually dead, December wants to know if Flint killed him"
+  },
+  {
+   "id": "f0646",
+   "text": "in shall ans version of the wall story the wall keeps them in"
+  },
+  {
+   "id": "f0310",
+   "text": "there are definitely more Allomantic metals than the chart we got"
+  },
+  {
+   "id": "f0314",
+   "text": "why are the mists suddenly killing people when they were harmless forever"
+  },
+  {
+   "id": "f0147",
+   "text": "ray see um is odiums god metal and it moves the light through it"
+  },
+  {
+   "id": "f0502",
+   "text": "the demon cat december meets can actually think and talk"
+  },
+  {
+   "id": "f0547",
+   "text": "you lamb is a can dra, hoid says sazed freed them all"
+  },
+  {
+   "id": "f0154",
+   "text": "oh dium can't break a contract so the wording of the duel matters"
+  },
+  {
+   "id": "f0467",
+   "text": "ral kal est is the one metal forgers can't stamp their way out of"
+  },
+  {
+   "id": "f0165",
+   "text": "cheeri cheeri is a lark in and it eats stormlight"
+  },
+  {
+   "id": "f0244",
+   "text": "shen from the bridge crew was rye lan spying in dull form"
+  },
+  {
+   "id": "f0348",
+   "text": "the guards thought Kelsier might be some Threnodite who wandered over"
+  },
+  {
+   "id": "f0635",
+   "text": "drum in ad has a perpendicularity but no shard, that's weird"
+  },
+  {
+   "id": "f0001",
+   "text": "nine of the harolds bailed and left one guy holding the oath pact"
+  },
+  {
+   "id": "f0183",
+   "text": "the Spiritual Realm is the deepest one where you can see the past"
+  },
+  {
+   "id": "f0642",
+   "text": "the green guy with white blood from re lum has met multiple gods"
+  },
+  {
+   "id": "f0025",
+   "text": "night blood is way too cheerful about killing those guards"
+  },
+  {
+   "id": "f0546",
+   "text": "the loo hell bond swaps physical stuff unlike a nay hell bond"
+  },
+  {
+   "id": "f0339",
+   "text": "exactly sixteen percent get mist sick, preservation planted that as a message"
+  },
+  {
+   "id": "f0645",
+   "text": "where did wit's trail man flute even come from"
+  },
+  {
+   "id": "f0185",
+   "text": "moash's crystal eye spikes are basically inquisitor hema lurgy"
+  },
+  {
+   "id": "f0586",
+   "text": "no mad got his torment from carrying the dawn shard wit gave him"
+  },
+  {
+   "id": "f0321",
+   "text": "the well of a session was under luthadel the whole time"
+  },
+  {
+   "id": "f0141",
+   "text": "that glowing ball in the cube is a say on from elantris"
+  },
+  {
+   "id": "f0018",
+   "text": "Syl can just turn into a sword, so is that what Shardblades were"
+  },
+  {
+   "id": "f0620",
+   "text": "no fire, no blood, no running at night or the shades come"
+  },
+  {
+   "id": "f0634",
+   "text": "oh dium mortally wounded am bition near three nody and it warped them"
+  },
+  {
+   "id": "f0622",
+   "text": "if a shade touches you your skin goes black and you wither"
+  },
+  {
+   "id": "f0595",
+   "text": "the knight brigade with their shades is coming after the scad rian ship"
+  },
+  {
+   "id": "f0439",
+   "text": "twin soul's ether thing is older than the shattering, so no shard involved"
+  },
+  {
+   "id": "f0524",
+   "text": "the tears of edge lee flowers are why halen dren is so rich"
+  },
+  {
+   "id": "f0637",
+   "text": "bray's only has thinking splinters on it, too cold for people"
+  },
+  {
+   "id": "f0584",
+   "text": "that disc with scad rial writing means they've been out here already"
+  },
+  {
+   "id": "f0588",
+   "text": "the cinder king has a travel guide from silver light, that's insane"
+  },
+  {
+   "id": "f0384",
+   "text": "wax's earring is a tiny spike, that's how harmony talks to him"
+  },
+  {
+   "id": "f0462",
+   "text": "the door answers to local shapes which is why elantrian magic fades far away"
+  },
+  {
+   "id": "f0388",
+   "text": "the Pits of Hathsin glow now because Sazed didn't want it dark"
+  },
+  {
+   "id": "f0470",
+   "text": "that red armored guy at court is a gee orn like hrathen"
+  },
+  {
+   "id": "f0349",
+   "text": "kel see er nicked the orb that lets you connect to a shard"
+  },
+  {
+   "id": "f0155",
+   "text": "the sib ling is basically honor and cultivation's kid"
+  },
+  {
+   "id": "f0326",
+   "text": "to store strength you have to go around weak for a while"
+  },
+  {
+   "id": "f0519",
+   "text": "that hooded musician by the hall is totally hoyt"
+  },
+  {
+   "id": "f0022",
+   "text": "how does wit already know what happened before jazz na even tells him"
+  },
+  {
+   "id": "f0026",
+   "text": "the return need somebody's breath every week or they die"
+  },
+  {
+   "id": "f0465",
+   "text": "for jury only works if the fake history is believable enough"
+  },
+  {
+   "id": "f0323",
+   "text": "ellen swallows that bead and suddenly he's miss born"
+  },
+  {
+   "id": "f0508",
+   "text": "hoid came here looking for val or and then forgot everything"
+  },
+  {
+   "id": "f0514",
+   "text": "sand mastery dries you out and the sand turns black"
+  },
+  {
+   "id": "f0548",
+   "text": "the doctor just casually says the cabin boy is immortal"
+  },
+  {
+   "id": "f0191",
+   "text": "ray's admits they already took out am bition together with honor listening"
+  },
+  {
+   "id": "f0629",
+   "text": "patchy is where the avi are get powers, so the company wants it"
+  },
+  {
+   "id": "f0450",
+   "text": "a lantris used to turn random people godlike until it all went wrong"
+  },
+  {
+   "id": "f0432",
+   "text": "trell ee um is some other god's metal showing up on scad real"
+  },
+  {
+   "id": "f0517",
+   "text": "that assassin covered in turkin oil was immune to kenton's sand"
+  },
+  {
+   "id": "f0592",
+   "text": "the researchers are carrying door in a jar to power his next skip"
+  },
+  {
+   "id": "f0543",
+   "text": "oolam came all the way here just because hoid asked him"
+  },
+  {
+   "id": "f0144",
+   "text": "nah vani made anti void light and it can permanently kill fused"
+  },
+  {
+   "id": "f0453",
+   "text": "drawing an a on just opens a path for the door and tells it what"
+  },
+  {
+   "id": "f0307",
+   "text": "Vin just sucked in the mist and used it instead of metal"
+  },
+  {
+   "id": "f0383",
+   "text": "those iron spikes mean the colas are still making more of themselves"
+  },
+  {
+   "id": "f0239",
+   "text": "your ithiru has its own spren running the whole tower"
+  },
+  {
+   "id": "f0444",
+   "text": "if the alle mancers burn the whole glowing pool the door closes"
+  },
+  {
+   "id": "f0143",
+   "text": "that black sand turning white is basically an Investiture detector"
+  },
+  {
+   "id": "f0315",
+   "text": "dura lumin makes everything you're burning go off at once"
+  },
+  {
+   "id": "f0311",
+   "text": "say zed's keepers saved all the old religions the empire erased"
+  },
+  {
+   "id": "f0506",
+   "text": "the guide says their prophet turned into a flying snake and runed the sword"
+  },
+  {
+   "id": "f0593",
+   "text": "contemplation still prays to Adonalsium like the breaking was part of a plan"
+  },
+  {
+   "id": "f0613",
+   "text": "the ones above leave tech lying around so scad real can legally take over"
+  },
+  {
+   "id": "f0431",
+   "text": "harmony's sending may lawn off world through shades mar"
+  },
+  {
+   "id": "f0023",
+   "text": "everybody's got one breath they can hand over, that's the magic on null this"
+  },
+  {
+   "id": "f0564",
+   "text": "the noodle shop lady design is hoids crip tick"
+  },
+  {
+   "id": "f0504",
+   "text": "so complimenting demons actually feeds them, weird"
+  },
+  {
+   "id": "f0609",
+   "text": "the coca bone legend is real, they sailed the ember dark with dragons"
+  },
+  {
+   "id": "f0523",
+   "text": "idris royals hair changes color with their mood, that's gotta be inherited magic"
+  },
+  {
+   "id": "f0182",
+   "text": "felt is the same scout from mist born, he's a ghost blood"
+  },
+  {
+   "id": "f0376",
+   "text": "the mists still show up, preservation must linger in the new world"
+  },
+  {
+   "id": "f0103",
+   "text": "odium admits he's stuck here because of honor and cultivation"
+  },
+  {
+   "id": "f0193",
+   "text": "the power of Honor actually rejected Tanavast, powers have opinions"
+  },
+  {
+   "id": "f0116",
+   "text": "wit stole el hokar's cryptic so now he's a light weaver"
+  },
+  {
+   "id": "f0590",
+   "text": "the night brigade can spike his soul to track whoever has the dawn chard"
+  },
+  {
+   "id": "f0002",
+   "text": "storm light from gems lets you heal and stick things but leaks fast"
+  },
+  {
+   "id": "f0024",
+   "text": "awake ening needs a spoken command and it drains the color nearby"
+  },
+  {
+   "id": "f0606",
+   "text": "starlings ship mixes rosharan gravity tricks, ether spores and a scad rian hull"
+  },
+  {
+   "id": "f0243",
+   "text": "the death rattles come from mo lack, one of the unmade"
+  },
+  {
+   "id": "f0352",
+   "text": "gem el knew too much, ruin was totally using him to steer kelsier"
+  },
+  {
+   "id": "f0627",
+   "text": "sack shows dusk visions of himself dying so he can dodge it"
+  },
+  {
+   "id": "f0017",
+   "text": "calla din's powers quit because he went along with killing the king"
+  },
+  {
+   "id": "f0587",
+   "text": "they harvest people's souls as sunhearts and burn them for fuel"
+  },
+  {
+   "id": "f0412",
+   "text": "who is this woman at the party asking wax to do experiments"
+  }
+ ],
+ "off": [
+  "did I leave the stove on",
+  "that was a really good chapter",
+  "the prince refused to listen to anyone",
+  "I have to return this library book soon",
+  "can we get tacos tonight",
+  "there are way too many characters",
+  "the battle went on for ages",
+  "my back hurts from sitting like this",
+  "what page were you on again",
+  "the car needs an oil change",
+  "I didn't see that coming at all",
+  "she lit a candle and waited by the door",
+  "the laundry is still in the washer",
+  "I might reread the first part",
+  "the merchant was asking too much for bread",
+  "it's so hot in here today",
+  "the dialogue was funny in places",
+  "he rode north with the rest of the army",
+  "my sister is visiting next weekend",
+  "I can't find my reading glasses",
+  "the city sounds like a nice place",
+  "let's pause the audiobook here",
+  "the priest gave a long boring speech",
+  "we should water the garden before noon",
+  "I keep mixing up those two brothers",
+  "the password reset email never came",
+  "this book is heavier than I expected",
+  "the sun was setting over the mountains",
+  "I'll finish it on the flight",
+  "they argued about money the whole time"
+ ]
 }

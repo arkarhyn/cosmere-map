@@ -1,0 +1,288 @@
+[
+ {
+  "id": "f0500",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "12"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "12"
+   },
+   "revisions": [],
+   "hint": "A picture that December comes across shows someone she has met before. Who is it?",
+   "nudge": "Think back to the stranger at the inn, and then to the voice that has been telling you all of this.",
+   "answer": "December recognises a picture of the stranger from the inn: it is Hoid, who is telling this tale. Hoid is a storyteller who turns up across the Cosmere (the shared universe of these books). So this fairy tale belongs to that universe, and its narrator is part of the story, not just looking back at it."
+  }
+ },
+ {
+  "id": "f0501",
+  "keep": true,
+  "set": {
+   "status": "A holy figure of the past"
+  }
+ },
+ {
+  "id": "f0503",
+  "keep": true,
+  "set": {
+   "hint": "Talk about a certain count gives December a pointed reason to want to meet him.",
+   "answer": "December learns that Count Flint is awaiting trial and resolves to get close enough to find out whether the count killed Hoid, the very storyteller telling this tale. A narrator who may have died and yet still narrates is a puzzle worth holding on to, since Hoid travels between many worlds."
+  }
+ },
+ {
+  "id": "f0504",
+  "keep": true,
+  "set": {
+   "answer": "Amaal warns that complimenting demons feeds them. These beings are nourished by what people say to them, not by meals. Across the Cosmere, magical creatures often respond to human thought and feeling."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w01": "end",
+    "w05": "111",
+    "w08": "104"
+   },
+   "hint": "Look at what runs in the rivers here, and ask what it might once have been part of.",
+   "nudge": "Other books tell of powers broken apart long ago. Could these creatures be leftovers of one?",
+   "answer": "This world's demons are understood to come from Ambition, a Shard (a piece of the original god) that was destroyed. Its remains spread across worlds as living Investiture, meaning magic with form and mind. A war between gods long ago still shapes daily life and river color in a distant kingdom.",
+   "sources": [
+    {
+     "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Miral",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0512",
+  "keep": true,
+  "set": {
+   "nudge": "Compare the Prophet's turns of phrase, and what he wears around his waist, with someone from another book.",
+   "answer": "Many readers think the Prophet is Vasher from Warbreaker: the rough way of speaking, the rope belt and the use of Breath fit. The book never names him, so this stays a theory. If true, Vasher has travelled to worlds that Warbreaker never mentions."
+  }
+ },
+ {
+  "id": "r0509",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w08": "end"
+   }
+  }
+ },
+ {
+  "id": "r0506",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w03": "end",
+    "w24": "end",
+    "w14": "end",
+    "w16": "end"
+   },
+   "text": "The blade joins a metal spike (the idea behind Hemalurgy in the Mistborn books), an Aon (a power-bearing symbol from Elantris) and Breath (the life force traded in Warbreaker). Someone with knowledge of several worlds built it."
+  }
+ },
+ {
+  "id": "f0412",
+  "keep": true,
+  "set": {
+   "answer": "A stranger knows exactly how rare Wax's pair of metal powers is, asks him to run experiments for her research, and leaves a card. The doorman never admitted anyone like her. Someone outside this society is studying how powers work."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w21": "12"
+   }
+  }
+ },
+ {
+  "id": "f0430",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w23": "5"
+   }
+  }
+ },
+ {
+  "id": "f0422",
+  "keep": true,
+  "set": {
+   "answer": "A red-eyed immortal serving Trell, the god the Set follows, tells Edwarn the Set is no longer needed and that Edwarn will serve in another realm, then sets off a bomb that kills them both. Trell commands its own immortals and discards allies. A foreign power is now moving openly against this world."
+  }
+ },
+ {
+  "id": "f0459",
+  "keep": true,
+  "set": {
+   "answer": "Elantrians are not the only ones who reach the Dor. The Dakhor monks of Fjorden use it through changes to their own bodies, and the JinDo art of ChayShan hints at it through motion. One power can be shaped by very different cultures into very different arts."
+  }
+ },
+ {
+  "id": "f0518",
+  "keep": true,
+  "set": {
+   "answer": "White sand glows when dabbed with water, with no sand master needed, so Khriss, a scholar from the dark side, can study it. The same stored power behaves differently when the trigger changes. A magic thought to be only for masters can be studied by anyone patient."
+  }
+ },
+ {
+  "id": "f0523",
+  "keep": true,
+  "set": {
+   "answer": "Idris's royal family have the Royal Locks: their hair changes color with mood unless they control it. It is a small magic carried in a bloodline, in a land that distrusts magic. Magic that runs in a family is always worth watching."
+  }
+ },
+ {
+  "id": "t0408",
+  "keep": true,
+  "set": {
+   "hint": "Two departures, in two different books, are worth comparing."
+  }
+ },
+ {
+  "id": "t0409",
+  "keep": true,
+  "set": {
+   "hint": "A grumbling foreigner by a lake has a habit of speech worth remembering."
+  }
+ },
+ {
+  "id": "t0461",
+  "keep": true,
+  "set": {
+   "hint": "A delivery in one book and some reading matter in another are worth a second look."
+  }
+ },
+ {
+  "id": "t0462",
+  "keep": true,
+  "set": {
+   "hint": "Compare what powers a forger's desperate change with what a buried ship keeps in storage."
+  }
+ },
+ {
+  "id": "t0464",
+  "keep": true,
+  "set": {
+   "hint": "Set a masked man's change of medallion beside what a hungry companion does for a stranded traveller."
+  }
+ },
+ {
+  "id": "t0472",
+  "keep": true,
+  "set": {
+   "hint": "Consider what one quiet passenger carries, then look at what pushes a much later ship."
+  }
+ },
+ {
+  "id": "t0442",
+  "keep": true,
+  "set": {
+   "hint": "A black shape in a ship's cabin may put you in mind of something far darker elsewhere."
+  }
+ },
+ {
+  "id": "t0513",
+  "keep": true,
+  "set": {
+   "hint": "Compare what a quiet man builds on a train with what grows when a certain sea gets wet."
+  }
+ },
+ {
+  "id": "t0514",
+  "keep": true,
+  "set": {
+   "hint": "A force behind written magic and the creatures of a river kingdom are worth setting side by side.",
+   "gate": {
+    "w24": "end",
+    "w35": "end",
+    "w32": "end",
+    "w01": "end",
+    "w05": "111",
+    "w08": "104"
+   }
+  }
+ },
+ {
+  "id": "t0406",
+  "keep": true,
+  "set": {
+   "answer": "Ralkalest is aluminum. It blocks Forging in The Emperor's Soul just as it defeats Allomantic Pushes on Scadrial: one metal resisting magic on world after world."
+  }
+ },
+ {
+  "id": "t0402",
+  "keep": true,
+  "set": {
+   "answer": "Shay-I stamps her past so that she is an Elantrian, gaining the powers of the once godlike people of Elantris. Forging, from one corner of that world, borrows the gift of another."
+  }
+ },
+ {
+  "id": "t0424",
+  "keep": true,
+  "set": {
+   "answer": "Valor, the one Hoid hunts, is one of the sixteen pieces of the original god that a knowledgeable traveller describes in the Mistborn books. A local goddess turns out to be a peer of Ruin and Preservation."
+  }
+ },
+ {
+  "id": "t0426",
+  "keep": true,
+  "set": {
+   "answer": "The sword holding the demon is a metal spike used in a way related to Hemalurgy, the spike craft tied to Ruin in the Mistborn books. Its principles work far from their home."
+  }
+ },
+ {
+  "id": "r0410",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w21": "epilogue"
+   }
+  }
+ },
+ {
+  "id": "t0483",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w35": "4",
+    "w05": "111",
+    "w32": "end",
+    "w01": "end",
+    "w08": "104"
+   }
+  }
+ }
+]

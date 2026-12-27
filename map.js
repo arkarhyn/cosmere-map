@@ -93,8 +93,8 @@ export function createMap(svg, on) {
       worlds.append(g);
       const lg = el('g', { class: 'plabel' }); names.append(lg); items.push({ kind: 'place', id: p.id, x: p.x, y: p.y, g: lg });
       const name = p.name || 'Unnamed place', books = p.works.length > 2 ? [...p.works.slice(0, 2), `${p.works.length - 2} more`] : p.works, sub = [p.system?.name, books.join(' · ')].filter(Boolean).map(text => ({ text, cls: 'sub', gap: 16 }));
-      label(p.x, p.y, [...lines(name, 22), ...sub], 'world', 19, 15, h => [5, 68, -58 - h, 92, -84 - h], 9, lg, { far: false });
-      label(p.x, p.y, lines(name, 13), 'world small', 14, 12, h => [5, ...[14, 20, 26, 32, 38, 44, 50, 58, 66].flatMap(d => [d + 4, -d - h]), 5], 9, lg, { far: true });
+      label(p.x, p.y, [...lines(name, 22), ...sub], 'world', 19, 20, h => [5, 68, -58 - h, 92, -84 - h], 9, lg, { far: false });
+      label(p.x, p.y, lines(name, 13), 'world small', 14, 14, h => [5, ...[14, 20, 26, 32, 38, 44, 50, 58, 66].flatMap(d => [d + 4, -d - h]), 5], 9, lg, { far: true });
     }
     for (const f of view.found) at.set(f.id, f);
     const crowd = new Map(); for (const f of view.found) crowd.set(f.place, (crowd.get(f.place) || 0) + 1);
@@ -114,7 +114,7 @@ export function createMap(svg, on) {
     for (const f of view.glows) node(f, 'glow' + (f.cls === 'book' ? '' : ' extra'), 'Something to find' + tagOf(f), [el('circle', { r: 17, class: 'halo' }), el('circle', { r: 4.5, class: 'core' })]);
     for (const f of view.found) {
       const item = node(f, 'fact' + (f.cls === 'book' ? '' : ' extra'), f.title + tagOf(f), [el('path', { d: SHAPE[f.kind] || SHAPE.person, class: 'star', 'fill-rule': 'evenodd', style: `--h:${hue.get(f.place) ?? 45}` })]);
-      label(f.x, f.y, [...lines(f.title, 22), ...(OUTSIDE[f.cls] ? [{ text: OUTSIDE[f.cls], cls: 'sub' }] : [])], 'fact', 15, 12, h => [29, -19 - h], 3 + f.t / 1e13, item.g, { id: f.id, item });
+      label(f.x, f.y, [...lines(f.title, 22), ...(OUTSIDE[f.cls] ? [{ text: OUTSIDE[f.cls], cls: 'sub' }] : [])], 'fact', 15, 14, h => [29, -19 - h], 3 + f.t / 1e13, item.g, { id: f.id, item });
     }
     for (const t of theories) node(t, 'theory', 'Your theory: ' + t.text, [el('path', { d: 'M-1 12V-12H11L7-6.500 11-1H1V12z', class: 'flag' })]);
     labels.sort((a, b) => b.rank - a.rank); mark(); paint();

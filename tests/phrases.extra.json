@@ -1,0 +1,666 @@
+{
+ "on": [
+  {
+   "id": "f0237",
+   "text": "so the lady smashing her own statues is actually one of the Harolds"
+  },
+  {
+   "id": "f0445",
+   "text": "wait, you can get mail between planets through Silver Light in Shades Mar"
+  },
+  {
+   "id": "f0112",
+   "text": "oh no, people were the void bringers all along and came from somewhere else"
+  },
+  {
+   "id": "f0325",
+   "text": "those steel eyed guys get made with spikes at that creepy convent place"
+  },
+  {
+   "id": "f0249",
+   "text": "Iya Till's mask means someone from the Mistborn south is in the Ghost Bloods"
+  },
+  {
+   "id": "f0549",
+   "text": "there's a dragon under the red sea who trades favors for new servants"
+  },
+  {
+   "id": "f0107",
+   "text": "Dalinar smashed all three realms together and made a portal full of storm light"
+  },
+  {
+   "id": "f0005",
+   "text": "what's with that dying guy saying there were sixteen and a broken one"
+  },
+  {
+   "id": "f0186",
+   "text": "Cultivation was a literal dragon before picking up that god power"
+  },
+  {
+   "id": "f0320",
+   "text": "stabbing himself makes Zane's god voice quieter so maybe it's real"
+  },
+  {
+   "id": "f0240",
+   "text": "those symbol head things are creptics and they want to bond with her"
+  },
+  {
+   "id": "f0020",
+   "text": "zeth's black sword is totally Night Blood from War Breaker"
+  },
+  {
+   "id": "f0505",
+   "text": "the huge sword stuck in Mega Lith is what's keeping it pinned"
+  },
+  {
+   "id": "f0346",
+   "text": "Naz who works for Chris is from Three Nody and helps Kell Seer"
+  },
+  {
+   "id": "f0520",
+   "text": "the Shard called a tawny me is why nobody visits this sand planet anymore"
+  },
+  {
+   "id": "f0553",
+   "text": "Hoyd won his wager with the sorceress so now he's part Ellen Tree in"
+  },
+  {
+   "id": "f0563",
+   "text": "you me is so invested that the borrowed body starts looking like her"
+  },
+  {
+   "id": "f0386",
+   "text": "hold up, the new carriage guy is Hoyt while Wax chats with god"
+  },
+  {
+   "id": "f0614",
+   "text": "Zyssis is a dragon who owns a ship and holds Starling to a contract"
+  },
+  {
+   "id": "f0628",
+   "text": "those sky people offering a bird mapping gadget are totally setting a trap"
+  },
+  {
+   "id": "f0594",
+   "text": "Nomad picks up the local language because Ox gives him a connection"
+  },
+  {
+   "id": "f0169",
+   "text": "the dawn shards are what broke Adnal see um so they can kill gods"
+  },
+  {
+   "id": "f0610",
+   "text": "the deck wara is a god leftover shaped by the stories islanders told"
+  },
+  {
+   "id": "f0565",
+   "text": "Design stretched the bond so Nick arrow and her can wander further apart"
+  },
+  {
+   "id": "f0560",
+   "text": "that bright star is a whole planet and they're building a ship to visit"
+  },
+  {
+   "id": "f0638",
+   "text": "people still live on Ashen in flying cities even after it got wrecked"
+  },
+  {
+   "id": "f0643",
+   "text": "the kid with the historian can glimpse the future and tells jazz na"
+  },
+  {
+   "id": "f0027",
+   "text": "the master storyteller is called Hoid, just like that guy from the other series"
+  },
+  {
+   "id": "f0430",
+   "text": "Wax's driver is Hoid so someone important is keeping an eye on this family"
+  },
+  {
+   "id": "f0377",
+   "text": "aluminium bullets wreck all the mist born because you can't push them"
+  },
+  {
+   "id": "f0417",
+   "text": "that et metal stuff blows up when it touches water, scary as a weapon"
+  },
+  {
+   "id": "f0580",
+   "text": "the sun there is charged with magic like on Tall Dane"
+  },
+  {
+   "id": "f0202",
+   "text": "Wit's dragon story isn't made up, dragons are actually real"
+  },
+  {
+   "id": "f0639",
+   "text": "all the demons are really pieces of one giant sleeping liquid thing"
+  },
+  {
+   "id": "f0149",
+   "text": "Tear Vangian stabbed Race and now he's the new Odium"
+  },
+  {
+   "id": "f0501",
+   "text": "the Prophet's mandate rules are probably a fuzzy memory of some real person"
+  },
+  {
+   "id": "f0195",
+   "text": "Honor and Odium got smushed together into Retribution, that's terrifying"
+  },
+  {
+   "id": "f0522",
+   "text": "the black sand just recharges in the sunshine so the magic never runs out"
+  },
+  {
+   "id": "f0421",
+   "text": "the southern savior with a spike in his eye was Kelsey all along"
+  },
+  {
+   "id": "f0603",
+   "text": "the ship's doc Chrysalis is a hive of little bugs that won't hurt anyone"
+  },
+  {
+   "id": "f0633",
+   "text": "Chris is annoyed that the isolationist god keeps meddling on other planets"
+  },
+  {
+   "id": "f0463",
+   "text": "the crazy sea ons get their minds back and can pick new masters"
+  },
+  {
+   "id": "f0331",
+   "text": "Vin gets bad vibes from that beggar informant and just walks away"
+  },
+  {
+   "id": "f0525",
+   "text": "pulling Night Blood out drains your breath and then eats you up"
+  },
+  {
+   "id": "f0197",
+   "text": "Hoyd got vaporized and the candra regrew him from a saved chunk"
+  },
+  {
+   "id": "f0581",
+   "text": "Nomad keeps planet hopping to run from the Knight Brigade"
+  },
+  {
+   "id": "f0370",
+   "text": "Wax is a twin born so he's got both metal powers at once"
+  },
+  {
+   "id": "f0301",
+   "text": "people swallow bits of metal and burn them to push and pull stuff"
+  },
+  {
+   "id": "f0123",
+   "text": "Nail finally admits he was wrong about killing Radiants once the Ever Storm shows"
+  },
+  {
+   "id": "f0570",
+   "text": "the shroud is what's left after that machine ate all the Torish people's souls"
+  },
+  {
+   "id": "f0106",
+   "text": "they trapped the thrill inside a giant ruby"
+  },
+  {
+   "id": "f0630",
+   "text": "the planet essays are all written by Chriss, that lady from White Sand"
+  },
+  {
+   "id": "f0451",
+   "text": "Galladon saying colo means he's the same guy hunting Hoid by the lake"
+  },
+  {
+   "id": "f0199",
+   "text": "Odium is sending Bat Ar off world to do business for him"
+  },
+  {
+   "id": "f0105",
+   "text": "the midnight mother makes creepy copies and Shallan only chased it away"
+  },
+  {
+   "id": "f0187",
+   "text": "Zah Hell keeps erasing his memory so torture can't get his breaths"
+  },
+  {
+   "id": "f0460",
+   "text": "Hoid checked himself by the pool but didn't turn into an Elantrian"
+  },
+  {
+   "id": "f0343",
+   "text": "Kelsier sticks around in the waiting room instead of moving on to the beyond"
+  },
+  {
+   "id": "f0452",
+   "text": "each seon is a floating light tied to someone and breaks when they're taken"
+  },
+  {
+   "id": "f0234",
+   "text": "someone swapped Taln's honor blade for a regular one on the way"
+  },
+  {
+   "id": "f0028",
+   "text": "Vasher talks about investiture like it's a science with categories"
+  },
+  {
+   "id": "f0140",
+   "text": "the chapter epigraphs are someone made of Ruin and Preservation writing back about Rayse"
+  },
+  {
+   "id": "f0455",
+   "text": "that pool above the city dissolves the suffering Ho Ed and frees them"
+  },
+  {
+   "id": "f0545",
+   "text": "midnight spores are rogue ay thers that drink your water so you can steer them"
+  },
+  {
+   "id": "f0410",
+   "text": "Harmony seems super worried about something coming from off planet"
+  },
+  {
+   "id": "f0104",
+   "text": "using a soul caster too long slowly turns you into the thing you make"
+  },
+  {
+   "id": "f0454",
+   "text": "the door is one power that's religion to some and magic writing to others"
+  },
+  {
+   "id": "f0566",
+   "text": "Design uses a Rosharan fab real to read their souls on a whole different planet"
+  },
+  {
+   "id": "f0551",
+   "text": "the sorceress has Awakened metal soldiers, that's straight up War Breaker magic"
+  },
+  {
+   "id": "f0011",
+   "text": "Kal a den powers up every time he really means the next oath"
+  },
+  {
+   "id": "f0569",
+   "text": "they landed on a water world and met four armed show dell people"
+  },
+  {
+   "id": "f0194",
+   "text": "Hoid dumps the dawn shard on Sig Zil and ships him off"
+  },
+  {
+   "id": "f0231",
+   "text": "Thigh da car is the big boss of the Ghostbloods watching from far away"
+  },
+  {
+   "id": "f0422",
+   "text": "the red eyed servant of Trell just kills Ed Warn once he's useless"
+  },
+  {
+   "id": "f0375",
+   "text": "Miles stacks gold on gold so he basically can't die"
+  },
+  {
+   "id": "f0379",
+   "text": "Miles's last words about red and gold men coming sound really ominous"
+  },
+  {
+   "id": "f0413",
+   "text": "swapping medallions lets the masked guy suddenly speak their language"
+  },
+  {
+   "id": "f0322",
+   "text": "Vin let go of the power and whatever was trapped there got loose"
+  },
+  {
+   "id": "f0101",
+   "text": "the third letter writer has two godly powers fighting so they can barely act"
+  },
+  {
+   "id": "f0030",
+   "text": "Vasher is one of those five scholars, so he's secretly centuries old"
+  },
+  {
+   "id": "f0108",
+   "text": "it wasn't the night watcher, her mom trimmed Dalinar's memories for him"
+  },
+  {
+   "id": "f0434",
+   "text": "Trell turns out to be Autonomy wearing a local god as a mask"
+  },
+  {
+   "id": "f0304",
+   "text": "the mists swirl around anyone burning metals like they're alive with magic"
+  },
+  {
+   "id": "f0624",
+   "text": "the grandmother thought the Evil was all part of the God Beyond's plan"
+  },
+  {
+   "id": "f0390",
+   "text": "somebody's inventing brand new spike monsters with heme allergy"
+  },
+  {
+   "id": "f0351",
+   "text": "Kelsier talks a fire's spirit into burning again in the cognitive realm"
+  },
+  {
+   "id": "f0464",
+   "text": "Ma Tees thinks nobody designed the aons, they were just found in nature"
+  },
+  {
+   "id": "f0318",
+   "text": "Vin flares her emotions power and totally hijacks a can dra"
+  },
+  {
+   "id": "f0458",
+   "text": "Aon Door gets weaker the farther you wander from the city"
+  },
+  {
+   "id": "f0461",
+   "text": "the Dor is two dead gods crammed into the mind realm"
+  },
+  {
+   "id": "f0438",
+   "text": "one of the Ghostbloods is busy translating a letter written in Thay Len"
+  },
+  {
+   "id": "f0151",
+   "text": "Wit has his own pattern spren named Design so he's got light weaving"
+  },
+  {
+   "id": "f0442",
+   "text": "Moonlight is actually shy the forger, stamping herself into an elantrian"
+  },
+  {
+   "id": "f0436",
+   "text": "Harmony might be getting weaker because Ruin and Preservation keep fighting inside"
+  },
+  {
+   "id": "f0380",
+   "text": "Miles worships some dead god called Trell that Sazed had studied"
+  },
+  {
+   "id": "f0640",
+   "text": "chatting with a demon gives it a name and turns it into a person"
+  },
+  {
+   "id": "f0561",
+   "text": "the stacked rocks attract spirits that turn into tools if you ask nicely"
+  },
+  {
+   "id": "f0636",
+   "text": "nobody who went to check out that planet's gateway from Silver Light came back"
+  },
+  {
+   "id": "f0150",
+   "text": "Odium messed with the memories Wit was keeping in his breaths"
+  },
+  {
+   "id": "f0515",
+   "text": "Prax ton burns through all his water for one last huge sand blast"
+  },
+  {
+   "id": "f0468",
+   "text": "Shy mentions Sword Ish so this is the same planet as Elantris"
+  },
+  {
+   "id": "f0120",
+   "text": "Lift can actually grab windle so she's half in the spirit side"
+  },
+  {
+   "id": "f0510",
+   "text": "Hoyd narrows Valor down to three dragon planets after that temple zapped him"
+  },
+  {
+   "id": "f0196",
+   "text": "Roshar is inside a time bubble so everywhere else is racing ahead"
+  },
+  {
+   "id": "f0605",
+   "text": "the ember dark is the uncharted part of Shades Mar everyone wants to map"
+  },
+  {
+   "id": "f0313",
+   "text": "a ghostly figure made of mist keeps staring at Vin"
+  },
+  {
+   "id": "f0572",
+   "text": "Nikaro paints the nightmare as a human and it actually stays one"
+  },
+  {
+   "id": "f0312",
+   "text": "Lord Renew is really a kandra wearing a dead guy's body"
+  },
+  {
+   "id": "f0435",
+   "text": "Moonlight flashed a red tattoo at Marasi and admitted being from another planet"
+  },
+  {
+   "id": "f0513",
+   "text": "Chris is a dark side noble studying the sand masters like a scientist"
+  },
+  {
+   "id": "f0337",
+   "text": "Preservation sacrificed his own mind to lock up Ruin, basically cheating the deal"
+  },
+  {
+   "id": "f0540",
+   "text": "twelve moons dump spores down and that's what the oceans are made of"
+  },
+  {
+   "id": "f0589",
+   "text": "the bacon ites have locked up ghosts that build machine parts from blueprints"
+  },
+  {
+   "id": "f0241",
+   "text": "the king wasn't paranoid, cryptic spren really were following him around"
+  },
+  {
+   "id": "f0152",
+   "text": "the high judge is Kay Lack and also that Rest Ares guy"
+  },
+  {
+   "id": "f0443",
+   "text": "Autonomy could just open a portal and march an army through Shades Mar"
+  },
+  {
+   "id": "f0246",
+   "text": "Wit tells the sailor story and leaves his flute behind"
+  },
+  {
+   "id": "f0021",
+   "text": "the Storm Father is a piece of the dead Almighty and still bonds people"
+  },
+  {
+   "id": "f0571",
+   "text": "the soul eating machine was just following its Command like an awakened thing"
+  },
+  {
+   "id": "f0330",
+   "text": "that little bead at the well was solid Preservation you could swallow"
+  },
+  {
+   "id": "f0336",
+   "text": "the two gods agreed one can't freeze everything and one can't destroy everything"
+  },
+  {
+   "id": "f0459",
+   "text": "the Dakor monks and Chay Shan tap the same source as Elantrians"
+  },
+  {
+   "id": "f0345",
+   "text": "sixteen people killed Adonalsium and split him into shards"
+  },
+  {
+   "id": "f0591",
+   "text": "no way, Nomad did the bridge four salute, he's Sigzil"
+  },
+  {
+   "id": "f0029",
+   "text": "Light Song gives away his one big breath to save the God King"
+  },
+  {
+   "id": "f0418",
+   "text": "some rare metals can store identity and fortune, not just physical stuff"
+  },
+  {
+   "id": "f0142",
+   "text": "Ghostbloods want to export storm light but it's stuck connected to Roshar"
+  },
+  {
+   "id": "f0335",
+   "text": "the epigraph guy only has one word for that ancient thing, Adonalsium"
+  },
+  {
+   "id": "f0013",
+   "text": "Jasnah was already slipping into the bead world six years before everything"
+  },
+  {
+   "id": "f0544",
+   "text": "they line the sprouter room with aluminum so silver won't kill the spores"
+  },
+  {
+   "id": "f0602",
+   "text": "Nazh is a literal ghost now, still doing security on the ship"
+  },
+  {
+   "id": "f0387",
+   "text": "the Terris village runs itself under the Sinned and mostly keeps to itself"
+  },
+  {
+   "id": "f0006",
+   "text": "the epigraphs are someone begging an old friend to help against Rayse"
+  },
+  {
+   "id": "f0457",
+   "text": "Sarene's beggar doing the midnight weapon runs is named Hoid"
+  },
+  {
+   "id": "f0016",
+   "text": "the old friend wrote back and flat out refuses to get involved"
+  },
+  {
+   "id": "f0306",
+   "text": "mist likes allomancers but backs away from Inquisitors, that's weird"
+  },
+  {
+   "id": "f0004",
+   "text": "those three odd foreigners are paying a fisherman to track down a white haired guy"
+  },
+  {
+   "id": "f0440",
+   "text": "a dead Survivor is running the Ghost Buds, Kelsier is still around"
+  },
+  {
+   "id": "f0300",
+   "text": "brown plants and falling ash means something really broke this planet"
+  },
+  {
+   "id": "f0167",
+   "text": "Nick Lee is a bunch of tiny critters pretending to be a man"
+  },
+  {
+   "id": "f0305",
+   "text": "Kelsier buys gossip from some guy called Hoid, I know that name"
+  },
+  {
+   "id": "f0641",
+   "text": "Tyvneri has a little sand disc that hops between worlds without any pool"
+  },
+  {
+   "id": "f0003",
+   "text": "shard blades don't cut skin, they slice your soul so the arm dies"
+  },
+  {
+   "id": "f0521",
+   "text": "the sand is covered in tiny plants that power up when watered"
+  },
+  {
+   "id": "f0568",
+   "text": "their painter friend Masaka is secretly one of the sleepless"
+  },
+  {
+   "id": "f0146",
+   "text": "singing both rhythms together mixes storm light and void light in one gem"
+  },
+  {
+   "id": "f0644",
+   "text": "Derethil went looking for where void bringers came from, but it was humans"
+  },
+  {
+   "id": "f0567",
+   "text": "her spirit web shows somebody sliced out some of her memories"
+  },
+  {
+   "id": "f0251",
+   "text": "I bet the powder Wit drank was metal so he can soothe people"
+  },
+  {
+   "id": "f0631",
+   "text": "you basically can't walk the mind realm on Sell because of the Door"
+  }
+ ],
+ "off": [
+  "I think the king is going to have a bad day",
+  "there was a huge storm last night and the power flickered",
+  "we should pick up milk on the way home",
+  "this book is really long but I'm enjoying it",
+  "the magic system seems pretty cool so far",
+  "my favorite character hasn't shown up in a while",
+  "I left my sword shaped letter opener at work",
+  "can you remind me to call the dentist tomorrow",
+  "the metal railing was freezing this morning",
+  "I have no idea what just happened in that chapter",
+  "the world feels really big in this one",
+  "turn the light off when you're done reading",
+  "honestly the pacing dragged a bit in the middle",
+  "I want to reread the first part sometime",
+  "she said the soup needed more salt",
+  "that ending gave me a lot to think about",
+  "the kids are playing king of the hill outside",
+  "my phone battery is almost dead again",
+  "I like how the author describes the weather",
+  "there's probably a twist coming but who knows",
+  "we watched a documentary about sword making last weekend",
+  "the water bill was higher than usual this month",
+  "he seems suspicious to me for some reason",
+  "I fell asleep halfway through and lost my place",
+  "the map at the front is really pretty",
+  "it's a metal band my cousin likes",
+  "I need a bigger lamp for the bedroom",
+  "some of these names are hard to pronounce",
+  "the gods in this story are kind of confusing",
+  "let's order pizza tonight and keep reading",
+  "the garden looks great after all that rain",
+  "I'm not sure I trust the narrator",
+  "traffic was awful on the way back from the airport",
+  "the fight scene was awesome",
+  "my sister lent me her copy of the book",
+  "it looks like it might snow later",
+  "the chapter titles are kind of fun",
+  "do we have any batteries in the drawer",
+  "I wonder how many pages are left",
+  "magic tricks at the party were a big hit",
+  "the friendship between those two is really sweet",
+  "I spilled coffee on the cover this morning",
+  "the world cup starts again in a few years",
+  "there's a lot of politics in this part",
+  "the cat knocked my bookmark onto the floor",
+  "that was a sad chapter, I need a break",
+  "the light in here is too dim",
+  "I bought a new frying pan made of cast iron",
+  "everyone in this city seems to be hiding something",
+  "I should go to bed, it's way past midnight",
+  "the queen of hearts was the last card left",
+  "he stormed out of the meeting without saying anything",
+  "this audiobook narrator does great voices",
+  "I can't remember who that guy was",
+  "the dragon boat festival is this weekend",
+  "my knee hurts whenever the weather changes",
+  "the prologue was a slow start for me",
+  "we need to water the plants before we leave",
+  "something magical about reading by the fire",
+  "I think I'll start the sequel next month"
+ ]
+}

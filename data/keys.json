@@ -5872,8 +5872,7 @@
    "w": 1,
    "any": [
     "sentience",
-    "awareness",
-    "honor"
+    "awareness"
    ]
   }
  ],
@@ -7878,38 +7877,6 @@
    ]
   }
  ],
- "f0318": [
-  {
-   "w": 3,
-   "any": [
-    "control the kandra",
-    "controls a kandra",
-    "take control"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "kandra"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "soothing",
-    "rioting",
-    "emotion",
-    "emotions"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "weakness",
-    "flaw"
-   ]
-  }
- ],
  "f0319": [
   {
    "w": 3,
@@ -7969,6 +7936,14 @@
     "god",
     "mad",
     "madness"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "ruin",
+    "spike",
+    "spiked"
    ]
   }
  ],
@@ -8152,44 +8127,6 @@
    "w": 1,
    "any": [
     "sazed"
-   ]
-  }
- ],
- "f0326": [
-  {
-   "w": 3,
-   "any": [
-    "store senses",
-    "stored senses",
-    "senses back"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "cost",
-    "price",
-    "go without"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "feruchemy",
-    "metalmind"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "sazed",
-    "tindwyl"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "balance"
    ]
   }
  ],
@@ -10884,46 +10821,6 @@
    ]
   }
  ],
- "f0611": [
-  {
-   "w": 3,
-   "any": [
-    "worm",
-    "worms",
-    "parasite",
-    "parasites"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "aviar",
-    "bird",
-    "birds"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "talent",
-    "talents",
-    "power",
-    "ability"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "pool"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "bond"
-   ]
-  }
- ],
  "f0612": [
   {
    "w": 3,
@@ -12202,41 +12099,6 @@
    ]
   }
  ],
- "f0676": [
-  {
-   "w": 3,
-   "any": [
-    "ambition"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "the evil",
-    "negative investiture"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "threnody"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "odium"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "corrupted",
-    "warped",
-    "poisoned"
-   ]
-  }
- ],
  "f0677": [
   {
    "w": 3,
@@ -12467,36 +12329,6 @@
    "any": [
     "opposite",
     "annihilate"
-   ]
-  }
- ],
- "f0684": [
-  {
-   "w": 3,
-   "any": [
-    "shade",
-    "shades"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "ambition"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "threnody",
-    "threnodites"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "ghosts",
-    "linger",
-    "haunting"
    ]
   }
  ],
@@ -12875,51 +12707,6 @@
     "offworlders",
     "visitors",
     "stars"
-   ]
-  }
- ],
- "f0629": [
-  {
-   "w": 3,
-   "any": [
-    "patji"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "island",
-    "islands",
-    "pantheon"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "trapper",
-    "trappers"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "mainland",
-    "company",
-    "settle"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "aviar",
-    "birds"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "source",
-    "only place"
    ]
   }
  ],

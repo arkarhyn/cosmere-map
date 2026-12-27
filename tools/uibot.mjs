@@ -17,7 +17,7 @@ const chapters = new Map(data.works.map(w => [w.id, w.chapters]));
 const met = (progress, g) => Object.entries(g).every(([w, ch]) => { const p = progress[w]; if (!p) return false; if (p.s === 'finished') return true; return ch !== 'end' && chapters.get(w).indexOf(p.ch) >= chapters.get(w).indexOf(ch) && chapters.get(w).includes(ch); });
 const rd = (w, f) => ({ [w]: { s: 'reading', ch: typeof f === 'string' ? f : chapters.get(w)[Math.floor(chapters.get(w).length * f)] } });
 
-let br, base, port = 8300;
+let br, base, port = 20000 + process.pid % 20000;
 const seed = async (p, s) => { await p.js(v => localStorage.setItem('cosmere-map', v), JSON.stringify({ ...emptyState(), ...s })); await p.reload(); await sleep(120); };
 const saved = p => p.js(() => JSON.parse(localStorage.getItem('cosmere-map')));
 const still = () => sleep(700), page = async (size, url = base) => { const p = await br.page(url, size); await p.open(); return p; };
@@ -47,6 +47,7 @@ const CHECK = {
       for (const act of [null, 'card', 'panel']) { if (act === 'card') await p.tap('#btn-show'); if (act === 'panel') await p.tap('#btn-chron'); await sleep(100); if (!await p.js(() => ['#btn-books', '#btn-show'].every(s => { const r = document.querySelector(s).getBoundingClientRect(); return document.querySelector(s).contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); }))) say(false, `${name}: Books or Show me one is covered`); }
       say(p.errors.length === 0, `${name}: ${p.errors.length} page errors`); await p.close();
     }
+    { const p = await page(PHONE); let dark = []; for (const w of data.works) { await seed(p, {}); await p.js(id => { document.querySelector(`[data-work="${id}"] .book`).click(); document.querySelector(`[data-work="${id}"] [data-act="before"]`)?.click(); document.querySelector('#open-map').click(); }, w.id); await sleep(30); if (!await p.js(() => !!document.querySelector('.glow'))) dark.push(w.id); } console.log(`     ticking one book, plus "the ones before it" where offered, lights nothing for ${dark.length} of ${data.works.length}: ${dark.join(' ')}`); say(['w05', 'w06', 'w08', 'w15', 'w16', 'w23', 'w02'].every(i => !dark.includes(i)), 'a later book of a series works with one more tap for the ones before it'); await p.close(); }
     let alone = 0; for (const w of data.works) if (gate.view({ ...emptyState(), progress: done([w.id]) }).glows.length) alone++; console.log(`     ${alone} of ${data.works.length} works light something when ticked alone; the others say to add more books`);
   },
   async 3(say) {

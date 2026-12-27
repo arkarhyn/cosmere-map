@@ -1,0 +1,152 @@
+[
+ {
+  "id": "f0549",
+  "keep": true,
+  "set": {
+   "answer": "Under the Crimson Sea lives Xisis, a dragon who talks, reasons and follows a formal pact: a boon in return for a new servant. A dragon here is a person with manners and powerful goods, not a beast, and can live hidden where few people ever go."
+  }
+ },
+ {
+  "id": "f0564",
+  "keep": true,
+  "set": {
+   "answer": "Design, who runs the noodle shop, is the Cryptic bonded to Hoid in the Stormlight books. Cryptics are spren (living ideas) of patterns from Roshar. So a spren can leave its home world with its partner, live openly elsewhere and even run a business."
+  }
+ },
+ {
+  "id": "f0566",
+  "keep": true,
+  "set": {
+   "answer": "Design reads their souls with a fabrial, a device of the kind made on Roshar with trapped spren (living ideas). Roshar's technology is in use on another world, to measure magic that has nothing to do with Roshar. These tools travel and still work."
+  }
+ },
+ {
+  "id": "f0573",
+  "keep": true,
+  "set": {
+   "answer": "Hoid and Design plan to take a new spaceship and fly to the Iron Seven Waystation. So travellers between worlds have stops out in space, which most people on these planets know nothing about."
+  }
+ },
+ {
+  "id": "f0591",
+  "keep": true,
+  "set": {
+   "answer": "Nomad gives the Bridge Four salute: he is Sigzil, who ran bridges with Kaladin on Roshar. A side character from The Stormlight Archive is now a long-lived traveler far in the future, showing that people from early books carry on across worlds and ages."
+  }
+ },
+ {
+  "id": "f0605",
+  "keep": true,
+  "set": {
+   "hint": "Far from any sun or shore lies a flat black plain without landmarks. Think about what travelers call it."
+  }
+ },
+ {
+  "id": "f0638",
+  "keep": true,
+  "set": {
+   "hint": "The last essay revisits a world people once left. Read closely how it describes that place now."
+  }
+ },
+ {
+  "id": "f0639",
+  "keep": true,
+  "set": {
+   "answer": "At first the researcher takes the demons to be limbs of one dormant being, the Megalith, not individuals: Investiture (magical power) as living liquid, shaping itself on what it sees. So their faces and voices are borrowed from the world around them."
+  }
+ },
+ {
+  "id": "f0642",
+  "keep": true,
+  "set": {
+   "answer": "Hwynn Tyvneri has green skin, pointed ears and pale white blood, comes from the world Relam, and mentions having met several gods. They study and catalogue cultures on many worlds. People vary from world to world far more than the familiar books show."
+  }
+ },
+ {
+  "id": "f0644",
+  "keep": true,
+  "set": {
+   "hint": "A captain sails after the birthplace of an old enemy. Think about what you later learned of where that enemy came from."
+  }
+ },
+ {
+  "id": "f0646",
+  "keep": true,
+  "set": {
+   "answer": "The tale of a girl who climbs her people's wall is told with different endings. Shallan's stops as storms destroy the wall. Wit's goes further: the girl carries light home to her own people. On Roshar a story's meaning depends on who tells it, and where they choose to stop.",
+   "nudge": "Set Shallan's version beside Wit's, and ask where each one stops."
+  }
+ },
+ {
+  "id": "f0674",
+  "keep": true,
+  "set": {
+   "hint": "Watch a floating light keep one person company, and ask what kind of thing it really is."
+  }
+ },
+ {
+  "id": "f0675",
+  "keep": true,
+  "set": {
+   "hint": "Think about what, exactly, a man who refused to move on has become."
+  }
+ },
+ {
+  "id": "f0679",
+  "keep": true,
+  "set": {
+   "hint": "The plea in the chapter headings calls its reader by an odd nickname. Do not take it as a mere insult."
+  }
+ },
+ {
+  "id": "f0680",
+  "keep": true,
+  "set": {
+   "nudge": "Compare its tone with the habits of the gods you know of. Which one would most resent being asked to get involved?"
+  }
+ },
+ {
+  "id": "f0681",
+  "keep": true,
+  "set": {
+   "nudge": "Set the island's harsh tests beside the gods you have met elsewhere, especially ones that act from a distance."
+  }
+ },
+ {
+  "id": "t0481",
+  "keep": true,
+  "set": {
+   "hint": "Listen to what a believer in a haunted forest says about the powers above, then think of a lawman's friend."
+  }
+ },
+ {
+  "id": "t0484",
+  "keep": true,
+  "set": {
+   "hint": "A sealed tank on one world may make you think of a roadside inn on another."
+  }
+ },
+ {
+  "id": "t0487",
+  "keep": true,
+  "set": {
+   "hint": "A researcher's list of earlier studies is worth a slow read."
+  }
+ },
+ {
+  "id": "f0611",
+  "drop": true
+ },
+ {
+  "id": "f0629",
+  "drop": true
+ },
+ {
+  "id": "f0676",
+  "drop": true
+ },
+ {
+  "id": "f0684",
+  "drop": true
+ }
+]

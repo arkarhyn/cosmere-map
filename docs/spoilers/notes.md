@@ -310,3 +310,37 @@ Points for the second-agent check, by id.
 - e105 / e103 are now the only entries of their subject. f0561 stays at w29 32 (the chapter summary has the narrator's companion settle the question there).
 - f0001, f0006, f0009, f0014, f0020, f0021 first status: each says nothing beyond its fact's own answer; safe.
 - e0149 name at w01 74: a reread of ch 74 shows the group named there; safe.
+
+## a4 (editorial audit f0549 to f0684)
+- Dropped f0611 and f0629 (same lesson as f0625), f0676 (same lesson as f0634; its "negative Investiture" wording found no support in search, so it was not moved to p55), f0684 (theory already answered by f0634).
+- f0647 overlaps f0202 (outside this range); kept, since its work needs two facts.
+- f0636 (expeditions not returning) could not be re-confirmed by search; left as the second agent recorded it.
+
+## Audit a3 (f0386 to f0548), 2026-12-27
+- t0483 is outside a3 but was gated later here, because f0511 moved later and the thread no longer covered it. Its own auditor should not undo that.
+- f0500 and the e11 w32 name moved from chapter 1 to 12: no source found that names the narrator in the story before then. r0500 merged into f0500; r0501 and r0502 removed as repeats of f0508 and f0510.
+- f0511: the link it states rests on fan wikis and reviews, not an author statement; wording softened.
+- Still single-source on the chapter: f0504 (ch 19), r0500's content (ch 12, now in f0500). Check against the book if possible.
+
+## Second check, batch src
+- f0002: excerpt. Official prologue excerpt: leaking and healing. grokipedia.com/page/The_Way_of_Kings (fetched) and fantasy-faction read-along (fetched) cover drawing in, lashing, gems.
+- f0006: excerpt.
+- f0024: The review places Awakening, Command and Color in the prologue but not the draining to gray; that part: storytellingdb.com/nalthis-cosmere/ (fetched, no chapter).
+- f0025: excerpt.
+- f0026: excerpt.
+- f0027: Covers the Warbreaker side; the Way of Kings interlude side: readingseconds chapter summary (fetched).
+- f0029: excerpt.
+- f0030: excerpt.
+- f0472: excerpt. Chapter-by-chapter summary places the Bloodsealer on Day 3.
+- f0524: No second source places this at chapter 22 (annotation for ch 22 does not mention it), so the gate moved to the end of the book. The writer's chapter page is the only placing source found.
+- f0540: excerpt. Chapter 1 entry: spores falling from a moon. Twelve moons and silver: coppermind.net/wiki/Lumar (excerpt).
+- f0547: excerpt. Chapter 42 entry.
+- f0549: excerpt. Chapter 51 entry. Home under the sea: coppermind.net/wiki/Xisisrefliel (excerpt).
+- t0004: Way of Kings side. Warbreaker side: reactormag.com/warbreaker-reread-prologue/ (excerpt).
+- t0005: excerpt. Way of Kings side. Warbreaker side: https://chaptercapturereviews.home.blog/2019/05/29/warbreaker-brandon-sanderson-prologue-review/ (fetched).
+- t0006: Way of Kings side. Warbreaker side: https://chaptercapturereviews.home.blog/2019/05/29/warbreaker-brandon-sanderson-prologue-review/ (fetched).
+- t0301: Mistborn side (metal swallowed). Stormlight side: https://reactormag.com/prelude-to-the-stormlight-archive/ (excerpt). Shared fuel logic: qwixl.com metabolic-cost article (fetched).
+- f0028: left unrecorded. No independent source found for the learned word the fact turns on; the story text on the writer's own page does contain it. Choose: record with only:true, or rewrite the fact.
+
+## f0028
+Marked `only`: two separate searches found no independent source for its key word; the official text of the book is the source.

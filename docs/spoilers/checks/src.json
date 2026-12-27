@@ -1,0 +1,197 @@
+[
+ {
+  "id": "f0002",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/prelude-to-the-stormlight-archive/"
+ },
+ {
+  "id": "f0003",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
+ },
+ {
+  "id": "f0006",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/The_Letter"
+ },
+ {
+  "id": "f0007",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
+ },
+ {
+  "id": "f0008",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
+ },
+ {
+  "id": "f0011",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-78-summary"
+ },
+ {
+  "id": "f0012",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
+ },
+ {
+  "id": "f0021",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/words-of-radiance-ending-explained/"
+ },
+ {
+  "id": "f0023",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://chaptercapturereviews.home.blog/2019/05/29/warbreaker-brandon-sanderson-prologue-review/"
+ },
+ {
+  "id": "f0024",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://chaptercapturereviews.home.blog/2019/05/29/warbreaker-brandon-sanderson-prologue-review/"
+ },
+ {
+  "id": "f0025",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/warbreaker-reread-prologue/"
+ },
+ {
+  "id": "f0026",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/warbreaker-reread-chapter-3/"
+ },
+ {
+  "id": "f0027",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "f0029",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.supersummary.com/warbreaker/summary/"
+ },
+ {
+  "id": "f0030",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Vasher"
+ },
+ {
+  "id": "r0370",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+ },
+ {
+  "id": "r0301",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://alchetron.com/Magic-in-the-Mistborn-series"
+ },
+ {
+  "id": "f0472",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul"
+ },
+ {
+  "id": "f0524",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/nalthis-cosmere/",
+  "set": {
+   "gate": {
+    "w03": "end"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "f0540",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea"
+ },
+ {
+  "id": "f0547",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea"
+ },
+ {
+  "id": "f0549",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea"
+ },
+ {
+  "id": "t0004",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
+ },
+ {
+  "id": "t0005",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/prelude-to-the-stormlight-archive/"
+ },
+ {
+  "id": "t0006",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-78-summary"
+ },
+ {
+  "id": "t0009",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
+ },
+ {
+  "id": "t0301",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/mistborn-the-final-empire"
+ }
+]
