@@ -1,7 +1,7 @@
 // Turns what the reader has found into chronicle sections. Works from gate.view() output only.
 export function where(at, approx) {
   const c = at.ch;
-  const s = c === 'end' ? 'somewhere in the book' : /^\d+$/.test(c) ? `Chapter ${c}` : /^\d+-\d+$/.test(c) ? `Part ${c.split('-')[0]}, Chapter ${c.split('-')[1]}` : /^I-/.test(c) ? `Interlude ${c}` : c[0].toUpperCase() + c.slice(1);
+  const s = c === 'end' ? (approx ? 'somewhere in the book (place approximate)' : 'somewhere in the book') : /^\d+$/.test(c) ? `Chapter ${c}` : /^\d+-\d+$/.test(c) ? `Part ${c.split('-')[0]}, Chapter ${c.split('-')[1]}` : /^I-/.test(c) ? `Interlude ${c}` : c[0].toUpperCase() + c.slice(1);
   return `${at.title}, ${approx && c !== 'end' ? 'around ' : ''}${s}`;
 }
 export function chronicle(view) {
