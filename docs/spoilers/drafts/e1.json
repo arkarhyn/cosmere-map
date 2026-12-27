@@ -1,0 +1,2486 @@
+{
+ "works": [
+  {
+   "id": "w24",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w25",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w26",
+   "chapters": [
+    "prologue",
+    "2",
+    "3",
+    "5",
+    "12",
+    "17",
+    "30",
+    "42",
+    "58",
+    "59",
+    "70",
+    "76",
+    "85",
+    "97",
+    "98",
+    "epilogue"
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "y30",
+   "names": [
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "The Selish system"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p30",
+   "kind": "world",
+   "system": "y30",
+   "gate": {
+    "w24": "prologue"
+   },
+   "works": [
+    "w24",
+    "w25"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "Elantris's world"
+    },
+    {
+     "gate": {
+      "w24": "end",
+      "w35": "end"
+     },
+     "text": "Sel"
+    },
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "Sel"
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "kind": "region",
+   "system": "y30",
+   "gate": {
+    "w26": "2"
+   },
+   "works": [
+    "w26"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "The Rose Empire"
+    },
+    {
+     "gate": {
+      "w26": "2",
+      "w35": "end"
+     },
+     "text": "The Rose Empire, on Sel"
+    }
+   ]
+  }
+ ],
+ "sections": [],
+ "addNames": {
+  "s01": [
+   {
+    "gate": {
+     "w24": "prologue"
+    },
+    "text": "Powers and what fuels them"
+   },
+   {
+    "gate": {
+     "w26": "2"
+    },
+    "text": "Powers and what fuels them"
+   }
+  ],
+  "s02": [
+   {
+    "gate": {
+     "w24": "prologue"
+    },
+    "text": "Gods and higher powers"
+   },
+   {
+    "gate": {
+     "w26": "2"
+    },
+    "text": "Gods and higher powers"
+   }
+  ],
+  "s03": [
+   {
+    "gate": {
+     "w24": "prologue"
+    },
+    "text": "People to watch"
+   },
+   {
+    "gate": {
+     "w26": "2"
+    },
+    "text": "People to watch"
+   }
+  ],
+  "s04": [
+   {
+    "gate": {
+     "w24": "prologue"
+    },
+    "text": "Other realms"
+   },
+   {
+    "gate": {
+     "w26": "2"
+    },
+    "text": "Other realms"
+   }
+  ],
+  "s19": [
+   {
+    "gate": {
+     "w24": "prologue"
+    },
+    "text": "Peoples and their past"
+   },
+   {
+    "gate": {
+     "w26": "2"
+    },
+    "text": "Peoples and their past"
+   }
+  ]
+ },
+ "subjects": [
+  {
+   "id": "e0450",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "The Elantrians"
+    }
+   ]
+  },
+  {
+   "id": "e0451",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w24": "16"
+     },
+     "text": "Seons"
+    }
+   ]
+  },
+  {
+   "id": "e0452",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w24": "19"
+     },
+     "text": "AonDor"
+    }
+   ]
+  },
+  {
+   "id": "e0453",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w24": "19"
+     },
+     "text": "The Dor"
+    }
+   ]
+  },
+  {
+   "id": "e0454",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w24": "25"
+     },
+     "text": "The pool in the mountains"
+    }
+   ]
+  },
+  {
+   "id": "e0455",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w24": "end",
+      "w35": "end"
+     },
+     "text": "Devotion and Dominion"
+    }
+   ]
+  },
+  {
+   "id": "e0456",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w24": "1"
+     },
+     "text": "A familiar way of talking"
+    }
+   ]
+  },
+  {
+   "id": "e0457",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "Forging"
+    }
+   ]
+  },
+  {
+   "id": "e0458",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "A metal Forging cannot touch"
+    }
+   ]
+  },
+  {
+   "id": "e0459",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w26": "12"
+     },
+     "text": "Three Realms"
+    }
+   ]
+  },
+  {
+   "id": "e0460",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w24": "end",
+      "w26": "98"
+     },
+     "text": "A priest far from home"
+    }
+   ]
+  },
+  {
+   "id": "e0461",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w24": "end",
+      "w26": "2"
+     },
+     "text": "One world, two stories"
+    }
+   ]
+  },
+  {
+   "id": "e0462",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "Bloodsealing"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0450",
+   "gate": {
+    "w24": "prologue"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "prologue"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0450",
+   "kind": "place",
+   "title": "The city of former gods",
+   "hint": "The very first page speaks of a place in the past tense. What did its people use to be?",
+   "nudge": "Read the opening lines. How did someone come to live there, and what changed ten years before the story?",
+   "answer": "Elantris was a shining city whose people had godlike powers. Anyone could be chosen by a sudden change called the Shaod. Ten years ago it failed: the city decayed and the change became a curse. On this world, great power was once handed to ordinary people, and then it broke.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0451",
+   "gate": {
+    "w24": "1",
+    "w01": "I-1"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0456",
+   "kind": "person",
+   "title": "A speech habit seen elsewhere",
+   "hint": "Your first guide inside the walls has a memorable way of checking that you follow him.",
+   "nudge": "Listen to how Galladon ends his sentences. Have you heard a grumpy traveller talk that way beside a lake?",
+   "answer": "Galladon's habit of saying \"kolo?\" comes from Duladel. In The Way of Kings, one of the three foreigners paying a fisherman to find Hoid is Galladon. People from this world can turn up on others, and some of them are searching for the same man.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Way_of_Kings",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-1",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forum/blogs/entry/998-the-way-of-kings-interlude-i-1-i-2-i-3/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0452",
+   "gate": {
+    "w24": "16"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "16"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0451",
+   "kind": "magic",
+   "title": "Companions bound to a person",
+   "hint": "A memory of a floating friend opens a chapter, and tells you what such servants are.",
+   "nudge": "Think about Ien and Ashe. What ties one of these lights to a particular person, and what happens to it when that person changes?",
+   "answer": "Seons are thinking balls of light, each shaped around an Aon (a written character). One is bound to a person and can be passed to another. When its owner is taken by the Shaod, the seon loses its mind. A living thing here can be tied to a soul.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-16",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "Loyal lights tied to people",
+   "revisions": [
+    {
+     "id": "r0450",
+     "gate": {
+      "w24": "end",
+      "w35": "end"
+     },
+     "status": "Splinters of a dead god",
+     "text": "Seons are Splinters, small living pieces, of Devotion, one of the two Shards (godly powers) that were broken on this world. The other Shard left its own counterparts, the skaze.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+       "via": "search",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Splinter",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0453",
+   "gate": {
+    "w24": "19"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0452",
+   "kind": "magic",
+   "title": "Magic that must be drawn",
+   "hint": "A dream shows lines of light behaving the way they should have all along.",
+   "nudge": "Raoden remembers the days before the fall. What are the drawn characters actually reaching for, and why do their shapes need to be exact?",
+   "answer": "AonDor is magic drawn in the air as characters called Aons. The lines do not hold power themselves: they open a way for a force called the Dor, and the shape tells it what to do. It works like a precise instruction, and a flawed one fails.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-19",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0454",
+   "gate": {
+    "w24": "19"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0453",
+   "kind": "magic",
+   "title": "A force behind a faith",
+   "hint": "A short word that is not one of the written characters keeps coming up. A man once mentioned it while upset.",
+   "nudge": "Recall what Galladon said on hearing news of his homeland, and what the old Duladen faith asks people to live in harmony with.",
+   "answer": "The Dor is a force pressing from beyond the world. Galladon's Duladen religion, Jesker, treats it as an overspirit that guides nature, while AonDor draws it through written shapes. One source of power can look like faith to one people and engineering to another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-19",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0455",
+   "gate": {
+    "w24": "25"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "25"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0454",
+   "kind": "place",
+   "title": "A pool that offers peace",
+   "hint": "A guide who can barely speak leads the way uphill. Look at where the path ends.",
+   "nudge": "Follow Raoden, Galladon and Karata out of the city. What happens to a person placed into the still water?",
+   "answer": "Above the city lies a pool of strange liquid. A Hoed, an Elantrian lost to pain, is placed in it and dissolves away, released. Something far beyond ordinary water has gathered in this spot. Remember it: a pool that takes people is not a small thing.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-25",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Elantris",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "An unexplained pool",
+   "revisions": [
+    {
+     "id": "r0451",
+     "gate": {
+      "w24": "end",
+      "w14": "end",
+      "w22": "end"
+     },
+     "status": "A doorway between realms",
+     "text": "This is a perpendicularity: a place where a god's power collects so thickly that it joins the physical world to the realm of minds. Like the pools on the Mistborn world, travellers can use it to move between worlds.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+       "via": "search",
+       "names_chapter": false
+      },
+      {
+       "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0456",
+   "gate": {
+    "w24": "49"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "49"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0452",
+   "kind": "magic",
+   "title": "The land is written into magic",
+   "hint": "A feature of the countryside that you have been reminded of again and again suddenly matters.",
+   "nudge": "Compare the basic shape inside every Aon with a map of Arelon. What happened to the ground ten years ago?",
+   "answer": "Each Aon is built on a picture of the land itself. When an earthquake split a great chasm across Arelon, the old shapes no longer matched, and the magic failed. Adding the chasm line repairs them. On this world, magic and geography are tied together.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-49-1",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0457",
+   "gate": {
+    "w24": "58",
+    "w01": "I-1"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "58"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The beggar who carries shipments",
+   "hint": "Someone has to move the crates over the wall at night, and prefers not to be greeted.",
+   "nudge": "Look closely at the ragged people Sarene employs for her deliveries, and at the one who seems to be in charge.",
+   "answer": "The beggar helping Sarene smuggle supplies and weapons into the city is taken by readers to be Hoid, the wanderer sought in The Way of Kings. He takes humble roles close to turning points, and here he has found his way to another world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-58-2",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0458",
+   "gate": {
+    "w24": "62"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "62"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0452",
+   "kind": "magic",
+   "title": "Strength that fades with distance",
+   "hint": "Far from home near the end, a familiar trick comes out much weaker than expected.",
+   "nudge": "Watch what Raoden can do with his Aons in Teod compared with what he could do beside the city.",
+   "answer": "Away from Arelon, Aons are only as weak as they were before the repair. Elantris itself works like a giant conduit that focuses the Dor and feeds the land around it. Some magic in the Cosmere depends heavily on where you stand.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/elantris-reread-chapter-sixty-two/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0459",
+   "gate": {
+    "w24": "end"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "60"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0453",
+   "kind": "magic",
+   "title": "Many arts, one source",
+   "hint": "Warriors with twisted bones are frighteningly hard to stop. Ask what feeds them, and what else it might feed.",
+   "nudge": "Set the monks of Dakhor beside Shuden's slow dance and Raoden's drawings. What could all three be doing?",
+   "answer": "Elantrians are not the only ones who reach the Dor. The Dakhor monks of Fjorden use it through changes to their own bodies, and the Jindoeese art of ChayShan hints at it through motion. One power can be shaped by very different cultures into very different arts.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/elantris-reread-chapter-sixty/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-61-2",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0460",
+   "gate": {
+    "w24": "end",
+    "w01": "I-1"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p30",
+   "subject": "e11",
+   "kind": "person",
+   "title": "Hoid wants what Elantrians have",
+   "hint": "Some editions add a scene after the story closes. Someone bandaged is sitting quietly beside the water.",
+   "nudge": "In the anniversary edition, watch the man by the pool check his hands. What was he hoping for, and what taunts him?",
+   "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian. He has not. A skaze, a dark floating being, mocks him, and he leaves through the pool. He is actively trying to collect powers from the worlds he visits.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/46195-new-hoid-scene-ars-arcanum-elantris-10th-anniversary/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0461",
+   "gate": {
+    "w24": "end",
+    "w35": "end"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p30",
+   "subject": "e0455",
+   "kind": "shard",
+   "title": "Two gods pressed into one force",
+   "hint": "Ask where this world's power really comes from, and why nobody seems to be in charge of it.",
+   "nudge": "Put the book beside the collection essay on this world. What became of the two powers that once lived here?",
+   "answer": "Two Shards (pieces of a single shattered god), Devotion and Dominion, settled here. Odium broke them both and forced their power into the Cognitive Realm, the realm of minds. That crowded mass is the Dor. This world runs on the remains of murdered gods.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dominion",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wob.coppermind.net/events/36-arcanum-unbounded-chicago-signing/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0462",
+   "gate": {
+    "w24": "end",
+    "w35": "end"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p30",
+   "subject": "e0453",
+   "kind": "magic",
+   "title": "Shapes are the key here",
+   "hint": "Writing, motion, carving: notice how often a precise form is what unlocks anything at all.",
+   "nudge": "List every art on this world you have seen. What do they demand of the person using them, and why might place matter?",
+   "answer": "Because the Dor sits in the Cognitive Realm, where location and meaning matter, it answers to forms tied to a land: its written characters, its movements, its carvings. That is why the arts differ from region to region, and why they weaken away from home.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wob.coppermind.net/events/36-arcanum-unbounded-chicago-signing/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0463",
+   "gate": {
+    "w24": "end",
+    "w25": "1"
+   },
+   "at": {
+    "work": "w25",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0451",
+   "kind": "magic",
+   "title": "A second chance for the lost",
+   "hint": "A closing conversation mentions a gift made to a soldier. Where did those presents come from?",
+   "nudge": "Ask what became of the wandering lights whose owners had died, once the city was whole again.",
+   "answer": "When Elantris is restored, seons that had gone mad recover their minds. Some whose masters died are left with no one to serve, and can join a new person. A seon outlives its owner: it is a lasting being of its own, not a tool made for one life.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0464",
+   "gate": {
+    "w24": "end",
+    "w25": "1"
+   },
+   "at": {
+    "work": "w25",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0452",
+   "kind": "magic",
+   "title": "Characters nobody invented",
+   "hint": "Someone watching a late night practice doubts a common assumption about where the letters came from.",
+   "nudge": "Listen to what Matisse senses behind the glowing lines. Does she think people made these shapes up?",
+   "answer": "Matisse feels a raw power behind the Aons and doubts that any scholar designed them: they seem as natural as the wind. Her instinct suggests the magic was discovered rather than built, which hints that something older gave this world its written language.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0465",
+   "gate": {
+    "w26": "2"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "2"
+   },
+   "approx": false,
+   "place": "p31",
+   "subject": "e0457",
+   "kind": "magic",
+   "title": "Rewriting what a thing has been",
+   "hint": "A prisoner counts the kinds of stone around her. Why would their histories matter so much?",
+   "nudge": "Think about what Shai must learn about a wall before she can change it, and what she needs to carve.",
+   "answer": "Forging uses a soulstamp, a carved seal, to rewrite an object's past so that it becomes what it might have been. The Forger must know the real history well. Reality here can be persuaded, if the new story is believable.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0466",
+   "gate": {
+    "w26": "2"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "2"
+   },
+   "approx": false,
+   "place": "p31",
+   "subject": "e0457",
+   "kind": "magic",
+   "title": "Stamps for a whole person",
+   "hint": "A small box appears, holding five things made for exactly one owner.",
+   "nudge": "Look at what Frava brings out to bargain with. What would each of these do to Shai if used?",
+   "answer": "Essence Marks are soulstamps tuned to one individual. Each rewrites that person's history, personality and soul for a while, giving them another life's skills. If a soul can be edited like an object, identity itself is something magic can work on.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0467",
+   "gate": {
+    "w26": "2"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "2"
+   },
+   "approx": false,
+   "place": "p31",
+   "subject": "e0458",
+   "kind": "magic",
+   "title": "The unForgeable metal",
+   "hint": "An escape plan has to get around one material that refuses to be anything else.",
+   "nudge": "Listen to Shai explain what is really behind the wall of her cell, and why the builders chose it.",
+   "answer": "Ralkalest is a metal that Forging cannot change, so it is used to hold Forgers. It is weak and soft, yet magic slides off it. When a material resists power like this, it is worth asking whether other worlds have found the same thing.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Aluminum",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "A metal that resists Forging",
+   "revisions": [
+    {
+     "id": "r0452",
+     "gate": {
+      "w26": "2",
+      "w01": "end",
+      "w06": "end"
+     },
+     "status": "It is aluminum",
+     "text": "Raboniel, on Roshar, uses the same word, ralkalest, for aluminum. The metal that stops a Forger is the one that troubles magic elsewhere: it is a rule that reaches across worlds, not a local quirk.",
+     "sources": [
+      {
+       "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Aluminum",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0468",
+   "gate": {
+    "w24": "end",
+    "w26": "2"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "2"
+   },
+   "approx": false,
+   "place": "p31",
+   "subject": "e0461",
+   "kind": "place",
+   "title": "A language from across the mountains",
+   "hint": "Sizing up an old official, the prisoner reaches for a comparison about something hard to read.",
+   "nudge": "Note which foreign tongue Shai names when she cannot work out what Gaotona is feeling. Have you met its country before?",
+   "answer": "Shai finds Gaotona as hard to read as a book in Svordish. Svordish is the language of Svorden, a nation from Elantris. This story takes place on the same world, far from Arelon, where magic took a very different form.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0469",
+   "gate": {
+    "w26": "12"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "12"
+   },
+   "approx": false,
+   "place": "p31",
+   "subject": "e0459",
+   "kind": "magic",
+   "title": "Three layers to everything",
+   "hint": "A skeptical old man asks what a design is copied from, and gets a lesson instead.",
+   "nudge": "Follow the lesson Shai gives Gaotona about where an object exists besides the place you can touch it.",
+   "answer": "Shai explains that everything exists in three Realms: the Physical (what you touch), the Cognitive (how a thing sees itself) and the Spiritual (its essence and its connections). Forging reaches past the surface. It is one of the clearest descriptions of how all this magic works.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/work/quotes/19161502-the-emperor-s-soul",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "A theory of three realms",
+   "revisions": [
+    {
+     "id": "r0453",
+     "gate": {
+      "w26": "12",
+      "w01": "end",
+      "w05": "120"
+     },
+     "status": "The same realms as Roshar",
+     "text": "These are the realms seen on Roshar. Shadesmar, the sea of beads, is the Cognitive Realm, and a perpendicularity joins all three. A scholar-thief on another world describes the structure that Radiants stumble into.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+       "via": "search",
+       "names_chapter": true
+      },
+      {
+       "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+       "via": "search",
+       "names_chapter": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0470",
+   "gate": {
+    "w24": "end",
+    "w26": "98"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "98"
+   },
+   "approx": false,
+   "place": "p31",
+   "subject": "e0460",
+   "kind": "person",
+   "title": "Red armor in the palace",
+   "hint": "While someone hurries through the palace, a visitor in very distinctive clothing is glimpsed.",
+   "nudge": "Watch the figures Shai passes on the night she leaves. Where have you seen that color of armor on a holy man?",
+   "answer": "A foreign priest in blood red armor is the mark of a gyorn, a high priest of Shu-Dereth from Fjorden. Hrathen held that rank in Elantris. The same church that pressed on Arelon is also reaching into this empire's court.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0472",
+   "gate": {
+    "w26": "2"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "2"
+   },
+   "approx": false,
+   "place": "p31",
+   "subject": "e0462",
+   "kind": "magic",
+   "title": "A door sealed with blood",
+   "hint": "Every morning a visitor comes to the prisoner for a small, unpleasant payment.",
+   "nudge": "Find out who keeps Shai from leaving her room once she starts work, and what he has to collect to do it.",
+   "answer": "A Bloodsealer marks her door using her own blood, so that it can hunt her if she flees. It must be renewed often. Forging is not the only art in this empire: the same world supports several kinds of magic with their own rules.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/the-emperors-soul-brandon-sanderson-excerpt/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0471",
+   "gate": {
+    "w26": "2",
+    "w01": "I-1"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "2"
+   },
+   "approx": false,
+   "place": "p31",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The Fool who betrayed her",
+   "hint": "Before we meet her, a partner ran off with the prize. Notice how little is said about him.",
+   "nudge": "Shai remembers how she was caught. Who did she trust, and what was his job at court?",
+   "answer": "Shai was betrayed by the Imperial Fool, who helped her and then left her to be caught. The author has said this jester is Hoid, the wanderer sought on Roshar, and published a cut scene showing him. Even here he had a hand in events.",
+   "class": "author",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-deleted-prologue-imperial-fool",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0450": [
+   {
+    "w": 3,
+    "any": [
+     "elantris"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "shaod"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "gods",
+     "godlike",
+     "divine"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "curse",
+     "cursed",
+     "fallen",
+     "broke"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "city"
+    ]
+   }
+  ],
+  "f0451": [
+   {
+    "w": 3,
+    "any": [
+     "galladon"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "kolo",
+     "sule"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "worldhopper",
+     "foreigner",
+     "another world",
+     "other world"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "purelake",
+     "fisherman",
+     "ishikk"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "accent",
+     "slang",
+     "speech",
+     "talks"
+    ]
+   }
+  ],
+  "f0452": [
+   {
+    "w": 3,
+    "any": [
+     "seon",
+     "seons",
+     "ien",
+     "ashe"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bound",
+     "bond",
+     "tied",
+     "passed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mad",
+     "insane",
+     "lose its mind",
+     "broken"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "light",
+     "ball",
+     "floating",
+     "orb"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "servant",
+     "companion",
+     "friend"
+    ]
+   }
+  ],
+  "f0453": [
+   {
+    "w": 3,
+    "any": [
+     "aondor",
+     "aon dor"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "aon",
+     "aons",
+     "runes",
+     "glyphs"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "draw",
+     "drawn",
+     "shapes",
+     "symbols"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dor"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "instruction",
+     "program",
+     "equation"
+    ]
+   }
+  ],
+  "f0454": [
+   {
+    "w": 3,
+    "any": [
+     "dor"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "jesker",
+     "duladen",
+     "duladel"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "overspirit",
+     "force",
+     "power source"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "religion",
+     "faith",
+     "mysteries"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "galladon",
+     "harmony",
+     "nature"
+    ]
+   }
+  ],
+  "f0455": [
+   {
+    "w": 3,
+    "any": [
+     "pool",
+     "lake"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dissolve",
+     "dissolves",
+     "melts",
+     "disappears"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hoed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mountain",
+     "mountains",
+     "hill"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "peace",
+     "death",
+     "release"
+    ]
+   }
+  ],
+  "f0456": [
+   {
+    "w": 3,
+    "any": [
+     "chasm",
+     "crack",
+     "rift",
+     "earthquake"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "map",
+     "landscape",
+     "geography",
+     "terrain"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "aon",
+     "aons",
+     "aondor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "missing line",
+     "extra line",
+     "new line"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "fix",
+     "repair",
+     "broke"
+    ]
+   }
+  ],
+  "f0457": [
+   {
+    "w": 3,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "beggar"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shipment",
+     "shipments",
+     "delivery",
+     "smuggle",
+     "weapons",
+     "crates"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sarene"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "disguise",
+     "wanderer",
+     "worldhopper"
+    ]
+   }
+  ],
+  "f0458": [
+   {
+    "w": 3,
+    "any": [
+     "distance",
+     "far away",
+     "far from",
+     "teod"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "weak",
+     "weaker",
+     "fade",
+     "fades"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "conduit",
+     "focus",
+     "amplify",
+     "amplifies"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "aon",
+     "aons",
+     "aondor"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "location",
+     "place",
+     "region"
+    ]
+   }
+  ],
+  "f0459": [
+   {
+    "w": 3,
+    "any": [
+     "dakhor"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "chayshan",
+     "chay shan"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bones",
+     "monks",
+     "martial art",
+     "dance"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "same source",
+     "other arts",
+     "shuden"
+    ]
+   }
+  ],
+  "f0460": [
+   {
+    "w": 3,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "skaze",
+     "dark seon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "postscript",
+     "extra scene",
+     "epilogue"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "become an elantrian",
+     "collect powers",
+     "gain power"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "pool",
+     "bandages"
+    ]
+   }
+  ],
+  "f0461": [
+   {
+    "w": 3,
+    "any": [
+     "devotion",
+     "dominion",
+     "aona",
+     "skai"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "odium",
+     "rayse"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shards",
+     "gods"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "splintered",
+     "killed",
+     "destroyed",
+     "dead"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dor",
+     "cognitive"
+    ]
+   }
+  ],
+  "f0462": [
+   {
+    "w": 3,
+    "any": [
+     "form",
+     "shape",
+     "shapes"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "language",
+     "writing",
+     "symbols"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "location",
+     "region",
+     "geography",
+     "land"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dor"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cognitive",
+     "different arts",
+     "rules"
+    ]
+   }
+  ],
+  "f0463": [
+   {
+    "w": 3,
+    "any": [
+     "seon",
+     "seons",
+     "aeo"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "master died",
+     "owner died",
+     "orphaned",
+     "no one to serve"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "recover",
+     "restored",
+     "healed",
+     "sane"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "new master",
+     "given",
+     "gift"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dashe",
+     "matisse"
+    ]
+   }
+  ],
+  "f0464": [
+   {
+    "w": 3,
+    "any": [
+     "matisse"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "natural",
+     "nature",
+     "primal",
+     "like the wind"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "not designed",
+     "not invented",
+     "discovered"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "aon",
+     "aons"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "power behind",
+     "scholars",
+     "language"
+    ]
+   }
+  ],
+  "f0465": [
+   {
+    "w": 3,
+    "any": [
+     "forging",
+     "forger",
+     "forgery"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "soulstamp",
+     "stamp",
+     "seal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "history",
+     "past",
+     "rewrite"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "believable",
+     "plausible",
+     "persuade"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "stone",
+     "object",
+     "transform"
+    ]
+   }
+  ],
+  "f0466": [
+   {
+    "w": 3,
+    "any": [
+     "essence mark",
+     "essence marks"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "five",
+     "box"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "soul",
+     "personality",
+     "identity"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "change herself",
+     "another life",
+     "new past",
+     "skills"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shai",
+     "stamp"
+    ]
+   }
+  ],
+  "f0467": [
+   {
+    "w": 3,
+    "any": [
+     "ralkalest",
+     "ralkalaest",
+     "unforgeable"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "metal",
+     "plate"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "resist",
+     "resists",
+     "cannot be changed",
+     "immune",
+     "block"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cell",
+     "prison",
+     "wall"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aluminum",
+     "aluminium"
+    ]
+   }
+  ],
+  "f0468": [
+   {
+    "w": 3,
+    "any": [
+     "svordish",
+     "svorden"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "language",
+     "book",
+     "tongue"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "same world",
+     "elantris"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hard to read",
+     "difficult to read"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "gaotona",
+     "connection"
+    ]
+   }
+  ],
+  "f0469": [
+   {
+    "w": 3,
+    "any": [
+     "three realms",
+     "realmatic"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "cognitive",
+     "spiritual"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "physical"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "essence",
+     "connections",
+     "how it views itself"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "lesson",
+     "gaotona",
+     "theory"
+    ]
+   }
+  ],
+  "f0470": [
+   {
+    "w": 3,
+    "any": [
+     "gyorn",
+     "derethi",
+     "shu-dereth",
+     "fjorden"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "red armor",
+     "red armour"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "priest"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hrathen"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "palace",
+     "ambassador",
+     "elantris"
+    ]
+   }
+  ],
+  "f0472": [
+   {
+    "w": 3,
+    "any": [
+     "bloodsealer",
+     "bloodseal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "blood"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "door",
+     "room"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "renew",
+     "every morning",
+     "daily"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hunt",
+     "guard",
+     "escape"
+    ]
+   }
+  ],
+  "f0471": [
+   {
+    "w": 3,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "imperial fool",
+     "fool",
+     "jester"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "betrayed",
+     "betray",
+     "caught"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "moon scepter",
+     "sceptre",
+     "theft"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shai",
+     "partner"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0400",
+   "a": "f0452",
+   "b": "f0141",
+   "gate": {
+    "w24": "16",
+    "w01": "end",
+    "w06": "115"
+   },
+   "title": "A light from here, caged there",
+   "hint": "Two glowing companions, very far apart. Compare what each one can do.",
+   "answer": "The being in Wit's cube is a seon, the same kind of creature as the loyal lights of Elantris. Someone has carried them to Roshar and uses them to pass messages.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-fifteen/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-16",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0401",
+   "a": "f0465",
+   "b": "f0441",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "42",
+    "w26": "end"
+   },
+   "title": "The same craft, far from home",
+   "hint": "A carved seal on one world, a sudden door on another.",
+   "answer": "Moonlight's soulstamps are Forging, the art Shai practises. A craft that depends on knowing an object's past has been carried to the Mistborn world and still works there.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0402",
+   "a": "f0450",
+   "b": "f0442",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "54",
+    "w24": "end",
+    "w26": "end"
+   },
+   "title": "Borrowing the glow",
+   "hint": "A city of fallen gods, and someone who puts that nature on like a coat.",
+   "answer": "Shay-I stamps her past so that she is an Elantrian, gaining the powers of the once godlike people of Elantris. Forging from one part of Sel borrows the gift of another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0403",
+   "a": "f0461",
+   "b": "f0006",
+   "gate": {
+    "w01": "end",
+    "w24": "end",
+    "w35": "end"
+   },
+   "title": "The danger in the letter",
+   "hint": "A warning written about one man, and a world that already paid.",
+   "answer": "The letter warns against Rayse, holder of Odium. He is the one who broke Devotion and Dominion, so the Dor is what was left behind where nobody stopped him.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Odium",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0404",
+   "a": "f0469",
+   "b": "f0107",
+   "gate": {
+    "w01": "end",
+    "w05": "120",
+    "w26": "12"
+   },
+   "title": "One map of reality",
+   "hint": "A lesson in a locked room, and a column of light on a battlefield.",
+   "answer": "Shai's three Realms are the same three that meet when Dalinar opens a perpendicularity. Scholars on very different worlds are studying one shared structure.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0405",
+   "a": "f0465",
+   "b": "f0351",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w22": "end",
+    "w26": "2"
+   },
+   "title": "Objects with something to say",
+   "hint": "A stubborn wall and a dying fire have more in common than you would think.",
+   "answer": "Kelsier can coax the spirit of a fire to burn again, and Shai persuades stone to have had another past. In both, an object has an inner self that answers to a convincing idea.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0406",
+   "a": "f0467",
+   "b": "f0377",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "end",
+    "w01": "end",
+    "w06": "end",
+    "w26": "2"
+   },
+   "title": "The metal that says no",
+   "hint": "One keeps a thief in her cell, the other gets past metal pushing gunfighters.",
+   "answer": "Ralkalest is aluminum. It blocks Forging on Sel just as it defeats Allomantic Pushes on Scadrial: one metal resisting magic on world after world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Aluminum",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0407",
+   "a": "f0455",
+   "b": "f0321",
+   "gate": {
+    "w14": "end",
+    "w15": "58",
+    "w22": "end",
+    "w24": "end"
+   },
+   "title": "Power that pools",
+   "hint": "Still liquid high above one city, and hidden beneath another.",
+   "answer": "The pool above Elantris and the Well of Ascension are both places where the power of a Shard (a godly force) has gathered physically. Such pools mark where gods have put down roots.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-seven/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0408",
+   "a": "f0460",
+   "b": "f0344",
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end",
+    "w24": "end"
+   },
+   "title": "He travels by pool",
+   "hint": "The same man, the same kind of exit.",
+   "answer": "Hoid leaves Elantris by dropping into its pool, and he crossed the pool on the Mistborn world too. These pools are roads for someone who knows how to use them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0409",
+   "a": "f0451",
+   "b": "f0004",
+   "gate": {
+    "w01": "I-1",
+    "w24": "1"
+   },
+   "title": "One of the three searchers",
+   "hint": "A grumbling foreigner by a lake has an old life somewhere else.",
+   "answer": "Among the three foreigners hunting Hoid through the Purelake is Galladon of Duladel. A friend from a fallen city is now working far from his own world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Way_of_Kings",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forum/blogs/entry/998-the-way-of-kings-interlude-i-1-i-2-i-3/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "addRevisions": {},
+ "tour": {
+  "13": "f0451",
+  "14": "f0455",
+  "15": "f0457",
+  "16": "f0460",
+  "19": "f0468",
+  "20": "f0469",
+  "21": "f0470"
+ }
+}

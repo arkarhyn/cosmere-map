@@ -198,3 +198,25 @@ Points for the second-agent check, by id.
 - w16 has a prologue; added (m2fix). The extra trailing-space name on e11 was removed (merge.mjs compares text and gate, so it was not needed).
 - f0346 home world of the assistant: supported by wiki-level sources; I could not confirm the novella states it. Left at end of w22.
 - Subjects e0302 and e0305 get their names only at the end of w16, so m2 facts under them show unnamed before that. Not changed (not m2 subjects).
+
+## Batch e1 (writer, 2026-12-27): points for the second-agent check
+- w26 positions are the day numbers as bare strings (to match the tour list), so the app will label them "Chapter N". Wanted "Day N": needs a label change in chronicle.js, or a renaming in data plus tour-map from values. Day list comes from a search excerpt of the Coppermind statistics page.
+- Sel appears as two places (p30 Elantris region, p31 Rose Empire), because a single place gate cannot say "either book".
+- Tour line 19: matched to the Svordish comparison in Day Two (the only foreign tongue in the excerpt read); the excerpt may not cover the whole chapter. Line 20: no source used "pagan"; matched to the Realms lesson, ch 12 from a Coppermind summary (one excerpt implied ch 2). Line 21: red priest armour, ch 98, search excerpt.
+- f0451: "sule" not mentioned (unsourced); check Galladon says "kolo" in ch 1.
+- f0455: gate 25 rests on the annotation (pool chapter) and a summary excerpt.
+- f0457: that the beggar is Hoid is a reader/wiki identification; the annotation names only the beggars.
+- f0460: added scene known only from second-hand summaries (guide site, forum excerpt).
+- f0464: an inference from one character's impression.
+- f0467 revision: the use of the same word on Roshar rests on a search excerpt; chapter of that use not found, gate is end of w06.
+- t0403: joins the letter to Odium's breaking of the two Shards; the letter itself was not shown to name them.
+- e0457 (Forging) kept apart from e0418 (another batch), which needs later books.
+
+## Batch e1, second-agent check (2026-12-27)
+- f0472 moved to Day Three (the Bloodsealer is not in the Day Two text); t0405 moved to Day Twelve.
+- f0460, f0461: removed names not shown at their gates; f0457 now says the beggar is named Hoid in the book.
+- t0403: the deaths of the two Vessels are named in a Way of Kings chapter 22 epigraph.
+- only: f0458, f0463, f0464, f0468, f0470, r0451 (no independent source found for the decisive detail).
+- f0459 (ChayShan and the Dor) and f0453 (what the book says by ch 19) rest on wiki-level or summary support.
+- r0450: that the collection essay names the skaze was not confirmed from the essay itself.
+- w26 day list: count (16) and days 2, 3, 12, 59, 85, 98 seen elsewhere; the other day numbers rest on the writer's source.

@@ -1234,21 +1234,106 @@
    "title": "Elantris",
    "series": "Elantris",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "epilogue"
+   ]
   },
   {
    "id": "w25",
    "title": "The Hope of Elantris",
    "series": "Elantris",
    "kind": "short",
-   "chapters": []
+   "chapters": [
+    "1"
+   ]
   },
   {
    "id": "w26",
    "title": "The Emperor's Soul",
    "series": "Elantris",
    "kind": "novella",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "2",
+    "3",
+    "5",
+    "12",
+    "17",
+    "30",
+    "42",
+    "58",
+    "59",
+    "70",
+    "76",
+    "85",
+    "97",
+    "98",
+    "epilogue"
+   ]
   },
   {
    "id": "w03",
@@ -1636,6 +1721,71 @@
    "hue": 280,
    "x": 1207,
    "y": -2005
+  },
+  {
+   "id": "p30",
+   "kind": "world",
+   "system": "y30",
+   "gate": {
+    "w24": "prologue"
+   },
+   "works": [
+    "w24",
+    "w25"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "Elantris's world"
+    },
+    {
+     "gate": {
+      "w24": "end",
+      "w35": "end"
+     },
+     "text": "Sel"
+    },
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "Sel"
+    }
+   ],
+   "hue": 150,
+   "x": 892,
+   "y": 2216
+  },
+  {
+   "id": "p31",
+   "kind": "region",
+   "system": "y30",
+   "gate": {
+    "w26": "2"
+   },
+   "works": [
+    "w26"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "The Rose Empire"
+    },
+    {
+     "gate": {
+      "w26": "2",
+      "w35": "end"
+     },
+     "text": "The Rose Empire, on Sel"
+    }
+   ],
+   "hue": 340,
+   "x": -2697,
+   "y": -1217
   }
  ],
  "sections": [
@@ -1660,6 +1810,18 @@
       "w03": "prologue"
      },
      "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "Powers and what fuels them"
     }
    ]
   },
@@ -1682,6 +1844,18 @@
     {
      "gate": {
       "w03": "prologue"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w26": "2"
      },
      "text": "Gods and higher powers"
     }
@@ -1715,6 +1889,18 @@
       "w03": "32"
      },
      "text": "Visitors between worlds"
+    },
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "People to watch"
     }
    ]
   },
@@ -1733,6 +1919,18 @@
       "w01": "45"
      },
      "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "Other realms"
     }
    ]
   },
@@ -1749,6 +1947,18 @@
     {
      "gate": {
       "w01": "I-4"
+     },
+     "text": "Peoples and their past"
+    },
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "Peoples and their past"
+    },
+    {
+     "gate": {
+      "w26": "2"
      },
      "text": "Peoples and their past"
     }
@@ -3202,6 +3412,165 @@
      "text": "Altered prophecy"
     }
    ]
+  },
+  {
+   "id": "e0450",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w24": "prologue"
+     },
+     "text": "The Elantrians"
+    }
+   ]
+  },
+  {
+   "id": "e0451",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w24": "16"
+     },
+     "text": "Seons"
+    }
+   ]
+  },
+  {
+   "id": "e0452",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w24": "19"
+     },
+     "text": "AonDor"
+    }
+   ]
+  },
+  {
+   "id": "e0453",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w24": "19"
+     },
+     "text": "The Dor"
+    }
+   ]
+  },
+  {
+   "id": "e0454",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w24": "25"
+     },
+     "text": "The pool in the mountains"
+    }
+   ]
+  },
+  {
+   "id": "e0455",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w24": "end",
+      "w35": "end"
+     },
+     "text": "Devotion and Dominion"
+    }
+   ]
+  },
+  {
+   "id": "e0456",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w24": "1"
+     },
+     "text": "A familiar way of talking"
+    }
+   ]
+  },
+  {
+   "id": "e0457",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "Forging"
+    }
+   ]
+  },
+  {
+   "id": "e0458",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w26": "2"
+     },
+     "text": "A metal Forging cannot touch"
+    }
+   ]
+  },
+  {
+   "id": "e0459",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w26": "12"
+     },
+     "text": "Three Realms"
+    }
+   ]
+  },
+  {
+   "id": "e0460",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w24": "end",
+      "w26": "98"
+     },
+     "text": "A priest far from home"
+    }
+   ]
+  },
+  {
+   "id": "e0461",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w24": "end",
+      "w26": "2"
+     },
+     "text": "One world, two stories"
+    }
+   ]
+  },
+  {
+   "id": "e0462",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w26": "3"
+     },
+     "text": "Bloodsealing"
+    }
+   ]
   }
  ],
  "systems": [
@@ -3232,6 +3601,17 @@
       "w35": "end"
      },
      "text": "The Scadrian system"
+    }
+   ]
+  },
+  {
+   "id": "y30",
+   "names": [
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "The Selish system"
     }
    ]
   }

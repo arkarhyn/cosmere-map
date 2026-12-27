@@ -1,0 +1,385 @@
+[
+ {
+  "id": "f0450",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+ },
+ {
+  "id": "f0451",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/everything-we-know-about-worldhoppers-on-roshar/"
+ },
+ {
+  "id": "f0452",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+ },
+ {
+  "id": "r0450",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Odium"
+ },
+ {
+  "id": "f0453",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://jayangeline.com/elantris-reod-magic-loss/"
+ },
+ {
+  "id": "f0454",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+ },
+ {
+  "id": "f0455",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+ },
+ {
+  "id": "r0451",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+  "only": true
+ },
+ {
+  "id": "f0456",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://jayangeline.com/elantris-reod-magic-loss/"
+ },
+ {
+  "id": "f0457",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/",
+  "set": {
+   "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name of the wanderer three strangers hunt in The Way of Kings. The author has said they are one person. He takes humble roles close to turning points, and here he has found his way to another world."
+  }
+ },
+ {
+  "id": "f0458",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+  "only": true,
+  "set": {
+   "answer": "Far from Arelon, Aons are only about as strong as they were before Elantris was restored. The city itself works like a giant conduit that focuses the Dor and feeds the land around it. Some magic in the Cosmere depends heavily on where you stand."
+  }
+ },
+ {
+  "id": "f0459",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/ChayShan"
+ },
+ {
+  "id": "f0460",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/",
+  "set": {
+   "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian. He has not. A dark floating sphere mocks him, and he leaves through the pool. He wanted this world's power, a sign that he tries to gain abilities from other worlds.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "hoid"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "dark sphere",
+      "floating sphere",
+      "mocks him"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "postscript",
+      "extra scene",
+      "epilogue"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "become an elantrian",
+      "collect powers",
+      "gain power"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "pool",
+      "bandages"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0461",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Hoid",
+  "set": {
+   "answer": "Two Shards (pieces of a single shattered god), Devotion and Dominion, settled on this world. Both were broken and their power was forced into the Cognitive Realm, the realm of minds. That crowded mass is the Dor. This world runs on the remains of murdered gods.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "devotion",
+      "dominion",
+      "aona",
+      "skai"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "shards",
+      "gods"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "splintered",
+      "killed",
+      "destroyed",
+      "dead"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "dor",
+      "cognitive"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0462",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/56841-au-spoilers-dissection-of-the-new-conetent/"
+ },
+ {
+  "id": "f0463",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+  "only": true
+ },
+ {
+  "id": "f0464",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+  "only": true
+ },
+ {
+  "id": "f0465",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://summarybook.net/the-emperors-soul-by-brandon-sanderson/"
+ },
+ {
+  "id": "f0466",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+ },
+ {
+  "id": "f0467",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Ralkalest"
+ },
+ {
+  "id": "r0452",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Ralkalest"
+ },
+ {
+  "id": "f0468",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+  "only": true
+ },
+ {
+  "id": "f0469",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+ },
+ {
+  "id": "r0453",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.whathappened.fyi/books/oathbringer/ending-explained"
+ },
+ {
+  "id": "f0470",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Emperor%27s_Soul",
+  "only": true
+ },
+ {
+  "id": "f0472",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.tor.com/2016/10/24/the-emperors-soul-brandon-sanderson-excerpt/",
+  "set": {
+   "gate": {
+    "w26": "3"
+   },
+   "at": {
+    "work": "w26",
+    "ch": "3"
+   },
+   "sources": [
+    {
+     "url": "https://www.tor.com/2016/10/24/the-emperors-soul-brandon-sanderson-excerpt/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0471",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "t0400",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/6214063-nathan/e7e1178e-d99d-4030-90c0-9d2a818f5cb8"
+ },
+ {
+  "id": "t0401",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Shay-I"
+ },
+ {
+  "id": "t0402",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Shay-I"
+ },
+ {
+  "id": "t0403",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_22",
+  "set": {
+   "answer": "The letter that warns of Rayse also reports two deaths, Aona and Skai: the holders of Devotion and Dominion. The Dor is what was left behind where nobody stopped him."
+  }
+ },
+ {
+  "id": "t0404",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.whathappened.fyi/books/oathbringer/ending-explained"
+ },
+ {
+  "id": "t0405",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w22": "end",
+    "w26": "12"
+   },
+   "answer": "Kelsier can coax the spirit of a fire to burn again, and Shai's craft persuades objects that they had another past. In both, an object has an inner self that answers to a convincing idea."
+  }
+ },
+ {
+  "id": "t0406",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Ralkalest"
+ },
+ {
+  "id": "t0407",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "t0408",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+ },
+ {
+  "id": "t0409",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/everything-we-know-about-worldhoppers-on-roshar/"
+ }
+]

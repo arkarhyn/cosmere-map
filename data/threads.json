@@ -1666,5 +1666,335 @@
    "gate": true,
    "url": "https://coppermind.net/wiki/Preservation"
   }
+ },
+ {
+  "id": "t0400",
+  "a": "f0452",
+  "b": "f0141",
+  "gate": {
+   "w24": "16",
+   "w01": "end",
+   "w06": "115"
+  },
+  "title": "A light from here, caged there",
+  "hint": "Two glowing companions, very far apart. Compare what each one can do.",
+  "answer": "The being in Wit's cube is a seon, the same kind of creature as the loyal lights of Elantris. Someone has carried them to Roshar and uses them to pass messages.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-fifteen/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-16",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/6214063-nathan/e7e1178e-d99d-4030-90c0-9d2a818f5cb8"
+  }
+ },
+ {
+  "id": "t0401",
+  "a": "f0465",
+  "b": "f0441",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "42",
+   "w26": "end"
+  },
+  "title": "The same craft, far from home",
+  "hint": "A carved seal on one world, a sudden door on another.",
+  "answer": "Moonlight's soulstamps are Forging, the art Shai practises. A craft that depends on knowing an object's past has been carried to the Mistborn world and still works there.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Shay-I"
+  }
+ },
+ {
+  "id": "t0402",
+  "a": "f0450",
+  "b": "f0442",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "54",
+   "w24": "end",
+   "w26": "end"
+  },
+  "title": "Borrowing the glow",
+  "hint": "A city of fallen gods, and someone who puts that nature on like a coat.",
+  "answer": "Shay-I stamps her past so that she is an Elantrian, gaining the powers of the once godlike people of Elantris. Forging from one part of Sel borrows the gift of another.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Shay-I"
+  }
+ },
+ {
+  "id": "t0403",
+  "a": "f0461",
+  "b": "f0006",
+  "gate": {
+   "w01": "end",
+   "w24": "end",
+   "w35": "end"
+  },
+  "title": "The danger in the letter",
+  "hint": "A warning written about one man, and a world that already paid.",
+  "answer": "The letter that warns of Rayse also reports two deaths, Aona and Skai: the holders of Devotion and Dominion. The Dor is what was left behind where nobody stopped him.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Odium",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_22"
+  }
+ },
+ {
+  "id": "t0404",
+  "a": "f0469",
+  "b": "f0107",
+  "gate": {
+   "w01": "end",
+   "w05": "120",
+   "w26": "12"
+  },
+  "title": "One map of reality",
+  "hint": "A lesson in a locked room, and a column of light on a battlefield.",
+  "answer": "Shai's three Realms are the same three that meet when Dalinar opens a perpendicularity. Scholars on very different worlds are studying one shared structure.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.whathappened.fyi/books/oathbringer/ending-explained"
+  }
+ },
+ {
+  "id": "t0405",
+  "a": "f0465",
+  "b": "f0351",
+  "gate": {
+   "w14": "end",
+   "w15": "end",
+   "w22": "end",
+   "w26": "12"
+  },
+  "title": "Objects with something to say",
+  "hint": "A stubborn wall and a dying fire have more in common than you would think.",
+  "answer": "Kelsier can coax the spirit of a fire to burn again, and Shai's craft persuades objects that they had another past. In both, an object has an inner self that answers to a convincing idea.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+  }
+ },
+ {
+  "id": "t0406",
+  "a": "f0467",
+  "b": "f0377",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "end",
+   "w01": "end",
+   "w06": "end",
+   "w26": "2"
+  },
+  "title": "The metal that says no",
+  "hint": "One keeps a thief in her cell, the other gets past metal pushing gunfighters.",
+  "answer": "Ralkalest is aluminum. It blocks Forging on Sel just as it defeats Allomantic Pushes on Scadrial: one metal resisting magic on world after world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Aluminum",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Ralkalest"
+  }
+ },
+ {
+  "id": "t0407",
+  "a": "f0455",
+  "b": "f0321",
+  "gate": {
+   "w14": "end",
+   "w15": "58",
+   "w22": "end",
+   "w24": "end"
+  },
+  "title": "Power that pools",
+  "hint": "Still liquid high above one city, and hidden beneath another.",
+  "answer": "The pool above Elantris and the Well of Ascension are both places where the power of a Shard (a godly force) has gathered physically. Such pools mark where gods have put down roots.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-seven/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+  }
+ },
+ {
+  "id": "t0408",
+  "a": "f0460",
+  "b": "f0344",
+  "gate": {
+   "w01": "I-1",
+   "w14": "end",
+   "w15": "end",
+   "w16": "end",
+   "w22": "end",
+   "w24": "end"
+  },
+  "title": "He travels by pool",
+  "hint": "The same man, the same kind of exit.",
+  "answer": "Hoid leaves Elantris by dropping into its pool, and he crossed the pool on the Mistborn world too. These pools are roads for someone who knows how to use them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "t0409",
+  "a": "f0451",
+  "b": "f0004",
+  "gate": {
+   "w01": "I-1",
+   "w24": "1"
+  },
+  "title": "One of the three searchers",
+  "hint": "A grumbling foreigner by a lake has an old life somewhere else.",
+  "answer": "Among the three foreigners hunting Hoid through the Purelake is Galladon of Duladel. A friend from a fallen city is now working far from his own world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Way_of_Kings",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.17thshard.com/forum/blogs/entry/998-the-way-of-kings-interlude-i-1-i-2-i-3/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/everything-we-know-about-worldhoppers-on-roshar/"
+  }
  }
 ]

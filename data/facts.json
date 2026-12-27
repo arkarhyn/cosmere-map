@@ -9906,5 +9906,1076 @@
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn"
   }
+ },
+ {
+  "id": "f0450",
+  "gate": {
+   "w24": "prologue"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "prologue"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0450",
+  "kind": "place",
+  "title": "The city of former gods",
+  "hint": "The very first page speaks of a place in the past tense. What did its people use to be?",
+  "nudge": "Read the opening lines. How did someone come to live there, and what changed ten years before the story?",
+  "answer": "Elantris was a shining city whose people had godlike powers. Anyone could be chosen by a sudden change called the Shaod. Ten years ago it failed: the city decayed and the change became a curse. On this world, great power was once handed to ordinary people, and then it broke.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Elantris",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1012,
+  "y": 2155,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "f0451",
+  "gate": {
+   "w24": "1",
+   "w01": "I-1"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "1"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0456",
+  "kind": "person",
+  "title": "A speech habit seen elsewhere",
+  "hint": "Your first guide inside the walls has a memorable way of checking that you follow him.",
+  "nudge": "Listen to how Galladon ends his sentences. Have you heard a grumpy traveller talk that way beside a lake?",
+  "answer": "Galladon's habit of saying \"kolo?\" comes from Duladel. In The Way of Kings, one of the three foreigners paying a fisherman to find Hoid is Galladon. People from this world can turn up on others, and some of them are searching for the same man.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Way_of_Kings",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-1",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.17thshard.com/forum/blogs/entry/998-the-way-of-kings-interlude-i-1-i-2-i-3/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 1175,
+  "y": 2078,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/everything-we-know-about-worldhoppers-on-roshar/"
+  }
+ },
+ {
+  "id": "f0452",
+  "gate": {
+   "w24": "16"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "16"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0451",
+  "kind": "magic",
+  "title": "Companions bound to a person",
+  "hint": "A memory of a floating friend opens a chapter, and tells you what such servants are.",
+  "nudge": "Think about Ien and Ashe. What ties one of these lights to a particular person, and what happens to it when that person changes?",
+  "answer": "Seons are thinking balls of light, each shaped around an Aon (a written character). One is bound to a person and can be passed to another. When its owner is taken by the Shaod, the seon loses its mind. A living thing here can be tied to a soul.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-16",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "status": "Loyal lights tied to people",
+  "revisions": [
+   {
+    "id": "r0450",
+    "gate": {
+     "w24": "end",
+     "w35": "end"
+    },
+    "status": "Splinters of a dead god",
+    "text": "Seons are Splinters, small living pieces, of Devotion, one of the two Shards (godly powers) that were broken on this world. The other Shard left its own counterparts, the skaze.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+      "via": "search",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/Splinter",
+      "via": "search",
+      "names_chapter": false
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://coppermind.net/wiki/Odium"
+    }
+   }
+  ],
+  "x": 840,
+  "y": 2341,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "f0453",
+  "gate": {
+   "w24": "19"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "19"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0452",
+  "kind": "magic",
+  "title": "Magic that must be drawn",
+  "hint": "A dream shows lines of light behaving the way they should have all along.",
+  "nudge": "Raoden remembers the days before the fall. What are the drawn characters actually reaching for, and why do their shapes need to be exact?",
+  "answer": "AonDor is magic drawn in the air as characters called Aons. The lines do not hold power themselves: they open a way for a force called the Dor, and the shape tells it what to do. It works like a precise instruction, and a flawed one fails.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-19",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Elantris",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 848,
+  "y": 2088,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://jayangeline.com/elantris-reod-magic-loss/"
+  }
+ },
+ {
+  "id": "f0454",
+  "gate": {
+   "w24": "19"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "19"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0453",
+  "kind": "magic",
+  "title": "A force behind a faith",
+  "hint": "A short word that is not one of the written characters keeps coming up. A man once mentioned it while upset.",
+  "nudge": "Recall what Galladon said on hearing news of his homeland, and what the old Duladen faith asks people to live in harmony with.",
+  "answer": "The Dor is a force pressing from beyond the world. Galladon's Duladen religion, Jesker, treats it as an overspirit that guides nature, while AonDor draws it through written shapes. One source of power can look like faith to one people and engineering to another.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-19",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1009,
+  "y": 2283,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "f0455",
+  "gate": {
+   "w24": "25"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "25"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0454",
+  "kind": "place",
+  "title": "A pool that offers peace",
+  "hint": "A guide who can barely speak leads the way uphill. Look at where the path ends.",
+  "nudge": "Follow Raoden, Galladon and Karata out of the city. What happens to a person placed into the still water?",
+  "answer": "Above the city lies a pool of strange liquid. A Hoed, an Elantrian lost to pain, is placed in it and dissolves away, released. Something far beyond ordinary water has gathered in this spot. Remember it: a pool that takes people is not a small thing.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-25",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Elantris",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "status": "An unexplained pool",
+  "revisions": [
+   {
+    "id": "r0451",
+    "gate": {
+     "w24": "end",
+     "w14": "end",
+     "w22": "end"
+    },
+    "status": "A doorway between realms",
+    "text": "This is a perpendicularity: a place where a god's power collects so thickly that it joins the physical world to the realm of minds. Like the pools on the Mistborn world, travellers can use it to move between worlds.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+      "via": "search",
+      "names_chapter": false
+     },
+     {
+      "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+      "via": "search",
+      "names_chapter": false
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "only": true
+    }
+   }
+  ],
+  "x": 760,
+  "y": 2244,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "f0456",
+  "gate": {
+   "w24": "49"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "49"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0452",
+  "kind": "magic",
+  "title": "The land is written into magic",
+  "hint": "A feature of the countryside that you have been reminded of again and again suddenly matters.",
+  "nudge": "Compare the basic shape inside every Aon with a map of Arelon. What happened to the ground ten years ago?",
+  "answer": "Each Aon is built on a picture of the land itself. When an earthquake split a great chasm across Arelon, the old shapes no longer matched, and the magic failed. Adding the chasm line repairs them. On this world, magic and geography are tied together.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-49-1",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Elantris",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 947,
+  "y": 2093,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://jayangeline.com/elantris-reod-magic-loss/"
+  }
+ },
+ {
+  "id": "f0457",
+  "gate": {
+   "w24": "58",
+   "w01": "I-1"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "58"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e11",
+  "kind": "person",
+  "title": "The beggar who carries shipments",
+  "hint": "Someone has to move the crates over the wall at night, and prefers not to be greeted.",
+  "nudge": "Look closely at the ragged people Sarene employs for her deliveries, and at the one who seems to be in charge.",
+  "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name of the wanderer three strangers hunt in The Way of Kings. The author has said they are one person. He takes humble roles close to turning points, and here he has found his way to another world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-58-2",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Hoid",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 747,
+  "y": 2495,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "f0458",
+  "gate": {
+   "w24": "62"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "62"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0452",
+  "kind": "magic",
+  "title": "Strength that fades with distance",
+  "hint": "Far from home near the end, a familiar trick comes out much weaker than expected.",
+  "nudge": "Watch what Raoden can do with his Aons in Teod compared with what he could do beside the city.",
+  "answer": "Far from Arelon, Aons are only about as strong as they were before Elantris was restored. The city itself works like a giant conduit that focuses the Dor and feeds the land around it. Some magic in the Cosmere depends heavily on where you stand.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/elantris-reread-chapter-sixty-two/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 776,
+  "y": 2146,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+   "only": true
+  }
+ },
+ {
+  "id": "f0459",
+  "gate": {
+   "w24": "end"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "60"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0453",
+  "kind": "magic",
+  "title": "Many arts, one source",
+  "hint": "Warriors with twisted bones are frighteningly hard to stop. Ask what feeds them, and what else it might feed.",
+  "nudge": "Set the monks of Dakhor beside Shuden's slow dance and Raoden's drawings. What could all three be doing?",
+  "answer": "Elantrians are not the only ones who reach the Dor. The Dakhor monks of Fjorden use it through changes to their own bodies, and the Jindoeese art of ChayShan hints at it through motion. One power can be shaped by very different cultures into very different arts.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/elantris-reread-chapter-sixty/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-61-2",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 781,
+  "y": 2412,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/ChayShan"
+  }
+ },
+ {
+  "id": "f0460",
+  "gate": {
+   "w24": "end",
+   "w01": "I-1"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p30",
+  "subject": "e11",
+  "kind": "person",
+  "title": "Hoid wants what Elantrians have",
+  "hint": "Some editions add a scene after the story closes. Someone bandaged is sitting quietly beside the water.",
+  "nudge": "In the anniversary edition, watch the man by the pool check his hands. What was he hoping for, and what taunts him?",
+  "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian. He has not. A dark floating sphere mocks him, and he leaves through the pool. He wanted this world's power, a sign that he tries to gain abilities from other worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.17thshard.com/forums/topic/46195-new-hoid-scene-ars-arcanum-elantris-10th-anniversary/",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 1206,
+  "y": 2238,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "f0461",
+  "gate": {
+   "w24": "end",
+   "w35": "end"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p30",
+  "subject": "e0455",
+  "kind": "shard",
+  "title": "Two gods pressed into one force",
+  "hint": "Ask where this world's power really comes from, and why nobody seems to be in charge of it.",
+  "nudge": "Put the book beside the collection essay on this world. What became of the two powers that once lived here?",
+  "answer": "Two Shards (pieces of a single shattered god), Devotion and Dominion, settled on this world. Both were broken and their power was forced into the Cognitive Realm, the realm of minds. That crowded mass is the Dor. This world runs on the remains of murdered gods.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Dominion",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://wob.coppermind.net/events/36-arcanum-unbounded-chicago-signing/",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 642,
+  "y": 2408,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Hoid"
+  }
+ },
+ {
+  "id": "f0462",
+  "gate": {
+   "w24": "end",
+   "w35": "end"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p30",
+  "subject": "e0453",
+  "kind": "magic",
+  "title": "Shapes are the key here",
+  "hint": "Writing, motion, carving: notice how often a precise form is what unlocks anything at all.",
+  "nudge": "List every art on this world you have seen. What do they demand of the person using them, and why might place matter?",
+  "answer": "Because the Dor sits in the Cognitive Realm, where location and meaning matter, it answers to forms tied to a land: its written characters, its movements, its carvings. That is why the arts differ from region to region, and why they weaken away from home.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://wob.coppermind.net/events/36-arcanum-unbounded-chicago-signing/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 952,
+  "y": 1907,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/forums/topic/56841-au-spoilers-dissection-of-the-new-conetent/"
+  }
+ },
+ {
+  "id": "f0463",
+  "gate": {
+   "w24": "end",
+   "w25": "1"
+  },
+  "at": {
+   "work": "w25",
+   "ch": "1"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0451",
+  "kind": "magic",
+  "title": "A second chance for the lost",
+  "hint": "A closing conversation mentions a gift made to a soldier. Where did those presents come from?",
+  "nudge": "Ask what became of the wandering lights whose owners had died, once the city was whole again.",
+  "answer": "When Elantris is restored, seons that had gone mad recover their minds. Some whose masters died are left with no one to serve, and can join a new person. A seon outlives its owner: it is a lasting being of its own, not a tool made for one life.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1052,
+  "y": 2487,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+   "only": true
+  }
+ },
+ {
+  "id": "f0464",
+  "gate": {
+   "w24": "end",
+   "w25": "1"
+  },
+  "at": {
+   "work": "w25",
+   "ch": "1"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0452",
+  "kind": "magic",
+  "title": "Characters nobody invented",
+  "hint": "Someone watching a late night practice doubts a common assumption about where the letters came from.",
+  "nudge": "Listen to what Matisse senses behind the glowing lines. Does she think people made these shapes up?",
+  "answer": "Matisse feels a raw power behind the Aons and doubts that any scholar designed them: they seem as natural as the wind. Her instinct suggests the magic was discovered rather than built, which hints that something older gave this world its written language.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 592,
+  "y": 2119,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+   "only": true
+  }
+ },
+ {
+  "id": "f0465",
+  "gate": {
+   "w26": "2"
+  },
+  "at": {
+   "work": "w26",
+   "ch": "2"
+  },
+  "approx": false,
+  "place": "p31",
+  "subject": "e0457",
+  "kind": "magic",
+  "title": "Rewriting what a thing has been",
+  "hint": "A prisoner counts the kinds of stone around her. Why would their histories matter so much?",
+  "nudge": "Think about what Shai must learn about a wall before she can change it, and what she needs to carve.",
+  "answer": "Forging uses a soulstamp, a carved seal, to rewrite an object's past so that it becomes what it might have been. The Forger must know the real history well. Reality here can be persuaded, if the new story is believable.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": -2564,
+  "y": -1196,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://summarybook.net/the-emperors-soul-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "f0466",
+  "gate": {
+   "w26": "2"
+  },
+  "at": {
+   "work": "w26",
+   "ch": "2"
+  },
+  "approx": false,
+  "place": "p31",
+  "subject": "e0457",
+  "kind": "magic",
+  "title": "Stamps for a whole person",
+  "hint": "A small box appears, holding five things made for exactly one owner.",
+  "nudge": "Look at what Frava brings out to bargain with. What would each of these do to Shai if used?",
+  "answer": "Essence Marks are soulstamps tuned to one individual. Each rewrites that person's history, personality and soul for a while, giving them another life's skills. If a soul can be edited like an object, identity itself is something magic can work on.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": -2811,
+  "y": -1144,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+  }
+ },
+ {
+  "id": "f0467",
+  "gate": {
+   "w26": "2"
+  },
+  "at": {
+   "work": "w26",
+   "ch": "2"
+  },
+  "approx": false,
+  "place": "p31",
+  "subject": "e0458",
+  "kind": "magic",
+  "title": "The unForgeable metal",
+  "hint": "An escape plan has to get around one material that refuses to be anything else.",
+  "nudge": "Listen to Shai explain what is really behind the wall of her cell, and why the builders chose it.",
+  "answer": "Ralkalest is a metal that Forging cannot change, so it is used to hold Forgers. It is weak and soft, yet magic slides off it. When a material resists power like this, it is worth asking whether other worlds have found the same thing.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Aluminum",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "status": "A metal that resists Forging",
+  "revisions": [
+   {
+    "id": "r0452",
+    "gate": {
+     "w26": "2",
+     "w01": "end",
+     "w06": "end"
+    },
+    "status": "It is aluminum",
+    "text": "Raboniel, on Roshar, uses the same word, ralkalest, for aluminum. The metal that stops a Forger is the one that troubles magic elsewhere: it is a rule that reaches across worlds, not a local quirk.",
+    "sources": [
+     {
+      "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+      "via": "fetched",
+      "names_chapter": true
+     },
+     {
+      "url": "https://coppermind.net/wiki/Aluminum",
+      "via": "search",
+      "names_chapter": false
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://coppermind.net/wiki/Ralkalest"
+    }
+   }
+  ],
+  "x": -2660,
+  "y": -1347,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Ralkalest"
+  }
+ },
+ {
+  "id": "f0468",
+  "gate": {
+   "w24": "end",
+   "w26": "2"
+  },
+  "at": {
+   "work": "w26",
+   "ch": "2"
+  },
+  "approx": false,
+  "place": "p31",
+  "subject": "e0461",
+  "kind": "place",
+  "title": "A language from across the mountains",
+  "hint": "Sizing up an old official, the prisoner reaches for a comparison about something hard to read.",
+  "nudge": "Note which foreign tongue Shai names when she cannot work out what Gaotona is feeling. Have you met its country before?",
+  "answer": "Shai finds Gaotona as hard to read as a book in Svordish. Svordish is the language of Svorden, a nation from Elantris. This story takes place on the same world, far from Arelon, where magic took a very different form.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Elantris",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": -2389,
+  "y": -1152,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+   "only": true
+  }
+ },
+ {
+  "id": "f0469",
+  "gate": {
+   "w26": "12"
+  },
+  "at": {
+   "work": "w26",
+   "ch": "12"
+  },
+  "approx": false,
+  "place": "p31",
+  "subject": "e0459",
+  "kind": "magic",
+  "title": "Three layers to everything",
+  "hint": "A skeptical old man asks what a design is copied from, and gets a lesson instead.",
+  "nudge": "Follow the lesson Shai gives Gaotona about where an object exists besides the place you can touch it.",
+  "answer": "Shai explains that everything exists in three Realms: the Physical (what you touch), the Cognitive (how a thing sees itself) and the Spiritual (its essence and its connections). Forging reaches past the surface. It is one of the clearest descriptions of how all this magic works.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.goodreads.com/work/quotes/19161502-the-emperor-s-soul",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "status": "A theory of three realms",
+  "revisions": [
+   {
+    "id": "r0453",
+    "gate": {
+     "w26": "12",
+     "w01": "end",
+     "w05": "120"
+    },
+    "status": "The same realms as Roshar",
+    "text": "These are the realms seen on Roshar. Shadesmar, the sea of beads, is the Cognitive Realm, and a perpendicularity joins all three. A scholar-thief on another world describes the structure that Radiants stumble into.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+      "via": "search",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://www.whathappened.fyi/books/oathbringer/ending-explained"
+    }
+   }
+  ],
+  "x": -2641,
+  "y": -1094,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+  }
+ },
+ {
+  "id": "f0470",
+  "gate": {
+   "w24": "end",
+   "w26": "98"
+  },
+  "at": {
+   "work": "w26",
+   "ch": "98"
+  },
+  "approx": false,
+  "place": "p31",
+  "subject": "e0460",
+  "kind": "person",
+  "title": "Red armor in the palace",
+  "hint": "While someone hurries through the palace, a visitor in very distinctive clothing is glimpsed.",
+  "nudge": "Watch the figures Shai passes on the night she leaves. Where have you seen that color of armor on a holy man?",
+  "answer": "A foreign priest in blood red armor is the mark of a gyorn, a high priest of Shu-Dereth from Fjorden. Hrathen held that rank in Elantris. The same church that pressed on Arelon is also reaching into this empire's court.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": -2439,
+  "y": -1036,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:The_Emperor%27s_Soul",
+   "only": true
+  }
+ },
+ {
+  "id": "f0472",
+  "gate": {
+   "w26": "3"
+  },
+  "at": {
+   "work": "w26",
+   "ch": "3"
+  },
+  "approx": false,
+  "place": "p31",
+  "subject": "e0462",
+  "kind": "magic",
+  "title": "A door sealed with blood",
+  "hint": "Every morning a visitor comes to the prisoner for a small, unpleasant payment.",
+  "nudge": "Find out who keeps Shai from leaving her room once she starts work, and what he has to collect to do it.",
+  "answer": "A Bloodsealer marks her door using her own blood, so that it can hunt her if she flees. It must be renewed often. Forging is not the only art in this empire: the same world supports several kinds of magic with their own rules.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.tor.com/2016/10/24/the-emperors-soul-brandon-sanderson-excerpt/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": -2789,
+  "y": -1316,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.tor.com/2016/10/24/the-emperors-soul-brandon-sanderson-excerpt/"
+  }
+ },
+ {
+  "id": "f0471",
+  "gate": {
+   "w26": "2",
+   "w01": "I-1"
+  },
+  "at": {
+   "work": "w26",
+   "ch": "2"
+  },
+  "approx": false,
+  "place": "p31",
+  "subject": "e11",
+  "kind": "person",
+  "title": "The Fool who betrayed her",
+  "hint": "Before we meet her, a partner ran off with the prize. Notice how little is said about him.",
+  "nudge": "Shai remembers how she was caught. Who did she trust, and what was his job at court?",
+  "answer": "Shai was betrayed by the Imperial Fool, who helped her and then left her to be caught. The author has said this jester is Hoid, the wanderer sought on Roshar, and published a cut scene showing him. Even here he had a hand in events.",
+  "class": "author",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-deleted-prologue-imperial-fool",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": -3010,
+  "y": -1181,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+  }
  }
 ]

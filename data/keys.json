@@ -8192,5 +8192,928 @@
     "balance"
    ]
   }
+ ],
+ "f0450": [
+  {
+   "w": 3,
+   "any": [
+    "elantris"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "shaod"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "gods",
+    "godlike",
+    "divine"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "curse",
+    "cursed",
+    "fallen",
+    "broke"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "city"
+   ]
+  }
+ ],
+ "f0451": [
+  {
+   "w": 3,
+   "any": [
+    "galladon"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "kolo",
+    "sule"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "worldhopper",
+    "foreigner",
+    "another world",
+    "other world"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "purelake",
+    "fisherman",
+    "ishikk"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "accent",
+    "slang",
+    "speech",
+    "talks"
+   ]
+  }
+ ],
+ "f0452": [
+  {
+   "w": 3,
+   "any": [
+    "seon",
+    "seons",
+    "ien",
+    "ashe"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "bound",
+    "bond",
+    "tied",
+    "passed"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "mad",
+    "insane",
+    "lose its mind",
+    "broken"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "light",
+    "ball",
+    "floating",
+    "orb"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "servant",
+    "companion",
+    "friend"
+   ]
+  }
+ ],
+ "f0453": [
+  {
+   "w": 3,
+   "any": [
+    "aondor",
+    "aon dor"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "aon",
+    "aons",
+    "runes",
+    "glyphs"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "draw",
+    "drawn",
+    "shapes",
+    "symbols"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dor"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "instruction",
+    "program",
+    "equation"
+   ]
+  }
+ ],
+ "f0454": [
+  {
+   "w": 3,
+   "any": [
+    "dor"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "jesker",
+    "duladen",
+    "duladel"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "overspirit",
+    "force",
+    "power source"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "religion",
+    "faith",
+    "mysteries"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "galladon",
+    "harmony",
+    "nature"
+   ]
+  }
+ ],
+ "f0455": [
+  {
+   "w": 3,
+   "any": [
+    "pool",
+    "lake"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dissolve",
+    "dissolves",
+    "melts",
+    "disappears"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hoed"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "mountain",
+    "mountains",
+    "hill"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "peace",
+    "death",
+    "release"
+   ]
+  }
+ ],
+ "f0456": [
+  {
+   "w": 3,
+   "any": [
+    "chasm",
+    "crack",
+    "rift",
+    "earthquake"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "map",
+    "landscape",
+    "geography",
+    "terrain"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "aon",
+    "aons",
+    "aondor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "missing line",
+    "extra line",
+    "new line"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "fix",
+    "repair",
+    "broke"
+   ]
+  }
+ ],
+ "f0457": [
+  {
+   "w": 3,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "beggar"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shipment",
+    "shipments",
+    "delivery",
+    "smuggle",
+    "weapons",
+    "crates"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "sarene"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "disguise",
+    "wanderer",
+    "worldhopper"
+   ]
+  }
+ ],
+ "f0458": [
+  {
+   "w": 3,
+   "any": [
+    "distance",
+    "far away",
+    "far from",
+    "teod"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "weak",
+    "weaker",
+    "fade",
+    "fades"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "conduit",
+    "focus",
+    "amplify",
+    "amplifies"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "aon",
+    "aons",
+    "aondor"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "location",
+    "place",
+    "region"
+   ]
+  }
+ ],
+ "f0459": [
+  {
+   "w": 3,
+   "any": [
+    "dakhor"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "chayshan",
+    "chay shan"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "bones",
+    "monks",
+    "martial art",
+    "dance"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "same source",
+    "other arts",
+    "shuden"
+   ]
+  }
+ ],
+ "f0460": [
+  {
+   "w": 3,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dark sphere",
+    "floating sphere",
+    "mocks him"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "postscript",
+    "extra scene",
+    "epilogue"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "become an elantrian",
+    "collect powers",
+    "gain power"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "pool",
+    "bandages"
+   ]
+  }
+ ],
+ "f0461": [
+  {
+   "w": 3,
+   "any": [
+    "devotion",
+    "dominion",
+    "aona",
+    "skai"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shards",
+    "gods"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "splintered",
+    "killed",
+    "destroyed",
+    "dead"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dor",
+    "cognitive"
+   ]
+  }
+ ],
+ "f0462": [
+  {
+   "w": 3,
+   "any": [
+    "form",
+    "shape",
+    "shapes"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "language",
+    "writing",
+    "symbols"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "location",
+    "region",
+    "geography",
+    "land"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dor"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "cognitive",
+    "different arts",
+    "rules"
+   ]
+  }
+ ],
+ "f0463": [
+  {
+   "w": 3,
+   "any": [
+    "seon",
+    "seons",
+    "aeo"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "master died",
+    "owner died",
+    "orphaned",
+    "no one to serve"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "recover",
+    "restored",
+    "healed",
+    "sane"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "new master",
+    "given",
+    "gift"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dashe",
+    "matisse"
+   ]
+  }
+ ],
+ "f0464": [
+  {
+   "w": 3,
+   "any": [
+    "matisse"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "natural",
+    "nature",
+    "primal",
+    "like the wind"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "not designed",
+    "not invented",
+    "discovered"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "aon",
+    "aons"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "power behind",
+    "scholars",
+    "language"
+   ]
+  }
+ ],
+ "f0465": [
+  {
+   "w": 3,
+   "any": [
+    "forging",
+    "forger",
+    "forgery"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "soulstamp",
+    "stamp",
+    "seal"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "history",
+    "past",
+    "rewrite"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "believable",
+    "plausible",
+    "persuade"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "stone",
+    "object",
+    "transform"
+   ]
+  }
+ ],
+ "f0466": [
+  {
+   "w": 3,
+   "any": [
+    "essence mark",
+    "essence marks"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "five",
+    "box"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "soul",
+    "personality",
+    "identity"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "change herself",
+    "another life",
+    "new past",
+    "skills"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "shai",
+    "stamp"
+   ]
+  }
+ ],
+ "f0467": [
+  {
+   "w": 3,
+   "any": [
+    "ralkalest",
+    "ralkalaest",
+    "unforgeable"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "metal",
+    "plate"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "resist",
+    "resists",
+    "cannot be changed",
+    "immune",
+    "block"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "cell",
+    "prison",
+    "wall"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "aluminum",
+    "aluminium"
+   ]
+  }
+ ],
+ "f0468": [
+  {
+   "w": 3,
+   "any": [
+    "svordish",
+    "svorden"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "language",
+    "book",
+    "tongue"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "same world",
+    "elantris"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hard to read",
+    "difficult to read"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "gaotona",
+    "connection"
+   ]
+  }
+ ],
+ "f0469": [
+  {
+   "w": 3,
+   "any": [
+    "three realms",
+    "realmatic"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "cognitive",
+    "spiritual"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "physical"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "essence",
+    "connections",
+    "how it views itself"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "lesson",
+    "gaotona",
+    "theory"
+   ]
+  }
+ ],
+ "f0470": [
+  {
+   "w": 3,
+   "any": [
+    "gyorn",
+    "derethi",
+    "shu-dereth",
+    "fjorden"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "red armor",
+    "red armour"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "priest"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hrathen"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "palace",
+    "ambassador",
+    "elantris"
+   ]
+  }
+ ],
+ "f0472": [
+  {
+   "w": 3,
+   "any": [
+    "bloodsealer",
+    "bloodseal"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "blood"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "door",
+    "room"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "renew",
+    "every morning",
+    "daily"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "hunt",
+    "guard",
+    "escape"
+   ]
+  }
+ ],
+ "f0471": [
+  {
+   "w": 3,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "imperial fool",
+    "fool",
+    "jester"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "betrayed",
+    "betray",
+    "caught"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "moon scepter",
+    "sceptre",
+    "theft"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "shai",
+    "partner"
+   ]
+  }
  ]
 }
