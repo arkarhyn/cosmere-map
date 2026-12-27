@@ -1,0 +1,49 @@
+[
+ {
+  "id": "f0002",
+  "keep": true,
+  "set": {
+   "answer": "Stormlight is power stored in gems. A trained person can draw it in and bend how things fall or stick. It leaks away quickly, so more is always needed. Here magic runs on a fuel you can hold and spend."
+  }
+ },
+ {
+  "id": "f0008",
+  "keep": true,
+  "set": {
+   "answer": "A vast voice in the storm speaks to Kaladin, calls him a child of Tanavast and of Honor, and says the Oathpact was shattered. The Oathpact is an old pledge made by the Heralds. So the storm has a mind behind it, one that knows very old things."
+  }
+ },
+ {
+  "id": "f0015",
+  "keep": true,
+  "set": {
+   "answer": "Zahel is woken simply by someone drawing near, much like the life sense of people holding Breath (a life force used in magic) in Warbreaker. The clues strongly suggest he is Vasher from that book. If so, a person has moved from one world to another and kept his power."
+  }
+ },
+ {
+  "id": "f0569",
+  "keep": true,
+  "set": {
+   "answer": "The news behind the painting is that the star over Nikaro's city is really a planet. Scientists plan to launch a pair of hion lines, the city's lines of glowing power, an enormous distance, and travel there in a special vessel. So the power that lights homes here may also carry people between worlds."
+  }
+ },
+ {
+  "id": "r0580",
+  "keep": true,
+  "set": {
+   "text": "Far in the future, Scadrians, people from a distant world, keep a jar of Dor on another planet. The Dor is the power behind the magic of the world of Elantris. By then, at least some Investiture (magical power) can be carried between worlds."
+  }
+ },
+ {
+  "id": "f0731",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w18": "5"
+   }
+  }
+ }
+]

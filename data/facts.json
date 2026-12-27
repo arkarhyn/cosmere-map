@@ -102,7 +102,7 @@
   "title": "Light that can be breathed in",
   "hint": "Watch what happens to the lamps as a man in white moves down a hallway.",
   "nudge": "Follow the assassin in the opening fight. Where does his strength come from, and what does it do for his injuries?",
-  "answer": "Stormlight is power stored in gems. A trained person can draw it in, bend how things fall or stick, and even heal. It leaks away quickly, so more is always needed. Here magic runs on a fuel you can hold and spend.",
+  "answer": "Stormlight is power stored in gems. A trained person can draw it in and bend how things fall or stick. It leaks away quickly, so more is always needed. Here magic runs on a fuel you can hold and spend.",
   "class": "book",
   "sources": [
    {
@@ -443,7 +443,7 @@
   "title": "A voice that names a lineage",
   "hint": "High up in a storm, far from his own body, a man hears someone speak to him.",
   "nudge": "Kaladin rides the storm across the land. Listen to what the booming voice calls him, and what it says is broken.",
-  "answer": "A vast voice in the storm speaks to Kaladin, calls him a child of Tanavast and of Honor, and speaks of a broken Oathpact. The storm has a mind behind it, and these names point at whoever stood above the Heralds.",
+  "answer": "A vast voice in the storm speaks to Kaladin, calls him a child of Tanavast and of Honor, and says the Oathpact was shattered. The Oathpact is an old pledge made by the Heralds. So the storm has a mind behind it, one that knows very old things.",
   "class": "book",
   "sources": [
    {
@@ -838,7 +838,7 @@
   "title": "A swordmaster with a borrowed talent",
   "hint": "Someone wakes before the knock comes, already aware that a visitor is at his door.",
   "nudge": "Look at the interlude told by the grumpy sword teacher. How does he know someone is there? Where have you met that sense?",
-  "answer": "Zahel senses nearby life, just as people holding Breath do in Warbreaker. The clues strongly suggest he is Vasher from that book. If so, a person has moved from one world to another and kept his power.",
+  "answer": "Zahel is woken simply by someone drawing near, much like the life sense of people holding Breath (a life force used in magic) in Warbreaker. The clues strongly suggest he is Vasher from that book. If so, a person has moved from one world to another and kept his power.",
   "class": "book",
   "sources": [
    {
@@ -1182,7 +1182,7 @@
      "w08": "125"
     },
     "status": "Holds part of Tanavast",
-    "text": "The Stormfather carries a portion of the soul and memories of Tanavast, who once held Honor. When the power turned away from Tanavast, that remnant went into the Stormfather.",
+    "text": "The Stormfather carries a portion of the soul and memories of Tanavast, who once held Honor. After the power turned away from Tanavast, that remnant went into the Stormfather.",
     "sources": [
      {
       "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
@@ -1414,7 +1414,7 @@
   "title": "A storyteller with a familiar name",
   "hint": "A queen with questions about the past is introduced to an old man whose pockets are full of odds and ends.",
   "nudge": "Watch the history lesson in the arena. What is the teller's name, and where else have you heard it?",
-  "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. That name turning up in two unconnected worlds, here on a teller of stories who knows history, is a curious thread.",
+  "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. That name turning up in two different worlds, here on a teller of stories who knows history, is a curious thread.",
   "class": "book",
   "sources": [
    {
@@ -1586,8 +1586,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-fifteen/",
-   "only": true
+   "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-128-summary"
   },
   "revisions": [
    {
@@ -1719,7 +1718,7 @@
      "w24": "end"
     },
     "status": "Far later, bottled power travels",
-    "text": "Far in the future, Scadrians, people from a distant world, keep a jar of Dor on another planet. Dor is purified power from the world of Elantris. By then, at least some Investiture (magical power) can be carried between worlds.",
+    "text": "Far in the future, Scadrians, people from a distant world, keep a jar of Dor on another planet. The Dor is the power behind the magic of the world of Elantris. By then, at least some Investiture (magical power) can be carried between worlds.",
     "sources": [
      {
       "url": "https://www.17thshard.com/forums/topic/165702-investiture-on-the-research-ship/",
@@ -2039,11 +2038,11 @@
   "id": "f0155",
   "gate": {
    "w01": "end",
-   "w06": "42"
+   "w06": "69"
   },
   "at": {
    "work": "w06",
-   "ch": "42"
+   "ch": "69"
   },
   "approx": false,
   "place": "p01",
@@ -2686,7 +2685,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.whathappened.fyi/books/wind-and-truth"
+   "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-104-summary"
   },
   "x": 113,
   "revisions": [
@@ -2744,7 +2743,7 @@
   "title": "A power can reject its holder",
   "hint": "In Wind and Truth, the last of Honor's memories shows how Tanavast falls. Watch closely for what brings it about.",
   "nudge": "Watch how Tanavast behaves near the end, and whether those actions fit the name of the power Tanavast holds.",
-  "answer": "The power of Honor rejects Tanavast, the person who held it, and so Tanavast falls. Honor is a Shard, one of the pieces of godhood. So holding a god's power is not the same as owning it.",
+  "answer": "The power of Honor rejects Tanavast, the person who held it. Honor is a Shard, one of the pieces of godhood. So holding a god's power is not the same as owning it: the power itself can turn its holder away.",
   "class": "book",
   "sources": [
    {
@@ -3264,7 +3263,7 @@
   "title": "A captain on a hunt",
   "hint": "In Oathbringer, a guard captain in Kholinar carries an unusual sword. Watch this captain's sword practice and ask where it was learned.",
   "nudge": "Watch how Azure practises the sword, and what Azure says about the reason for this journey.",
-  "answer": "Azure appears to be Vivenna from Warbreaker, who came to Roshar hunting for Zahel, Adolin's sword teacher. Azure fights in Zahel's style and calls Zahel an old friend, and Zahel seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business.",
+  "answer": "Azure appears to be Vivenna from Warbreaker, who came to Roshar hunting for Zahel, Adolin's sword teacher. Azure calls Zahel an old friend, and Zahel seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business.",
   "class": "book",
   "sources": [
    {
@@ -5655,7 +5654,7 @@
   "title": "A device for claiming godhood",
   "hint": "On their journey, the elders of the Ire guard a satchel closely. Think about why its contents matter so much.",
   "nudge": "A thief has his eye on that satchel. Work out what the elders could not manage without the thing inside.",
-  "answer": "The Ire, a group of outsiders, built an orb that supplies Connection, a spiritual tie, to a god's power. With it, someone who lacks that tie can take the power up. Kelsier steals the orb and uses it to take up the power of Preservation, one of this world's two gods. So who may hold a god's power depends on ties that can be engineered.",
+  "answer": "The Ire, a group of outsiders, hold an orb that supplies Connection, a spiritual tie, to a god's power. With it, someone who lacks that tie can take the power up. Kelsier steals the orb and uses it to take up the power of Preservation, one of this world's two gods. So who may hold a god's power depends on ties that can be engineered.",
   "class": "book",
   "sources": [
    {
@@ -5787,7 +5786,7 @@
   "title": "A teacher who knows too much",
   "hint": "In The Eleventh Metal, pay close attention to Gemmel's odd habits while he trains Kelsier.",
   "nudge": "Gemmel knows things nobody seems to have told him. Compare that with troubled minds in the first Mistborn trilogy.",
-  "answer": "Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel talks to himself and knows things about Kelsier's past that are hard to explain otherwise. So a hero's teacher may have been serving a god all along, and a troubled mind may be how that god reaches in.",
+  "answer": "Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel talks to himself and knows things about Kelsier's past that are hard to explain otherwise. So a hero's teacher may have been serving a god all along.",
   "class": "book",
   "sources": [
    {
@@ -8642,7 +8641,7 @@
   "title": "Ships travel between the worlds",
   "hint": "When the Sorceress loses the final quarrel and must leave, watch closely. What happens to her tower?",
   "nudge": "After the standoff she is ordered off the world. Think about what her home had been all along.",
-  "answer": "The Sorceress leaves the planet inside her tower, which turns out to be a spaceship. Some people in this universe can simply fly between worlds in machines, with no magic doorway required. That changes who can reach whom.",
+  "answer": "The Sorceress leaves the planet inside her tower, which turns out to be a spaceship. Some people in this universe can simply fly between worlds in machines. That changes who can reach whom.",
   "class": "book",
   "sources": [
    {
@@ -8743,13 +8742,13 @@
  {
   "id": "f0565",
   "gate": {
-   "w29": "21"
+   "w29": "end"
   },
   "at": {
    "work": "w29",
    "ch": "21"
   },
-  "approx": false,
+  "approx": true,
   "place": "p46",
   "subject": "e0554",
   "kind": "magic",
@@ -8824,7 +8823,7 @@
   "title": "Riding light to a neighbouring world",
   "hint": "On a night round, Nikaro stops over an unfinished painting. What news inspired it?",
   "nudge": "Read what the painting shows, what telescopes have revealed about it, and how scientists mean to get there.",
-  "answer": "The news behind the painting is that the star over Nikaro's city is really a planet, probably with people on it. Scientists plan to launch a pair of hion lines, the city's lines of glowing power, an enormous distance, and travel there in a special vessel. So the power that lights homes here may also carry people between worlds.",
+  "answer": "The news behind the painting is that the star over Nikaro's city is really a planet. Scientists plan to launch a pair of hion lines, the city's lines of glowing power, an enormous distance, and travel there in a special vessel. So the power that lights homes here may also carry people between worlds.",
   "class": "book",
   "sources": [
    {
@@ -9009,7 +9008,7 @@
   "title": "Settlers whose dead may linger",
   "hint": "Zeal, Rebeke and their neighbours carry names that sound like virtues. What does Nomad make of that custom?",
   "nudge": "As Nomad and Aux fly toward the second city, listen to their talk of names, clothes and the dead.",
-  "answer": "The settlers are an offshoot of a culture from another world, one that Nomad knows, and virtue names are one of its customs. Nomad recalls that its people can rise after death as shades, restless spirits without memories, and wonders whether these settlers' dead do too. So peoples move between worlds and take their customs along.",
+  "answer": "The settlers are an offshoot of a culture from another world, one that Nomad knows, and virtue names are one of its customs. Nomad recalls that its people can rise after death as restless spirits called shades, and wonders whether these settlers' dead do too. So peoples move between worlds and take their customs along.",
   "class": "book",
   "sources": [
    {
@@ -9121,10 +9120,10 @@
   "place": "p52",
   "subject": "e0153",
   "kind": "magic",
-  "title": "The price of carrying a Command",
+  "title": "A Command casts a long shadow",
   "hint": "Nomad cannot strike anyone, and his old master accepts some of the blame. For what, exactly?",
   "nudge": "In the rainy conversation, follow what Wit and Nomad say about their shared past.",
-  "answer": "Nomad once held a Dawnshard, one of the primal Commands tied to the making of all things, which Wit gave him. Nomad has since given it up, yet it left him with a Torment, a curse that stops him doing harm, and hunters still track him. Letting go of such a power does not undo what carrying it did.",
+  "answer": "Something Wit once did to Nomad involved a Dawnshard, one of the primal Commands tied to the making of all things. Now hunters called the Night Brigade chase Nomad over it, and Nomad bears a Torment, a curse from Wit that stops Nomad doing harm. So contact with such a power can mark a life long afterward.",
   "class": "book",
   "sources": [
    {
@@ -9180,7 +9179,7 @@
     }
    }
   ],
-  "status": "Given up, yet hunted"
+  "status": "Hunted and cursed"
  },
  {
   "id": "f0587",
@@ -10023,7 +10022,7 @@
   "title": "The sand is a garden",
   "hint": "The desert of White Sand turns black and white. What reason does the essay on its star system give for this?",
   "nudge": "Read what the essay says the sand actually is, and what differs between one color and the other.",
-  "answer": "The white sand of Taldain is covered in tiny plants that soak up the power of Autonomy, one of the Shards (pieces of a shattered god). Plants full of power are white and drained ones are black. Water sets off a burst of energy in them, which sand masters use to control the sand. So living things can store a god's magic, much like a battery.",
+  "answer": "The white sand of Taldain is covered in tiny plants that soak up the power of Autonomy, one of the Shards (pieces of a shattered god). Plants full of power are white and drained ones are black, and sand masters can control this sand. So living things can store a god's magic, much like a battery.",
   "class": "book",
   "sources": [
    {
@@ -10842,7 +10841,7 @@
  {
   "id": "f0630",
   "gate": {
-   "w35": "3",
+   "w35": "end",
    "w27": "end",
    "w14": "end",
    "w15": "end",
@@ -10853,7 +10852,7 @@
    "work": "w35",
    "ch": "3"
   },
-  "approx": false,
+  "approx": true,
   "place": "p41",
   "subject": "e0505",
   "kind": "person",
@@ -11272,7 +11271,7 @@
   "title": "A people who choose new members",
   "hint": "Jak ends up living among koloss. Notice what they offer, and why the Survivor's Treasure matters to them.",
   "nudge": "Look at what is inside the chest, what the koloss can do with it, and what they invite Jak to become.",
-  "answer": "In Jak's boastful account, a tribe of koloss, huge brutes made with metal spikes, offers to make Jak one of them. They prize the Survivor's Treasure, a chest of the spikes that create more koloss. The Lord Ruler, who once ruled the empire, no longer commands them. So a people first made as weapons choose who may join and seek the means to continue.",
+  "answer": "In Jak's boastful account, a tribe of koloss, huge brutes made with metal spikes, captures Jak and means to turn Jak into one of them. They prize the Survivor's Treasure, a chest of the spikes that create more koloss. The Lord Ruler, who once ruled the empire, no longer commands them. So a people first made as weapons now decide who joins them and seek the means to continue.",
   "class": "book",
   "sources": [
    {
@@ -11489,7 +11488,7 @@
   "title": "Scripture that hides magical clues",
   "hint": "Note the exact wording of the sayings the priestess Amaal holds so dear. The place is approximate.",
   "nudge": "Keep hold of what Amaal quotes from the Prophet, and ask what the Prophet might have meant by those words.",
-  "answer": "The mandata, holy sayings of the Prophet that the priestess Amaal treasures, carry clues to the Commands for a sword that binds a giant demon. A Command is a spoken order that magic obeys. So words kept as scripture can hide clues to working magic.",
+  "answer": "The mandata, holy sayings of the Prophet that the priestess Amaal treasures, carry clues to the Commands that keep a giant demon imprisoned. A Command is a spoken order that magic obeys. So words kept as scripture can hide clues to working magic.",
   "class": "book",
   "sources": [
    {
@@ -11560,7 +11559,7 @@
    "w01": "I-1",
    "w14": "end",
    "w16": "end",
-   "w18": "4"
+   "w18": "5"
   },
   "at": {
    "work": "w18",
@@ -11768,7 +11767,7 @@
   "title": "An animal unknown on Roshar",
   "hint": "In Rhythm of War, Wit's tale to Kaladin does not run smoothly. What trips up Kaladin, and why?",
   "nudge": "Listen to the interruptions while Wit tells Kaladin about the hero of the tale.",
-  "answer": "Wit's stories can come from other worlds. When Wit tells Kaladin the tale of the dog and the dragon, Kaladin interrupts to ask what a dog is, an animal unknown on Roshar. So an unfamiliar word in a story can be a trace of somewhere far away.",
+  "answer": "Wit's stories can come from other worlds. Telling Kaladin the tale of the dog and the dragon, Wit has to explain what a dog is, an animal Roshar does not have. So an unfamiliar word in a story can be a trace of somewhere far away.",
   "sources": [
    {
     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
@@ -11782,7 +11781,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/en/book/show/245001446-the-dog-and-the-dragon"
+   "url": "https://www.goodreads.com/user_status/show/688513100"
   }
  },
  {

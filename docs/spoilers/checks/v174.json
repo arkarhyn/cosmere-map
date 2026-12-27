@@ -1,0 +1,56 @@
+[
+ {
+  "id": "f0155",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w06": "69"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "69"
+   }
+  }
+ },
+ {
+  "id": "f0193",
+  "keep": true,
+  "set": {
+   "answer": "The power of Honor rejects Tanavast, the person who held it. Honor is a Shard, one of the pieces of godhood. So holding a god's power is not the same as owning it: the power itself can turn its holder away."
+  }
+ },
+ {
+  "id": "f0586",
+  "keep": true,
+  "set": {
+   "title": "A Command casts a long shadow",
+   "status": "Hunted and cursed",
+   "answer": "Something Wit once did to Nomad involved a Dawnshard, one of the primal Commands tied to the making of all things. Now hunters called the Night Brigade chase Nomad over it, and Nomad bears a Torment, a curse from Wit that stops Nomad doing harm. So contact with such a power can mark a life long afterward."
+  }
+ },
+ {
+  "id": "f0521",
+  "keep": true,
+  "set": {
+   "answer": "The white sand of Taldain is covered in tiny plants that soak up the power of Autonomy, one of the Shards (pieces of a shattered god). Plants full of power are white and drained ones are black, and sand masters can control this sand. So living things can store a god's magic, much like a battery."
+  }
+ },
+ {
+  "id": "f0768",
+  "keep": true,
+  "set": {
+   "answer": "The mandata, holy sayings of the Prophet that the priestess Amaal treasures, carry clues to the Commands that keep a giant demon imprisoned. A Command is a spoken order that magic obeys. So words kept as scripture can hide clues to working magic."
+  }
+ },
+ {
+  "id": "f0565",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w29": "end"
+   },
+   "approx": true
+  }
+ }
+]

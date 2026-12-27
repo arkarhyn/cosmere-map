@@ -1,0 +1,62 @@
+[
+ {
+  "id": "f0027",
+  "keep": true,
+  "set": {
+   "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. That name turning up in two different worlds, here on a teller of stories who knows history, is a curious thread."
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "answer": "Azure appears to be Vivenna from Warbreaker, who came to Roshar hunting for Zahel, Adolin's sword teacher. Azure calls Zahel an old friend, and Zahel seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business."
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "answer": "Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel talks to himself and knows things about Kelsier's past that are hard to explain otherwise. So a hero's teacher may have been serving a god all along."
+  }
+ },
+ {
+  "id": "f0554",
+  "keep": true,
+  "set": {
+   "answer": "The Sorceress leaves the planet inside her tower, which turns out to be a spaceship. Some people in this universe can simply fly between worlds in machines. That changes who can reach whom."
+  }
+ },
+ {
+  "id": "f0739",
+  "keep": true,
+  "set": {
+   "answer": "Wit's stories can come from other worlds. Telling Kaladin the tale of the dog and the dragon, Wit has to explain what a dog is, an animal Roshar does not have. So an unfamiliar word in a story can be a trace of somewhere far away.",
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/user_status/show/688513100"
+   }
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-104-summary"
+   }
+  }
+ },
+ {
+  "id": "r0182",
+  "keep": true,
+  "set": {
+   "text": "The Stormfather carries a portion of the soul and memories of Tanavast, who once held Honor. After the power turned away from Tanavast, that remnant went into the Stormfather."
+  }
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "f0141",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-128-summary"
+   }
+  }
+ },
+ {
+  "id": "f0349",
+  "keep": true,
+  "set": {
+   "answer": "The Ire, a group of outsiders, hold an orb that supplies Connection, a spiritual tie, to a god's power. With it, someone who lacks that tie can take the power up. Kelsier steals the orb and uses it to take up the power of Preservation, one of this world's two gods. So who may hold a god's power depends on ties that can be engineered."
+  }
+ },
+ {
+  "id": "f0583",
+  "keep": true,
+  "set": {
+   "answer": "The settlers are an offshoot of a culture from another world, one that Nomad knows, and virtue names are one of its customs. Nomad recalls that its people can rise after death as restless spirits called shades, and wonders whether these settlers' dead do too. So peoples move between worlds and take their customs along."
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "answer": "In Jak's boastful account, a tribe of koloss, huge brutes made with metal spikes, captures Jak and means to turn Jak into one of them. They prize the Survivor's Treasure, a chest of the spikes that create more koloss. The Lord Ruler, who once ruled the empire, no longer commands them. So a people first made as weapons now decide who joins them and seek the means to continue."
+  }
+ },
+ {
+  "id": "f0630",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w35": "end",
+    "w27": "end",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end"
+   },
+   "approx": true
+  }
+ }
+]
