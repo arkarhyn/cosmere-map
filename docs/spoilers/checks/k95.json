@@ -1,0 +1,73 @@
+[
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "nudge": "Shallan is sent after a man called Restares. Find out what Restares once led, what it hoped for, and who Restares turns out to be."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "answer": "A beggar, taken to be Hoid, a wanderer between worlds, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So a small handover can carry a clue to something beyond Wax's experience."
+  }
+ },
+ {
+  "id": "f0453",
+  "keep": true,
+  "set": {
+   "hint": "Raoden dreams of Elantris as it was before the fall. Watch the lights in that dream, and ask how each one gets its job done."
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "answer": "On the mountain above the city of Elantris lies a pool of strange liquid. An Elantrian lost to endless pain is put into it, dissolves and is finally released. So this world holds a place that can free even someone who seemed unable to die.",
+   "nudge": "Stay to the end of the climb and watch what is done there for someone who is suffering, and what becomes of that person."
+  }
+ },
+ {
+  "id": "f0810",
+  "keep": true,
+  "set": {
+   "hint": "Find out who owns Starling's ship, the Dynamic. You may have heard that name before, when someone sailed a sea of spores."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "hint": "The demons of December's land must have come from somewhere. What could have left such beings loose? Wind and Truth may help."
+  }
+ },
+ {
+  "id": "f0620",
+  "keep": true,
+  "set": {
+   "nudge": "Listen to the warnings given at the inn, then watch what gathers when someone fails to heed them."
+  }
+ },
+ {
+  "id": "f0589",
+  "keep": true,
+  "set": {
+   "nudge": "Visit the sealed tank whose occupants mostly talk of killing, and watch what Nomad asks of them."
+  }
+ },
+ {
+  "id": "f0509",
+  "keep": true,
+  "set": {
+   "nudge": "When December faces a threat she cannot yet handle, listen for what she asks of Hoid, and compare it with something that happened to her earlier."
+  }
+ },
+ {
+  "id": "f0245",
+  "keep": true,
+  "set": {
+   "nudge": "Notice what the dying are still doing. Words of Radiance shows how these people use sound among themselves."
+  }
+ }
+]

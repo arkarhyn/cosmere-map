@@ -2612,16 +2612,16 @@
   },
   "title": "The same scholar, two roads",
   "hint": "Consider who gathers field notes among demons, and who appears in Jasnah's own short story.",
-  "answer": "Tyvneri, who coaxes a demon into talking about itself, is also the historian who appears in Jasnah's short story. So at least one scholar travels very far to study how others live.",
+  "answer": "Tyvneri, who sets out to learn whether demons have a culture, is also the historian who appears in Jasnah's short story. So at least one scholar travels very far to study how others live.",
   "class": "book",
   "sources": [
    {
-    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
-    "via": "fetched",
-    "names_chapter": true
+    "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+    "via": "search",
+    "names_chapter": false
    },
    {
-    "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+    "url": "https://wisevoter.com/world/2026/12/08/sanderson-demon-ethnography-free-online",
     "via": "search",
     "names_chapter": false
    }
@@ -2630,7 +2630,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://khanlist.com/story/brandon-sandersons-surprise-new-cosmere-release-now-fa9d09d8"
+   "url": "https://coppermind.net/wiki/Hwynn_Tyvneri"
   }
  },
  {

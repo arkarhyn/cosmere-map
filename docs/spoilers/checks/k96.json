@@ -1,0 +1,191 @@
+[
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "title": "A language can come by magic",
+   "kind": "magic",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w03": "end",
+    "w05": "end",
+    "w21": "end"
+   },
+   "hint": "On the practice grounds, Zahel grumbles about having to say things twice. What does it take to talk that easily and still sound strange?",
+   "nudge": "Hear the end of that grumble. Then recall who, in two other books, suddenly speaks a tongue never studied, and what made it possible.",
+   "answer": "A language can be had without studying it. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. In Wax's world it lets Allik, a stranger from the far south, talk with northerners through a medallion, a piece of metal that holds a stored trait. So fluent speech proves little about where someone was born. Zahel's odd grumble about eating the wrong flower says more than the fluency does.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-five/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Allik_Neverfar"
+   }
+  },
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Allik_Neverfar"
+  }
+ },
+ {
+  "id": "f0468",
+  "keep": true,
+  "set": {
+   "title": "Stamps that rewrite one person",
+   "kind": "magic",
+   "subject": "e0457",
+   "hint": "On Day Two, a small box is brought out and Shai's heart leaps. Ask what is inside, and whom it could serve.",
+   "nudge": "Look at the five stones laid out beside a worn notebook. Find out what they do when used, and to whom.",
+   "answer": "Forging can rewrite a person, not only an object. Shai, who finds Gaotona as hard to read as a book in Svordish (a language named in Elantris), owns Essence Marks. These seals give her a different history, personality and soul for a short time. Each one fits a single individual. So here every soul is distinct, and magic must match it exactly to change it.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+   }
+  },
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+  }
+ },
+ {
+  "id": "f0767",
+  "keep": true,
+  "set": {
+   "title": "A myth of where storms came from",
+   "hint": "The story of the girl and the wall seems to be about courage. What in Roshar's everyday life might it also try to explain?",
+   "nudge": "Notice when the tale is said to happen. Then compare how Shallan's own telling of it ends in Oathbringer.",
+   "answer": "A Rosharan folk tale offers an origin for highstorms, the great storms that fill gems with Stormlight, a magical power. In Shallan's telling, a girl takes light from beyond a wall, and the storms follow as punishment. Shallan calls it a made-up story. Even so, it shows folklore treating this world's storms, and the power they bring, as the price of something taken.",
+   "sources": [
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/The_Girl_Who_Looked_Up",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/book/show/245001554-the-girl-who-looked-up",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/The_Girl_Who_Looked_Up"
+   }
+  },
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/The_Girl_Who_Looked_Up"
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Koravellium_Avast"
+   }
+  },
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Koravellium_Avast"
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Hwynn_Tyvneri"
+   }
+  },
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Hwynn_Tyvneri"
+  }
+ },
+ {
+  "id": "t0530",
+  "keep": true,
+  "set": {
+   "answer": "Tyvneri, who sets out to learn whether demons have a culture, is also the historian who appears in Jasnah's short story. So at least one scholar travels very far to study how others live.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wisevoter.com/world/2026/12/08/sanderson-demon-ethnography-free-online",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Hwynn_Tyvneri"
+   }
+  },
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Hwynn_Tyvneri"
+  }
+ }
+]

@@ -2500,7 +2500,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://khanlist.com/story/brandon-sandersons-surprise-new-cosmere-release-now-fa9d09d8"
+   "url": "https://coppermind.net/wiki/Koravellium_Avast"
   },
   "x": 1046,
   "approx": true
@@ -3004,7 +3004,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://khanlist.com/story/brandon-sandersons-surprise-new-cosmere-release-now-fa9d09d8"
+   "url": "https://coppermind.net/wiki/Hwynn_Tyvneri"
   },
   "x": -1057
  },
@@ -3530,7 +3530,7 @@
   "kind": "person",
   "title": "A Herald behind a secret society",
   "hint": "The prelude of The Way of Kings follows one Herald walking away. Keep that name in mind, far into Rhythm of War.",
-  "nudge": "Shallan is sent after a man called Restares. Think about which society he led, and who he turns out to be.",
+  "nudge": "Shallan is sent after a man called Restares. Find out what Restares once led, what it hoped for, and who Restares turns out to be.",
   "answer": "Restares, who led a secret society, turns out to be Kalak, one of the ten immortal Heralds who walked away from their pact. That society wanted an ancient enemy to return. So the Heralds did not simply leave history: one was still steering people's plans thousands of years later.",
   "revisions": [],
   "sources": [
@@ -3903,7 +3903,7 @@
   "kind": "magic",
   "title": "The song keeps them together",
   "hint": "In the battle at the Tower, Dalinar stands among fallen Parshendi. Listen to what reaches his ears.",
-  "nudge": "Dying Parshendi keep singing. Words of Radiance shows how these people use sound among themselves.",
+  "nudge": "Notice what the dying are still doing. Words of Radiance shows how these people use sound among themselves.",
   "answer": "The Parshendi, who call themselves listeners, live by Rhythms. Rhythms are tones that every listener can hear, and each one carries a mood and helps them keep time together. On Roshar, sound and rhythm are built into a people, and into how they reach spren (living ideas) and magic.",
   "revisions": [],
   "sources": [
@@ -3934,6 +3934,7 @@
    "w01": "end",
    "w02": "end",
    "w03": "end",
+   "w05": "end",
    "w21": "end"
   },
   "at": {
@@ -3943,27 +3944,27 @@
   "approx": false,
   "place": "p01",
   "subject": "e12",
-  "kind": "person",
-  "title": "An odd saying marks an outsider",
-  "hint": "On the practice grounds, Zahel grumbles about having to say things twice. Listen to exactly how it is put.",
-  "nudge": "Hear the end of that grumble. Would anyone born on Roshar put it that way?",
-  "answer": "Travellers between worlds can learn a local language and still carry odd turns of speech. Zahel, a swordmaster in the army camps, grumbles that having to repeat things makes him eat the wrong flower, a saying unlike anything from Roshar. So a strange expression is worth noticing: it can mark someone from somewhere else.",
+  "kind": "magic",
+  "title": "A language can come by magic",
+  "hint": "On the practice grounds, Zahel grumbles about having to say things twice. What does it take to talk that easily and still sound strange?",
+  "nudge": "Hear the end of that grumble. Then recall who, in two other books, suddenly speaks a tongue never studied, and what made it possible.",
+  "answer": "A language can be had without studying it. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. In Wax's world it lets Allik, a stranger from the far south, talk with northerners through a medallion, a piece of metal that holds a stored trait. So fluent speech proves little about where someone was born. Zahel's odd grumble about eating the wrong flower says more than the fluency does.",
   "revisions": [],
   "sources": [
+   {
+    "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-five/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/",
     "via": "search",
     "names_chapter": true
-   },
-   {
-    "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_18",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "class": "book",
@@ -3972,8 +3973,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://reactormag.com/words-of-radiance-reread-chapter-18/",
-   "only": true
+   "url": "https://coppermind.net/wiki/Allik_Neverfar"
   },
   "x": 328
  },
@@ -5941,7 +5941,7 @@
   "title": "A traveller's strange coin",
   "hint": "On the way into a party, a beggar throws something back to Wax. Look closely at it.",
   "nudge": "Wax gives money to a man in the bushes. Examine what the man returns: the writing on it, and the face.",
-  "answer": "A coin unlike any that Wax knows is a clue to something beyond his experience: it bears unfamiliar writing and a face with a spike through one eye. The beggar who throws it to Wax as change is taken to be Hoid, a wanderer between worlds. So this odd gift may be no accident.",
+  "answer": "A beggar, taken to be Hoid, a wanderer between worlds, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So a small handover can carry a clue to something beyond Wax's experience.",
   "class": "book",
   "sources": [
    {
@@ -7636,7 +7636,7 @@
   "subject": "e0452",
   "kind": "magic",
   "title": "Magic that must be drawn",
-  "hint": "Raoden dreams of Elantris as it was, with characters of light drawn in the air. Watch what each one does.",
+  "hint": "Raoden dreams of Elantris as it was before the fall. Watch the lights in that dream, and ask how each one gets its job done.",
   "nudge": "Watch how the lines of light behave in the dream, and ask why each shape has to be drawn so exactly.",
   "answer": "AonDor is magic drawn in the air as characters called Aons. Drawing one lets through a force called the Dor, which does the work, and the shape tells that force what to do. An Aon works like a precise instruction, so a flawed one fails.",
   "class": "book",
@@ -7676,8 +7676,8 @@
   "kind": "place",
   "title": "A pool that brings release",
   "hint": "Follow Raoden, Galladon and Karata up out of the city. What waits where the path ends?",
-  "nudge": "Watch what happens to the suffering person who is lowered into the still liquid.",
-  "answer": "The drawn magic of Elantris has failed, yet on the mountain above the city lies a strange pool. An Elantrian lost to endless pain is put into it, dissolves and is released. So the drawn symbols are not the only wonder on this world: even someone who seemed unable to die can be freed.",
+  "nudge": "Stay to the end of the climb and watch what is done there for someone who is suffering, and what becomes of that person.",
+  "answer": "On the mountain above the city of Elantris lies a pool of strange liquid. An Elantrian lost to endless pain is put into it, dissolves and is finally released. So this world holds a place that can free even someone who seemed unable to die.",
   "class": "book",
   "sources": [
    {
@@ -8079,12 +8079,12 @@
   },
   "approx": false,
   "place": "p31",
-  "subject": "e0461",
-  "kind": "place",
-  "title": "A world larger than Arelon",
-  "hint": "Shai cannot tell what Gaotona is feeling. Which foreign language does Shai use as a comparison?",
-  "nudge": "Note the name of the tongue, and ask which book has already mentioned its country.",
-  "answer": "The Emperor's Soul is set on the same world as Elantris. Here is a vast empire with its own peoples and rulers, and Shai, from one of them, uses Svordish, the language of a country named in Elantris, as a picture of something hard to read. So one world can hold civilisations that barely appear in each other's stories.",
+  "subject": "e0457",
+  "kind": "magic",
+  "title": "Stamps that rewrite one person",
+  "hint": "On Day Two, a small box is brought out and Shai's heart leaps. Ask what is inside, and whom it could serve.",
+  "nudge": "Look at the five stones laid out beside a worn notebook. Find out what they do when used, and to whom.",
+  "answer": "Forging can rewrite a person, not only an object. Shai, who finds Gaotona as hard to read as a book in Svordish (a language named in Elantris), owns Essence Marks. These seals give her a different history, personality and soul for a short time. Each one fits a single individual. So here every soul is distinct, and magic must match it exactly to change it.",
   "class": "book",
   "sources": [
    {
@@ -8096,11 +8096,6 @@
     "url": "https://www.brandonsanderson.com/Elantris-glossary",
     "via": "fetched",
     "names_chapter": false
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Elantris",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "y": -1398,
@@ -8108,7 +8103,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/notes/16131932-the-emperor-s-soul/86935885-raghad"
+   "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
   },
   "x": -1399
  },
@@ -9275,7 +9270,7 @@
   "kind": "magic",
   "title": "The dead can still shape matter",
   "hint": "Nomad carries drawings and raw material into the Reliquary. Who receives them, and what comes back?",
-  "nudge": "Visit the sealed tank whose occupants mostly talk of killing, and watch how new engine parts are ordered.",
+  "nudge": "Visit the sealed tank whose occupants mostly talk of killing, and watch what Nomad asks of them.",
   "answer": "Spirits of the dead are not only a danger: they can be builders. The people of Beacon keep shades sealed in a Reliquary. These shades, called a Chorus, turn raw material into machine parts from drawings. Nomad's shapechanging companion Aux suspects it is much the same trick as Aux's own shape changing. So what survives death can still reshape the physical world.",
   "class": "book",
   "sources": [
@@ -9772,7 +9767,7 @@
   "kind": "magic",
   "title": "Hoid can show possible futures",
   "hint": "Late in the story, December wants something only the storyteller can give. What is it? The place is approximate.",
-  "nudge": "Remember how she came to have a whole lifetime of memories, then listen for what she asks Hoid to do.",
+  "nudge": "When December faces a threat she cannot yet handle, listen for what she asks of Hoid, and compare it with something that happened to her earlier.",
   "answer": "Hoid, the travelling storyteller, carries magic that can show a person a possible future, lived as a whole lifetime. Facing a threat she cannot yet handle, December asks him for another such lifetime, and she learns about demons there. So Hoid had the power to cause the long life she lived earlier.",
   "class": "book",
   "sources": [
@@ -9873,7 +9868,7 @@
   "subject": "e0501",
   "kind": "magic",
   "title": "Where the demons may come from",
-  "hint": "Witches in The Fires of December draw power from demons. What could have left such beings loose? Wind and Truth may help.",
+  "hint": "The demons of December's land must have come from somewhere. What could have left such beings loose? Wind and Truth may help.",
   "nudge": "Look at what runs in the colored rivers, and recall which godly power another series says was destroyed.",
   "answer": "Wind and Truth tells how Odium destroyed Ambition, a Shard (a piece of the original god), long ago. The demons that supply magic in The Fires of December appear to be beings set loose by that death. So an old war between gods, remembered on Roshar, still shapes daily life on another world.",
   "class": "book",
@@ -10693,7 +10688,7 @@
   "kind": "magic",
   "title": "Three rules that keep you alive",
   "hint": "Guests at Silence's roadside inn live by three strict rules after dark. What are they afraid of waking?",
-  "nudge": "Fire, bloodshed and haste are each forbidden. Watch what gathers when a rule is broken.",
+  "nudge": "Listen to the warnings given at the inn, then watch what gathers when someone fails to heed them.",
   "answer": "Shades, lingering spirits of the dead, are roused by kindled flame, spilled blood and running at night. They are deadly, so daily life is built around not provoking them. The dead stay in this world, and the rules for avoiding them shape how the living behave.",
   "class": "book",
   "sources": [
@@ -11498,21 +11493,26 @@
   "place": "p01",
   "subject": "e0630",
   "kind": "open",
-  "title": "A tale from before the storms",
-  "hint": "Notice when the story of the girl and the wall is said to happen. Something you take for granted is missing.",
-  "nudge": "Think about the sky in the girl's world, what her people lack at night, and what changes after her climb.",
-  "answer": "Roshar has a folk tale set before its storms. In it, a wall keeps a girl's village in darkness until she climbs over, finds God's light on the far side and brings it back. It is a tale, not a record of what happened, yet it pictures a time when people had to go looking for light.",
+  "title": "A myth of where storms came from",
+  "hint": "The story of the girl and the wall seems to be about courage. What in Roshar's everyday life might it also try to explain?",
+  "nudge": "Notice when the tale is said to happen. Then compare how Shallan's own telling of it ends in Oathbringer.",
+  "answer": "A Rosharan folk tale offers an origin for highstorms, the great storms that fill gems with Stormlight, a magical power. In Shallan's telling, a girl takes light from beyond a wall, and the storms follow as punishment. Shallan calls it a made-up story. Even so, it shows folklore treating this world's storms, and the power they bring, as the price of something taken.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/The_Girl_Who_Looked_Up",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.goodreads.com/book/show/245001554-the-girl-who-looked-up",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
     "via": "fetched",
     "names_chapter": true
-   },
-   {
-    "url": "https://www.17thshard.com/forums/topic/74291-two-accounts-of-the-girl-who-looked-up/",
-    "via": "search",
-    "names_chapter": false
    }
   ],
   "x": 243,
@@ -11521,7 +11521,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/book/show/245001554-the-girl-who-looked-up"
+   "url": "https://coppermind.net/wiki/The_Girl_Who_Looked_Up"
   }
  },
  {
@@ -12331,7 +12331,7 @@
   "subject": "e0184",
   "kind": "person",
   "title": "Two dragons, one name?",
-  "hint": "Find out who owns this crew's ship. You may have heard that name before, when someone sailed a sea of spores.",
+  "hint": "Find out who owns Starling's ship, the Dynamic. You may have heard that name before, when someone sailed a sea of spores.",
   "nudge": "Find out who owns the Dynamic. Then think back to who Crow wanted to bargain with under the Crimson Sea.",
   "answer": "Xisis, the dragon who owns the starship Dynamic, shares a name with the dragon under the Crimson Sea in Tress, who trades favors for servants. Both deal in bound service. If they are the same dragon, it has business on more than one world, including a ship that sails the realm of thought.",
   "class": "book",
