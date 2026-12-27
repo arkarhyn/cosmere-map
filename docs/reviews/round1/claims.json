@@ -1,0 +1,185 @@
+{
+ "by": "third agent",
+ "items": [
+  {
+   "id": "f0507",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0561",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0346",
+   "claim": true,
+   "too_early": true,
+   "support": "page"
+  },
+  {
+   "id": "f0107",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0432",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0453",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0444",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0378",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0336",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0563",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0341",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0382",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0389",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0187",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0522",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0523",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0627",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0302",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0455",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0112",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0638",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0030",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0443",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0642",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0544",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0450",
+   "claim": true,
+   "too_early": true,
+   "support": "page"
+  },
+  {
+   "id": "f0467",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  },
+  {
+   "id": "f0343",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0604",
+   "claim": true,
+   "too_early": false,
+   "support": "page"
+  },
+  {
+   "id": "f0418",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt"
+  }
+ ]
+}

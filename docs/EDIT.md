@@ -26,3 +26,16 @@ Then reread all of your rewritten items once more, cold, against this list, and 
 
 Write `docs/spoilers/checks/<batch>.json` with `keep: true` and `set`, merge, run `node tools/layout.mjs` and `node tools/check-data.mjs` (strict; data OK).
 Do not commit. Leave keys alone unless the subject changed. Report ids and counts only.
+
+## Pass 3: gate auditors by id range (batches `g1` to `g4`), after the edit
+Review round 1 found 2 of 30 gates too early (see `round1/claims.notes.md`); the limit is 0. So for EVERY fact, revision and thread in the range:
+1. List each separate thing that title, hint, nudge, answer and status say. For each one ask: in which book and chapter does a careful reader LEARN this, not
+   just see a clue for it? A name, an identity, a motive, a term, a rule of magic each count.
+2. The gate must be at or after the last of them, and must contain every work that is needed for any of them. Being told outright in a later book means that later
+   book, unless readers of the earlier one can truly be sure.
+3. A chapter gate stays only if a page you or an earlier checker really read places the LAST of those things at or before that chapter. Otherwise gate it at
+   the end of that work ("end", `approx: true`, and the hint says the place is approximate). "I think so" is not enough. Exception: keep a chapter gate that
+   is at least five chapters later than the reveal as far as anyone can tell.
+4. If a single detail forces a much later gate, prefer cutting the detail from the text and keeping the earlier gate.
+Never move a gate earlier. Keep at least 100 facts with a named chapter in the whole set, 5 different chapter positions for The Fires of December and 12 The
+Way of Kings facts gated on later Stormlight books. Names of places and subjects (`data/world.json`) need the same check: a name must be known at its own gate.
