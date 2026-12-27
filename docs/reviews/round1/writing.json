@@ -1,0 +1,205 @@
+{
+ "by": "fresh reviewer",
+ "items": [
+  {
+   "id": "f0581",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0646",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0419",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0198",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0334",
+   "ok": false,
+   "reason": "gives-away"
+  },
+  {
+   "id": "f0573",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0626",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0439",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0455",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0469",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0372",
+   "ok": false,
+   "reason": "gives-away"
+  },
+  {
+   "id": "f0331",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0450",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0422",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0194",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0188",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0561",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0472",
+   "ok": false,
+   "reason": "writing"
+  },
+  {
+   "id": "f0199",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0141",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0636",
+   "ok": false,
+   "reason": "writing"
+  },
+  {
+   "id": "f0635",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0140",
+   "ok": false,
+   "reason": "term"
+  },
+  {
+   "id": "f0634",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0633",
+   "ok": false,
+   "reason": "writing"
+  },
+  {
+   "id": "f0627",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0677",
+   "ok": false,
+   "reason": "gives-away"
+  },
+  {
+   "id": "f0682",
+   "ok": false,
+   "reason": "writing"
+  },
+  {
+   "id": "f0336",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0309",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0500",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0149",
+   "ok": false,
+   "reason": "writing"
+  },
+  {
+   "id": "f0566",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0565",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0525",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0192",
+   "ok": false,
+   "reason": "gives-away"
+  },
+  {
+   "id": "f0451",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0196",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0452",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "id": "f0193",
+   "ok": true,
+   "reason": null
+  }
+ ]
+}

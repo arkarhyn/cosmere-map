@@ -1,0 +1,245 @@
+{
+ "by": "fresh reviewer",
+ "items": [
+  {
+   "id": "f0333",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0024",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0606",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0680",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0430",
+   "ok": false,
+   "reason": "duplicate",
+   "of": "f0386"
+  },
+  {
+   "id": "f0525",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0638",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0003",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0584",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0386",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0517",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0336",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0595",
+   "ok": false,
+   "reason": "plot",
+   "of": null
+  },
+  {
+   "id": "f0325",
+   "ok": false,
+   "reason": "duplicate",
+   "of": "f0306"
+  },
+  {
+   "id": "f0150",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0647",
+   "ok": false,
+   "reason": "duplicate",
+   "of": "f0202"
+  },
+  {
+   "id": "f0247",
+   "ok": false,
+   "reason": "duplicate",
+   "of": "f0015"
+  },
+  {
+   "id": "f0554",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0108",
+   "ok": false,
+   "reason": "duplicate",
+   "of": "f0238"
+  },
+  {
+   "id": "f0340",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0511",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0001",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0350",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0010",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0235",
+   "ok": false,
+   "reason": "duplicate",
+   "of": "f0236"
+  },
+  {
+   "id": "f0580",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0627",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0455",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0507",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0621",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0170",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0370",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0249",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0622",
+   "ok": false,
+   "reason": "duplicate",
+   "of": "f0620"
+  },
+  {
+   "id": "f0345",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0452",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0600",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0156",
+   "ok": false,
+   "reason": "plot",
+   "of": null
+  },
+  {
+   "id": "f0508",
+   "ok": true,
+   "reason": null,
+   "of": null
+  },
+  {
+   "id": "f0006",
+   "ok": true,
+   "reason": null,
+   "of": null
+  }
+ ]
+}

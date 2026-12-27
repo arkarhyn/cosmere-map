@@ -125,6 +125,8 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - Places may have "either book" gates (names stay gated one by one), so one world shared by two books is one place.
 - Whole map laid out again once before release, tall rather than wide, so every world can be named on a phone.
 
+- Typing: the first held-out set was opened after a freeze (commit ac084ec) and failed: 78/100, 1 of 30 off-topic. It is now practice material
+  (tests/phrases.opened1.json). Clue words are being widened, the matcher frozen again, and a new agent writes a new held-out set, opened once.
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
 - Checks: `node --test tests/*.test.mjs` 14 of 14, `node tools/uibot.mjs` all pass at 1366x768 and 390x844.
