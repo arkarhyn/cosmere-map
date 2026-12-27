@@ -1,0 +1,1174 @@
+[
+ {
+  "id": "f0001",
+  "gate": {
+   "w01": "prelude"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "prelude"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e06",
+  "kind": "person",
+  "title": "The immortals who walked away",
+  "hint": "Before the story proper, a tired figure reaches a meeting place and finds it nearly empty.",
+  "nudge": "Read the opening conversation closely. What were these people bound to do, and what do they decide to stop doing?",
+  "answer": "Ten Heralds, deathless champions serving the Almighty, held a pact called the Oathpact. Nine of them gave it up and left one to carry it alone. It shows that even the servants of a god can tire, lie and quit, and that history may remember them very differently.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary%3AThe_Way_of_Kings?oldid=532",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Way_of_Kings",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 57,
+  "y": -122,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/the-way-of-kings-prelude/"
+  }
+ },
+ {
+  "id": "f0002",
+  "gate": {
+   "w01": "prologue"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "prologue"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e01",
+  "kind": "magic",
+  "title": "Light that can be breathed in",
+  "hint": "Watch what happens to the lamps as a man in white moves down a hallway.",
+  "nudge": "Follow the assassin in the opening fight. Where does his strength come from, and what does it do for his injuries?",
+  "answer": "Stormlight is power stored in gems. A trained person can draw it in, bend how things fall or stick, and even heal. It leaks away quickly, so more is always needed. This is a key pattern: here magic runs on a fuel you can hold and spend.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 38,
+  "y": 129,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/"
+  }
+ },
+ {
+  "id": "f0003",
+  "gate": {
+   "w01": "prologue"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "prologue"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e02",
+  "kind": "magic",
+  "title": "Blades that cut something deeper",
+  "hint": "A limb is struck in the palace fight, yet there is no blood. Look at what happens instead.",
+  "nudge": "Notice what a certain huge sword does to stone, and then how differently it treats a living body.",
+  "answer": "A Shardblade slices stone and steel like nothing, but passes through living flesh without a wound. What it severs is the soul: a struck limb goes dead and eyes burn out. It suggests a person has a spiritual side that magic can reach directly.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.goodreads.com/notes/208033371-words-of-radiance/7943035-kent-latimer/eae1d271-8acf-414d-a48a-986729649f3c",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_87",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "status": "Prized relic weapons of lost knights",
+  "revisions": [
+   {
+    "id": "r0001",
+    "gate": {
+     "w01": "end",
+     "w02": "end"
+    },
+    "status": "Revealed to be dead spren",
+    "text": "These Blades are the remains of spren, living beings tied to ideas, who died when their knights broke their oaths. Touched by someone with a living bond, one can scream. The most treasured weapons in the land come from broken promises."
+   }
+  ],
+  "x": -114,
+  "y": -72,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/"
+  }
+ },
+ {
+  "id": "f0004",
+  "gate": {
+   "w01": "I-1"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "I-1"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e11",
+  "kind": "person",
+  "title": "Strangers hunting a white-haired man",
+  "hint": "A cheerful fisherman wades home after a day of asking around for some customers who seem very out of place.",
+  "nudge": "Look at the first break between parts. Who hired the fisherman, how odd are they, and whom do they want found?",
+  "answer": "Three foreigners pay a lake fisherman to search for a sharp-tongued, white-haired man called Hoid. Their odd manners and talk hint, without ever saying so, that they come from somewhere much farther than another kingdom. Someone is worth chasing a very long way.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 133,
+  "y": -22,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://tor.com/2013/05/23/the-way-of-kings-reread-interludes-1-2-3"
+  }
+ },
+ {
+  "id": "f0005",
+  "gate": {
+   "w01": "11"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "11"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e09",
+  "kind": "open",
+  "title": "A count of sixteen",
+  "hint": "The few lines above one chapter near the end of Part One were spoken by someone with little time left.",
+  "nudge": "Check the dying words at the head of the chapter where Part One closes. Pay attention to the numbers.",
+  "answer": "A dying person speaks of a few who once ruled, out of sixteen, until a broken one took over. It is only a hint here, but it suggests the powers behind this world are only part of a larger set, bigger than anything people here talk about.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://tor.com/2013/05/16/the-way-of-kings-reread-chapter-11",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": -85,
+  "y": 105,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net:443/wiki/The_Way_of_Kings/Epigraphs"
+  }
+ },
+ {
+  "id": "f0006",
+  "gate": {
+   "w01": "28"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "12"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e09",
+  "kind": "open",
+  "title": "A letter about a dangerous power",
+  "hint": "Read only the small headings through Part Two, in order. Someone is writing to somebody.",
+  "nudge": "Join up the lines above the chapters in Part Two. Who is the writer worried about, and how do they address the reader?",
+  "answer": "Joined together, the headings form a plea to an old friend about a man called Rayse, who holds what the writer calls the most terrible of the Shards. The writer urges the friend to stop standing aside. It implies that some people know of, and argue about, powers on a huge scale.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-part-4-epigraphs/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://tor.com/blogs/2013/05/the-way-of-kings-reread-chapter-12",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-epigraphs-to-part-two/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 114,
+  "y": 73,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-epigraphs-to-part-two/"
+  }
+ },
+ {
+  "id": "f0007",
+  "gate": {
+   "w01": "45"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "45"
+  },
+  "approx": false,
+  "place": "p03",
+  "subject": "e13",
+  "kind": "place",
+  "title": "A sea of beads beside the world",
+  "hint": "A student draws what she thinks is watching her, and the room around her stops being a room.",
+  "nudge": "Stay with Shallan in the chapter where the strange head-shaped figures finally act. Where does she find herself?",
+  "answer": "Shallan slips into Shadesmar, a realm laid alongside the ordinary world, where a sea of small beads stands in for solid things. It is tied to Soulcasting, the art of changing one material into another. Reality here has a second side you can visit and bargain with.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-45/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_1",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 500,
+  "y": 214,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-chapter-45/"
+  }
+ },
+ {
+  "id": "f0008",
+  "gate": {
+   "w01": "46"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "46"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e07",
+  "kind": "shard",
+  "title": "A voice that names a lineage",
+  "hint": "High up in a storm, far from his own body, a man hears someone speak to him.",
+  "nudge": "Kaladin rides the storm across the land. Listen to what the booming voice calls him, and what it says is broken.",
+  "answer": "A vast voice in the storm speaks to Kaladin, calls him a child of Tanavast and of Honor, and speaks of a broken Oathpact. The storm has a mind behind it, and these names point at whoever stood above the Heralds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-46/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": -134,
+  "y": 18,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46"
+  }
+ },
+ {
+  "id": "f0009",
+  "gate": {
+   "w01": "52"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "52"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e10",
+  "kind": "person",
+  "title": "The day the knights gave up",
+  "hint": "During a storm, a highprince watches a proud arrival at a fortress turn into something nobody expected.",
+  "nudge": "One of Dalinar's visions is set at a keep. Watch what the armoured knights do with their weapons and armor.",
+  "answer": "In a vision, Knights Radiant, once the protectors of humanity, drive their Shardblades into the ground, shed their armor and walk away. It explains where many relic weapons came from, and raises the big question of what could make sworn heroes abandon everything.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_52",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-52/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 123,
+  "y": -189,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net:443/wiki/Dalinar%27s_visions"
+  }
+ },
+ {
+  "id": "f0010",
+  "gate": {
+   "w01": "54"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "54"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e11",
+  "kind": "person",
+  "title": "The jester who knows old words",
+  "hint": "At an island feast, the sharpest tongue in camp asks a highprince about a word he has never heard.",
+  "nudge": "Listen to Wit and Dalinar talking at the king's feast. Note the odd word, and what Wit says about his own name.",
+  "answer": "The King's Wit, a court jester, says he also goes by Hoid and asks Dalinar about something called Adonalsium. Dalinar has no idea what it means. The clown is carrying knowledge older and wider than anything the scholars around him have.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-53-and-54/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": -49,
+  "y": 220,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-chapters-53-and-54/"
+  }
+ },
+ {
+  "id": "f0011",
+  "gate": {
+   "w01": "67"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "67"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e03",
+  "kind": "magic",
+  "title": "Saying the words brings power",
+  "hint": "In a hopeless fight, a beaten man stops to remember something, then speaks.",
+  "nudge": "Look at the chapter named for what Kaladin says on the battlefield. What changes right after he means it?",
+  "answer": "When Kaladin truly commits to an oath, the next of a set of Ideals, his power surges. The magic here answers to sincere promises and to the bond with a spren, not just to fuel. Character and ability grow together.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-66-and-67/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-68/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 187,
+  "y": -126,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-chapters-66-and-67/"
+  }
+ },
+ {
+  "id": "f0012",
+  "gate": {
+   "w01": "75"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "75"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e07",
+  "kind": "shard",
+  "title": "A god leaves a warning behind",
+  "hint": "A highprince returns to the first scene he was ever shown and finally understands who is talking.",
+  "nudge": "Read the last vision, near the end of the book. The speaker is not answering Dalinar. Why not?",
+  "answer": "The speaker is the Almighty, and he is already dead. The visions are messages he left behind. He says an enemy called Odium killed him and warns of what is coming. In this universe even a god can be killed.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-74-and-75/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-chapter-82/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-chapter-89/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "status": "Declares himself dead",
+  "revisions": [
+   {
+    "id": "r0002",
+    "gate": {
+     "w01": "end",
+     "w02": "89"
+    },
+    "status": "Something of him survives",
+    "text": "The Stormfather, the great being tied to the highstorms, says he is the sliver that remains of the Almighty. The god died, but not all of him is gone."
+   }
+  ],
+  "x": -106,
+  "y": -199,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-chapters-74-and-75/"
+  }
+ },
+ {
+  "id": "f0013",
+  "gate": {
+   "w01": "end",
+   "w02": "prologue"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "prologue"
+  },
+  "approx": false,
+  "place": "p03",
+  "subject": "e13",
+  "kind": "place",
+  "title": "A scholar who crossed over early",
+  "hint": "On the night of a king's death, a woman at the feast notices that something about her is pointing the wrong way.",
+  "nudge": "Follow Jasnah in the opening, years before the main story. Where does she end up, and what does she find around her there?",
+  "answer": "Six years before the main story, Jasnah was already pulled into Shadesmar, the realm of beads, and found spren there. The return of these powers started quietly and much earlier than it looked, while most people still thought them legend.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Prologue",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-prologue/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 697,
+  "y": 163,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Prologue"
+  }
+ },
+ {
+  "id": "f0014",
+  "gate": {
+   "w01": "end",
+   "w02": "I-5"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "I-5"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e03",
+  "kind": "magic",
+  "title": "A spren can remake a body",
+  "hint": "Between parts, a warrior walks out into the weather on purpose, hoping to come back different.",
+  "nudge": "Follow Eshonai in the break after Part Two. What does she invite in during the storm, and what changes?",
+  "answer": "The listeners, the people the humans call Parshendi, change form by taking a spren inside them during a highstorm. Each form brings new abilities and can change the mind too. Spren bonds shape more than human knights: they are a general rule of this world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Interlude_I-5",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": -90,
+  "y": 302,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://storiluna.com/books/89b54390-1b7d-423a-8ed8-32632ae12fa2/chapters/b9518513-40bc-4593-a0c0-fc17ceca5185"
+  }
+ },
+ {
+  "id": "f0015",
+  "gate": {
+   "w01": "end",
+   "w02": "I-6",
+   "w03": "end"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "I-6"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e12",
+  "kind": "person",
+  "title": "A swordmaster with a borrowed talent",
+  "hint": "Someone wakes before the knock comes, already aware that a visitor is at his door.",
+  "nudge": "Look at the interlude told by the grumpy sword teacher. How does he know someone is there? Where have you met that sense?",
+  "answer": "Zahel senses nearby life, just as people holding Breath do in Warbreaker. The clues strongly suggest he is Vasher from that book. If so, a person has moved from one world to another and kept his power.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Interlude_I-6",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": -133,
+  "y": -286,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Interlude_I-6"
+  }
+ },
+ {
+  "id": "f0016",
+  "gate": {
+   "w01": "end",
+   "w02": "end"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "59"
+  },
+  "approx": true,
+  "place": "p01",
+  "subject": "e09",
+  "kind": "open",
+  "title": "The letter gets an answer",
+  "hint": "The headings of one part answer something you may have pieced together a whole book earlier.",
+  "nudge": "Read the lines above the chapters in Part Four of this book, and compare their tone with the Part Two headings before.",
+  "answer": "Someone replies to the earlier plea, as an old friend who knows the writer well and is unwilling to do what was asked. So there are several knowing figures in the background, and they disagree about whether to step in.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-part-4-epigraphs/",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 289,
+  "y": 126,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Epigraphs"
+  }
+ },
+ {
+  "id": "f0017",
+  "gate": {
+   "w01": "end",
+   "w02": "end"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p01",
+  "subject": "e03",
+  "kind": "magic",
+  "title": "A broken promise drains the power",
+  "hint": "A man who has grown used to being more than ordinary finds, at a bad moment, that he is not.",
+  "nudge": "Watch Kaladin while he keeps a secret plan. What happens to his strength and to his small companion?",
+  "answer": "As Kaladin goes along with a plot that goes against his oaths, his bond with Syl weakens and his powers fail. Only by recommitting does he get them back. Here an oath is a working part of the magic, and breaking it has a price.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.supersummary.com/words-of-radiance/part-2-summary/",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": -300,
+  "y": 97,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://tor.com/2020/11/11/before-rhythm-of-war-a-quick-and-dirty-recap-of-brandon-sandersons-stormlight-archive"
+  }
+ },
+ {
+  "id": "f0018",
+  "gate": {
+   "w01": "end",
+   "w02": "86"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "86"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e02",
+  "kind": "magic",
+  "title": "A companion that becomes a weapon",
+  "hint": "In a running fight through a storm, someone small and talkative stops being small.",
+  "nudge": "Follow Kaladin fighting the man in white. What does Syl do so that he can parry?",
+  "answer": "Syl changes shape into a weapon in Kaladin's hand. A living spren bonded to someone who keeps the oaths can serve as their weapon, and change its form as needed. It sheds new light on what the old Blades of the knights may once have been.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_86",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 160,
+  "y": -271,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_86"
+  }
+ },
+ {
+  "id": "f0019",
+  "gate": {
+   "w01": "end",
+   "w02": "87"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "87"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e02",
+  "kind": "magic",
+  "title": "Powers that need no bond",
+  "hint": "After the sky duel, a blade left behind gets a name that goes back to the very beginning.",
+  "nudge": "Listen to what is said about the sword the man in white was carrying. What could it do for its wielder?",
+  "answer": "That sword was an Honorblade, one of the weapons of the Heralds. It lends its holder powers like a Radiant's without any spren or oath. So there is more than one route to the same magic, and one of them asks for no character at all.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_87",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 60,
+  "y": 309,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_87"
+  }
+ },
+ {
+  "id": "f0020",
+  "gate": {
+   "w01": "end",
+   "w02": "88",
+   "w03": "end"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "88"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e05",
+  "kind": "magic",
+  "title": "A black sword from somewhere else",
+  "hint": "Someone who did not expect to wake up is handed a present in a metal sheath.",
+  "nudge": "Look closely at what Nalan gives Szeth near the end. Have you seen a sword like that in a very different book?",
+  "answer": "The black sword given to Szeth matches Nightblood, the thinking weapon from Warbreaker. A dangerous object made with one world's magic has ended up on another. Things, not only people, travel between worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_88",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 314,
+  "y": -22,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://tor.com/2016/07/14/words-of-radiance-reread-chapter-88"
+  }
+ },
+ {
+  "id": "f0021",
+  "gate": {
+   "w01": "end",
+   "w02": "89"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "89"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e07",
+  "kind": "shard",
+  "title": "A dead god's remnant can bond",
+  "hint": "Near the close, a highprince makes a demand of the weather and gets a grudging yes.",
+  "nudge": "Follow Dalinar in the last numbered chapter. Who accepts his oaths, and how happy is it about that?",
+  "answer": "The Stormfather, a vast spren-like being left from the Almighty, accepts Dalinar's oaths and bonds him, with conditions. A fragment of a dead god can still take a partner and give power, so a god's remains keep acting in the world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_89",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-chapter-89/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": -221,
+  "y": 225,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/words-of-radiance-reread-chapter-89/"
+  }
+ },
+ {
+  "id": "f0022",
+  "gate": {
+   "w01": "end",
+   "w02": "epilogue"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "epilogue"
+  },
+  "approx": false,
+  "place": "p01",
+  "subject": "e11",
+  "kind": "person",
+  "title": "The fool already has the news",
+  "hint": "At the very end, a traveller arrives with important news for someone who does not seem surprised.",
+  "nudge": "Read the final conversation closely. Who already knows what, and how could they?",
+  "answer": "Wit greets Jasnah and already knows what she came to say, including events that have only just happened. The jester is following things closely by means of his own, and is now choosing to share. He is a player, not a bystander.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Epilogue",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://tor.com/2016/08/04/words-of-radiance-reread-epilogue-and-what-comes-next",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 17,
+  "y": -315,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Epilogue"
+  }
+ },
+ {
+  "id": "f0023",
+  "gate": {
+   "w03": "prologue"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "prologue"
+  },
+  "approx": false,
+  "place": "p02",
+  "subject": "e04",
+  "kind": "magic",
+  "title": "Everyone has something to give away",
+  "hint": "In a cell, a captive hands over something invisible, and the room looks different to its new owner.",
+  "nudge": "Watch what Vasher takes from the other prisoner. What is it, and what does having more of it do?",
+  "answer": "Each person has a Breath, a kind of life force, that can be passed to someone else. Holding many makes colors richer and senses sharper, and lets a person work magic. Here the fuel for magic is part of people, and it can be traded.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 1035,
+  "y": -262,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  }
+ },
+ {
+  "id": "f0024",
+  "gate": {
+   "w03": "prologue"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "prologue"
+  },
+  "approx": false,
+  "place": "p02",
+  "subject": "e04",
+  "kind": "magic",
+  "title": "Orders that wake up objects",
+  "hint": "A figure made of straw is told what to do, and goes and does it.",
+  "nudge": "See how Vasher gets the keys. What does he spend, what does he say, and what happens to the colors nearby?",
+  "answer": "Awakening puts Breath into an object and gives it a spoken Command, so it moves and obeys. The act drains color from things nearby. Magic here has a cost, a fuel and instructions, and the exact words matter.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 800,
+  "y": -169,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  }
+ },
+ {
+  "id": "f0025",
+  "gate": {
+   "w03": "prologue"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "prologue"
+  },
+  "approx": false,
+  "place": "p02",
+  "subject": "e05",
+  "kind": "magic",
+  "title": "A weapon with opinions",
+  "hint": "A guard goes through a prisoner's bag and finds something he really should leave alone.",
+  "nudge": "Look at what is taken from Vasher when he is locked up, and who talks to him silently afterward.",
+  "answer": "Nightblood is a sword with a mind of its own. It speaks silently to people and is cheerfully proud of the guards it has just killed. It shows that on this world an object can be a someone, and may not grasp right and wrong as people do.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Warbreaker",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 914,
+  "y": -394,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  }
+ },
+ {
+  "id": "f0026",
+  "gate": {
+   "w03": "3"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "3"
+  },
+  "approx": false,
+  "place": "p02",
+  "subject": "e08",
+  "kind": "person",
+  "title": "Gods on a weekly allowance",
+  "hint": "One of the city's deities is woken up feeling unwell, and has to be kept going by a visitor.",
+  "nudge": "Meet Lightsong. What must a worshipper hand him, how often, and why did he become a god at all?",
+  "answer": "The Returned are people who died and came back, and are worshipped as gods. Each needs a fresh Breath every week or dies again, and the donor is left duller, a Drab. Godhood here is real power with a real dependence.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://brandonsanderson.com/warbreaker-chapter-three",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 978,
+  "y": -150,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://brandonsanderson.com/warbreaker-chapter-three"
+  }
+ },
+ {
+  "id": "f0027",
+  "gate": {
+   "w01": "I-1",
+   "w03": "32"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "32"
+  },
+  "approx": false,
+  "place": "p02",
+  "subject": "e11",
+  "kind": "person",
+  "title": "A storyteller with a familiar name",
+  "hint": "A queen with questions about the past is introduced to an old man whose pockets are full of odds and ends.",
+  "nudge": "Watch the history lesson in the arena. What is the teller's name, and where else have you heard it?",
+  "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. A man who turns up in two unconnected worlds, telling stories and knowing history, is a thread to keep pulling.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 1215,
+  "y": -244,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two"
+  }
+ },
+ {
+  "id": "f0028",
+  "gate": {
+   "w03": "46"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "46"
+  },
+  "approx": false,
+  "place": "p02",
+  "subject": "e04",
+  "kind": "magic",
+  "title": "Scholars have a formal word",
+  "hint": "A rough man in a small rented room starts lecturing like a professor.",
+  "nudge": "Vasher sorts what Breath can make or raise into types for Vivenna. Note the learned term he uses for what Breath provides.",
+  "answer": "Vasher uses the word Investiture for the magical charge that living beings hold, and sorts the things Breath can make or raise into types. It reads like science: there are rules and categories underneath, which might apply to more than Breath.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://brandonsanderson.com/warbreaker-chapter-forty-six",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 769,
+  "y": -293,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://brandonsanderson.com/warbreaker-chapter-forty-six"
+  }
+ },
+ {
+  "id": "f0029",
+  "gate": {
+   "w03": "end"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p02",
+  "subject": "e08",
+  "kind": "person",
+  "title": "The reason one god came back",
+  "hint": "A god who mocked the whole idea of being one finds something only he can do.",
+  "nudge": "Near the end, watch Lightsong and the silent king. What does Lightsong have, and what does he choose to spend it on?",
+  "answer": "Lightsong gives up his divine Breath to heal the God King, and dies doing it. A Returned carries one great Breath that can work a miracle, once. It suggests they are sent back with a purpose in mind.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Warbreaker",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1004,
+  "y": -347,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Warbreaker"
+  }
+ },
+ {
+  "id": "f0030",
+  "gate": {
+   "w03": "end"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p02",
+  "subject": "e12",
+  "kind": "person",
+  "title": "Older than he lets on",
+  "hint": "A scruffy swordsman turns out to have a place in the history books.",
+  "nudge": "Think about who did the research that created the armies and the worst weapons, then look at what Vasher admits.",
+  "answer": "Vasher is one of the Five Scholars, the ancient experts who discovered much of what Breath can do. He has lived for centuries under changing names. In these books, a single person can be far older and more important than they appear.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Warbreaker",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 818,
+  "y": -367,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Warbreaker"
+  }
+ }
+]

@@ -1,0 +1,352 @@
+[
+ {
+  "id": "t0001",
+  "a": "f0004",
+  "b": "f0027",
+  "gate": {
+   "w01": "I-1",
+   "w03": "32"
+  },
+  "title": "Worth chasing across worlds",
+  "hint": "Two books, two curious encounters. Look again at who is in them.",
+  "answer": "The man the foreigners were hunting around a lake shares his name with a storyteller in Hallandren. If it is one man, he can get from world to world, and others know it and can follow.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two"
+  }
+ },
+ {
+  "id": "t0002",
+  "a": "f0015",
+  "b": "f0023",
+  "gate": {
+   "w01": "end",
+   "w02": "I-6",
+   "w03": "end"
+  },
+  "title": "The same fuel, far from home",
+  "hint": "A sharp sense in one book, a gift in another.",
+  "answer": "The swordmaster's awareness of life matches what holding Breath does. If it is the same gift, he brought it with him, and a power from one world can keep working on another.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Interlude_I-6",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Interlude_I-6"
+  }
+ },
+ {
+  "id": "t0003",
+  "a": "f0020",
+  "b": "f0025",
+  "gate": {
+   "w01": "end",
+   "w02": "88",
+   "w03": "end"
+  },
+  "title": "One sword, two worlds",
+  "hint": "Something handed over late in one story may remind you of the other.",
+  "answer": "The weapon handed to Szeth matches the talking sword from Vasher's bag. Someone or something carried it between worlds, along with all its dangers.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_88",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://tor.com/2016/07/14/words-of-radiance-reread-chapter-88"
+  }
+ },
+ {
+  "id": "t0004",
+  "a": "f0003",
+  "b": "f0025",
+  "gate": {
+   "w01": "prologue",
+   "w03": "prologue"
+  },
+  "title": "Weapons that reach past flesh",
+  "hint": "The opening scenes of two stories have something in common.",
+  "answer": "Shardblades sever the soul, and Nightblood has a mind and a voice. Each story opens with a sword that is far more than sharp steel, a hint that weapons in these tales can reach past the body.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Warbreaker",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/"
+  }
+ },
+ {
+  "id": "t0005",
+  "a": "f0002",
+  "b": "f0023",
+  "gate": {
+   "w01": "prologue",
+   "w03": "prologue"
+  },
+  "title": "Power you can hold inside",
+  "hint": "Think about two very different opening scenes and what their fighters rely on.",
+  "answer": "Stormlight and Breath are different, yet both are a stored charge a person can take in, spend and benefit from. Magic on both worlds follows a shared shape: get the fuel, hold it, direct it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  }
+ },
+ {
+  "id": "t0006",
+  "a": "f0011",
+  "b": "f0024",
+  "gate": {
+   "w01": "67",
+   "w03": "prologue"
+  },
+  "title": "Words that steer power",
+  "hint": "In both places, what is said seems to matter a great deal.",
+  "answer": "Kaladin's Ideals and an Awakener's Commands are not the same thing, but in each case words and intent shape what the magic does. Knowing what you mean is part of the power.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-66-and-67/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-68/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  }
+ },
+ {
+  "id": "t0007",
+  "a": "f0001",
+  "b": "f0026",
+  "gate": {
+   "w01": "prelude",
+   "w03": "3"
+  },
+  "title": "Sent back from death",
+  "hint": "Two kinds of people, looked up to in two different stories.",
+  "answer": "Heralds returned from death again and again to fight, and paid in torment. The Returned come back to be worshipped, and pay by needing a Breath each week. In both books, coming back from death carries a price and is tied to something holy.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary%3AThe_Way_of_Kings?oldid=532",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Way_of_Kings",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://brandonsanderson.com/warbreaker-chapter-three",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/the-way-of-kings-prelude/"
+  }
+ },
+ {
+  "id": "t0008",
+  "a": "f0001",
+  "b": "f0009",
+  "gate": {
+   "w01": "52"
+  },
+  "title": "Two times the protectors quit",
+  "hint": "Compare two moments, ages apart, from the same land.",
+  "answer": "The Heralds left their pact, and much later the knights left their oaths. Both were guardians who walked away, leaving weapons behind. The history of this world is shaped by promises that failed.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary%3AThe_Way_of_Kings?oldid=532",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Way_of_Kings",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_52",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/the-way-of-kings-prelude/"
+  }
+ },
+ {
+  "id": "t0009",
+  "a": "f0008",
+  "b": "f0012",
+  "gate": {
+   "w01": "75"
+  },
+  "title": "The names behind the storm",
+  "hint": "A voice from above and a speaker in a vision.",
+  "answer": "The storm voice invokes Tanavast and a broken pact, and the dead Almighty warns through visions. Both seem to point to the same lost authority above the Heralds, and what still echoes of it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-46/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-74-and-75/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46"
+  }
+ },
+ {
+  "id": "t0010",
+  "a": "f0006",
+  "b": "f0016",
+  "gate": {
+   "w01": "end",
+   "w02": "end"
+  },
+  "title": "Two sides of a correspondence",
+  "hint": "Look above the chapters in two different books.",
+  "answer": "The earlier headings ask for help and the later ones reply. Together they reveal a small circle of very knowing people who disagree about meddling.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-part-4-epigraphs/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://tor.com/blogs/2013/05/the-way-of-kings-reread-chapter-12",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Epigraphs"
+  }
+ }
+]

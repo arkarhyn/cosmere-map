@@ -1,0 +1,603 @@
+{
+ "works": [
+  {
+   "id": "w01",
+   "title": "The Way of Kings",
+   "series": "The Stormlight Archive",
+   "chapters": [
+    "prelude",
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "I-1",
+    "I-2",
+    "I-3",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "I-4",
+    "I-5",
+    "I-6",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "I-7",
+    "I-8",
+    "I-9",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w02",
+   "title": "Words of Radiance",
+   "series": "The Stormlight Archive",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "I-1",
+    "I-2",
+    "I-3",
+    "I-4",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "I-5",
+    "I-6",
+    "I-7",
+    "I-8",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "I-9",
+    "I-10",
+    "I-11",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "I-12",
+    "I-13",
+    "I-14",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w03",
+   "title": "Warbreaker",
+   "series": "Warbreaker",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "epilogue"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p01",
+   "kind": "world",
+   "gate": {
+    "w01": "prelude"
+   },
+   "x": 0,
+   "y": 0,
+   "works": [
+    "w01",
+    "w02"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w01": "46"
+     },
+     "text": "Roshar"
+    }
+   ],
+   "hue": 205
+  },
+  {
+   "id": "p02",
+   "kind": "world",
+   "gate": {
+    "w03": "prologue"
+   },
+   "x": 900,
+   "y": -260,
+   "works": [
+    "w03"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "Hallandren's world"
+    }
+   ],
+   "hue": 38
+  },
+  {
+   "id": "p03",
+   "kind": "realm",
+   "gate": {
+    "w01": "45"
+   },
+   "x": 430,
+   "y": 330,
+   "works": [
+    "w01",
+    "w02"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w01": "45"
+     },
+     "text": "Shadesmar"
+    }
+   ],
+   "hue": 280
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "order": 1,
+   "names": [
+    {
+     "gate": {
+      "w01": "prelude"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "Powers and what fuels them"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "order": 2,
+   "names": [
+    {
+     "gate": {
+      "w01": "prelude"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "Gods and higher powers"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "order": 3,
+   "names": [
+    {
+     "gate": {
+      "w01": "prelude"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w01": "I-1",
+      "w03": "32"
+     },
+     "text": "Visitors between worlds"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "order": 4,
+   "names": [
+    {
+     "gate": {
+      "w01": "45"
+     },
+     "text": "Other realms"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e01",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "prologue"
+     },
+     "text": "Stormlight"
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "prologue"
+     },
+     "text": "Shardblades"
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "67"
+     },
+     "text": "Words and bonds"
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "Breath"
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "A talking sword"
+    },
+    {
+     "gate": {
+      "w03": "end"
+     },
+     "text": "Nightblood"
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "prelude"
+     },
+     "text": "The Heralds"
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "46"
+     },
+     "text": "A voice in the storm"
+    },
+    {
+     "gate": {
+      "w01": "75"
+     },
+     "text": "The Almighty"
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w03": "3"
+     },
+     "text": "The Returned"
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "11"
+     },
+     "text": "Something larger"
+    },
+    {
+     "gate": {
+      "w01": "28"
+     },
+     "text": "Powers on a larger scale"
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "52"
+     },
+     "text": "The Knights Radiant"
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "I-1"
+     },
+     "text": "Hoid"
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w03": "end"
+     },
+     "text": "Vasher"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w02": "I-6",
+      "w03": "end"
+     },
+     "text": "Zahel, who may be Vasher"
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "45"
+     },
+     "text": "The sea of beads"
+    }
+   ]
+  }
+ ]
+}

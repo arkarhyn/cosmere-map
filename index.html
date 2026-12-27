@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060913">
+<title>Cosmere map</title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage"><svg id="map" role="application" aria-label="Map. Drag to move, pinch or scroll to zoom."></svg></main>
+<div id="line" class="line" role="status" hidden></div>
+<nav id="bar" aria-label="Main">
+  <button id="btn-books">Books</button>
+  <button id="btn-show">Show me one</button>
+  <button id="btn-chron" aria-expanded="false" aria-controls="chron">Chronicle</button>
+</nav>
+<div id="zoom" role="group" aria-label="Zoom">
+  <button id="z-in" aria-label="Zoom in">+</button><button id="z-out" aria-label="Zoom out">&minus;</button><button id="z-fit" aria-label="Reset view">&#x26F6;</button>
+</div>
+<aside id="chron" aria-label="Chronicle" hidden></aside>
+<section id="card" aria-live="polite" hidden></section>
+<form id="say" autocomplete="off">
+  <input id="say-text" type="text" enterkeyhint="go" maxlength="300" aria-label="Type something you know or suspect" placeholder="What do you know?">
+  <button>Light it</button>
+</form>
+<div id="toast" role="status" hidden></div>
+<section id="books" aria-label="Books" hidden></section>
+<script type="module" src="app.js"></script>
+</body>
+</html>

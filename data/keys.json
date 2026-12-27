@@ -1,0 +1,1341 @@
+{
+ "f0001": [
+  {
+   "w": 3,
+   "any": [
+    "herald",
+    "heralds"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "oathpact",
+    "oath pact"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "abandoned",
+    "walked away",
+    "gave up",
+    "quit",
+    "left"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "one man",
+    "one of them",
+    "left behind",
+    "alone"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "immortal",
+    "immortals",
+    "champions"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "swords",
+    "blades"
+   ]
+  }
+ ],
+ "f0002": [
+  {
+   "w": 3,
+   "any": [
+    "stormlight",
+    "storm light"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "gem",
+    "gems",
+    "gemstones",
+    "spheres"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "breathe",
+    "inhale",
+    "draw in",
+    "suck in"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "heal",
+    "healing",
+    "heals"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "fuel",
+    "power source",
+    "battery",
+    "runs out",
+    "leaks"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "lashing",
+    "lashings",
+    "gravity"
+   ]
+  }
+ ],
+ "f0003": [
+  {
+   "w": 3,
+   "any": [
+    "shardblade",
+    "shard blade",
+    "shardblades"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "soul",
+    "spirit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "no blood",
+    "no wound",
+    "flesh",
+    "does not bleed"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "eyes burn",
+    "burning eyes",
+    "eyes go black"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "sword",
+    "blade"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dead limb",
+    "goes numb"
+   ]
+  }
+ ],
+ "f0004": [
+  {
+   "w": 3,
+   "any": [
+    "ishikk",
+    "purelake",
+    "pure lake",
+    "fisherman"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "three men",
+    "three foreigners",
+    "strangers",
+    "foreigners"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "looking for",
+    "searching",
+    "hunting",
+    "tracking"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "white hair",
+    "white haired"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "other world",
+    "outsiders",
+    "not from here"
+   ]
+  }
+ ],
+ "f0005": [
+  {
+   "w": 3,
+   "any": [
+    "sixteen",
+    "16"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "broken one",
+    "broken"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dying words",
+    "death rattle",
+    "last words",
+    "epigraph"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "three of them",
+    "three ruled"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "gods",
+    "powers",
+    "rulers"
+   ]
+  }
+ ],
+ "f0006": [
+  {
+   "w": 3,
+   "any": [
+    "letter"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "rayse",
+    "shard",
+    "shards"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "old friend",
+    "writing to someone",
+    "plea"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "epigraphs",
+    "chapter headings",
+    "part two"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "warning",
+    "asking for help"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dangerous power",
+    "terrible power"
+   ]
+  }
+ ],
+ "f0007": [
+  {
+   "w": 3,
+   "any": [
+    "shadesmar",
+    "shades mar"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "beads",
+    "sea of beads",
+    "glass beads"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "other realm",
+    "another dimension",
+    "spirit world",
+    "parallel place"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "soulcasting",
+    "soulcast",
+    "soul casting"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "shallan"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "symbol heads",
+    "strange creatures"
+   ]
+  }
+ ],
+ "f0008": [
+  {
+   "w": 3,
+   "any": [
+    "tanavast"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "voice",
+    "voice in the storm",
+    "speaks to him"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "highstorm",
+    "storm",
+    "high storm"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "honor",
+    "child of honor"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "kaladin"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "oathpact",
+    "broken pact"
+   ]
+  }
+ ],
+ "f0009": [
+  {
+   "w": 3,
+   "any": [
+    "recreance",
+    "feverstone",
+    "fever stone"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "knights radiant",
+    "radiants"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "vision",
+    "dream"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "abandoned",
+    "dropped their swords",
+    "walked away",
+    "gave up"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "armor",
+    "armour",
+    "shardplate",
+    "plate"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dalinar"
+   ]
+  }
+ ],
+ "f0010": [
+  {
+   "w": 3,
+   "any": [
+    "adonalsium",
+    "adonal see um"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "wit",
+    "jester",
+    "kings wit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "word nobody knows",
+    "strange word",
+    "never heard"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dalinar"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "feast",
+    "island"
+   ]
+  }
+ ],
+ "f0011": [
+  {
+   "w": 3,
+   "any": [
+    "ideal",
+    "ideals",
+    "immortal words"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "oath",
+    "oaths",
+    "vow",
+    "promise",
+    "swears"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "words",
+    "says the words",
+    "speaks"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "power up",
+    "stronger",
+    "surge"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "kaladin"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "spren",
+    "bond",
+    "syl"
+   ]
+  }
+ ],
+ "f0012": [
+  {
+   "w": 3,
+   "any": [
+    "almighty",
+    "the all mighty"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "god is dead",
+    "dead god",
+    "god died",
+    "killed"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "odium"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "recording",
+    "message left behind",
+    "cannot hear him"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "vision",
+    "visions"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dalinar"
+   ]
+  }
+ ],
+ "f0013": [
+  {
+   "w": 3,
+   "any": [
+    "jasnah"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shadesmar",
+    "beads"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "years ago",
+    "long before",
+    "six years",
+    "assassination night"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shadow",
+    "wrong way"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "spren",
+    "first bond"
+   ]
+  }
+ ],
+ "f0014": [
+  {
+   "w": 3,
+   "any": [
+    "stormform",
+    "storm form"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "eshonai",
+    "listeners",
+    "parshendi"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "new form",
+    "change form",
+    "transforms",
+    "transformation"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "spren",
+    "bond"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "highstorm",
+    "storm"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "personality",
+    "mind changes"
+   ]
+  }
+ ],
+ "f0015": [
+  {
+   "w": 3,
+   "any": [
+    "zahel",
+    "za hel",
+    "sahel"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "vasher",
+    "washer"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "life sense",
+    "senses people",
+    "sense life"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "breath",
+    "breaths"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "same person",
+    "same guy",
+    "really is"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "swordmaster",
+    "sword teacher",
+    "trainer"
+   ]
+  }
+ ],
+ "f0016": [
+  {
+   "w": 3,
+   "any": [
+    "reply",
+    "answer",
+    "response",
+    "writes back"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "letter"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "old friend"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "refuses",
+    "will not help",
+    "says no",
+    "stay out"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "epigraphs",
+    "chapter headings",
+    "part four"
+   ]
+  }
+ ],
+ "f0017": [
+  {
+   "w": 3,
+   "any": [
+    "broken oath",
+    "breaking the oath",
+    "broke his promise"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "lost his powers",
+    "powers fail",
+    "loses power",
+    "weaker"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "syl",
+    "spren"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "plot",
+    "kill the king",
+    "betrayal"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "kaladin"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "bond"
+   ]
+  }
+ ],
+ "f0018": [
+  {
+   "w": 3,
+   "any": [
+    "syl",
+    "sill"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "becomes a sword",
+    "turns into a spear",
+    "becomes a weapon",
+    "shape shifts"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "living blade",
+    "alive"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "spear",
+    "sword"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "kaladin"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "fight with szeth"
+   ]
+  }
+ ],
+ "f0019": [
+  {
+   "w": 3,
+   "any": [
+    "honorblade",
+    "honor blade",
+    "honour blade"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "no spren",
+    "no bond",
+    "without oaths",
+    "no oath"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "gives powers",
+    "grants powers",
+    "lends power"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "szeth"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "herald",
+    "heralds"
+   ]
+  }
+ ],
+ "f0020": [
+  {
+   "w": 3,
+   "any": [
+    "nightblood",
+    "night blood"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "black sword",
+    "black blade"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "szeth",
+    "nalan"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "gift",
+    "given",
+    "handed"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "same sword",
+    "from warbreaker",
+    "other world"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "sheath",
+    "scabbard"
+   ]
+  }
+ ],
+ "f0021": [
+  {
+   "w": 3,
+   "any": [
+    "stormfather",
+    "storm father"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "bond",
+    "bonds",
+    "bondsmith"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dalinar"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "oath",
+    "oaths",
+    "swears"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "god",
+    "almighty",
+    "piece of god"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "reluctant",
+    "grudging"
+   ]
+  }
+ ],
+ "f0022": [
+  {
+   "w": 3,
+   "any": [
+    "wit",
+    "hoid",
+    "jester"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "jasnah"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "already knows",
+    "knew already",
+    "how does he know"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "epilogue",
+    "ending"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "secretly watching",
+    "knows more"
+   ]
+  }
+ ],
+ "f0023": [
+  {
+   "w": 3,
+   "any": [
+    "breath",
+    "breaths",
+    "bio chroma",
+    "biochroma"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "life force",
+    "soul",
+    "life energy"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "give away",
+    "transfer",
+    "pass on",
+    "trade"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "colors",
+    "colours",
+    "brighter",
+    "vivid"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "vasher",
+    "prisoner"
+   ]
+  }
+ ],
+ "f0024": [
+  {
+   "w": 3,
+   "any": [
+    "awakening",
+    "awaken",
+    "awakened"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "command",
+    "commands",
+    "spoken order"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "color drains",
+    "colors turn gray",
+    "grey",
+    "drains color"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "objects come alive",
+    "animate",
+    "straw",
+    "rope",
+    "cloak"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "breath"
+   ]
+  }
+ ],
+ "f0025": [
+  {
+   "w": 3,
+   "any": [
+    "nightblood",
+    "night blood"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "talking sword",
+    "sword talks",
+    "sentient sword",
+    "living sword"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "evil",
+    "destroy"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "voice in his head",
+    "in the mind",
+    "telepathic"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "black hilt",
+    "sheath"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "vasher"
+   ]
+  }
+ ],
+ "f0026": [
+  {
+   "w": 3,
+   "any": [
+    "returned",
+    "the returned"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "lightsong",
+    "light song"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "breath every week",
+    "weekly breath",
+    "once a week",
+    "feeding"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "died and came back",
+    "came back from the dead",
+    "resurrected"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "god",
+    "gods",
+    "drab"
+   ]
+  }
+ ],
+ "f0027": [
+  {
+   "w": 3,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "storyteller",
+    "story teller"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "same man",
+    "same person",
+    "both books",
+    "both worlds"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "sand",
+    "history story",
+    "performance"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "siri",
+    "lightsong"
+   ]
+  }
+ ],
+ "f0028": [
+  {
+   "w": 3,
+   "any": [
+    "investiture",
+    "invested",
+    "in vestiture"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "four types",
+    "categories",
+    "types"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "theory",
+    "lecture",
+    "science",
+    "rules"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "vivenna",
+    "vasher"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "bio chromatic",
+    "biochromatic"
+   ]
+  }
+ ],
+ "f0029": [
+  {
+   "w": 3,
+   "any": [
+    "lightsong",
+    "light song"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "heals",
+    "healing",
+    "heal the king"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "sacrifice",
+    "sacrifices himself",
+    "gives his life"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "god king",
+    "susebron",
+    "tongue"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "breath"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "purpose",
+    "why he returned"
+   ]
+  }
+ ],
+ "f0030": [
+  {
+   "w": 3,
+   "any": [
+    "five scholars",
+    "5 scholars",
+    "scholar"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "vasher"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "ancient",
+    "centuries old",
+    "very old",
+    "history"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "secret identity",
+    "really is",
+    "other names"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "invented",
+    "discovered",
+    "research"
+   ]
+  }
+ ]
+}
