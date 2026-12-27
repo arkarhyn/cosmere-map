@@ -2980,9 +2980,9 @@
   "subject": "e0192",
   "kind": "person",
   "title": "A scholar who travels",
-  "hint": "Elsecaller, Jasnah's short story, introduces a historian in Shadesmar. Take note of the name and of what this scholar cares about.",
-  "nudge": "The historian is called Tyvneri. Ask what this scholar studies, and where such study might take a person.",
-  "answer": "Tyvneri is a historian who appears in Jasnah's short story Elsecaller. The same historian is at the centre of A Demon Ethnography, studying creatures called demons to learn whether they have a culture. So learned people in the Cosmere, the universe of these books, travel widely to study how others live.",
+  "hint": "A historian in Jasnah's short story Elsecaller has a name worth remembering. Think about where else you have met it.",
+  "nudge": "The historian is called Tyvneri. Which other work follows a scholar of that name, and what is being studied there?",
+  "answer": "Tyvneri is a historian who appears in Jasnah's short story Elsecaller. The same historian is at the centre of A Demon Ethnography, studying creatures called demons to learn whether they have a culture. So one scholar links a Stormlight story to another work of the Cosmere, the universe these books share.",
   "class": "book",
   "sources": [
    {
@@ -3443,7 +3443,7 @@
   "title": "Magic fuel can come from food",
   "hint": "In Edgedancer, Lift sometimes runs out of what she calls her awesomeness. Watch what comes just before it returns.",
   "nudge": "Notice Lift's habits, and what Lift is doing just before the strange powers come back.",
-  "answer": "Lift's powers run on food. Lift's own body turns it into Stormlight, the glowing power behind Roshar's magic, while others draw that power from gems. So even a basic rule about where magic gets its fuel can have an exception.",
+  "answer": "Lift's powers run on food. Lift's own body turns it into fuel for those powers, while others draw Stormlight, the glowing power behind Roshar's magic, from gems. So even a basic rule about where magic gets its fuel can have an exception.",
   "class": "book",
   "sources": [
    {
@@ -6734,7 +6734,7 @@
   "title": "A note with a strange stamp",
   "hint": "In the closing pages, MeLaan gets a note. Look closely at what is stamped on it.",
   "nudge": "Find out who wrote to MeLaan, and which company's name is on the message.",
-  "answer": "At the end MeLaan travels into Shadesmar, the realm of thought beside the physical one. A note from Harmony to MeLaan is stamped Silverlight Mercantile, a name that points to a place called Silverlight. So messages and business seem to reach beyond any single world.",
+  "answer": "At the end, MeLaan travels into a realm of thought beside the physical one. A note from Harmony to MeLaan is stamped Silverlight Mercantile. So the people of this series can go beyond the physical world.",
   "class": "book",
   "sources": [
    {
@@ -7159,7 +7159,7 @@
   "subject": "e0307",
   "kind": "magic",
   "title": "A well that fills again",
-  "hint": "Vin travels to the same Well where the Lord Ruler once rose to power. Set the two visits side by side.",
+  "hint": "Vin's long search ends at a place you have heard about before. Think back to why it mattered.",
   "nudge": "Look at how long separates the two visits, and ask what was waiting there each time.",
   "answer": "Rashek, later the Lord Ruler, took a god's power at the Well of Ascension and used it. About a thousand years later, power had gathered there again for Vin to find. So one place of divine power can shape history more than once.",
   "class": "book",

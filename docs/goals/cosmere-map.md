@@ -190,5 +190,6 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - Full run, 2026-12-27: 272 facts, 83 threads, 36 works, on branch `full-run`. `node tools/verify.mjs` checks all 16 criteria.
 - Round 11 (current tallies in `docs/reviews/`): coverage 1 of 40 rejected, writing 2 of 40 failed (f0200, f0315), leaks 0/0/0,
   typing 87 of 100 in the top 3 and 0 of 30 off-topic, scored once after the freeze. Earlier rounds: `docs/reviews/round1` to `round10`.
-- CLAIMS_LINE
+  Claims: 29 of 30 true, 1 wrong (f0121, limit 1), 30 of 30 gates not too early. The failed items and one doubtful fact (f0445) were mended after
+  the round, and the leak readers then read the final text again.
 - Not proven by a tool: pinch zoom and home-screen install on a real iPhone.
