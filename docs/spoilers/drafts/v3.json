@@ -1,0 +1,84 @@
+{
+ "facts": [
+  {
+   "id": "f0831",
+   "class": "book",
+   "gate": {
+    "w01": "end",
+    "w27": "epilogue"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A familiar traveller plays on deck",
+   "hint": "Not every figure in the art is just scenery. Watch who supplies the music, especially near the end.",
+   "nudge": "On the ship bound for Darkside, study the hooded player with the stringed instrument, then search earlier pictures for the same figure.",
+   "answer": "The hooded musician on the ship to Darkside, the other half of this planet, is Hoid, the storyteller who also appears on Roshar. He can be spotted in the background earlier too. So this desert world is on his travels, and in these books it pays to study the bystanders.",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/white-sand",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0831": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hooded musician",
+     "musician",
+     "minstrel",
+     "bard"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "song",
+     "music",
+     "sings",
+     "playing",
+     "instrument"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cameo",
+     "worldhopper",
+     "traveller",
+     "traveler",
+     "in the background"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ship",
+     "boat",
+     "darkside"
+    ]
+   }
+  ]
+ }
+}

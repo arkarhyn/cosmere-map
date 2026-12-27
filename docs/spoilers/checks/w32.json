@@ -1,0 +1,22 @@
+[
+ { "id": "f0500", "ok": true, "claim": true, "gate": true,
+   "url": "https://www.litloop.co/blog/book-review-the-fires-of-december-by-brandon-sanderson/" },
+ { "id": "f0820", "ok": true, "claim": true, "gate": true,
+   "url": "https://nadsbooknook.wordpress.com/2026/10/16/the-fires-of-december-hoids-travails-3-brandon-sanderson/",
+   "set": { "keys": [
+     { "w": 3, "any": ["blood river", "river of blood", "demon blood", "rivers are blood", "bleeding rivers"] },
+     { "w": 2, "any": ["demon"] },
+     { "w": 2, "any": ["river", "rivers", "water"] },
+     { "w": 1, "any": ["kingdom", "mountaincrest", "town", "downstream", "capital"] },
+     { "w": 1, "any": ["sword", "pinned", "prisoner", "captive", "impaled"] }
+   ] } },
+ { "id": "f0821", "ok": true, "claim": true, "gate": true,
+   "url": "https://arshgoyal.substack.com/p/fires-of-december-standalone-sanderson",
+   "set": { "answer": "The storyteller talks to listeners who know far more science than December's people, even the letters of the genetic code (the chemical alphabet of inheritance). The tale seems aimed at an audience well beyond these townsfolk, a hint that some people in the Cosmere, the shared universe of these books, have modern learning." } },
+ { "id": "f0822", "ok": true, "claim": true, "gate": true, "only": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
+   "set": { "answer": "The storyteller calls December one of the few people they have known to meet their own face in reverse, old self gone and young one back. So finding youth restored is rare but not unheard of. The teller has known a few others in the wider Cosmere, the shared universe of these books, though perhaps not by the same road." } },
+ { "id": "f0823", "ok": true, "claim": true, "gate": true,
+   "url": "https://www.insta.page/the-fires-of-december-summary",
+   "set": { "nudge": "Listen to Amaal compare the little creature with others she knows of, and who keeps them." } }
+]

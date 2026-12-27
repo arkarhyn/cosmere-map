@@ -478,37 +478,6 @@
   }
  },
  {
-  "id": "t0114",
-  "a": "f0010",
-  "b": "f0168",
-  "gate": {
-   "w01": "end",
-   "w07": "19"
-  },
-  "title": "The jester's old word",
-  "hint": "The jester's odd question at a feast and a painted wall in Dawnshard are worth putting side by side.",
-  "answer": "The word Wit once asked Dalinar about, Adonalsium, names an original godlike power. A mural under Akinah shows it breaking into the Shards (pieces of godhood). So Wit was asking about something tied to the very origin of the Shards.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Dawnshard",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Shattering_of_Adonalsium"
-  }
- },
- {
   "id": "t0122",
   "a": "f0184",
   "b": "f0006",
@@ -532,33 +501,6 @@
    "claim": true,
    "gate": true,
    "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
-  }
- },
- {
-  "id": "t0123",
-  "a": "f0190",
-  "b": "f0168",
-  "gate": {
-   "w01": "end",
-   "w08": "123",
-   "w07": "19"
-  },
-  "title": "What the breaking left behind",
-  "hint": "Set the flute lesson in Wind and Truth beside the wall under Akinah.",
-  "answer": "Both lead back to Adonalsium, the original god. It was broken into the Shards, the pieces of godhood, and traces of it remain in the Wind, an ancient spren on Roshar.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/wind-and-truth-reread-chapters-117-120-2/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Shattering"
   }
  },
  {
@@ -740,33 +682,6 @@
   }
  },
  {
-  "id": "t0134",
-  "a": "f0247",
-  "b": "f0015",
-  "gate": {
-   "w01": "end",
-   "w02": "I-6",
-   "w03": "end"
-  },
-  "title": "How a swordmaster gives himself away",
-  "hint": "Two small oddities in the swordmaster Zahel point the same way.",
-  "answer": "Zahel's way of sensing life and his habit of talking in colors both belong to the world of Warbreaker. Together, the two habits show how a traveller's home can give them away.",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Vasher",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "class": "book",
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/"
-  }
- },
- {
   "id": "t0321",
   "a": "f0384",
   "b": "f0185",
@@ -827,35 +742,6 @@
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three"
-  }
- },
- {
-  "id": "t0324",
-  "a": "f0386",
-  "b": "f0027",
-  "gate": {
-   "w01": "I-1",
-   "w03": "32",
-   "w14": "end",
-   "w16": "end",
-   "w20": "7"
-  },
-  "title": "Storyteller, then coachman",
-  "hint": "A tale told in one city and a carriage driven in another are worth setting side by side.",
-  "answer": "Hoid appears as a storyteller in one city and as a coachman in another, on different worlds. In both places he takes an ordinary role that puts him next to people who matter.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self"
   }
  },
  {
@@ -978,40 +864,6 @@
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History"
-  }
- },
- {
-  "id": "t0331",
-  "a": "f0439",
-  "b": "f0168",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w23": "42",
-   "w01": "end",
-   "w07": "19"
-  },
-  "title": "Older than the breaking",
-  "hint": "Weigh what TwinSoul says on a train against a picture painted on an old wall.",
-  "answer": "The aether TwinSoul carries dates from before the Shattering, the breaking of the original god, which the mural pictures. So not everything magical descends from the Shards, the pieces of that god: some things already existed when the god was broken.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.17thshard.com/forums/topic/112842-lost-metal-full-book-reactions-cosmere-edition/"
   }
  },
  {
@@ -2295,38 +2147,6 @@
   }
  },
  {
-  "id": "t0427",
-  "a": "f0525",
-  "b": "f0165",
-  "gate": {
-   "w03": "end",
-   "w01": "end",
-   "w07": "end"
-  },
-  "title": "Appetites for power",
-  "hint": "Vasher's sword and a little winged creature on Roshar share more than a big appetite.",
-  "answer": "Nightblood and the larkin, a rare winged creature, both consume Investiture, the power behind magic, though one is a forged sword and the other a living animal. The ability to drain power is real, dangerous and found on more than one world.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Larkin",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Nightblood",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://stormlightarchive.fandom.com/wiki/Nightblood"
-  }
- },
- {
   "id": "t0501",
   "a": "f0116",
   "b": "f0564",
@@ -2431,42 +2251,6 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Ghostbloods",
-   "only": true
-  }
- },
- {
-  "id": "t0504",
-  "a": "f0168",
-  "b": "f0345",
-  "gate": {
-   "w01": "end",
-   "w07": "19",
-   "w14": "end",
-   "w22": "3-2",
-   "w15": "end",
-   "w16": "end"
-  },
-  "title": "The picture and the lesson",
-  "hint": "Put the mural under Akinah beside what Khriss teaches in Mistborn: Secret History.",
-  "answer": "The mural in Akinah shows the Shattering, the breaking of the god Adonalsium. Khriss explains it: sixteen people killed that god, and each took a Shard, a piece of its power. Art on Roshar and a lesson given far away describe one event.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Dawnshard",
    "only": true
   }
  },
@@ -2781,40 +2565,6 @@
   }
  },
  {
-  "id": "t0480",
-  "a": "f0642",
-  "b": "f0200",
-  "gate": {
-   "w32": "end",
-   "w36": "3",
-   "w01": "end",
-   "w02": "end",
-   "w09": "end"
-  },
-  "title": "The same scholar, two roads",
-  "hint": "Compare the demon researcher with the historian who helps Jasnah on a strange road.",
-  "answer": "Tyvneri, who studies demons, is the old historian who helped Jasnah cross Shadesmar, the realm of minds. One traveller from the world Relam links two distant stories with each other.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Hwynn_Tyvneri"
-  }
- },
- {
   "id": "t0484",
   "a": "f0620",
   "b": "f0589",
@@ -2843,6 +2593,569 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Chorus"
+  }
+ },
+ {
+  "id": "t0540",
+  "a": "f0010",
+  "b": "f0169",
+  "gate": {
+   "w01": "end",
+   "w07": "end"
+  },
+  "title": "The jester's old word",
+  "hint": "The jester's odd question at a feast and a guardian's warning in Dawnshard belong together.",
+  "answer": "The word Wit once asked Dalinar about, Adonalsium, names the original godlike power. Nikli reveals that Commands called Dawnshards were used to undo it. So Wit was asking a highprince about the being whose end lies behind the Shards, the pieces of godhood.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Dawnshard",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+  }
+ },
+ {
+  "id": "t0541",
+  "a": "f0169",
+  "b": "f0345",
+  "gate": {
+   "w01": "end",
+   "w07": "end",
+   "w14": "end",
+   "w15": "end",
+   "w16": "end",
+   "w22": "3-2"
+  },
+  "title": "The weapon and the deed",
+  "hint": "Put what Nikli guards beside what Khriss teaches in Secret History.",
+  "answer": "Khriss says sixteen people killed the god Adonalsium and each took a piece, called a Shard. Nikli says the Dawnshards, four primal Commands, were used to undo that god. One account tells who did it, the other what tool was used.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+  }
+ },
+ {
+  "id": "t0542",
+  "a": "f0190",
+  "b": "f0169",
+  "gate": {
+   "w01": "end",
+   "w07": "end",
+   "w08": "123"
+  },
+  "title": "What the breaking left behind",
+  "hint": "Set the flute lesson in Wind and Truth beside the thing guarded under Akinah.",
+  "answer": "Both reach back to Adonalsium, the original god. The Dawnshards, primal Commands, were used to break it into the Shards (pieces of godhood). The Wind, an ancient spren on Roshar, is a trace left from that same god.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/wind-and-truth-reread-chapters-117-120-2/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/wind-and-truth-reread-chapters-109-112/"
+  }
+ },
+ {
+  "id": "t0543",
+  "a": "f0439",
+  "b": "f0169",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w01": "end",
+   "w07": "end",
+   "w23": "42"
+  },
+  "title": "Older than the breaking",
+  "hint": "Weigh what TwinSoul says on a train against what Nikli guards.",
+  "answer": "The aether TwinSoul carries dates from before the Shattering, when one god broke into Shards. The Dawnshards are Commands that helped create all things and later undid that god. Some powers in these books are older than any Shard.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/"
+  }
+ },
+ {
+  "id": "t0544",
+  "a": "f0765",
+  "b": "f0027",
+  "gate": {
+   "w01": "end",
+   "w05": "end",
+   "w14": "end",
+   "w16": "end",
+   "w03": "32",
+   "w20": "7"
+  },
+  "title": "Storyteller, then coachman",
+  "hint": "A tale told in one city and a carriage driven in another are worth setting side by side.",
+  "answer": "Hoid appears as a storyteller in one city and as a coachman in another, on different worlds. In both places an ordinary job puts Hoid next to people who matter.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/"
+  }
+ },
+ {
+  "id": "t0530",
+  "a": "f0737",
+  "b": "f0200",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w09": "end",
+   "w32": "end",
+   "w36": "end"
+  },
+  "title": "The same scholar, two roads",
+  "hint": "Consider who gathers field notes among demons, and who Jasnah meets on a strange road.",
+  "answer": "Tyvneri, who coaxes a demon into talking about itself, is also the historian Jasnah meets in Shadesmar, the realm of minds. One traveller from the world Relam links two distant stories with each other.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://khanlist.com/story/brandon-sandersons-surprise-new-cosmere-release-now-fa9d09d8"
+  }
+ },
+ {
+  "id": "t0520",
+  "a": "f0020",
+  "b": "f0165",
+  "gate": {
+   "w01": "end",
+   "w02": "88",
+   "w03": "end",
+   "w05": "end",
+   "w07": "end"
+  },
+  "title": "Appetites for power",
+  "hint": "A black sword and a little winged creature share more than a big appetite.",
+  "answer": "Nightblood and the larkin, a rare winged creature, both consume Investiture, the power behind magic, though one is a forged sword and the other a living animal. The ability to drain power is real, dangerous and found on more than one world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net:443/wiki/Dawnshard_(novella)",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://theoryland.com/intvsresults.php?kwt=%27nightblood%27"
+  }
+ },
+ {
+  "id": "t0521",
+  "a": "f0700",
+  "b": "f0377",
+  "gate": {
+   "w01": "end",
+   "w07": "end",
+   "w14": "end",
+   "w16": "end",
+   "w18": "end"
+  },
+  "title": "One metal, two kinds of magic",
+  "hint": "Compare what defeats a Shardblade with what defeats a Coinshot far away.",
+  "answer": "Aluminum blocks a Shardblade on Roshar and ignores the Pushes of metal magic in the Mistborn books. The powers come from different gods, yet the same plain metal frustrates both. It is worth watching for on every world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Aluminium",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+  }
+ },
+ {
+  "id": "t0522",
+  "a": "f0701",
+  "b": "f0434",
+  "gate": {
+   "w01": "end",
+   "w05": "end",
+   "w14": "end",
+   "w16": "end",
+   "w23": "19"
+  },
+  "title": "A promise and a trespasser",
+  "hint": "Set what the gods once agreed beside who is meddling in the city of Elendel.",
+  "answer": "The Shards agreed not to interfere with one another. Autonomy, one of them, is reaching into the world of another through the figure called Trell. So the old understanding cannot be relied on to keep any world safe.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
+  }
+ },
+ {
+  "id": "t0523",
+  "a": "f0317",
+  "b": "f0330",
+  "gate": {
+   "w14": "end",
+   "w15": "end",
+   "w16": "end"
+  },
+  "title": "Two gods, two bodies",
+  "hint": "A hoard and a single bead have something in common.",
+  "answer": "Atium, which the kandra guard, is the solid body of Ruin. The bead at the Well is the solid power of Preservation. Both of this world's gods can be held in the hand as metal, and whoever holds it holds part of a god.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://parapith.weebly.com/book-summaries/hero-of-ages"
+  }
+ },
+ {
+  "id": "t0524",
+  "a": "f0643",
+  "b": "f0303",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w09": "end",
+   "w14": "end"
+  },
+  "title": "Two ways to see ahead",
+  "hint": "A voice in one story and a rare metal in another offer the same glimpse.",
+  "answer": "Lorieta, met in Jasnah's story, makes predictions about what is to come, and Atium shows a Mistborn what others are about to do. Sight of the future turns up in very different stories and forms, so it is never safe to assume an enemy lacks it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirteen/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/book/show/244958810-elsecaller-king-lopen-the-first-of-alethkar"
+  }
+ },
+ {
+  "id": "t0550",
+  "a": "f0009",
+  "b": "f0805",
+  "gate": {
+   "w01": "end",
+   "w06": "94"
+  },
+  "title": "The day of surrender, from inside",
+  "hint": "A sight from a storm and a voice from a hearing concern the same old event.",
+  "answer": "The vision showed knights walking away from their weapons. The testimony adds what no watcher could see: their spren had agreed. A scene that looked like betrayal was a decision made by both halves of the bond.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_52",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-52/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/Knights_Radiant"
+  }
+ },
+ {
+  "id": "t0551",
+  "a": "f0805",
+  "b": "f0811",
+  "gate": {
+   "w01": "end",
+   "w06": "94",
+   "w08": "end"
+  },
+  "title": "Who chose, and why",
+  "hint": "One witness says who decided. A later look into the past goes after the reason.",
+  "answer": "Testimony shows the knights and their spren chose together. The later visions show what pushed them: what Honor had done, and a feared future. The two halves answer a question the histories got wrong.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.dalinar.com/the-unmade-explained-all-nine/"
+  }
+ },
+ {
+  "id": "t0552",
+  "a": "f0802",
+  "b": "f0444",
+  "gate": {
+   "w01": "end",
+   "w05": "93",
+   "w14": "end",
+   "w16": "end",
+   "w23": "64"
+  },
+  "title": "Doors that are pools of power",
+  "hint": "Two worlds, two places where someone can step across, and travellers who depend on them.",
+  "answer": "On Roshar and on the world of Mistborn alike, there are fixed spots where travellers cross between the realm of thought and the physical world. Each is bound up with a god's power, so such doors depend on the gods behind them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Oathbringer",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+  }
+ },
+ {
+  "id": "t0553",
+  "a": "f0460",
+  "b": "f0801",
+  "gate": {
+   "w24": "end",
+   "w01": "I-1",
+   "w28": "end"
+  },
+  "title": "The prize that slipped away before",
+  "hint": "A traveller once came out of a certain pool disappointed. Remember what was wanted.",
+  "answer": "In Elantris, Hoid tried the pool hoping to become an Elantrian and failed. In Tress, winning a wager finally gives Hoid that power. The wanderer keeps collecting abilities from world after world, and some take a long time to get.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/"
+  }
+ },
+ {
+  "id": "t0554",
+  "a": "f0806",
+  "b": "f0024",
+  "gate": {
+   "w30": "end",
+   "w03": "end"
+  },
+  "title": "The unit and its source",
+  "hint": "A number on a far planet uses a word first met in a city full of color.",
+  "answer": "On Nalthis, Awakening spends Breath, a life force that people can count. Far away, the same word names a unit for measuring magical power from any world. A local way of counting became a common yardstick among travellers.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://goral.net.pl/post/cosmere-encyclopedia/"
   }
  }
 ]

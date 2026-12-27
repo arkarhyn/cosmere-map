@@ -1,0 +1,315 @@
+{
+ "facts": [
+  {
+   "id": "f0500",
+   "gate": {
+    "w32": "3"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "3"
+   },
+   "approx": true,
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://nadsbooknook.wordpress.com/2026/10/16/the-fires-of-december-hoids-travails-3-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0820",
+   "class": "book",
+   "gate": {
+    "w32": "3"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "3"
+   },
+   "approx": true,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "A kingdom on one demon's blood",
+   "hint": "Early on, the story stops to explain the water December walks beside. What is it really?",
+   "nudge": "Follow the aside about the rivers, and what the priests say lies far upstream.",
+   "answer": "The three great rivers of Mountaincrest, December's kingdom, are the blood of a single demon, a huge magical creature. Priests say a prophet pinned it with a sword centuries ago. Towns live along this blood, so whatever happens to that one captive reaches everyone downstream.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0821",
+   "class": "book",
+   "gate": {
+    "w32": "3"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "3"
+   },
+   "approx": true,
+   "place": "p40",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A tale told to modern ears",
+   "hint": "Listen to the storyteller's asides. What are the listeners expected to know already?",
+   "nudge": "Look at the remarks about why December has no children, and about the reeve's eldest son.",
+   "answer": "The storyteller talks to listeners who know far more science than December's people, even the letters of the genetic code (the chemical alphabet of inheritance). The tale is being told from outside this world, a hint that some people in the Cosmere, the shared universe of these books, have modern learning.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0822",
+   "class": "book",
+   "gate": {
+    "w32": "4"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "4"
+   },
+   "approx": true,
+   "place": "p40",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The storyteller has seen this before",
+   "hint": "When December studies her own face again, the storyteller lets something slip about experience.",
+   "nudge": "Read the remarks about mirrors and ageing. How unusual does the teller think December's case is?",
+   "answer": "The storyteller calls December one of the few people they have known to meet their own face in reverse, old self gone and young one back. So what happened to her is rare but not new. Others in the wider Cosmere, the shared universe of these books, have been through something like it.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0823",
+   "class": "book",
+   "gate": {
+    "w32": "7"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "7"
+   },
+   "approx": true,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "Whole tribes can hold a demon",
+   "hint": "The priestess is not impressed by December's small visitor. What has she seen people manage elsewhere?",
+   "nudge": "Listen to Amaal compare the little creature with those far from the city, and who keeps them.",
+   "answer": "On the plains, demons (magical creatures of this world) are almost molten, and entire tribes work together to keep them barely bound. The priestess Amaal calls these people heathens yet admits their skill. So a demon can be held by a whole community, and her faith is not the only source of know-how.",
+   "sources": []
+  }
+ ],
+ "addNames": {
+  "e11": [
+   {
+    "gate": {
+     "w32": "3"
+    },
+    "text": "Hoid"
+   }
+  ],
+  "e0501": [
+   {
+    "gate": {
+     "w32": "3"
+    },
+    "text": "Demons"
+   }
+  ]
+ },
+ "keys": {
+  "f0820": [
+   {
+    "w": 3,
+    "any": [
+     "blood river",
+     "river of blood",
+     "demon blood",
+     "rivers are blood",
+     "bleeding rivers"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "demon",
+     "megalith"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "river",
+     "rivers",
+     "water"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "kingdom",
+     "mountaincrest",
+     "town",
+     "downstream",
+     "capital"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sword",
+     "pinned",
+     "prisoner",
+     "captive",
+     "impaled"
+    ]
+   }
+  ],
+  "f0821": [
+   {
+    "w": 3,
+    "any": [
+     "genetics",
+     "genetic code",
+     "dna",
+     "modern science",
+     "modern learning"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "narrator",
+     "storyteller",
+     "hoid",
+     "teller"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "audience",
+     "listeners",
+     "readers",
+     "who is he talking to"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "modern",
+     "advanced",
+     "technology",
+     "future"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aside",
+     "asides",
+     "comment",
+     "remarks"
+    ]
+   }
+  ],
+  "f0822": [
+   {
+    "w": 3,
+    "any": [
+     "young again",
+     "reliving",
+     "second life",
+     "woke up young",
+     "back in time"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "others",
+     "one of the few",
+     "happened before",
+     "seen it before",
+     "not the only one"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "narrator",
+     "storyteller",
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mirror",
+     "face",
+     "reflection",
+     "memories"
+    ]
+   }
+  ],
+  "f0823": [
+   {
+    "w": 3,
+    "any": [
+     "tribes",
+     "tribe",
+     "plains",
+     "plainsfolk"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "demon",
+     "demons"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bind",
+     "bound",
+     "binding",
+     "hold",
+     "control"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "amaal",
+     "priestess",
+     "heathens"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1153 @@
+[
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "class": "author",
+   "gate": {
+    "w01": "end",
+    "w02": "18",
+    "w03": "end",
+    "w21": "end"
+   },
+   "title": "Strange words betray a traveller",
+   "hint": "On the practice grounds, one of Zahel's expressions sounds out of place. Why would a swordmaster talk like that?",
+   "nudge": "Set Zahel's figures of speech beside those of everyone around. Then ask how a newcomer learns to talk at all.",
+   "answer": "The author has explained that many travellers between worlds pick up a new language through Connection, a spiritual tie to a place. The magic can stumble, leaving words that fit nowhere. So an odd expression, like a swordmaster's talk of colors, is worth noting: it can mark a speaker from another world.",
+   "sources": [
+    {
+     "url": "https://faq.brandonsanderson.com/knowledge-base/how-are-worldhoppers-are-able-to-understand-languages-on-different-worlds/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "connection",
+      "spiritual tie"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "language",
+      "speak",
+      "speech",
+      "words",
+      "expression",
+      "saying",
+      "phrase",
+      "talks"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "translate",
+      "translation",
+      "learns the language",
+      "borrowed language"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "zahel",
+      "color",
+      "colors",
+      "colour"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "worldhopper",
+      "traveller",
+      "another world",
+      "stranger"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "31",
+    "w22": "end",
+    "w31": "end",
+    "w33": "end"
+   },
+   "title": "A visitor from the haunted forests",
+   "answer": "The loitering ardent, a member of Roshar's religious order, appears to be Nazh, whose signed notes turn up on the art. Later books show that Nazh comes from Threnody, the world of Shadows for Silence, where the dead linger as shades. So that small, dangerous frontier world has sent a traveller to work quietly inside Roshar's war camps.",
+   "sources": [
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Nazh",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/53634-list-of-cosmere-easter-eggs-in-one-spot-please-add-anything-we-missed/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Interior_art",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Nazrilof",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "nazh",
+      "nazz",
+      "naz"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "threnody",
+      "threnodite",
+      "haunted forests"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "ardent",
+      "monk",
+      "priest",
+      "robe"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "disguise",
+      "in disguise",
+      "undercover",
+      "pretending"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "sketch",
+      "drawing",
+      "sketchbook"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "spy",
+      "observer",
+      "outsider",
+      "loitering"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "class": "theory",
+   "title": "A god's game in the sand",
+   "hint": "Kaladin comes asking for sword lessons and finds Zahel busy with a small pastime. Might you have seen it before?",
+   "nudge": "Look at what Zahel throws, and where it lands. Then recall how a pampered god in Warbreaker fills an afternoon.",
+   "answer": "Some readers think Zahel's colored stones and circle are a pocket version of tarachin, a ball game played by the gods of Nalthis, the world of Warbreaker. The book does not say so. If they are right, pastimes cross worlds along with people, and an idle habit can show which place, even which court, a traveller once knew.",
+   "sources": [
+    {
+     "url": "https://17thshard.com/forums/topic/56204-zahel-playing-a-game",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_44",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "tarachin",
+      "tarachen"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "game",
+      "sport",
+      "pastime",
+      "playing"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "stones",
+      "rocks",
+      "pebbles",
+      "marbles",
+      "circle",
+      "tossing",
+      "throwing"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "court of gods",
+      "lightsong",
+      "returned",
+      "nalthis",
+      "warbreaker"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "zahel"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0252",
+  "keep": true,
+  "set": {
+   "title": "Measuring a stranger by ear",
+   "answer": "Stored Breath, the life force traded in Warbreaker, comes in levels called Heightenings, and each adds a side gift. About two hundred Breaths gives perfect pitch. Many readers take Wit's effortless tuning as a sign of at least that many. If so, a small talent can reveal how much power a traveller quietly carries, even where nobody knows Breath.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_59",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/7387-hoid-with-breath/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://brandonsanderson.com/warbreaker-ars-arcanum",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "perfect pitch",
+      "pitch",
+      "ear for music"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "heightening",
+      "heightenings",
+      "second heightening"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "breath",
+      "breaths",
+      "two hundred"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "tuning",
+      "exact note",
+      "musical gift",
+      "talent"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "hoid",
+      "wit",
+      "hoyd"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "title": "A plan blind to outsiders",
+   "answer": "Someone from beyond a world may slip past even prophetic planning. The Diagram, a book of predictions written by Taravangian, asks about a person that many readers take to be Hoid, the wanderer also called Wit, though others disagree. If they are right, foresight built around one world can fail to account for its visitors."
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "title": "A weapon recipe kept silent",
+   "answer": "Some world-changing magic stays local because someone buried it. Zahel appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, to stop the making of more swords like Nightblood, a talking black blade. Zahel's wish to have chosen what let him sleep may look back on this. A traveller can carry dangerous knowledge between worlds."
+  }
+ },
+ {
+  "id": "f0472",
+  "keep": true,
+  "set": {
+   "title": "Your own blood can find you",
+   "answer": "A piece taken from a body can still lead back to its owner. A Bloodsealer, who works magic with blood, seals Shai's door using blood taken from her, so that she can be hunted down if she flees, and the seal must be renewed often. Here magic treats blood as a thread tied to one particular person."
+  }
+ },
+ {
+  "id": "f0470",
+  "keep": true,
+  "set": {
+   "title": "Conversion as a weapon",
+   "nudge": "Recall what the holy man in that armor in another book was sent to do there.",
+   "answer": "In Elantris, Fjorden sends a gyorn, a high priest of its religion Shu-Dereth, to convert a kingdom so that it can be ruled without an army. A priest in the same blood red armor appears at the Rose Empire's palace. Fjorden may well be working on this court too. Watch for faiths that serve as tools of empire.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "gyorn",
+      "derethi",
+      "shu-dereth",
+      "shudereth",
+      "fjorden",
+      "fjordell"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "convert",
+      "conversion",
+      "missionary",
+      "conquest",
+      "conquer",
+      "take over"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "red armor",
+      "red armour",
+      "blood red",
+      "red plate"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "priest",
+      "religion",
+      "church",
+      "faith"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "empire",
+      "court",
+      "palace",
+      "politics"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0323",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "epilogue",
+    "w16": "end"
+   },
+   "subject": "e0305",
+   "kind": "magic",
+   "title": "One god, three forms",
+   "status": "",
+   "revisions": [],
+   "hint": "At the Well, notice what else waits beside the pool. What might the two have in common?",
+   "nudge": "Think of the mists, the liquid in the Well and the bead together. Later chapters show where all three come from.",
+   "answer": "A god's power can be a mist, a liquid or a solid metal, much as water can be steam, liquid or ice. Preservation, one of this world's two gods, shows all three: the mists, the pool at the Well of Ascension, and the bead of metal that Elend swallows. Elsewhere, odd mists, pools and metals deserve a second look.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-nine/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-fifty-five/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/topic/83284-phase-states-of-investiture/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "three forms",
+      "three states",
+      "states of matter",
+      "gas liquid solid",
+      "solid liquid gas",
+      "phases"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "mist",
+      "mists"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "pool",
+      "liquid",
+      "well"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "bead",
+      "metal",
+      "nugget",
+      "lerasium"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "preservation",
+      "gods power",
+      "body of a god"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "title": "Keeping watch on distant peoples",
+   "nudge": "The guards name a kind of visitor, and their commander checks. What does that say about who travels here?",
+   "answer": "Guards at the Ire fortress wonder whether the figure they glimpsed was a Threnodite, from the world Threnody, and their general reports none within days of march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "threnodite",
+      "threnody",
+      "three nody"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "guards",
+      "fortress",
+      "sentries",
+      "general",
+      "ire"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "keep track",
+      "watching",
+      "surveillance",
+      "detect",
+      "scouting",
+      "who is near"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "cognitive realm",
+      "shadesmar",
+      "in between",
+      "travellers",
+      "travel"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "far from home",
+      "distance",
+      "mistaken",
+      "intruder"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0313",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "8",
+    "w16": "end"
+   },
+   "kind": "shard",
+   "title": "What is left of a mind",
+   "status": "",
+   "answer": "A god can be broken and still linger. The figure of mist that watches Vin is what remains of the mind of Preservation, one of the two gods of this world. That mind was mostly spent to imprison Ruin, the other god, and is separate from the power. So a god's thoughts and strength can come apart.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-eight/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-fifty-five/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "mist spirit",
+      "spirit in the mists",
+      "figure made of mist",
+      "mist ghost"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "mist",
+      "ghostly figure",
+      "shadow figure",
+      "silhouette",
+      "made of mist"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "watches",
+      "shape",
+      "staring",
+      "stalking",
+      "following",
+      "appears"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "alive",
+      "mind",
+      "vin"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "preservation",
+      "remains of a god",
+      "gods mind",
+      "leftover mind"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "title": "The list of metals has gaps",
+   "answer": "A magic system can hold more than its users know. Duralumin is a metal for Allomancy, the magic of swallowed metals, that Vin's crew had not heard of. It makes whatever else Vin is burning go off in one huge burst. A missing metal turning up suggests that others may wait to be found."
+  }
+ },
+ {
+  "id": "f0317",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "33",
+    "w16": "end"
+   },
+   "title": "Keepers of a god's body",
+   "answer": "A whole people can be set to guard a god's secret. The kandra, shape-taking creatures bound to human masters by a Contract, also keep a hidden hoard of atium. This rare metal is the solid body of Ruin, the god of destruction. Behind their quiet service, a part of that god's power was held out of its reach.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Hero_of_Ages",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/First_Contract",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "atium",
+      "trust",
+      "hoard",
+      "stash"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "contract",
+      "first contract"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "kandra",
+      "can dra"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "ruin",
+      "gods body",
+      "body of a god"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "guard",
+      "guards",
+      "keeper",
+      "hide",
+      "hidden",
+      "secret"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0319",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "54",
+    "w16": "end"
+   },
+   "title": "Spikes leave a back door",
+   "answer": "Beings made by Hemalurgy, the craft of moving power with metal spikes, carry an opening that others can use. Vin seizes koloss, huge brutes, by pushing on their emotions with metal magic, as she once seized a kandra, a shape-taker. Both peoples are made with spikes, and Ruin, the god of destruction, can reach through the same weakness.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-four/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Hero_of_Ages",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "hemalurgy",
+      "spikes",
+      "spike"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "control the koloss",
+      "controls koloss",
+      "soothing koloss"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "koloss",
+      "kandra",
+      "colas",
+      "kolos"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "weakness",
+      "back door",
+      "opening",
+      "vulnerable",
+      "take control",
+      "hijack"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "emotions",
+      "soothe",
+      "vin",
+      "ruin"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0524",
+  "keep": true,
+  "set": {
+   "title": "Whoever grows dye holds magic",
+   "answer": "When magic uses up something ordinary, whoever supplies it gains power. Awakening, which works with Breath (life force), also drains away color. The Tears of Edgli, flowers that give cheap rich dyes, bring Hallandren wealth and a ready stock of color. Raw materials for magic can shape trade and politics, so watch who controls them."
+  }
+ },
+ {
+  "id": "f0643",
+  "keep": true,
+  "set": {
+   "title": "Foresight reaches beyond Roshar",
+   "answer": "Seeing the future is not only a matter for Roshar, where people treat it as evil. Lorieta, a child travelling with the historian Tyvneri, sees pieces of possible futures and tells Jasnah some of what she sees. A visitor can carry a gift that a local faith condemns, so do not judge powers by one world's rules.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Lorieta",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/73415-what-does-seeing-the-future-is-of-the-voidbringers-really-mean/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "title": "A god nudges a rebel",
+   "answer": "A god may have helped start a rebellion. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel knows things about Kelsier, and about a secret metal, that he could hardly have learned alone. So a hero's path can be shaped by a higher power long before anyone knows it exists."
+  }
+ },
+ {
+  "id": "f0450",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w24": "end"
+   },
+   "title": "Magic that chooses by homeland",
+   "hint": "The first page of Elantris looks back on a shining city. Who could become one of its people, and who could not?",
+   "nudge": "Gather where each new Elantrian was born or lived when the change took them.",
+   "answer": "Some magic picks people by where they belong. The Shaod, a sudden change that once turned people into godlike Elantrians, takes only those of local blood living in Arelon or close by. People from far lands are passed over. So a power can be tied to one land and its peoples, a thing to check on other worlds.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "shaod",
+      "transformation",
+      "chosen",
+      "chooses"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "arelon",
+      "homeland",
+      "where you live",
+      "nationality",
+      "bloodline",
+      "local blood",
+      "foreigners"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "elantris",
+      "elantrian",
+      "elantrians"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "land",
+      "place",
+      "region",
+      "connection"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "godlike",
+      "gods",
+      "city"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0456",
+  "keep": true,
+  "set": {
+   "title": "Magic shaped by the land",
+   "answer": "On this world magic takes its form from the land itself. Each Aon, a magic character, is built on a picture of the country of Arelon. When an earthquake split a chasm across it, the old shapes no longer matched and the magic failed, until a line for the chasm was added. Place can be part of how magic works."
+  }
+ },
+ {
+  "id": "f0623",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w33": "end",
+    "w35": "end"
+   },
+   "title": "Refugees on a scarred world",
+   "answer": "A war between gods can leave a world harsh long afterwards. An essay on Threnody, home of the haunted forests, says its star system was warped by an ancient conflict. The forest settlers there fled a larger continent overrun by something called the Evil, whose origin is not explained. Their refuge is deadly, yet they stay.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Threnodite_System",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "the evil",
+      "evil"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "homeland",
+      "fallen world",
+      "old homeland",
+      "lost homeland",
+      "old world",
+      "home continent"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "ocean",
+      "across the sea",
+      "continent",
+      "other continent",
+      "over the sea",
+      "overseas",
+      "across ocean"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "fled",
+      "refugees",
+      "escaped",
+      "flee",
+      "running from",
+      "ran away",
+      "escape",
+      "escaping",
+      "exiles",
+      "migrated",
+      "immigrants",
+      "drove them out"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "settlers",
+      "ancestors",
+      "forescout",
+      "forescouts",
+      "colonists",
+      "why they came",
+      "came to forests"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "war between gods",
+      "ancient conflict",
+      "warped",
+      "scarred",
+      "threnody"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0626",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w34": "end",
+    "w31": "end"
+   },
+   "title": "A bird worth crossing worlds for",
+   "answer": "A small island's powers can draw the eyes of other planets. One of Dusk's Aviar, birds with powers of the mind, hides thoughts from predators that hunt by sensing them. The Ones Above, people from the planet Scadrial, want what Aviar can give. So a local trick for survival becomes a prize in dealings between worlds.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://dragonmount.com/news/fantasyreview/fantasy-review-sixth-of-the-dusk-r833/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "kokerlii",
+      "ko kerlii",
+      "kokerli"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "hide minds",
+      "hides minds",
+      "cloak",
+      "shield thoughts",
+      "mask",
+      "hides thoughts",
+      "hide mind",
+      "masks minds",
+      "shields minds",
+      "conceals",
+      "concealed",
+      "invisible",
+      "protects from predators",
+      "muffles"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "predators",
+      "hunters",
+      "beasts",
+      "hunted"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "sense minds",
+      "thoughts",
+      "mind",
+      "hear thoughts",
+      "hunt by thought",
+      "sense thoughts",
+      "reads minds",
+      "telepathy",
+      "detect minds"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "aviar",
+      "bird",
+      "birds",
+      "parrot",
+      "dusks bird"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "nightmaw",
+      "nightmaws",
+      "deepwalker"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "ones above",
+      "scadrians",
+      "offworlders",
+      "outsiders want",
+      "trade"
+     ]
+    }
+   ],
+   "second": null
+  }
+ },
+ {
+  "id": "f0305",
+  "keep": true,
+  "set": {
+   "title": "Watching the rebels early",
+   "answer": "Great changes can draw a traveller close. The street informant who sells rumours to Kelsier, leader of a crew planning to topple an empire, is named Hoid, like the man three strangers hunt in The Way of Kings. If they are one, this wanderer travels between worlds and takes small posts near people who are about to matter."
+  }
+ },
+ {
+  "id": "f0466",
+  "drop": true
+ },
+ {
+  "id": "f0525",
+  "drop": true
+ },
+ {
+  "id": "t0134",
+  "drop": true
+ }
+]

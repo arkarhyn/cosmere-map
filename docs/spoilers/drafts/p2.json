@@ -1,0 +1,788 @@
+{
+ "subjects": [
+  {
+   "id": "e0730",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w18": "end"
+     },
+     "text": "The Words of Founding"
+    }
+   ]
+  },
+  {
+   "id": "e0731",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w27": "end"
+     },
+     "text": "Sandlings"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0730",
+   "class": "author",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e100",
+   "kind": "shard",
+   "title": "A god who will not seize control",
+   "hint": "Miles names the god behind a mission. Given what that body carries, why is a different voice not stopping it?",
+   "nudge": "Think about what metal piercings once allowed a god to do, then listen to whom Miles calls upon.",
+   "answer": "The author's note says Miles carries spikes, metal pieces that move power into a body, which would let Harmony, this world's god, influence Miles directly. But Harmony values free will, will not seize unwilling people, and usually only nudges. Something odd is going on with Miles, who names Trell. So ask who else might be speaking to spiked people.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0731",
+   "class": "author",
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w18": "4",
+    "w24": "end"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "4"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e11",
+   "kind": "person",
+   "title": "Watch the beggars",
+   "hint": "One wedding guest looks far too shabby to be there. Have you met that sort of figure before, somewhere very far away?",
+   "nudge": "Before the trouble starts, see who is talking with the bride and groom, and compare with who ran night deliveries in Elantris.",
+   "answer": "The author has confirmed that the scruffy man in black talking with the newlyweds is Hoid, a traveller between worlds. In Elantris, Hoid also passed as a beggar. So across these books a ragged stranger in an odd place is worth a second look: it is one of the ways this wanderer goes unnoticed.",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-58-2",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0732",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0730",
+   "kind": "open",
+   "title": "A god left an instruction book",
+   "hint": "The city did not have to invent everything. Where did some of its plans and knowledge come from?",
+   "nudge": "Watch for mentions of old writings, copied pages and drawings that guided how the city was built.",
+   "answer": "People of the city draw on the Words of Founding, writings left by Sazed, who became the god Harmony. They hold history, science, religion and city plans. So a Shard (a piece of godhood) did more than remake the land: it chose what people would know. On any world, ask what a god decided to hand down, or leave out.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Founding",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Harmony",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0733",
+   "class": "book",
+   "gate": {
+    "w27": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p41",
+   "subject": "e0731",
+   "kind": "place",
+   "title": "Where water is a weapon",
+   "hint": "The great beasts of the deep sand have a weakness. It is something people here treasure.",
+   "nudge": "Watch how the huge shelled creatures react to the thing sand masters spend to use their power.",
+   "answer": "Sandlings, the large shelled creatures of the deep sand, are harmed by water, which can dissolve their shells and skin. They feed on tiny plants that coat the sand. So the substance people most depend on here is poison to other life. On another world, never assume that living things follow familiar rules.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sandling",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0734",
+   "class": "book",
+   "gate": {
+    "w27": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p41",
+   "subject": "e0506",
+   "kind": "open",
+   "title": "A faith that worships the power source",
+   "hint": "Listen to where the believers say their god lives, then ask what that place does for the sand.",
+   "nudge": "Compare the Kerztian idea of the Sand Lord with what restores drained black sand.",
+   "answer": "Kerztians teach that their god, the Sand Lord, is embodied in the sun, and see sand mastery as a corruption of something sacred. That same sun recharges the sand with power. So a religion here places its god exactly where the magic is renewed. Faiths on these worlds may preserve real clues about where power comes from.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sand_Lord",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0735",
+   "class": "book",
+   "gate": {
+    "w24": "end",
+    "w25": "1"
+   },
+   "at": {
+    "work": "w25",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0450",
+   "kind": "magic",
+   "title": "Mend the magic, mend the people",
+   "hint": "As the night ends, watch closely what happens to old cuts and to someone who cannot rise.",
+   "nudge": "Look at Matisse's cheek and at Dashe, at the moment the light returns around the city.",
+   "answer": "When the magic of Elantris is restored, old wounds close at once. Dashe, left in endless pain with a sword through the chest, rises healed. So damage to a magic was damage to the people bound to it, and repairing it repaired them. What looks like a permanent curse in these books may be a fault that can be fixed.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0736",
+   "class": "book",
+   "gate": {
+    "w24": "end",
+    "w25": "1"
+   },
+   "at": {
+    "work": "w25",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0452",
+   "kind": "magic",
+   "title": "Names made of magic characters",
+   "hint": "A seon guesses which written character a future companion might share with a girl. Why that one?",
+   "nudge": "In the talk about Matisse getting a companion, notice what the offered names mean.",
+   "answer": "Names in this land are built from Aons, the written characters that also work magic. Each carries a meaning: Ati is hope, Aeo is bravery, and a person can have an Aon of their own. So the script of a magic runs through everyday life. On other worlds too, watch names for traces of how power is understood.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0737",
+   "class": "book",
+   "gate": {
+    "w32": "end",
+    "w36": "5"
+   },
+   "at": {
+    "work": "w36",
+    "ch": "5"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "Talking can wake a mind",
+   "hint": "Watch how the pigeon changes, in looks and in thought, the longer the visitor keeps talking with it.",
+   "nudge": "Follow the question about names, and what the researcher notices about the bird just afterwards.",
+   "answer": "A demon here is Investiture (the power behind magic) in the shape of a pigeon. The more Tyvneri talks with it, the more it acts like a person with its own wishes, and it accepts a name. So living power can grow a self through contact with people. That is worth remembering wherever magic seems to think.",
+   "sources": [
+    {
+     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0738",
+   "class": "book",
+   "gate": {
+    "w01": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "57"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "open",
+   "title": "Orders from a dead ruler",
+   "hint": "Wit's tale in the chasm has a discovery at the top of a tower. Think about it again after the final visions.",
+   "nudge": "Recall what the sailors carry out of the tower, and whose commands the islanders believed they were obeying.",
+   "answer": "In Wit's tale, islanders kill in the name of an emperor who proves to be long dead. By the end of this book we learn that the Almighty, the god Roshar's religion serves, is dead too. Wit, also called Hoid, offers no lesson aloud, but such stories can carry truths about worlds whose gods are gone.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/the-way-of-kings-reread-chapter-57/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Derethil",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0739",
+   "class": "book",
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w13": "end"
+   },
+   "at": {
+    "work": "w13",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "place",
+   "title": "Animals that Roshar never had",
+   "hint": "Before the story can begin, the listener is stuck on a word. Why would that word be strange?",
+   "nudge": "Listen to the first question Kaladin asks about the hero of the tale.",
+   "answer": "Kaladin has to ask what a dog is, and Wit likens it to a furry axehound (a shelled hound-like animal of Roshar). Wit is telling a tale about creatures this listener has never seen. So stories cross between worlds with their tellers, and an unfamiliar word can be a trace of somewhere far away.",
+   "sources": [
+    {
+     "url": "https://www.reddit.com/r/Stormlight_Archive/comments/muabtd/kaladin_completely_misunderstood_the_dog_and_the/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/introducing-the-dog-and-the-dragon-from-hoids-storybook-collection",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0730": [
+   {
+    "w": 3,
+    "any": [
+     "spike",
+     "spikes",
+     "hemalurgy",
+     "hemalurgic",
+     "spiked"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "trell"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "free will",
+     "wont control",
+     "does not control",
+     "nudge",
+     "nudges",
+     "choice"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harmony",
+     "sazed",
+     "god"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "miles",
+     "influence",
+     "whisper",
+     "hear"
+    ]
+   }
+  ],
+  "f0731": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit",
+     "hoyd"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "beggar",
+     "beggars",
+     "ragged",
+     "scruffy",
+     "shabby",
+     "disguise",
+     "homeless"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wedding",
+     "reception",
+     "newlyweds",
+     "guest"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "elantris",
+     "pattern",
+     "again",
+     "recognise",
+     "spot"
+    ]
+   }
+  ],
+  "f0732": [
+   {
+    "w": 3,
+    "any": [
+     "words of founding",
+     "founding"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harmony",
+     "sazed",
+     "god"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "writings",
+     "book",
+     "manual",
+     "instructions",
+     "records",
+     "plans",
+     "blueprint",
+     "notes",
+     "guide"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "city",
+     "elendel",
+     "knowledge",
+     "technology",
+     "built"
+    ]
+   }
+  ],
+  "f0733": [
+   {
+    "w": 3,
+    "any": [
+     "sandling",
+     "sandlings",
+     "deep sand"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "water",
+     "wet"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harm",
+     "poison",
+     "dissolve",
+     "dissolves",
+     "toxic",
+     "kills",
+     "weakness"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "creatures",
+     "beasts",
+     "monsters",
+     "shell"
+    ]
+   }
+  ],
+  "f0734": [
+   {
+    "w": 3,
+    "any": [
+     "sand lord",
+     "kerztians",
+     "kerzta",
+     "kerztian"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sun",
+     "sunlight"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "god",
+     "worship",
+     "religion",
+     "faith",
+     "belief"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "recharge",
+     "charge",
+     "power source",
+     "black sand"
+    ]
+   }
+  ],
+  "f0735": [
+   {
+    "w": 3,
+    "any": [
+     "dashe",
+     "matisse"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "heal",
+     "healed",
+     "healing",
+     "wounds",
+     "cured",
+     "mend"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "restored",
+     "restoration",
+     "magic returns",
+     "light returns",
+     "elantris fixed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hoed",
+     "endless pain",
+     "sword"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "curse",
+     "shaod",
+     "broken magic"
+    ]
+   }
+  ],
+  "f0736": [
+   {
+    "w": 3,
+    "any": [
+     "aon",
+     "aons"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "name",
+     "names",
+     "named",
+     "naming"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "meaning",
+     "means",
+     "hope",
+     "bravery"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ati",
+     "aeo",
+     "characters",
+     "script",
+     "language"
+    ]
+   }
+  ],
+  "f0737": [
+   {
+    "w": 3,
+    "any": [
+     "demon",
+     "demons",
+     "pigeon",
+     "aredwynn"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "name",
+     "named",
+     "self",
+     "personality",
+     "person",
+     "mind",
+     "identity"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "talk",
+     "talking",
+     "conversation",
+     "contact",
+     "interaction",
+     "attention"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "grow",
+     "grows",
+     "becomes",
+     "more real",
+     "investiture"
+    ]
+   }
+  ],
+  "f0738": [
+   {
+    "w": 3,
+    "any": [
+     "emperor",
+     "uvara",
+     "derethil",
+     "wandersail"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dead",
+     "died",
+     "corpse",
+     "body",
+     "absent"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "almighty",
+     "god",
+     "honor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "orders",
+     "commands",
+     "obey",
+     "in his name"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "story",
+     "tale",
+     "wit",
+     "hoid"
+    ]
+   }
+  ],
+  "f0739": [
+   {
+    "w": 3,
+    "any": [
+     "dog",
+     "dogs",
+     "axehound"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "what is a dog",
+     "never seen",
+     "unknown",
+     "does not know",
+     "unfamiliar"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "other world",
+     "another world",
+     "elsewhere",
+     "offworld"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "story",
+     "tale",
+     "word",
+     "wit",
+     "kaladin"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0530",
+   "a": "f0737",
+   "b": "f0200",
+   "gate": {
+    "w32": "end",
+    "w36": "5",
+    "w01": "end",
+    "w02": "end",
+    "w09": "end"
+   },
+   "title": "The same scholar, two roads",
+   "hint": "Compare the demon researcher with the historian who helps Jasnah on a strange road.",
+   "answer": "Tyvneri, who coaxes a demon into talking about itself, is the old historian who helped Jasnah cross Shadesmar, the realm of minds. One traveller from the world Relam links two distant stories with each other.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "40": "f0731",
+  "41": "f0730",
+  "67": "f0738"
+ }
+}

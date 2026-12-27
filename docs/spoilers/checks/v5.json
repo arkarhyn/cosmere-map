@@ -1,0 +1,240 @@
+[
+ {
+  "id": "f0502",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/book/show/257435461-the-fires-of-december",
+  "set": {
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "sources": [
+    {
+     "url": "https://www.insta.page/the-fires-of-december-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "title": "A demon shaped like a cat",
+   "hint": "Something small with four legs turns up outside a door. What exactly is it? The place is approximate.",
+   "nudge": "On the trip upriver, watch the animal that looks like a cat, and listen to what people call its kind.",
+   "answer": "December meets a demon, one of this world's magical creatures, in the shape of a cat, and it can talk. So a demon need not be a towering monster: it can look small and ordinary, keep close to a person and hold a conversation. Magic on this world can have a body and a mind of its own.",
+   "status": "Demons can wear small shapes",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "cat",
+      "talking cat",
+      "demon cat",
+      "cat demon",
+      "cat shaped",
+      "feline",
+      "kitten"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "demon",
+      "demons",
+      "devil"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "talks",
+      "talking",
+      "speaks",
+      "can speak",
+      "conversation"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "shape",
+      "form",
+      "looks like",
+      "disguised as",
+      "animal"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "mind of its own",
+      "alive",
+      "living magic",
+      "thinking",
+      "companion",
+      "pet"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0694",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+  "set": {
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "sources": [
+    {
+     "url": "https://www.insta.page/the-fires-of-december-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/book/show/257435461-the-fires-of-december",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "title": "A demon bond lends heat",
+   "hint": "Late in the book, watch how December gets past a locked cell. Where does that strength come from? The place is approximate.",
+   "nudge": "Look at what she pours into the lock, and what spending it takes out of her.",
+   "answer": "A witch here is someone who draws power from a demon, a magical creature, through a bond with it. December can pour that power out as heat, enough to melt the lock on a cell, but the supply runs down and spending it leaves her weak. On this world, witchcraft is strength borrowed from a living being.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "heat",
+      "fire",
+      "warmth",
+      "burning",
+      "hot"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "melt",
+      "melts",
+      "melted lock",
+      "melting",
+      "cell lock"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "demon",
+      "demons",
+      "devil"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "bond",
+      "partnership",
+      "witch",
+      "witchcraft",
+      "link"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "runs out",
+      "weak",
+      "used up",
+      "limited",
+      "borrowed"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0823",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+  "set": {
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "sources": [
+    {
+     "url": "https://www.insta.page/the-fires-of-december-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "title": "Demon skill beyond the capital",
+   "hint": "Late in her long life, December goes to learn from others. Who teaches her, and what? The place is approximate.",
+   "nudge": "Follow her south once the plague arrives, and see what the people there can do with demons.",
+   "answer": "The peoples of the plains, south of the river kingdom, also bind demons (magical creatures of this world), with their own ways and training. December spends years among them learning their secrets. So knowledge of how to handle this magic is not held by one city or one faith: different cultures have worked out their own.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "plains",
+      "plainsfolk",
+      "plains people",
+      "tribes",
+      "tribe"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "demon",
+      "demons"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "bind",
+      "binding",
+      "train",
+      "training",
+      "learn",
+      "command",
+      "control"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "south",
+      "other culture",
+      "other people",
+      "another tradition",
+      "own ways"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0822",
+  "drop": true
+ }
+]

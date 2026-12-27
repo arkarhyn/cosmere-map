@@ -1,0 +1,245 @@
+[
+ {
+  "id": "f0200",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w09": "end",
+    "w36": "end"
+   },
+   "hint": "Jasnah meets a historian in Shadesmar. Read what that same scholar says about home, while living among demons.",
+   "nudge": "Follow Tyvneri from Jasnah's story into the demon field notes. Where is this scholar from?",
+   "answer": "Tyvneri, an old historian who turns up in Jasnah's short story, comes from a world called Relam and has visited many others. So some people cross between worlds as scholars, studying how others live, and the Cosmere holds peoples and places that readers have barely heard of.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://blurbos.com/2026/09/10/elsecaller-and-king-lopen-the-first-of-alethkar-by-brandon-sanderson-dan-wells-isaac-stewart-erion-makuo-and-marie-seeberger/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "tyvneri",
+      "re lamb",
+      "tie vneri"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "relam"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "worldhopper",
+      "another world",
+      "traveller",
+      "traveler",
+      "other planet",
+      "different world",
+      "off world"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "historian",
+      "shadesmar",
+      "old scholar"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "jasnah",
+      "jaz nah"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "met",
+      "meets"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0643",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/book/show/244958810-elsecaller-king-lopen-the-first-of-alethkar",
+  "set": {
+   "title": "Predictions in Jasnah's story",
+   "hint": "In Jasnah's short story, weigh Lorieta's odd remarks. What are they really?",
+   "nudge": "Set each of Lorieta's remarks against what the speaker could possibly know.",
+   "answer": "Lorieta, who appears alongside the historian Tyvneri in Jasnah's short story, makes unsettling predictions about things to come. So sight of the future can turn up in unexpected company, and it is worth watching whether these predictions come true.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "lorieta",
+      "lorie etta"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "future",
+      "futures",
+      "foresight",
+      "see future",
+      "sees future",
+      "seeing ahead",
+      "glimpse future",
+      "possible futures",
+      "future sight",
+      "precognition",
+      "predicts"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "prediction",
+      "vision",
+      "warning",
+      "foretell",
+      "foretells"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "jasnah",
+      "tyvneri",
+      "historian",
+      "jazz na",
+      "jas nah"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "t0524",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/book/show/244958810-elsecaller-king-lopen-the-first-of-alethkar",
+  "set": {
+   "hint": "A voice in one story and a rare metal in another offer the same glimpse.",
+   "answer": "Lorieta, met in Jasnah's story, makes predictions about what is to come, and Atium shows a Mistborn what others are about to do. Sight of the future turns up in very different stories and forms, so it is never safe to assume an enemy lacks it."
+  }
+ },
+ {
+  "id": "t0530",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://khanlist.com/story/brandon-sandersons-surprise-new-cosmere-release-now-fa9d09d8",
+  "set": {
+   "hint": "Consider who gathers field notes among demons, and who Jasnah meets on a strange road.",
+   "answer": "Tyvneri, who coaxes a demon into talking about itself, is also the historian Jasnah meets in Shadesmar, the realm of minds. One traveller from the world Relam links two distant stories with each other.",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w09": "end",
+    "w32": "end",
+    "w36": "end"
+   }
+  }
+ },
+ {
+  "id": "f0520",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/taldain/",
+  "set": {
+   "answer": "This world's Investiture, or magical power, comes from Autonomy, a Shard (a piece of the original god). Autonomy has blocked outsiders' access to this star system. So one god's temperament can make a whole world hard to reach.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0522",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/taldain/",
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0250",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://tor.com/2015/06/25/words-of-radiance-reread-chapter-44",
+  "set": {
+   "hint": "While Zahel trains Kaladin and his men, notice how this odd instructor passes the time. Might you have seen it before?"
+  }
+ },
+ {
+  "id": "f0701",
+  "keep": true,
+  "set": {
+   "hint": "Read the headings in the second part of Oathbringer as letters. What does the first writer say others agreed to?"
+  }
+ },
+ {
+  "id": "e0629",
+  "keep": true,
+  "set": {
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w02": "end",
+      "w09": "end"
+     },
+     "text": "Lorieta's predictions"
+    }
+   ]
+  }
+ }
+]

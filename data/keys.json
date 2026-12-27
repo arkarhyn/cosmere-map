@@ -2421,61 +2421,6 @@
    ]
   }
  ],
- "f0168": [
-  {
-   "w": 3,
-   "any": [
-    "shattering"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "adonalsium"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "mural",
-    "painting",
-    "carving",
-    "picture",
-    "wall art",
-    "artwork",
-    "depicts",
-    "shows",
-    "illustration"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "shards",
-    "pieces",
-    "sixteen",
-    "split",
-    "broken apart",
-    "fragments"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "cave",
-    "god split",
-    "god breaking",
-    "god broken"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "one god",
-    "original god"
-   ]
-  }
- ],
  "f0169": [
   {
    "w": 3,
@@ -3306,8 +3251,7 @@
    "any": [
     "historian",
     "shadesmar",
-    "old scholar",
-    "old woman"
+    "old scholar"
    ]
   },
   {
@@ -3321,8 +3265,7 @@
    "w": 2,
    "any": [
     "met",
-    "meets",
-    "helps"
+    "meets"
    ]
   }
  ],
@@ -4536,102 +4479,52 @@
    ]
   }
  ],
- "f0246": [
+ "f0247": [
   {
    "w": 3,
    "any": [
-    "wit",
-    "hoid",
-    "hoyd",
-    "jester"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "story",
-    "tale",
-    "storyteller",
-    "fable",
-    "sailor story",
-    "flute",
-    "wandersail"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "steers",
-    "turning point",
-    "nudges people",
-    "change his mind",
-    "manipulates",
-    "influences",
-    "guides people",
-    "chooses a story"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "kaladin",
-    "chasm",
-    "night",
-    "kal a den",
-    "calladin"
-   ]
-  }
- ],
- "f0247": [
-  {
-   "w": 2,
-   "any": [
-    "zahel",
-    "nalthis",
-    "za hell",
-    "zah el",
-    "null this"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "color",
-    "colors",
-    "colour",
-    "says colors",
-    "color phrases",
-    "color sayings"
+    "connection",
+    "spiritual tie"
    ]
   },
   {
    "w": 2,
    "any": [
     "language",
-    "swearing",
-    "sayings",
+    "speak",
     "speech",
-    "curses",
-    "swears by",
-    "expressions",
-    "slang",
-    "talks like"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "warbreaker",
-    "magic",
-    "war breaker"
+    "words",
+    "expression",
+    "saying",
+    "phrase",
+    "talks"
    ]
   },
   {
    "w": 2,
    "any": [
-    "habit of speech",
-    "way of talking",
-    "keeps saying"
+    "translate",
+    "translation",
+    "learns the language",
+    "borrowed language"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "zahel",
+    "color",
+    "colors",
+    "colour"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "worldhopper",
+    "traveller",
+    "another world",
+    "stranger"
    ]
   }
  ],
@@ -4645,16 +4538,29 @@
    ]
   },
   {
+   "w": 3,
+   "any": [
+    "threnody",
+    "threnodite",
+    "haunted forests"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "ardent",
+    "monk",
+    "priest",
+    "robe"
+   ]
+  },
+  {
    "w": 2,
    "any": [
     "disguise",
-    "fake ardent",
-    "ardent",
     "in disguise",
-    "pretending",
-    "really is",
     "undercover",
-    "robe"
+    "pretending"
    ]
   },
   {
@@ -4662,10 +4568,7 @@
    "any": [
     "sketch",
     "drawing",
-    "sketchbook",
-    "sketching",
-    "drawing stuff",
-    "doodling"
+    "sketchbook"
    ]
   },
   {
@@ -4674,17 +4577,7 @@
     "spy",
     "observer",
     "outsider",
-    "hanging around",
-    "loitering",
-    "lurking"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "ardent",
-    "monk",
-    "priest"
+    "loitering"
    ]
   }
  ],
@@ -4740,24 +4633,19 @@
  ],
  "f0250": [
   {
-   "w": 2,
+   "w": 3,
    "any": [
-    "zahel",
-    "za hel",
-    "zah el"
+    "tarachin",
+    "tarachen"
    ]
   },
   {
    "w": 2,
    "any": [
-    "quiet life",
-    "retired",
-    "hiding",
-    "left alone",
-    "simple life",
-    "lying low",
-    "laying low",
-    "wants peace"
+    "game",
+    "sport",
+    "pastime",
+    "playing"
    ]
   },
   {
@@ -4766,27 +4654,26 @@
     "stones",
     "rocks",
     "pebbles",
-    "colored stones",
     "marbles",
-    "game",
+    "circle",
     "tossing",
     "throwing"
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
-    "worldhopper",
-    "traveller",
-    "teacher"
+    "court of gods",
+    "lightsong",
+    "returned",
+    "nalthis",
+    "warbreaker"
    ]
   },
   {
-   "w": 2,
+   "w": 1,
    "any": [
-    "no mission",
-    "not scheming",
-    "just living"
+    "zahel"
    ]
   }
  ],
@@ -4855,21 +4742,26 @@
   {
    "w": 3,
    "any": [
-    "breath",
-    "breaths",
-    "heightening"
+    "heightening",
+    "heightenings",
+    "second heightening"
    ]
   },
   {
    "w": 2,
    "any": [
-    "comes easier",
-    "talent",
+    "breath",
+    "breaths",
+    "two hundred"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
     "tuning",
-    "sing perfectly",
     "exact note",
     "musical gift",
-    "easily"
+    "talent"
    ]
   },
   {
@@ -5347,151 +5239,6 @@
    ]
   }
  ],
- "f0380": [
-  {
-   "w": 3,
-   "any": [
-    "trell"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "old religion",
-    "ancient god",
-    "dead religion",
-    "dead god",
-    "forgotten god",
-    "old god",
-    "extinct religion"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "worship",
-    "god",
-    "prays",
-    "invokes",
-    "calls on",
-    "follows"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "miles"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "sazed",
-    "keeper",
-    "studied"
-   ]
-  }
- ],
- "f0381": [
-  {
-   "w": 3,
-   "any": [
-    "hoid",
-    "wit",
-    "hoyd"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "beggar",
-    "scruffy man",
-    "man in black",
-    "shabby man",
-    "homeless guy",
-    "stranger",
-    "ragged man"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "wedding",
-    "reception",
-    "marriage",
-    "party",
-    "bride",
-    "groom",
-    "newlyweds"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "cameo",
-    "worldhopper",
-    "appearance",
-    "shows up",
-    "chats"
-   ]
-  }
- ],
- "f0383": [
-  {
-   "w": 3,
-   "any": [
-    "jak",
-    "handerwym",
-    "colas",
-    "kolos stories"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "footnotes",
-    "footnote",
-    "annotations",
-    "foot notes",
-    "notes at bottom",
-    "side comments",
-    "correcting"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "unreliable",
-    "exaggerates",
-    "boasts",
-    "wrong",
-    "lies",
-    "exaggeration",
-    "not true",
-    "unreliable narrator",
-    "bragging"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "broadsheet",
-    "serial",
-    "story",
-    "newspaper",
-    "adventure",
-    "tall tale"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "steward",
-    "butler",
-    "editor"
-   ]
-  }
- ],
  "f0384": [
   {
    "w": 3,
@@ -5592,120 +5339,6 @@
    "any": [
     "asks for help",
     "needs wax"
-   ]
-  }
- ],
- "f0386": [
-  {
-   "w": 3,
-   "any": [
-    "hoid",
-    "wanderer",
-    "the wanderer"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "coachman",
-    "carriage driver",
-    "driver",
-    "new coachman",
-    "coach driver",
-    "carriage man",
-    "chauffeur"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "carriage",
-    "coach",
-    "buggy",
-    "horse carriage"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "wayne"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "new hire",
-    "servant",
-    "hired help",
-    "new employee",
-    "just hired"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "talking to god",
-    "chats with god",
-    "speaks with god"
-   ]
-  }
- ],
- "f0388": [
-  {
-   "w": 3,
-   "any": [
-    "pits of hathsin",
-    "hathsin",
-    "the pits",
-    "mines",
-    "atium mines"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "glowing fungus",
-    "glow",
-    "light",
-    "lit up",
-    "shining",
-    "bioluminescent"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "kelsier",
-    "atium",
-    "survivor",
-    "prison camp",
-    "former prisoner"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "cave",
-    "cavern",
-    "underground",
-    "caves",
-    "caverns"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "darkness",
-    "no darkness"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "remade",
-    "changed by harmony",
-    "new god",
-    "reshaped"
    ]
   }
  ],
@@ -5934,53 +5567,6 @@
    "any": [
     "well of ascension",
     "god power"
-   ]
-  }
- ],
- "f0331": [
-  {
-   "w": 3,
-   "any": [
-    "hoid",
-    "hoyd"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "beggar",
-    "informant",
-    "hobo",
-    "tipster"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "instincts",
-    "felt wrong",
-    "uneasy",
-    "avoids",
-    "leaves",
-    "bad vibes",
-    "creeped out",
-    "walks away",
-    "walked off",
-    "suspicious",
-    "distrust"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "vin"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "square",
-    "city"
    ]
   }
  ],
@@ -6666,42 +6252,41 @@
   {
    "w": 2,
    "any": [
-    "far from home",
-    "distance",
-    "travel so far",
-    "too far",
-    "long way",
-    "distant",
-    "unlikely"
+    "guards",
+    "fortress",
+    "sentries",
+    "general",
+    "ire"
    ]
   },
   {
    "w": 2,
    "any": [
-    "guards",
-    "fortress",
-    "sentries",
-    "watchmen",
-    "lookouts"
+    "keep track",
+    "watching",
+    "surveillance",
+    "detect",
+    "scouting",
+    "who is near"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "cognitive realm",
+    "shadesmar",
+    "in between",
+    "travellers",
+    "travel"
    ]
   },
   {
    "w": 1,
    "any": [
-    "cognitive realm",
-    "in between",
-    "kelsier",
-    "wandered over",
+    "far from home",
+    "distance",
+    "mistaken",
     "intruder"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "might be",
-    "thought he was",
-    "guess",
-    "mistook"
    ]
   }
  ],
@@ -8393,10 +7978,12 @@
    ]
   },
   {
-   "w": 2,
+   "w": 3,
    "any": [
-    "ghost",
-    "creature"
+    "preservation",
+    "remains of a god",
+    "gods mind",
+    "leftover mind"
    ]
   }
  ],
@@ -8450,42 +8037,43 @@
   {
    "w": 3,
    "any": [
-    "kandra religion",
-    "kandra faith",
-    "kandra beliefs"
+    "atium",
+    "trust",
+    "hoard",
+    "stash"
    ]
   },
   {
    "w": 3,
    "any": [
-    "contract"
+    "contract",
+    "first contract"
    ]
   },
   {
    "w": 2,
    "any": [
     "kandra",
-    "oreseur",
     "can dra"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "secret",
-    "religion",
-    "secret religion",
-    "own faith",
-    "own beliefs",
-    "worship"
    ]
   },
   {
    "w": 2,
    "any": [
-    "servants",
-    "shapeshifters",
-    "creatures"
+    "ruin",
+    "gods body",
+    "body of a god"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "guard",
+    "guards",
+    "keeper",
+    "hide",
+    "hidden",
+    "secret"
    ]
   }
  ],
@@ -8493,48 +8081,46 @@
   {
    "w": 3,
    "any": [
+    "hemalurgy",
+    "spikes",
+    "spike"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
     "control the koloss",
     "controls koloss",
-    "soothing koloss",
-    "colas",
-    "kolos",
-    "can dra"
+    "soothing koloss"
    ]
   },
   {
    "w": 2,
    "any": [
     "koloss",
-    "grabbed",
-    "seized",
-    "take control",
-    "taking over",
-    "hijack"
+    "kandra",
+    "colas",
+    "kolos"
    ]
   },
   {
    "w": 2,
    "any": [
-    "kandra",
-    "emotional",
-    "pushing emotions",
-    "soothe",
-    "emotions"
+    "weakness",
+    "back door",
+    "opening",
+    "vulnerable",
+    "take control",
+    "hijack"
    ]
   },
   {
    "w": 1,
    "any": [
-    "same weakness",
-    "same way",
-    "like she did",
-    "same trick"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "vin"
+    "emotions",
+    "soothe",
+    "vin",
+    "ruin"
    ]
   }
  ],
@@ -8644,51 +8230,44 @@
   {
    "w": 3,
    "any": [
+    "three forms",
+    "three states",
+    "states of matter",
+    "gas liquid solid",
+    "solid liquid gas",
+    "phases"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "mist",
+    "mists"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "pool",
+    "liquid",
+    "well"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
     "bead",
-    "nugget of metal"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "elend becomes mistborn",
-    "makes him mistborn"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "elend",
-    "ellen",
-    "el end"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "first mistborn",
-    "origin of allomancy",
-    "swallows",
-    "eats"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
     "metal",
-    "chamber",
-    "miss born",
-    "mistborn",
-    "gets powers",
-    "becomes"
+    "nugget",
+    "lerasium"
    ]
   },
   {
    "w": 2,
    "any": [
-    "had no powers",
-    "suddenly",
-    "overnight"
+    "preservation",
+    "gods power",
+    "body of a god"
    ]
   }
  ],
@@ -8760,69 +8339,47 @@
   {
    "w": 3,
    "any": [
-    "elantris"
+    "shaod",
+    "transformation",
+    "chosen",
+    "chooses"
    ]
   },
   {
    "w": 3,
    "any": [
-    "shaod",
-    "shaod transformation",
-    "the transformation",
-    "chosen"
+    "arelon",
+    "homeland",
+    "where you live",
+    "nationality",
+    "bloodline",
+    "local blood",
+    "foreigners"
    ]
   },
   {
    "w": 2,
    "any": [
-    "gods",
-    "godlike",
-    "divine",
-    "godlike powers",
-    "like gods",
-    "gods once",
-    "holy city"
+    "elantris",
+    "elantrian",
+    "elantrians"
    ]
   },
   {
    "w": 2,
    "any": [
-    "curse",
-    "cursed",
-    "fallen",
-    "broke",
-    "ruined",
-    "decayed",
-    "rotting",
-    "fell apart",
-    "went bad",
-    "failed",
-    "collapse",
-    "collapsed"
+    "land",
+    "place",
+    "region",
+    "connection"
    ]
   },
   {
    "w": 1,
    "any": [
-    "city",
-    "glowing city",
-    "shining city"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "ordinary people",
-    "anyone",
-    "random people",
-    "used to be"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "ten years ago",
-    "overnight"
+    "godlike",
+    "gods",
+    "city"
    ]
   }
  ],
@@ -9492,143 +9049,6 @@
    ]
   }
  ],
- "f0463": [
-  {
-   "w": 3,
-   "any": [
-    "seon",
-    "seons",
-    "aeo"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "master died",
-    "owner died",
-    "orphaned",
-    "no one to serve",
-    "owner dead",
-    "lost master",
-    "masterless",
-    "no owner"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "recover",
-    "restored",
-    "healed",
-    "sane",
-    "heal",
-    "heals",
-    "cured",
-    "gets better",
-    "recovered",
-    "back to normal",
-    "minds return"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "new master",
-    "given",
-    "gift",
-    "adopted",
-    "new owner",
-    "joins someone",
-    "serve again",
-    "passed on"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "dashe",
-    "matisse"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "elantris restored",
-    "magic returns",
-    "after restoration"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "mad seons",
-    "went mad"
-   ]
-  }
- ],
- "f0464": [
-  {
-   "w": 3,
-   "any": [
-    "matisse",
-    "ma tisse"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "natural",
-    "nature",
-    "primal",
-    "like the wind",
-    "organic",
-    "like wind",
-    "naturally",
-    "came naturally"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "not designed",
-    "not invented",
-    "discovered",
-    "nobody invented",
-    "nobody made",
-    "no inventor",
-    "not made up",
-    "discovered not made",
-    "already existed",
-    "wasnt designed",
-    "wasnt created"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "aon",
-    "aons",
-    "symbols",
-    "characters",
-    "letters",
-    "runes",
-    "alphabet",
-    "written language"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "power behind",
-    "scholars",
-    "language",
-    "older power",
-    "something older",
-    "before people",
-    "first writing"
-   ]
-  }
- ],
  "f0465": [
   {
    "w": 3,
@@ -9688,70 +9108,6 @@
     "transforms",
     "repair",
     "restore"
-   ]
-  }
- ],
- "f0466": [
-  {
-   "w": 3,
-   "any": [
-    "essence mark",
-    "essence marks",
-    "soul mark",
-    "soulmark"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "five",
-    "box",
-    "five stamps",
-    "box of stamps"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "soul",
-    "personality",
-    "identity",
-    "self",
-    "who she is",
-    "mind"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "change herself",
-    "another life",
-    "new past",
-    "skills",
-    "become someone",
-    "different person",
-    "new skills",
-    "alternate life",
-    "rewrite herself",
-    "change who",
-    "stamps herself",
-    "temporary"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "shai",
-    "stamp",
-    "shay"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "stamp a person",
-    "on a person",
-    "on herself"
    ]
   }
  ],
@@ -9884,62 +9240,47 @@
     "gyorn",
     "derethi",
     "shu-dereth",
-    "fjorden",
-    "derethi priest",
-    "high priest",
     "shudereth",
+    "fjorden",
     "fjordell"
    ]
   },
   {
    "w": 3,
    "any": [
+    "convert",
+    "conversion",
+    "missionary",
+    "conquest",
+    "conquer",
+    "take over"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
     "red armor",
     "red armour",
     "blood red",
-    "red plate",
-    "armored",
-    "armor",
-    "armour"
+    "red plate"
    ]
   },
   {
    "w": 2,
    "any": [
     "priest",
-    "priests",
-    "clergy",
-    "church",
     "religion",
-    "missionary",
-    "foreign religion"
+    "church",
+    "faith"
    ]
   },
   {
    "w": 2,
    "any": [
-    "hrathen",
-    "hra then"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "palace",
-    "ambassador",
-    "elantris",
+    "empire",
     "court",
-    "emperor",
-    "throne room",
-    "foreigner"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "same church",
-    "from elantris",
-    "also here"
+    "palace",
+    "politics"
    ]
   }
  ],
@@ -12375,104 +11716,56 @@
    ]
   }
  ],
- "f0501": [
-  {
-   "w": 3,
-   "any": [
-    "prophet",
-    "mandata",
-    "mandatum",
-    "the prophet"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "amaal",
-    "priestess",
-    "nun"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "religion",
-    "faith",
-    "teachings",
-    "sayings",
-    "rules",
-    "commandments",
-    "proverbs",
-    "maxims",
-    "holy sayings",
-    "scripture",
-    "teaches",
-    "preaching"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "old hero",
-    "real person",
-    "handed down",
-    "passed down"
-   ]
-  }
- ],
  "f0502": [
   {
    "w": 3,
    "any": [
-    "river",
-    "rivers",
-    "aether",
-    "coloured rivers",
-    "blood rivers",
-    "red water",
-    "strange water"
+    "cat",
+    "talking cat",
+    "demon cat",
+    "cat demon",
+    "cat shaped",
+    "feline",
+    "kitten"
    ]
   },
   {
    "w": 2,
    "any": [
-    "colored",
-    "colors",
-    "blood",
-    "colour",
-    "strange colors",
-    "red"
+    "demon",
+    "demons",
+    "devil"
    ]
   },
   {
    "w": 2,
    "any": [
-    "magic in the land",
-    "water",
-    "landscape",
-    "magical land",
-    "the landscape",
-    "in the water",
-    "power in water"
+    "talks",
+    "talking",
+    "speaks",
+    "can speak",
+    "conversation"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shape",
+    "form",
+    "looks like",
+    "disguised as",
+    "animal"
    ]
   },
   {
    "w": 1,
    "any": [
-    "demon",
-    "cat",
-    "devil",
-    "demons",
-    "talking cat",
-    "cat shaped"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "born magic",
-    "not learned",
-    "part of nature"
+    "mind of its own",
+    "alive",
+    "living magic",
+    "thinking",
+    "companion",
+    "pet"
    ]
   }
  ],
@@ -12572,10 +11865,11 @@
   {
    "w": 2,
    "any": [
-    "learn skill",
+    "learn about demons",
+    "study demons",
     "learn something",
-    "gain skill",
-    "she needs"
+    "another lifetime",
+    "learn witchcraft"
    ]
   },
   {
@@ -12803,62 +12097,6 @@
    "any": [
     "magic cost",
     "power cost"
-   ]
-  }
- ],
- "f0516": [
-  {
-   "w": 3,
-   "any": [
-    "sand lord",
-    "sandlord"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "religion",
-    "faith",
-    "god",
-    "worship",
-    "deity",
-    "belief",
-    "believe",
-    "holy",
-    "church",
-    "sacred"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "schism",
-    "split",
-    "kerzta",
-    "lossand",
-    "divided",
-    "separated",
-    "two nations",
-    "two countries",
-    "broke apart",
-    "civil war"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "dayside",
-    "day side",
-    "daysiders"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "allowed to use",
-    "forbidden",
-    "heresy",
-    "argue over"
    ]
   }
  ],
@@ -13296,74 +12534,6 @@
    "any": [
     "source of wealth",
     "why so rich"
-   ]
-  }
- ],
- "f0525": [
-  {
-   "w": 3,
-   "any": [
-    "nightblood",
-    "night blood",
-    "the sword",
-    "black sword",
-    "talking sword"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "eats",
-    "drains",
-    "consumes",
-    "feeds on",
-    "devours",
-    "devour",
-    "consumes power",
-    "eats magic",
-    "eats power",
-    "sucks",
-    "sucking",
-    "absorbs",
-    "destroys everything",
-    "hungry"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "breath",
-    "investiture",
-    "breaths",
-    "magic",
-    "power",
-    "life force"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "black smoke",
-    "black mist",
-    "dark smoke",
-    "black fumes"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "drawn",
-    "unsheathed",
-    "pulled out",
-    "when drawn"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "blade",
-    "weapon",
-    "dangerous sword"
    ]
   }
  ],
@@ -14268,20 +13438,13 @@
    ]
   },
   {
-   "w": 2,
+   "w": 3,
    "any": [
-    "overran",
-    "overrun",
-    "disaster",
-    "took over",
-    "fallen land"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "haunted forest",
-    "forests"
+    "war between gods",
+    "ancient conflict",
+    "warped",
+    "scarred",
+    "threnody"
    ]
   }
  ],
@@ -14431,12 +13594,11 @@
   {
    "w": 2,
    "any": [
-    "keeper",
-    "unnoticed",
-    "cant find him",
-    "stays hidden",
-    "island",
-    "jungle"
+    "ones above",
+    "scadrians",
+    "offworlders",
+    "outsiders want",
+    "trade"
    ]
   }
  ],
@@ -14945,69 +14107,6 @@
    ]
   }
  ],
- "f0642": [
-  {
-   "w": 3,
-   "any": [
-    "tyvneri",
-    "hwynn",
-    "ty veneri",
-    "twin eerie",
-    "historian"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "green",
-    "green skin",
-    "greenish",
-    "green skinned",
-    "green person"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "relam",
-    "re lam",
-    "alien"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "white blood",
-    "pointed ears",
-    "pale blood",
-    "elf ears",
-    "pointy ears"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "gods",
-    "anthropologist",
-    "historian",
-    "met gods",
-    "knows gods",
-    "studies cultures",
-    "catalogues",
-    "scholar",
-    "old historian"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "strange looking",
-    "looks different",
-    "not human",
-    "unusual traveler"
-   ]
-  }
- ],
  "f0643": [
   {
    "w": 3,
@@ -15035,24 +14134,11 @@
   {
    "w": 2,
    "any": [
-    "child",
-    "girl",
-    "kid",
-    "young girl",
-    "little girl",
-    "child with"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
     "prediction",
     "vision",
     "warning",
     "foretell",
-    "foretells",
-    "tells jasnah",
-    "warns"
+    "foretells"
    ]
   },
   {
@@ -15063,271 +14149,6 @@
     "historian",
     "jazz na",
     "jas nah"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "power only gods",
-    "unusual power",
-    "shouldnt have"
-   ]
-  }
- ],
- "f0644": [
-  {
-   "w": 3,
-   "any": [
-    "uvara",
-    "derethil",
-    "derethil story"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "emperor",
-    "commands",
-    "brutal",
-    "obey",
-    "obeys",
-    "orders",
-    "ruler says",
-    "turn violent",
-    "turn brutal",
-    "follow commands"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "unknown people",
-    "far land",
-    "end of the world",
-    "peaceful people",
-    "undiscovered people",
-    "unvisited lands",
-    "unknown lands",
-    "beyond the map"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "voyage",
-    "sailor",
-    "wandersail",
-    "sail",
-    "sailing",
-    "expedition",
-    "wander sail"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "wit tale",
-    "what it means",
-    "old story"
-   ]
-  }
- ],
- "f0645": [
-  {
-   "w": 3,
-   "any": [
-    "flute",
-    "wits flute",
-    "pipe",
-    "whistle"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "trailman",
-    "trailmans",
-    "trail man",
-    "trailmen"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "origin",
-    "where it came from",
-    "history",
-    "where from",
-    "origin unknown",
-    "mysterious",
-    "unexplained",
-    "backstory",
-    "who made"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "music",
-    "plays",
-    "instrument",
-    "song",
-    "melody",
-    "tune"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "hoid",
-    "wit",
-    "instrument",
-    "wit plays",
-    "storyteller",
-    "tells tale"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "old instrument",
-    "open thread",
-    "not yet explained"
-   ]
-  }
- ],
- "f0646": [
-  {
-   "w": 3,
-   "any": [
-    "wall",
-    "walls",
-    "the wall"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "two endings",
-    "different endings",
-    "two versions",
-    "different ending",
-    "endings",
-    "versions",
-    "told differently",
-    "two tales",
-    "alternate ending"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "storms",
-    "storm",
-    "highstorm",
-    "destroy wall",
-    "knock down"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "contain",
-    "keep in",
-    "prison",
-    "protect",
-    "keeps them in",
-    "kept in",
-    "fence",
-    "trapped",
-    "barrier",
-    "protected",
-    "protects"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "shallan",
-    "hoid",
-    "girl",
-    "shall ans",
-    "girl climbs",
-    "climbs wall",
-    "little girl"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "version",
-    "wits version",
-    "stops early",
-    "who tells it"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "brings light",
-    "carries light",
-    "story goes further"
-   ]
-  }
- ],
- "f0647": [
-  {
-   "w": 3,
-   "any": [
-    "wit",
-    "hoid"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "nightmare",
-    "dream",
-    "inside the mind",
-    "bad dream",
-    "nightmares",
-    "trap",
-    "in his head",
-    "mental attack",
-    "enemy trap"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "story",
-    "dog",
-    "tale",
-    "fable",
-    "wit story",
-    "dog and dragon",
-    "dragons"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "illusion",
-    "rescue",
-    "illusions",
-    "vision",
-    "help from friend",
-    "saves him",
-    "reaches him"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "fight back",
-    "resist",
-    "contest",
-    "break free"
    ]
   }
  ],
@@ -15377,53 +14198,6 @@
    ]
   }
  ],
- "f0691": [
-  {
-   "w": 3,
-   "any": [
-    "koloss",
-    "blue brutes",
-    "kolos"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "king",
-    "leader",
-    "chief",
-    "rule",
-    "ruler"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "challenge",
-    "duel",
-    "fight",
-    "contest",
-    "combat"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "clan",
-    "clans",
-    "tribe",
-    "society",
-    "govern themselves"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "jak",
-    "allomancer jak"
-   ]
-  }
- ],
  "f0692": [
   {
    "w": 3,
@@ -15462,47 +14236,6 @@
    ]
   }
  ],
- "f0693": [
-  {
-   "w": 3,
-   "any": [
-    "ribbons",
-    "ribbon",
-    "streams of sand",
-    "lines of sand"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "strength",
-    "power level",
-    "how strong",
-    "talent",
-    "rank",
-    "ranking",
-    "measure"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "sand mastery",
-    "sand master",
-    "sand magic"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "count",
-    "number",
-    "how many",
-    "one",
-    "many"
-   ]
-  }
- ],
  "f0694": [
   {
    "w": 3,
@@ -15517,8 +14250,11 @@
   {
    "w": 3,
    "any": [
-    "zuhel",
-    "zuhel bond"
+    "melt",
+    "melts",
+    "melted lock",
+    "melting",
+    "cell lock"
    ]
   },
   {
@@ -15526,8 +14262,7 @@
    "any": [
     "demon",
     "demons",
-    "devil",
-    "megalith"
+    "devil"
    ]
   },
   {
@@ -15543,11 +14278,1580 @@
   {
    "w": 2,
    "any": [
-    "soul",
-    "consume",
-    "eats",
-    "danger",
-    "lose control"
+    "runs out",
+    "weak",
+    "used up",
+    "limited",
+    "borrowed"
+   ]
+  }
+ ],
+ "f0760": [
+  {
+   "w": 3,
+   "any": [
+    "survivors treasure",
+    "treasure",
+    "hoard"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "spikes",
+    "hemalurgy",
+    "hemalurgic",
+    "metal spikes"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "aluminum",
+    "aluminium",
+    "chest",
+    "strongbox",
+    "box"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "koloss",
+    "jak"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hidden stash",
+    "buried",
+    "lake",
+    "pool"
+   ]
+  }
+ ],
+ "f0761": [
+  {
+   "w": 3,
+   "any": [
+    "koloss",
+    "kolos",
+    "blue brutes"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "free",
+    "own people",
+    "society",
+    "clan",
+    "tribe",
+    "independent",
+    "self rule",
+    "own lives"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "king",
+    "leader",
+    "chief",
+    "ruler",
+    "throne"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "challenge",
+    "challenger",
+    "duel",
+    "contest"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "jak"
+   ]
+  }
+ ],
+ "f0762": [
+  {
+   "w": 3,
+   "any": [
+    "wandersail",
+    "derethil",
+    "flute song",
+    "the tune",
+    "melody"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "guided humans",
+    "led people",
+    "humans followed",
+    "migration",
+    "came to roshar",
+    "crossing"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "rhythm",
+    "music",
+    "song"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "between worlds",
+    "another planet",
+    "across the void",
+    "old world"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "wit",
+    "hoid",
+    "flute"
+   ]
+  }
+ ],
+ "f0763": [
+  {
+   "w": 3,
+   "any": [
+    "derethil",
+    "wandersail"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "voidbringers",
+    "void bringers"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "origin",
+    "source",
+    "where they came from",
+    "searching for",
+    "looking for"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "humans",
+    "we were",
+    "ourselves",
+    "another world"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "voyage",
+    "sail",
+    "ship",
+    "ocean"
+   ]
+  }
+ ],
+ "f0764": [
+  {
+   "w": 3,
+   "any": [
+    "too easy",
+    "too comfortable",
+    "paradise",
+    "too perfect",
+    "too good"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "harmony",
+    "sazed",
+    "god"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "people",
+    "world",
+    "life",
+    "humans"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "regret",
+    "mistake",
+    "admits"
+   ]
+  }
+ ],
+ "f0765": [
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "wanderer"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "coachman",
+    "carriage driver",
+    "driver",
+    "coach driver",
+    "chauffeur"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "letter",
+    "letters",
+    "wrote",
+    "correspondence",
+    "pen pal"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "harmony",
+    "sazed"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "carriage",
+    "coach",
+    "wayne"
+   ]
+  }
+ ],
+ "f0766": [
+  {
+   "w": 3,
+   "any": [
+    "kelsier",
+    "survivor"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "warned",
+    "warning",
+    "instinct",
+    "bad feeling",
+    "gut feeling"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "beggar",
+    "informant",
+    "hoid",
+    "drifter"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "ghost",
+    "dead",
+    "spirit",
+    "cognitive shadow",
+    "afterlife"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "vin",
+    "fadrex"
+   ]
+  }
+ ],
+ "f0767": [
+  {
+   "w": 3,
+   "any": [
+    "before storms",
+    "before the storms",
+    "no storms",
+    "no highstorms",
+    "first storm"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "girl who looked up",
+    "wall",
+    "the girl"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "stormlight",
+    "light",
+    "darkness"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "beginning",
+    "origin",
+    "where storms came from",
+    "myth",
+    "legend"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "climb",
+    "shallan"
+   ]
+  }
+ ],
+ "f0768": [
+  {
+   "w": 3,
+   "any": [
+    "mandata",
+    "prophet",
+    "mandatum"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "password",
+    "passwords",
+    "passphrase",
+    "command",
+    "commands",
+    "code words"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "sword"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hidden",
+    "secret instructions",
+    "encoded",
+    "disguised"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "religion",
+    "sayings",
+    "scripture",
+    "amaal",
+    "rules"
+   ]
+  }
+ ],
+ "f0769": [
+  {
+   "w": 3,
+   "any": [
+    "ever slaying sword",
+    "the sword",
+    "giant sword"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "aon",
+    "breath",
+    "hemalurgy",
+    "spike"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "combined",
+    "mix",
+    "mixes",
+    "three magics",
+    "several magics",
+    "hybrid"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "other worlds",
+    "different worlds",
+    "crossover"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "silver",
+    "megalith"
+   ]
+  }
+ ],
+ "f0730": [
+  {
+   "w": 3,
+   "any": [
+    "spike",
+    "spikes",
+    "hemalurgy",
+    "hemalurgic",
+    "spiked"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "trell"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "free will",
+    "wont control",
+    "does not control",
+    "nudge",
+    "nudges",
+    "choice"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "harmony",
+    "sazed",
+    "god"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "miles",
+    "influence",
+    "whisper",
+    "hear"
+   ]
+  }
+ ],
+ "f0731": [
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "wit",
+    "hoyd"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "beggar",
+    "beggars",
+    "ragged",
+    "scruffy",
+    "shabby",
+    "disguise",
+    "homeless"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "wedding",
+    "reception",
+    "newlyweds",
+    "guest"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "elantris",
+    "pattern",
+    "again",
+    "recognise",
+    "spot"
+   ]
+  }
+ ],
+ "f0732": [
+  {
+   "w": 3,
+   "any": [
+    "words of founding",
+    "founding"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "harmony",
+    "sazed",
+    "god"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "writings",
+    "book",
+    "manual",
+    "instructions",
+    "records",
+    "plans",
+    "blueprint",
+    "notes",
+    "guide"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "city",
+    "elendel",
+    "knowledge",
+    "technology",
+    "built"
+   ]
+  }
+ ],
+ "f0733": [
+  {
+   "w": 3,
+   "any": [
+    "sandling",
+    "sandlings",
+    "deep sand"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "water",
+    "wet"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "harm",
+    "poison",
+    "dissolve",
+    "dissolves",
+    "toxic",
+    "kills",
+    "weakness"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "creatures",
+    "beasts",
+    "monsters",
+    "shell"
+   ]
+  }
+ ],
+ "f0735": [
+  {
+   "w": 3,
+   "any": [
+    "dashe",
+    "matisse"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "heal",
+    "healed",
+    "healing",
+    "wounds",
+    "cured",
+    "mend"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "restored",
+    "restoration",
+    "magic returns",
+    "light returns",
+    "elantris fixed"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hoed",
+    "endless pain",
+    "sword"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "curse",
+    "shaod",
+    "broken magic"
+   ]
+  }
+ ],
+ "f0736": [
+  {
+   "w": 3,
+   "any": [
+    "aon",
+    "aons"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "name",
+    "names",
+    "named",
+    "naming"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "meaning",
+    "means",
+    "hope",
+    "bravery"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "ati",
+    "aeo",
+    "characters",
+    "script",
+    "language"
+   ]
+  }
+ ],
+ "f0737": [
+  {
+   "w": 3,
+   "any": [
+    "demon",
+    "demons",
+    "pigeon",
+    "aredwynn"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "name",
+    "named",
+    "self",
+    "personality",
+    "person",
+    "mind",
+    "identity"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "talk",
+    "talking",
+    "conversation",
+    "contact",
+    "interaction",
+    "attention"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "grow",
+    "grows",
+    "becomes",
+    "more real",
+    "investiture"
+   ]
+  }
+ ],
+ "f0738": [
+  {
+   "w": 3,
+   "any": [
+    "emperor",
+    "uvara",
+    "derethil",
+    "wandersail"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dead",
+    "died",
+    "corpse",
+    "body",
+    "absent"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "almighty",
+    "god",
+    "honor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "orders",
+    "commands",
+    "obey",
+    "in his name"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "story",
+    "tale",
+    "wit",
+    "hoid"
+   ]
+  }
+ ],
+ "f0739": [
+  {
+   "w": 3,
+   "any": [
+    "dog",
+    "dogs"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "what is a dog",
+    "never seen",
+    "unknown",
+    "does not know",
+    "unfamiliar"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "other world",
+    "another world",
+    "elsewhere",
+    "offworld"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "story",
+    "tale",
+    "word",
+    "wit",
+    "kaladin"
+   ]
+  }
+ ],
+ "f0700": [
+  {
+   "w": 3,
+   "any": [
+    "aluminum",
+    "aluminium"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shardblade",
+    "blade",
+    "block",
+    "stops a blade"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "resists magic",
+    "magic proof",
+    "immune",
+    "cannot cut",
+    "anti magic"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "soulcasting",
+    "soulcast"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "metal",
+    "thick"
+   ]
+  }
+ ],
+ "f0701": [
+  {
+   "w": 3,
+   "any": [
+    "agreement",
+    "pact",
+    "promise",
+    "agreed",
+    "deal between shards"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "not interfere",
+    "stay apart",
+    "keep apart",
+    "separate",
+    "non interference"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shards",
+    "shard",
+    "gods"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "letter",
+    "epigraph",
+    "heading",
+    "reply"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "oathbringer",
+    "cephandrius",
+    "old friend"
+   ]
+  }
+ ],
+ "f0820": [
+  {
+   "w": 3,
+   "any": [
+    "blood river",
+    "river of blood",
+    "demon blood",
+    "rivers are blood",
+    "bleeding rivers"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "demon"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "river",
+    "rivers",
+    "water"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "kingdom",
+    "mountaincrest",
+    "town",
+    "downstream",
+    "capital"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "sword",
+    "pinned",
+    "prisoner",
+    "captive",
+    "impaled"
+   ]
+  }
+ ],
+ "f0821": [
+  {
+   "w": 3,
+   "any": [
+    "genetics",
+    "genetic code",
+    "dna",
+    "modern science",
+    "modern learning"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "narrator",
+    "storyteller",
+    "hoid",
+    "teller"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "audience",
+    "listeners",
+    "readers",
+    "who is he talking to"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "modern",
+    "advanced",
+    "technology",
+    "future"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "aside",
+    "asides",
+    "comment",
+    "remarks"
+   ]
+  }
+ ],
+ "f0823": [
+  {
+   "w": 3,
+   "any": [
+    "plains",
+    "plainsfolk",
+    "plains people",
+    "tribes",
+    "tribe"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "demon",
+    "demons"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "bind",
+    "binding",
+    "train",
+    "training",
+    "learn",
+    "command",
+    "control"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "south",
+    "other culture",
+    "other people",
+    "another tradition",
+    "own ways"
+   ]
+  }
+ ],
+ "f0800": [
+  {
+   "w": 3,
+   "any": [
+    "virtuosity"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "splintered",
+    "splinter",
+    "shattered herself",
+    "broke herself",
+    "broke apart"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shard",
+    "god",
+    "goddess",
+    "deity"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "shroud",
+    "star",
+    "light"
+   ]
+  }
+ ],
+ "f0801": [
+  {
+   "w": 3,
+   "any": [
+    "elantrian",
+    "elantris"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "aon",
+    "aons",
+    "aondor",
+    "glyphs"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "sorceress",
+    "riina"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "another world",
+    "other world",
+    "far from home"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "hoid",
+    "wager",
+    "bet"
+   ]
+  }
+ ],
+ "f0802": [
+  {
+   "w": 3,
+   "any": [
+    "horneater",
+    "horneaters",
+    "peaks"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "perpendicularity",
+    "portal",
+    "doorway",
+    "gateway"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "cultivation"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shadesmar",
+    "cognitive realm"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "azure",
+    "pool",
+    "arrive",
+    "travel"
+   ]
+  }
+ ],
+ "f0803": [
+  {
+   "w": 3,
+   "any": [
+    "fabrial",
+    "fabrials"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "trapped spren",
+    "captured spren",
+    "spren in a gem",
+    "spren inside"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "gem",
+    "gemstone",
+    "gemheart"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "device",
+    "machine",
+    "technology"
+   ]
+  }
+ ],
+ "f0804": [
+  {
+   "w": 3,
+   "any": [
+    "mishram",
+    "ba ado mishram"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "parshmen",
+    "parshman",
+    "slaveform"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "singers",
+    "listeners"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "imprisoned",
+    "captured",
+    "trapped",
+    "prison"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "connection",
+    "connected",
+    "tie"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "unmade"
+   ]
+  }
+ ],
+ "f0805": [
+  {
+   "w": 3,
+   "any": [
+    "maya",
+    "deadeye",
+    "deadeyes"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "recreance",
+    "abandoned their oaths",
+    "broke the bonds",
+    "broke their oaths"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "chose",
+    "choice",
+    "agreed",
+    "willing",
+    "decided together"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "spren"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "trial",
+    "betrayed",
+    "radiants"
+   ]
+  }
+ ],
+ "f0806": [
+  {
+   "w": 3,
+   "any": [
+    "beu",
+    "beus",
+    "breath equivalent unit",
+    "breath equivalent units"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "breath",
+    "breaths"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "measure",
+    "unit",
+    "count",
+    "scale",
+    "quantify"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "investiture",
+    "power",
+    "magic"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "nalthis",
+    "warbreaker"
+   ]
+  }
+ ],
+ "f0807": [
+  {
+   "w": 3,
+   "any": [
+    "skip",
+    "skipping",
+    "skips"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "nomad",
+    "sigzil"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "jump between worlds",
+    "teleport",
+    "leave the planet",
+    "hop worlds",
+    "travel between worlds"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "investiture",
+    "stored power",
+    "charge"
+   ]
+  }
+ ],
+ "f0808": [
+  {
+   "w": 3,
+   "any": [
+    "atium"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "lerasium"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "harmonium",
+    "ettmetal"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "split",
+    "splitting",
+    "separate",
+    "pull apart",
+    "divide"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "trellium",
+    "explosion"
+   ]
+  }
+ ],
+ "f0809": [
+  {
+   "w": 3,
+   "any": [
+    "oathgate",
+    "oathgates"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "spren",
+    "guardians",
+    "gatekeepers"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "refuse",
+    "forbidden",
+    "orders",
+    "oath"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "honor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shadesmar",
+    "cognitive realm"
+   ]
+  }
+ ],
+ "f0810": [
+  {
+   "w": 3,
+   "any": [
+    "xisis"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dragon"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dynamic",
+    "ship owner",
+    "owns the ship",
+    "starship"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "tress",
+    "crimson sea"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "servant",
+    "service",
+    "debt"
+   ]
+  }
+ ],
+ "f0811": [
+  {
+   "w": 3,
+   "any": [
+    "recreance",
+    "gave up their oaths",
+    "abandoned their oaths",
+    "quit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "honor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "destroy roshar",
+    "destroy the world",
+    "vision of the future",
+    "fear"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "radiants",
+    "knights"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "mishram",
+    "betrayal"
+   ]
+  }
+ ],
+ "f0831": [
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "wit"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "hooded musician",
+    "musician",
+    "minstrel",
+    "bard"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "song",
+    "music",
+    "sings",
+    "playing",
+    "instrument"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "cameo",
+    "worldhopper",
+    "traveller",
+    "traveler",
+    "in the background"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "ship",
+    "boat",
+    "darkside"
    ]
   }
  ]

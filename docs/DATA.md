@@ -53,3 +53,5 @@ Keys never use a word from later than the fact's gate.
 Agents write `docs/spoilers/drafts/<batch>.json` and `docs/spoilers/checks/<batch>.json`; `tools/merge.mjs` puts them into `data/`.
 Map positions (x, y) are never written by hand: `tools/layout.mjs` gives each new place and fact a fixed spot.
 `docs/spoilers/tour-map.json` ties each line of the Guided Tour list to a fact.
+
+`early: true` on a work marks a new book whose facts could not be tied to 5 chapters yet: the Books screen says "Early days" there.

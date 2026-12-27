@@ -1,0 +1,189 @@
+[
+ {
+  "id": "f0800",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+  "set": {
+   "gate": {
+    "w29": "1",
+    "w01": "end",
+    "w05": "end"
+   },
+   "hint": "Early on, something shines through the darkness over the city, and the narrator admits to being unsure why.",
+   "answer": "The narrator says Virtuosity Splintered herself close to here, and suspects that is why the star's light gets through. To Splinter is to break a Shard, one of the pieces of an original god, into smaller parts. So a Shard can shatter itself, and the results can linger over a world."
+  },
+  "only": true
+ },
+ {
+  "id": "f0801",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/",
+  "set": {
+   "answer": "Aons, the written magic of Elantris, mark the floor in the Sorceress's tower, and Hoid draws them to shield Tress. Hoid wins the power of an Elantrian, one of the magic users of that book, by winning a wager with the Sorceress. So a magic tied to one land can be carried and passed on far from home."
+  }
+ },
+ {
+  "id": "f0802",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/dawnshard"
+ },
+ {
+  "id": "f0803",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://miscellanyoffiction.com/summaries/the-way-of-kings/",
+  "set": {
+   "hint": "Down in a pit, beside a pillar set with gems, a scholar explains to her ward what makes such devices work at all."
+  }
+ },
+ {
+  "id": "f0804",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w06": "73"
+   }
+  }
+ },
+ {
+  "id": "f0805",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
+  "set": {
+   "answer": "Maya, a deadeye (a spren left broken when a knight gave up the oaths), says the spren were not betrayed. They decided together with their Knights Radiant to break their bonds. People had blamed the humans alone. So the great abandonment was a shared choice by both sides, not a simple betrayal."
+  }
+ },
+ {
+  "id": "f0806",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+  "set": {
+   "gate": {
+    "w30": "end",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "end"
+   },
+   "approx": true,
+   "hint": "The traveller keeps a running total of what he has left. Look at the name of the unit he counts in. The place is approximate."
+  }
+ },
+ {
+  "id": "f0807",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/hoid-cosmere/",
+  "set": {
+   "hint": "Watch what this traveller keeps trying to collect before he can leave the planet.",
+   "answer": "Nomad can Skip: jump from one planet to another once he holds enough Investiture, the power behind magic. So there is another way between worlds besides the doorway pools, and a traveller who can feed on power can stay ahead of pursuers across the stars."
+  }
+ },
+ {
+  "id": "f0808",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/brandon-sandersons-the-lost-metal-full-spoiler-discussion/",
+  "set": {
+   "hint": "After a laboratory is wrecked, look closely at what later turns up.",
+   "nudge": "The experiments on harmonium had a goal. Read what the kandra find in the wreckage, and what Harmony says is in a vial Wayne carries. Where have you heard those metals before?",
+   "answer": "Harmonium, the metal of the god who holds both Ruin and Preservation, can be split back into atium and lerasium, the solid power of each. Forcing it against trellium, the metal of another god, did this in a violent blast. So combined divine power can be pulled apart, and two legendary metals thought lost can be made again."
+  }
+ },
+ {
+  "id": "f0809",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-seventeen/",
+  "set": {
+   "answer": "This Oathgate, part of an old network of magical gates, is run by two spren (living ideas). They could move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, ordered them not to. So these gates reach further than city to city, and old divine orders still bind."
+  }
+ },
+ {
+  "id": "f0810",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+  "set": {
+   "title": "Two dragons, one name?",
+   "answer": "Xisis, the dragon who owns the starship Dynamic, shares a name with the dragon under the Crimson Sea in Tress, who trades favors for servants. Both deal in bound service. If they are the same dragon, it has business on more than one world, including a ship that sails the realm of thought."
+  }
+ },
+ {
+  "id": "f0811",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+  "set": {
+   "answer": "Honor, the god of oaths, helped imprison a great spren in a way that crippled the singers, then showed the Knights Radiant a future where they would destroy Roshar. These things drove them to give up their oaths. So a Shard, a piece of godhood, can fail badly, and fear of what magic might do shaped history."
+  },
+  "only": true
+ },
+ {
+  "id": "t0550",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Knights_Radiant"
+ },
+ {
+  "id": "t0551",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/the-unmade-explained-all-nine/"
+ },
+ {
+  "id": "t0552",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+  "set": {
+   "answer": "On Roshar and on the world of Mistborn alike, there are fixed spots where travellers cross between the realm of thought and the physical world. Each is bound up with a god's power, so such doors depend on the gods behind them."
+  }
+ },
+ {
+  "id": "t0553",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/"
+ },
+ {
+  "id": "t0554",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
+  "set": {
+   "gate": {
+    "w30": "end",
+    "w03": "end"
+   },
+   "answer": "On Nalthis, Awakening spends Breath, a life force that people can count. Far away, the same word names a unit for measuring magical power from any world. A local way of counting became a common yardstick among travellers."
+  }
+ }
+]

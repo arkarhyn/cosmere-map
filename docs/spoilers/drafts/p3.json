@@ -1,0 +1,974 @@
+{
+ "subjects": [
+  {
+   "id": "e0760",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w11": "end"
+     },
+     "text": "The flute song"
+    }
+   ]
+  },
+  {
+   "id": "e0761",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w11": "end"
+     },
+     "text": "Derethil's voyage"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0760",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w19": "end"
+   },
+   "at": {
+    "work": "w19",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0302",
+   "kind": "magic",
+   "title": "A hoard of spikes in the wild",
+   "hint": "Jak goes to great lengths for a treasure that the koloss hold sacred. Read carefully what the prize turns out to be.",
+   "nudge": "Look past the name of the Survivor's Treasure. Notice what the chest is made of and what is inside it.",
+   "answer": "The Survivor's Treasure that the koloss revere is an aluminum chest holding many Hemalurgic spikes, the metal spikes that move power from one body to another. So the raw tools of a destroyed god's craft still lie hidden in the wilds, long after the old wars. Whoever finds such a hoard holds the means to remake people.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Survivor's_Treasure",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Pits_of_Eltania",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0761",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w19": "end"
+   },
+   "at": {
+    "work": "w19",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0309",
+   "kind": "magic",
+   "title": "Becoming koloss is now a choice",
+   "hint": "Jak's pages and the notes under them show how the clan keeps its numbers. Where do its new full members come from?",
+   "nudge": "Think about the children born among the koloss, and what some of them take on when they grow up.",
+   "answer": "Koloss are no longer only made by force. They now have children, born part koloss, who choose when grown whether to take metal spikes and become full koloss or to live among other people. The spike craft once used to build slave soldiers has turned into a coming-of-age custom. Magic outlives its makers and changes its meaning.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Koloss",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/book/show/33357675-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0762",
+   "gate": {
+    "w11": "end",
+    "w01": "end",
+    "w08": "4"
+   },
+   "at": {
+    "work": "w11",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e0760",
+   "kind": "open",
+   "title": "A song that led people across worlds",
+   "hint": "The flute tune played with this sailor's tale returns in Wind and Truth. Hear what Wit says it once did.",
+   "nudge": "Early in Wind and Truth, Kaladin practises the tune. Listen to Wit explain who followed it long ago, and where to.",
+   "answer": "The melody that goes with the tale of Derethil is far older than the story. Wit says its rhythm once guided humans across the void, from their old world to Roshar. So music on Roshar can carry something real between planets, and a tune passed along by a storyteller preserves the memory of a whole people's crossing.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-chapters-3-and-4/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0763",
+   "gate": {
+    "w11": "end",
+    "w01": "end",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w11",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e0761",
+   "kind": "open",
+   "title": "A voyage looking in the wrong place",
+   "hint": "Recall why Derethil set sail in the first place. What was he hoping to find the source of?",
+   "nudge": "Wit names what Derethil was searching for across the sea. Set that goal beside what Oathbringer reveals about those beings.",
+   "answer": "Derethil sailed to find where the Voidbringers, the feared invaders of legend, came from. But the first Voidbringers were humans who had arrived from another world, so no sea voyage on Roshar could reach their first home. The old tale shows how a move between planets can fade into a mystery that people go hunting for over the horizon.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Origin",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0764",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "7"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e100",
+   "kind": "shard",
+   "title": "A world made too comfortable",
+   "hint": "When Wax and the god of his world talk, hear what Harmony regrets about how well things were built.",
+   "nudge": "In chapter seven, listen for the inventions Harmony says people should already have by now, and the reason they do not.",
+   "answer": "Harmony, the god who rebuilt this world, admits that he made life there too easy. People had little need to struggle, so inventions such as radio that should have appeared long ago never did. A Shard, a piece of godhood, shapes history even by being kind, and a comfortable world may fall behind others.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0765",
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "7"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The driver is the god's correspondent",
+   "hint": "As Wax speaks with a god on the move, check who holds the reins. That god has written to this person.",
+   "nudge": "Catch the new coachman's name, then recall the gentle third reply in the headings of Oathbringer and whom it answers.",
+   "answer": "Wax's new coachman is Hoid, a wanderer between worlds. A letter in Oathbringer that appears to be Harmony's answer to Hoid asks for a meeting before Hoid acts. So while Harmony speaks with Wax, someone that god already knows sits close by. The great players of different series are already dealing with each other.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Letters",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0766",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "27"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e11",
+   "kind": "magic",
+   "title": "A warning from the other side",
+   "hint": "In chapter twenty-seven, Vin turns away from an informant on a sudden bad feeling. A later book shows where it came from.",
+   "nudge": "Find the same street scene from another point of view in Secret History. Someone there is desperate for Vin to leave.",
+   "answer": "Vin's unease about the beggar, who is the wanderer Hoid, was not just instinct. Kelsier, dead but lingering in the Cognitive Realm (the realm of minds), recognised Hoid and strained to make Vin leave. In time he found that Vin could sense him. So the dead can sometimes nudge the living, and a gut feeling in these books may have an author.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-twenty-seven/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0767",
+   "gate": {
+    "w12": "end",
+    "w05": "end",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w12",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e0630",
+   "kind": "open",
+   "title": "A tale from before the storms",
+   "hint": "Notice when the story of the girl and the wall is said to happen. Something you take for granted is missing.",
+   "nudge": "Think about the sky in the girl's world, what her people lack at night, and what changes after her climb.",
+   "answer": "The tale is set in a time before highstorms, when people had no Stormlight, the storm power held in gems that lights homes and fuels magic. The girl's climb over the wall is what changes that. It is a legend, not a record, but it shows Roshar imagining that its storms, and the magic they carry, had a beginning.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/the-girl-who-looked-up-hoids-storybook-collection",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/74291-two-accounts-of-the-girl-who-looked-up/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0768",
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "3"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0500",
+   "kind": "magic",
+   "title": "Scripture that stores a spell",
+   "hint": "Aboard the boat, note the exact wording of the rules the priestess teaches. They may be for more than good behaviour.",
+   "nudge": "Keep hold of what Sister Amaal quotes from the Prophet, and compare it with what is needed near the great sword.",
+   "answer": "A religion can carry working magic without knowing it. The mandata, holy sayings from the Prophet, hide the passwords for the sword that binds a giant demon. A Command, a spoken order that magic obeys, can survive for centuries disguised as moral advice. It is worth listening closely to old scripture on any world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ever-Slaying_Sword",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0769",
+   "gate": {
+    "w32": "end",
+    "w03": "end",
+    "w14": "end",
+    "w16": "end",
+    "w24": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "26"
+   },
+   "approx": true,
+   "place": "p40",
+   "subject": "e0502",
+   "kind": "magic",
+   "title": "One sword, three worlds of magic",
+   "hint": "Study how the great sword in the giant was put together. Its parts should remind you of other books.",
+   "nudge": "Look at the metal spike, the symbol and the life force involved in the sword, and ask where each was first seen.",
+   "answer": "The Ever-Slaying Sword combines magic from three worlds: a silver spike working like Hemalurgy from the Mistborn world, an Aon (a written magic character) from the world of Elantris, and Breath (tradable life force) from the world of Warbreaker. So the separate magic systems run on rules that can be joined, and a traveller who knows several can build what no single world could.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ever-Slaying_Sword",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0760": [
+   {
+    "w": 3,
+    "any": [
+     "survivors treasure",
+     "treasure",
+     "hoard"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "spikes",
+     "hemalurgy",
+     "hemalurgic",
+     "metal spikes"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "aluminum",
+     "aluminium",
+     "chest",
+     "strongbox",
+     "box"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "koloss",
+     "jak"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hidden stash",
+     "buried",
+     "lake",
+     "pool"
+    ]
+   }
+  ],
+  "f0761": [
+   {
+    "w": 3,
+    "any": [
+     "koloss",
+     "kolos",
+     "blue brutes"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "choose",
+     "choice",
+     "coming of age",
+     "rite of passage",
+     "initiation",
+     "decide"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spikes",
+     "spiked",
+     "hemalurgy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "children",
+     "born",
+     "kids",
+     "koloss blooded",
+     "breed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "become koloss",
+     "transform",
+     "new koloss",
+     "how koloss are made"
+    ]
+   }
+  ],
+  "f0762": [
+   {
+    "w": 3,
+    "any": [
+     "wandersail",
+     "derethil",
+     "flute song",
+     "the tune",
+     "melody"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "guided humans",
+     "led people",
+     "humans followed",
+     "migration",
+     "came to roshar",
+     "crossing"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "rhythm",
+     "music",
+     "song"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "between worlds",
+     "another planet",
+     "across the void",
+     "old world"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "wit",
+     "hoid",
+     "flute"
+    ]
+   }
+  ],
+  "f0763": [
+   {
+    "w": 3,
+    "any": [
+     "derethil",
+     "wandersail"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "voidbringers",
+     "void bringers"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "origin",
+     "source",
+     "where they came from",
+     "searching for",
+     "looking for"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "humans",
+     "we were",
+     "ourselves",
+     "another world"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "voyage",
+     "sail",
+     "ship",
+     "ocean"
+    ]
+   }
+  ],
+  "f0764": [
+   {
+    "w": 3,
+    "any": [
+     "radio",
+     "invention",
+     "inventions",
+     "technology"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "too easy",
+     "too comfortable",
+     "paradise",
+     "too perfect",
+     "too good"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harmony",
+     "sazed",
+     "god"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "progress stalled",
+     "stagnation",
+     "behind",
+     "never developed",
+     "slowed"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "regret",
+     "mistake"
+    ]
+   }
+  ],
+  "f0765": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wanderer"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "coachman",
+     "carriage driver",
+     "driver",
+     "coach driver",
+     "chauffeur"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "letter",
+     "letters",
+     "wrote",
+     "correspondence",
+     "pen pal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harmony",
+     "sazed"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "carriage",
+     "coach",
+     "wayne"
+    ]
+   }
+  ],
+  "f0766": [
+   {
+    "w": 3,
+    "any": [
+     "kelsier",
+     "survivor"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "warned",
+     "warning",
+     "instinct",
+     "bad feeling",
+     "gut feeling"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "beggar",
+     "informant",
+     "hoid",
+     "drifter"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ghost",
+     "dead",
+     "spirit",
+     "cognitive shadow",
+     "afterlife"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "vin",
+     "fadrex"
+    ]
+   }
+  ],
+  "f0767": [
+   {
+    "w": 3,
+    "any": [
+     "before storms",
+     "before the storms",
+     "no storms",
+     "no highstorms",
+     "first storm"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "girl who looked up",
+     "wall",
+     "the girl"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stormlight",
+     "light",
+     "darkness"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "beginning",
+     "origin",
+     "where storms came from",
+     "myth",
+     "legend"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "climb",
+     "shallan"
+    ]
+   }
+  ],
+  "f0768": [
+   {
+    "w": 3,
+    "any": [
+     "mandata",
+     "prophet",
+     "mandatum"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "password",
+     "passwords",
+     "passphrase",
+     "command",
+     "commands",
+     "code words"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sword"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hidden",
+     "secret instructions",
+     "encoded",
+     "disguised"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "religion",
+     "sayings",
+     "scripture",
+     "amaal",
+     "rules"
+    ]
+   }
+  ],
+  "f0769": [
+   {
+    "w": 3,
+    "any": [
+     "ever slaying sword",
+     "the sword",
+     "giant sword"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "aon",
+     "breath",
+     "hemalurgy",
+     "spike"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "combined",
+     "mix",
+     "mixes",
+     "three magics",
+     "several magics",
+     "hybrid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "other worlds",
+     "different worlds",
+     "crossover"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "silver",
+     "megalith"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0540",
+   "a": "f0010",
+   "b": "f0169",
+   "gate": {
+    "w01": "end",
+    "w07": "end"
+   },
+   "title": "The jester's old word",
+   "hint": "The jester's odd question at a feast and a guardian's warning in Dawnshard belong together.",
+   "answer": "The word Wit once asked Dalinar about, Adonalsium, names the original godlike power. Nikli reveals that Commands called Dawnshards were used to undo it. So Wit was asking a highprince about the being whose end lies behind the Shards, the pieces of godhood.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dawnshard",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0541",
+   "a": "f0169",
+   "b": "f0345",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "3-2"
+   },
+   "title": "The weapon and the deed",
+   "hint": "Put what Nikli guards beside what Khriss teaches in Secret History.",
+   "answer": "Khriss says sixteen people killed the god Adonalsium and each took a piece, called a Shard. Nikli says the Dawnshards, four primal Commands, were used to undo that god. One account tells who did it, the other what tool was used.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0542",
+   "a": "f0190",
+   "b": "f0169",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w08": "123"
+   },
+   "title": "What the breaking left behind",
+   "hint": "Set the flute lesson in Wind and Truth beside the thing guarded under Akinah.",
+   "answer": "Both reach back to Adonalsium, the original god. The Dawnshards, primal Commands, were used to break it into the Shards (pieces of godhood). The Wind, an ancient spren on Roshar, is a trace left from that same god.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-117-120-2/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0543",
+   "a": "f0439",
+   "b": "f0169",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w01": "end",
+    "w07": "end",
+    "w23": "42"
+   },
+   "title": "Older than the breaking",
+   "hint": "Weigh what TwinSoul says on a train against what Nikli guards.",
+   "answer": "The aether TwinSoul carries dates from before the Shattering, when one god broke into Shards. The Dawnshards are Commands that helped create all things and later undid that god. Some powers in these books are older than any Shard.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0544",
+   "a": "f0765",
+   "b": "f0027",
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w14": "end",
+    "w16": "end",
+    "w03": "32",
+    "w20": "7"
+   },
+   "title": "Storyteller, then coachman",
+   "hint": "A tale told in one city and a carriage driven in another are worth setting side by side.",
+   "answer": "Hoid appears as a storyteller in one city and as a coachman in another, on different worlds. In both places an ordinary job puts Hoid next to people who matter.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "33": "f0766",
+  "44": "f0765"
+ }
+}

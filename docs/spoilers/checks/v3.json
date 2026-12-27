@@ -1,0 +1,145 @@
+[
+ {
+  "id": "f0734",
+  "ok": false,
+  "claim": false,
+  "gate": false,
+  "url": "https://parapith.weebly.com/book-summaries/white-sand",
+  "drop": true
+ },
+ {
+  "id": "f0739",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/en/book/show/245001446-the-dog-and-the-dragon",
+  "only": true,
+  "set": {
+   "at": {
+    "work": "w06",
+    "ch": "80"
+   },
+   "approx": false,
+   "hint": "Wit's tale does not run smoothly. Which word trips up the person hearing it, and why might that be?",
+   "nudge": "Listen to the interruptions while Wit tells Kaladin about the hero of the tale.",
+   "answer": "When Wit first tells this tale to Kaladin, it is broken up by a listener from the world of Roshar asking what a dog is. Wit is describing an animal unknown there. So stories cross between worlds with their tellers, and an unfamiliar word can be a trace of somewhere far away.",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/en/book/show/245001446-the-dog-and-the-dragon",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "dog",
+      "dogs"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "what is a dog",
+      "never seen",
+      "unknown",
+      "does not know",
+      "unfamiliar"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "other world",
+      "another world",
+      "elsewhere",
+      "offworld"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "story",
+      "tale",
+      "word",
+      "wit",
+      "kaladin"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0761",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.adyxax.org/books/mistborn/allomancer-jak/",
+  "set": {
+   "hint": "Jak shot someone in a contest and it mattered to a whole group. What was at stake, and who decides such things?",
+   "nudge": "Read the passages and footnotes about the challenger. Ask who is giving these blue brutes their orders now.",
+   "answer": "Koloss, huge blue brutes once made with metal spikes to serve as an army steered by others, now live in clans of their own, free of that control. In Jak's account one clan took him as its \"king\", a place he had to defend against challengers. A people made as weapons can outlast their masters and run their own lives.",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/book/show/33357675-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "koloss",
+      "kolos",
+      "blue brutes"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "free",
+      "own people",
+      "society",
+      "clan",
+      "tribe",
+      "independent",
+      "self rule",
+      "own lives"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "king",
+      "leader",
+      "chief",
+      "ruler",
+      "throne"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "challenge",
+      "challenger",
+      "duel",
+      "contest"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "jak"
+     ]
+    }
+   ]
+  }
+ }
+]

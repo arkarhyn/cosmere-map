@@ -1,0 +1,240 @@
+[
+ {
+  "id": "f0730",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+  "only": true,
+  "set": {
+   "hint": "In the scene where Miles burns gold, listen for an old name. Given the metal in that body, who ought to be listening?",
+   "answer": "The author's note says Miles carries spikes, metal piercing the body, which would let Harmony, this world's god, influence Miles directly. But Harmony values free will, will not seize unwilling people, and usually only nudges. Something odd is going on with Miles, who names Trell. So ask who else might be speaking to people pierced with metal."
+  }
+ },
+ {
+  "id": "f0731",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.theoryland.com/intvmain.php?i=632",
+  "set": {
+   "hint": "One figure at the wedding dinner looks far too shabby to be there. Does that sort of figure ring a bell?",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-58-2",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0732",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
+  "set": {
+   "at": {
+    "work": "w18",
+    "ch": "3"
+   },
+   "approx": false,
+   "hint": "The city did not have to invent everything. Where did some of its knowledge come from?",
+   "nudge": "Watch Waxillium switch on the electric lights, and later think about the Path. What older writing comes up both times?",
+   "answer": "People of the city draw on the Words of Founding, writings left by Sazed, who became the god Harmony. They give hints about science, such as electricity, and describe hundreds of religions. So someone holding godly power did more than remake the land: Sazed chose what knowledge to pass down. On any world, ask what a god decided to hand down, or leave out.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Founding",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Harmony",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0733",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/white-sand",
+  "set": {
+   "hint": "During the trial in the deep sand, a huge creature appears. What could possibly get through armour like that?",
+   "answer": "Sandlings, large shelled creatures of the deep sand, can be hurt by water, which dissolves their hard shells. So what people in this desert most depend on is also a weapon against the great beasts around them. On another world, never assume that living things follow familiar rules.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sandling",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0734",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://grokipedia.com/page/White_Sand_(graphic_novel)",
+  "set": {
+   "hint": "Listen to what the believers hold holy, then ask what that thing does for the sand.",
+   "answer": "Many Kerztians follow Ker'reen, a faith of the Sand Lord that treats the sun as divine, and many of them call sand mastery unholy. That same sun recharges drained sand with power. So a religion here reveres the very thing that renews the magic. Faiths on these worlds may preserve real clues about where power comes from.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sand_Lord",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/white-sand",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0735",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+  "only": true
+ },
+ {
+  "id": "f0736",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-41",
+  "set": {
+   "hint": "After story time, a seon makes a hopeful promise about the future and guesses at a name. Why that one?",
+   "answer": "Many names in this land are built from Aons, the written characters that also work magic. Each carries a meaning: Ati is hope, Aeo is bravery, and a person can have an Aon of their own. So the script of a magic runs through everyday life. On other worlds too, watch names for traces of how power is understood."
+  }
+ },
+ {
+  "id": "f0737",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+  "only": true,
+  "set": {
+   "hint": "A pigeon in an alley is only pretending to eat. Keep an eye on it through the visits that follow.",
+   "nudge": "Follow the talk about names, and what the researcher notices about the bird's shape and colours.",
+   "answer": "A demon here is Investiture (the power behind magic) in the shape of a pigeon. The more Tyvneri talks with it, the more it acts like a person with its own wishes, and it accepts a name. So living power can seem to grow a self through contact with people. That is worth remembering wherever magic seems to think."
+  }
+ },
+ {
+  "id": "f0738",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+  "set": {
+   "nudge": "Recall whose orders the islanders believed they were following when they killed.",
+   "answer": "In Wit's tale, islanders kill in the name of an emperor who proves to be long dead. By the end of this book we learn that the Almighty, the god Roshar's religion serves, is dead too. Wit, also called Hoid, leaves the meaning to Kaladin. Set side by side, they raise a question for any world whose god is gone: whose orders are people really following?",
+   "sources": [
+    {
+     "url": "https://reactormag.com/the-way-of-kings-reread-chapter-57/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Derethil",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0739",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.reddit.com/r/Stormlight_Archive/comments/muabtd/kaladin_completely_misunderstood_the_dog_and_the/",
+  "only": true,
+  "set": {
+   "title": "An animal the listener never saw"
+  }
+ },
+ {
+  "id": "t0530",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://grokipedia.com/page/Elsecaller_novella",
+  "set": {
+   "hint": "Consider who gathers field notes among demons, and who offers Jasnah help on a strange road."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "answer": "The fuel for magic need not be collected from outside. Lift turns food into Stormlight inside her own body, while others must draw that power from gems. Her gift is rare, perhaps unique. So some people can break a rule that seemed fixed, which raises the question of what else could make this power."
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "answer": "Those who served a god long ago can still be found. Kalak, one of the ten immortal Heralds of the Almighty, later lives under the name Restares, and a secret society is hunting for Restares. So ancient history here has living witnesses, and some people very much want to find them."
+  }
+ },
+ {
+  "id": "f0373",
+  "keep": true,
+  "set": {
+   "answer": "What magic once built as a weapon can end up as part of city life. Koloss, the huge blue brutes of the first Mistborn trilogy, were made from humans with metal spikes. Centuries later, one of these armed robbers is koloss-blooded, meaning partly descended from them. So the creations of an old war can leave traits in later generations."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "title": "A traveller slips someone a clue",
+   "answer": "A traveller between worlds can slip clues to local people. A beggar, taken to be the wanderer Hoid, throws Wax a coin as change, marked with unfamiliar writing and a face with a spike through one eye. It is unlike the coins Wax knows. So watch what this wanderer chooses to pass on, and to whom."
+  }
+ },
+ {
+  "id": "f0412",
+  "keep": true,
+  "set": {
+   "title": "Someone is researching this magic",
+   "answer": "Someone is quietly studying how this world's magic works. A woman knows exactly how rare Wax's pair of metal powers is, asks him to run experiments for her research, and leaves a card, though the doorman never admitted anyone like her. She may not belong to this society at all. So watch for quiet observers who treat magic as a research subject."
+  }
+ },
+ {
+  "id": "f0567",
+  "keep": true,
+  "set": {
+   "answer": "A person's memory is part of their soul, so losing memories can leave a wound there. An examination of Yumi's spiritweb, the spiritual pattern that makes up a person, finds a wound suggesting that memories have been cut out. So in these books a gap in memory can be damage to the spirit, which a skilled examiner may detect."
+  }
+ },
+ {
+  "id": "f0593",
+  "keep": true,
+  "set": {
+   "title": "A god they still pray to",
+   "nudge": "Listen to Contemplation explain her prayer, and how her faith views an ancient catastrophe.",
+   "answer": "People can go on praying to a god even far from the older stories. Contemplation prays to Adonalsium and gives thanks for a safe return. Her people hold that everything, even the catastrophe called the Shattering, belongs to a larger plan. So ordinary people can keep that memory alive in prayer, and give it a meaning of their own."
+  }
+ }
+]

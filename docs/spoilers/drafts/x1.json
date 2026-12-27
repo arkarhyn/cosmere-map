@@ -1,0 +1,1111 @@
+{
+ "subjects": [
+  {
+   "id": "e0800",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "Virtuosity"
+    }
+   ]
+  },
+  {
+   "id": "e0802",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "93"
+     },
+     "text": "A pool in the Horneater Peaks"
+    }
+   ]
+  },
+  {
+   "id": "e0803",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "33"
+     },
+     "text": "Fabrials"
+    }
+   ]
+  },
+  {
+   "id": "e0806",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w30": "13",
+      "w03": "end"
+     },
+     "text": "Measuring Investiture"
+    }
+   ]
+  },
+  {
+   "id": "e0809",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "end"
+     },
+     "text": "The Oathgates"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0800",
+   "gate": {
+    "w29": "1"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0800",
+   "kind": "shard",
+   "title": "A power that broke itself",
+   "hint": "Early on, the narrator explains why light barely reaches this land, and admits to being unsure about one part of it.",
+   "nudge": "In the first chapter, read the aside about the shroud and the star. Who does the narrator say did something close by?",
+   "answer": "The narrator says a being called Virtuosity Splintered herself near this world, meaning she broke her own power into pieces. The narrator suspects this affected the place. Virtuosity is one of the Shards, pieces of an original god. So a Shard can choose to shatter, and the results can linger over a planet.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-one",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://grokipedia.com/page/Yumi_and_the_Nightmare_Painter",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0801",
+   "gate": {
+    "w28": "end",
+    "w24": "end"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p45",
+   "subject": "e0544",
+   "kind": "magic",
+   "title": "Elantrian magic on a spore sea",
+   "hint": "Inside the tower at the end of Tress, look at what is drawn on the floor and what the cabin boy draws.",
+   "nudge": "Compare the symbols in the final confrontation with the written magic of another book. What did the wager promise the winner?",
+   "answer": "The Sorceress works with Aons, the written magic of Elantris, and Hoid shields Tress by drawing them too. Hoid wins the power of an Elantrian, one of the magic users of that book, by beating the Sorceress in a wager. So a magic tied to one land can be carried and passed on far from home.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0802",
+   "gate": {
+    "w01": "end",
+    "w05": "93"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "93"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0802",
+   "kind": "place",
+   "title": "A back door in the mountains",
+   "hint": "Stranded companions discuss how to get home, and one of them already knows of another way, because it is how that one arrived.",
+   "nudge": "Listen to Azure planning the route out of Shadesmar. Where on Roshar does it come out, and whose name is attached to it?",
+   "answer": "Azure knows of Cultivation's Perpendicularity, a place in the Horneater Peaks where one can cross between Shadesmar, the realm of thought, and the physical world. Azure arrived on Roshar that way. So the mountains hold a standing door for travellers from other worlds, tied to the god Cultivation.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0803",
+   "gate": {
+    "w01": "end",
+    "w05": "33"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "33"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e0803",
+   "kind": "magic",
+   "title": "Machines that run on captives",
+   "hint": "Deep below a pillar set with gems, a scholar explains to her ward what makes such devices work at all.",
+   "nudge": "Read the talk between Jasnah and Shallan by the jewelled column. What has to be inside the gem, and what is done to it?",
+   "answer": "Fabrials, the magical devices of Roshar, work by trapping a spren (a living idea) in a gem and stimulating it to act. So much of the useful technology here depends on captured beings. That is worth weighing wherever a machine seems to do magic by itself.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0804",
+   "gate": {
+    "w01": "end",
+    "w06": "73"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "73"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e103",
+   "kind": "magic",
+   "title": "One prisoner, a whole people dimmed",
+   "hint": "In a memory from years ago, a young scholar hears an old account of what happened when one great enemy was taken.",
+   "nudge": "Follow Venli's past. Which of the Unmade was handing out forms, and what did the singers lose when that one was captured?",
+   "answer": "Ba-Ado-Mishram, one of the Unmade (ancient great spren), was Connected, tied in spirit, to all the singers and gave them powerful forms. When humans captured Mishram, the singers lost part of themselves. So a spiritual tie can reach a whole people, and cutting it can damage them for generations.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-six/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0805",
+   "gate": {
+    "w01": "end",
+    "w06": "94"
+   },
+   "at": {
+    "work": "w06",
+    "ch": "94"
+   },
+   "approx": false,
+   "place": "p03",
+   "subject": "e10",
+   "kind": "magic",
+   "title": "The spren chose it too",
+   "hint": "At a trial, the last witness is expected to condemn the accused and says something no one in the room was ready for.",
+   "nudge": "Watch the final witness at the hearing in the honorspren fortress. What does Maya say about who decided, long ago?",
+   "answer": "Maya, a deadeye (a spren left broken when a knight gave up the oaths), says the spren were not betrayed. They decided together with their Knights Radiant to break their bonds. History had blamed humans alone. So the great abandonment was a shared choice, made for a reason serious enough to risk this.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0806",
+   "gate": {
+    "w30": "13",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "13"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0806",
+   "kind": "magic",
+   "title": "Power counted in Breaths",
+   "hint": "The traveller keeps a running total of what he has left. Look at the name of the unit he counts in.",
+   "nudge": "When Nomad reckons up stored power and the sunhearts, what are the letters in BEU short for, and where have you met that first word?",
+   "answer": "Nomad measures Investiture, the power behind magic, in BEUs, or Breath Equivalent Units. Breath is the life force people trade on Nalthis, the world of Warbreaker. So travellers have a common scale for comparing power from any world, which suggests that these magics are forms of one substance that can be counted.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0807",
+   "gate": {
+    "w30": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p52",
+   "subject": "e0581",
+   "kind": "magic",
+   "title": "Jumping between worlds on stored power",
+   "hint": "This traveller has no ship that can carry him away. Watch what he keeps trying to collect before he can leave.",
+   "nudge": "Nomad talks about needing a strong enough power source. What will he be able to do once he is full, and what does he call it?",
+   "answer": "Nomad can Skip: jump from one planet to another without a ship or a doorway, once he holds enough Investiture, the power behind magic. So there are more ways between worlds than the known doors, and a traveller who can feed on power can stay ahead of pursuers across the stars.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/the-sunlit-man-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0808",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0412",
+   "kind": "magic",
+   "title": "One god metal splits into two",
+   "hint": "After a laboratory is wrecked, look closely at what the helpers sweep out of the debris.",
+   "nudge": "The experiments on harmonium had a goal. Read what is found afterward, and what Harmony gives Wayne in a vial. Where have you heard those metals before?",
+   "answer": "Harmonium, the metal of the god who holds both Ruin and Preservation, can be split back into atium and lerasium, the solid power of each. Trellium, the metal of another god, did it. So combined divine power can be pulled apart, and two legendary metals thought lost can be made again.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0809",
+   "gate": {
+    "w01": "end",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p03",
+   "subject": "e0809",
+   "kind": "magic",
+   "title": "Gatekeepers still following old orders",
+   "hint": "In the final battle, escape depends on persuading two beings whose answer has nothing to do with whether there is enough fuel.",
+   "nudge": "Watch Shallan at the platform on the Shadesmar side. Who runs the gate, why do they refuse, and whose order are they obeying?",
+   "answer": "Each Oathgate, the old network of magical gates, is run by two spren (living ideas). They can move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, forbade it. So these gates reach further than city to city, and old divine orders still bind.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0810",
+   "gate": {
+    "w28": "end",
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p53",
+   "subject": "e0184",
+   "kind": "person",
+   "title": "A dragon with business elsewhere",
+   "hint": "The owner of the ship this crew owes so much to has a name you may have met somewhere very wet.",
+   "nudge": "Find out who owns the Dynamic. Then think back to who Crow wanted to bargain with under the Crimson Sea.",
+   "answer": "Xisis, the dragon who owns the starship Dynamic, shares a name with the dragon under the Crimson Sea in Tress, who trades favors for servants. Both deal in bound service. So one dragon appears to have business on more than one world, including a ship that sails the realm of thought.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://grokipedia.com/page/Isles_of_the_Emberdark",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0811",
+   "gate": {
+    "w01": "end",
+    "w08": "end"
+   },
+   "at": {
+    "work": "w08",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e10",
+   "kind": "shard",
+   "title": "What drove the knights to quit",
+   "hint": "In the deep visions of the past, the travellers finally arrive just before the famous day of surrender.",
+   "nudge": "Watch what Honor did to the singers and what Honor then showed the knights about their own future.",
+   "answer": "Honor, the god of oaths, betrayed humanity, helped imprison a great spren in a way that crippled the singers, and showed the Knights Radiant a future where they would destroy Roshar. That is why they gave up their oaths. So a Shard, a piece of godhood, can fail badly, and fear of magic shaped history.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0800": [
+   {
+    "w": 3,
+    "any": [
+     "virtuosity"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "splintered",
+     "splinter",
+     "shattered herself",
+     "broke herself",
+     "broke apart"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shard",
+     "god",
+     "goddess",
+     "deity"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shroud",
+     "star",
+     "light"
+    ]
+   }
+  ],
+  "f0801": [
+   {
+    "w": 3,
+    "any": [
+     "elantrian",
+     "elantris"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "aon",
+     "aons",
+     "aondor",
+     "glyphs"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "sorceress",
+     "riina"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "another world",
+     "other world",
+     "far from home"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hoid",
+     "wager",
+     "bet"
+    ]
+   }
+  ],
+  "f0802": [
+   {
+    "w": 3,
+    "any": [
+     "horneater",
+     "horneaters",
+     "peaks"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "perpendicularity",
+     "portal",
+     "doorway",
+     "gateway"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cultivation"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar",
+     "cognitive realm"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "azure",
+     "pool",
+     "arrive",
+     "travel"
+    ]
+   }
+  ],
+  "f0803": [
+   {
+    "w": 3,
+    "any": [
+     "fabrial",
+     "fabrials"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "trapped spren",
+     "captured spren",
+     "spren in a gem",
+     "spren inside"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "gem",
+     "gemstone",
+     "gemheart"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "device",
+     "machine",
+     "technology"
+    ]
+   }
+  ],
+  "f0804": [
+   {
+    "w": 3,
+    "any": [
+     "mishram",
+     "ba ado mishram"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "parshmen",
+     "parshman",
+     "slaveform"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "singers",
+     "listeners"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "imprisoned",
+     "captured",
+     "trapped",
+     "prison"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "connection",
+     "connected",
+     "tie"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "unmade"
+    ]
+   }
+  ],
+  "f0805": [
+   {
+    "w": 3,
+    "any": [
+     "maya",
+     "deadeye",
+     "deadeyes"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "recreance",
+     "abandoned their oaths",
+     "broke the bonds",
+     "broke their oaths"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "chose",
+     "choice",
+     "agreed",
+     "willing",
+     "decided together"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spren"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "trial",
+     "betrayed",
+     "radiants"
+    ]
+   }
+  ],
+  "f0806": [
+   {
+    "w": 3,
+    "any": [
+     "beu",
+     "beus",
+     "breath equivalent unit",
+     "breath equivalent units"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "breath",
+     "breaths"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "measure",
+     "unit",
+     "count",
+     "scale",
+     "quantify"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "investiture",
+     "power",
+     "magic"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "nalthis",
+     "warbreaker"
+    ]
+   }
+  ],
+  "f0807": [
+   {
+    "w": 3,
+    "any": [
+     "skip",
+     "skipping",
+     "skips"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "nomad",
+     "sigzil"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "jump between worlds",
+     "teleport",
+     "leave the planet",
+     "hop worlds",
+     "travel between worlds"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "investiture",
+     "stored power",
+     "charge"
+    ]
+   }
+  ],
+  "f0808": [
+   {
+    "w": 3,
+    "any": [
+     "atium"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "lerasium"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "harmonium",
+     "ettmetal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "split",
+     "splitting",
+     "separate",
+     "pull apart",
+     "divide"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "trellium",
+     "explosion"
+    ]
+   }
+  ],
+  "f0809": [
+   {
+    "w": 3,
+    "any": [
+     "oathgate",
+     "oathgates"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spren",
+     "guardians",
+     "gatekeepers"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "refuse",
+     "forbidden",
+     "orders",
+     "oath"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "honor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar",
+     "cognitive realm"
+    ]
+   }
+  ],
+  "f0810": [
+   {
+    "w": 3,
+    "any": [
+     "xisis"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dragon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dynamic",
+     "ship owner",
+     "owns the ship",
+     "starship"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "tress",
+     "crimson sea"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "servant",
+     "service",
+     "debt"
+    ]
+   }
+  ],
+  "f0811": [
+   {
+    "w": 3,
+    "any": [
+     "recreance",
+     "gave up their oaths",
+     "abandoned their oaths",
+     "quit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "honor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "destroy roshar",
+     "destroy the world",
+     "vision of the future",
+     "fear"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "radiants",
+     "knights"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mishram",
+     "betrayal"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0550",
+   "a": "f0009",
+   "b": "f0805",
+   "gate": {
+    "w01": "end",
+    "w06": "94"
+   },
+   "title": "The day of surrender, from inside",
+   "hint": "A sight from a storm and a voice from a hearing concern the same old event.",
+   "answer": "The vision showed knights walking away from their weapons. The testimony adds what no watcher could see: their spren had agreed. A scene that looked like betrayal was a decision made by both halves of the bond.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_52",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/the-way-of-kings-reread-chapter-52/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0551",
+   "a": "f0805",
+   "b": "f0811",
+   "gate": {
+    "w01": "end",
+    "w06": "94",
+    "w08": "end"
+   },
+   "title": "Who chose, and why",
+   "hint": "One witness says who decided. A later look into the past goes after the reason.",
+   "answer": "Testimony shows the knights and their spren chose together. The later visions show what pushed them: what Honor had done, and a feared future. The two halves answer a question the histories got wrong.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0552",
+   "a": "f0802",
+   "b": "f0444",
+   "gate": {
+    "w01": "end",
+    "w05": "93",
+    "w14": "end",
+    "w16": "end",
+    "w23": "64"
+   },
+   "title": "Doors that are pools of power",
+   "hint": "Two worlds, two places where someone can step across, and travellers who depend on them.",
+   "answer": "On Roshar and on the world of Mistborn alike, there are fixed spots where travellers cross between the realm of thought and the physical world. Each rests on a god's power, so such doors depend on the gods behind them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0553",
+   "a": "f0460",
+   "b": "f0801",
+   "gate": {
+    "w24": "end",
+    "w01": "I-1",
+    "w28": "end"
+   },
+   "title": "The prize that slipped away before",
+   "hint": "A traveller once came out of a certain pool disappointed. Remember what was wanted.",
+   "answer": "In Elantris, Hoid tried the pool hoping to become an Elantrian and failed. In Tress, winning a wager finally gives Hoid that power. The wanderer keeps collecting abilities from world after world, and some take a long time to get.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0554",
+   "a": "f0806",
+   "b": "f0024",
+   "gate": {
+    "w30": "13",
+    "w03": "end"
+   },
+   "title": "The unit and its source",
+   "hint": "A number on a far planet uses a word first met in a city full of color.",
+   "answer": "Awakening spends Breaths one by one on Nalthis. Far away and later, the same word names a unit for any world's magical power. A local custom of counting became a common yardstick among travellers.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ]
+}

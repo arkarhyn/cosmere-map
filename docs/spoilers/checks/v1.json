@@ -1,0 +1,325 @@
+[
+ {
+  "id": "f0694",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.insta.page/the-fires-of-december-summary",
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/book/show/257435461-the-fires-of-december",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "hint": "A witch gets more than a companion from a demon. What can the pair then put into objects? The place is approximate.",
+   "answer": "A witch here is someone bonded to a demon. The bond gives the witch heat to push into objects, enough to melt a lock or set a table alight. The risk is real: demons are said to burn people who deal with them too closely, and demons given souls as fuel can start great fires. On this world, magic is borrowed from a living creature."
+  }
+ },
+ {
+  "id": "f0334",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/mistborn-magic-systems-explained-allomancy-feruchemy-hemalurgy/",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "end"
+   },
+   "approx": true,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "hint": "In The Hero of Ages, set the Terris people's art beside the two other metal arts. Which one comes out even? The place is approximate."
+  }
+ },
+ {
+  "id": "f0509",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+  "set": {
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "sources": [
+    {
+     "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "hint": "Late in the story, December wants something only the storyteller can give. What is it? The place is approximate.",
+   "nudge": "Remember how she came to have a whole lifetime of memories, then listen for what she asks Hoid to do.",
+   "answer": "Facing a threat she cannot yet handle, December asks Hoid to send her ahead again, and she lives another lifetime learning about demons. So Hoid could cause the long life she lived earlier. He carries a power that shows possible futures, a tool that could matter anywhere.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "future",
+      "vision",
+      "see future",
+      "into the future",
+      "possible future",
+      "glimpse ahead",
+      "flash forward",
+      "foresee",
+      "precognition"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "sixth word",
+      "6th word"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "hoid",
+      "wanderer",
+      "storyteller"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "send her",
+      "again",
+      "another life",
+      "sends december",
+      "second trip",
+      "another look"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "learn about demons",
+      "study demons",
+      "learn something",
+      "another lifetime",
+      "learn witchcraft"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "december"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0509",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+  "only": true,
+  "set": {
+   "text": "Hoid does this with the Sixth Word, a power he holds. It draws December's mind into the Spiritual Realm, a plane beyond place and time, where she lives through a possible future. Her first life was such a vision.",
+   "sources": [
+    {
+     "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0505",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.insta.page/the-fires-of-december-summary",
+  "set": {
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "sources": [
+    {
+     "url": "https://www.insta.page/the-fires-of-december-themes",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "It held the demon down",
+   "hint": "Inside the giant demon, December finds a famous blade. What job has it been doing? The place is approximate.",
+   "answer": "December sees the Ever-Slaying Sword, a blade fixed in the heart of the giant demon called Megalith. The sword is not just a relic of an old victory: it is what held the creature down for centuries. An object that can keep a vast being bound that long is a serious piece of magical engineering."
+  }
+ },
+ {
+  "id": "r0506",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+  "set": {
+   "sources": [
+    {
+     "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0500",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.insta.page/the-fires-of-december-characters",
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.bookbinge.app/blog/is-the-fires-of-december-part-of-the-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0502",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "only": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0505",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://fanfare.metafilter.com/28410/The-Fires-of-December-Hoids-Travails-3",
+  "set": {
+   "status": "Pieces of a giant demon",
+   "text": "The cat demon, named Beautiful, is no ordinary animal. Cat-shaped demons like it are fragments of the giant demon Megalith, loose in the city and ready to draw people into contracts.",
+   "sources": [
+    {
+     "url": "https://www.insta.page/the-fires-of-december-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://winteriscoming.net/sounds-like-the-fires-of-december-may-be-one-brandon-sanderson-best-books-yet",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0510",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.insta.page/the-fires-of-december-ending-explained",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.insta.page/the-fires-of-december-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0511",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+  "set": {
+   "sources": [
+    {
+     "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0512",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/book/show/257435461-the-fires-of-december",
+  "set": {
+   "sources": [
+    {
+     "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "f0383",
+  "drop": true
+ },
+ {
+  "id": "f0691",
+  "drop": true
+ },
+ {
+  "id": "f0644",
+  "drop": true
+ },
+ {
+  "id": "f0645",
+  "drop": true
+ },
+ {
+  "id": "f0386",
+  "drop": true
+ },
+ {
+  "id": "f0388",
+  "drop": true
+ },
+ {
+  "id": "f0331",
+  "drop": true
+ },
+ {
+  "id": "f0646",
+  "drop": true
+ },
+ {
+  "id": "f0168",
+  "drop": true
+ },
+ {
+  "id": "f0501",
+  "drop": true
+ },
+ {
+  "id": "f0390",
+  "keep": true,
+  "set": {
+   "title": "A dead god's craft still invents",
+   "answer": "A god's magic can keep producing new things after that god is gone. The attackers are a fresh design made with Hemalurgy, the craft of moving power with metal spikes, once tied to the destructive god Ruin. They differ from the older spiked creatures. So anyone who learns the rules can invent new beings with them."
+  }
+ },
+ {
+  "id": "f0692",
+  "keep": true,
+  "set": {
+   "title": "Holy immortals can be a made people",
+   "answer": "Beings that a religion calls immortal may be a long-lived people made by magic. The Faceless Immortals are kandra, shapeshifters created with metal spikes, who once served humans under contract and now sometimes act for Harmony, the god of this world. So holy legends in these books may describe neighbours who are still around."
+  }
+ },
+ {
+  "id": "f0335",
+  "keep": true,
+  "set": {
+   "title": "A name outlasts its whole story",
+   "answer": "The history behind a world can be far bigger than anything its people remember. After a long search, the writer of the chapter headings recovers only one name from that past: Adonalsium. The writer also senses something broken long ago, its pieces spread across the void. Watch for that name wherever old records survive."
+  }
+ },
+ {
+  "id": "f0332",
+  "keep": true,
+  "set": {
+   "title": "Magic fuelled by a god",
+   "answer": "Some magic is powered by a god, not by the person using it. Allomancy, the art of burning swallowed metals, gives more than the user puts in, and the extra comes from Preservation, a god of this world. So when a power seems to give something for nothing, look for whose strength is paying."
+  }
+ }
+]

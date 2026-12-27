@@ -1,0 +1,235 @@
+[
+ {
+  "id": "f0760",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://brandon-sanderson.fandom.com/wiki/Allomancer_Jak_and_the_Pits_of_Eltania_(2014)",
+  "set": {
+   "answer": "In Jak's account, the Survivor's Treasure that the koloss hold sacred is an aluminum chest of spikes for making koloss. They work by Hemalurgy, the craft of moving power with metal spikes, once tied to the destructive god Ruin. So the tools of a destroyed god's craft can lie hidden in the wilds long after the old wars, and whoever holds them can remake people."
+  }
+ },
+ {
+  "id": "f0761",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://brandon-sanderson.fandom.com/wiki/Allomancer_Jak_and_the_Pits_of_Eltania_(2014)",
+  "set": {
+   "title": "Koloss now run their own lives",
+   "hint": "Watch what Jak's koloss captors want from their prisoner. It says something about how they live now.",
+   "nudge": "Notice the role they have in mind for Jak, and what Jak claims about himself to get out of it.",
+   "answer": "Koloss, once a brute army made with metal spikes and steered by others, now live as a people who choose for themselves. In Jak's account they want to make a captive their leader, and they are eager for fresh spikes to add to their numbers. A people made as weapons can outlast their masters and decide their own future.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "koloss",
+      "kolos",
+      "blue brutes"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "free",
+      "own people",
+      "society",
+      "tribe",
+      "independent",
+      "self rule",
+      "own lives"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "leader",
+      "chief",
+      "ruler",
+      "boss"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "spikes",
+      "spiked",
+      "hemalurgy"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "jak",
+      "captive",
+      "prisoner"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0762",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/wind-and-truth-reread-chapters-109-112/",
+  "set": {
+   "gate": {
+    "w11": "end",
+    "w01": "end",
+    "w08": "112"
+   },
+   "hint": "A flute tune in Wind and Truth goes hand in hand with this sailor's tale. Hear what Wit says its rhythm once did.",
+   "nudge": "Kaladin practises the tune early in Wind and Truth. Listen to Wit explain who followed its rhythm long ago, and where to.",
+   "answer": "In Wind and Truth, Kaladin plays a flute melody and then tells the tale of Derethil. Wit says the rhythm behind that tune once guided humans across the void, from their old world to Roshar. So a song on Roshar can reach back to a crossing between planets, and music can carry a people's memory of where they came from."
+  }
+ },
+ {
+  "id": "f0763",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Derethil_and_the_Wandersail"
+ },
+ {
+  "id": "f0764",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/",
+  "set": {
+   "title": "A god who made life too easy",
+   "nudge": "In chapter seven, during the carriage ride, listen to what Harmony admits about the world made for these people.",
+   "answer": "Harmony, the god who rebuilt this world, admits to Wax that he made life there too easy for people. Even kindness from a Shard, a piece of godhood, can have a cost. When a god remakes a world, the comfort built into it can shape how its people turn out.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "too easy",
+      "too comfortable",
+      "paradise",
+      "too perfect",
+      "too good"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "harmony",
+      "sazed",
+      "god"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "people",
+      "world",
+      "life",
+      "humans"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "regret",
+      "mistake",
+      "admits"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0765",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/",
+  "set": {
+   "title": "The driver may know this god",
+   "hint": "While Wax talks with a god from inside a carriage, check who is driving.",
+   "nudge": "Catch the new coachman's name. Then think back to the third letter in the headings of Oathbringer, and who seems to have written it.",
+   "answer": "Wax's new coachman is Hoid, a wanderer between worlds. A letter to Hoid printed in Oathbringer appears to be from Harmony, and it invites Hoid to come to that god's lands and approach the servants there. So as Wax speaks with Harmony, a likely correspondent of that god sits close by. The great players of different series seem to be in touch."
+  }
+ },
+ {
+  "id": "f0766",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "f0767",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/book/show/245001554-the-girl-who-looked-up",
+  "set": {
+   "answer": "The tale opens in a time before there were storms. The girl's village has never had Stormlight, the glowing power that on Roshar fuels magic, until she climbs the wall, sees it for the first time and brings some home. It is a legend, not a record, but it shows Roshar telling itself that there was an age before its storms."
+  }
+ },
+ {
+  "id": "f0768",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheFiresOfDecember",
+  "set": {
+   "approx": true,
+   "hint": "Note the exact wording of the sayings the priestess Amaal holds so dear.",
+   "nudge": "Keep hold of what Amaal quotes from the Prophet, and compare it with what is needed to work the great sword.",
+   "answer": "A religion's sayings can carry working magic. The mandata, holy sayings of the Prophet, double as the command words for the sword that binds a giant demon. A Command is a spoken order that magic obeys. So old scripture on any world is worth a close listen, even when it sounds like plain moral advice."
+  }
+ },
+ {
+  "id": "f0769",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://proseandcontext.substack.com/p/the-fires-of-december-by-brandon",
+  "only": true,
+  "set": {
+   "nudge": "Think about what the sword is made of and what powers it, and ask where you have met each of those before.",
+   "answer": "The Ever-Slaying Sword seems to join magic from three worlds. It is described as a silver spike working much like Hemalurgy, the metal-spike craft of the Mistborn world, marked with an Aon, a written magic character from Elantris, and charged with something like Breath, the tradable life force of Warbreaker. So separate magic systems can apparently be joined in a single object."
+  }
+ },
+ {
+  "id": "t0540",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+ },
+ {
+  "id": "t0541",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+ },
+ {
+  "id": "t0542",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/wind-and-truth-reread-chapters-109-112/"
+ },
+ {
+  "id": "t0543",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://blog.jverkamp.com/2023/05/19/tress-of-the-emerald-sea/"
+ },
+ {
+  "id": "t0544",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/"
+ }
+]

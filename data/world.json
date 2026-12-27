@@ -1737,7 +1737,8 @@
     "42",
     "43",
     "epilogue"
-   ]
+   ],
+   "early": true
   },
   {
    "id": "w33",
@@ -2564,7 +2565,7 @@
     },
     {
      "gate": {
-      "w32": "5"
+      "w32": "3"
      },
      "text": "Powers and what fuels them"
     },
@@ -3025,6 +3026,12 @@
     {
      "gate": {
       "w32": "12"
+     },
+     "text": "Hoid"
+    },
+    {
+     "gate": {
+      "w32": "3"
      },
      "text": "Hoid"
     }
@@ -4921,7 +4928,7 @@
    "names": [
     {
      "gate": {
-      "w32": "5"
+      "w32": "3"
      },
      "text": "Demons"
     }
@@ -5187,7 +5194,7 @@
       "w02": "end",
       "w09": "end"
      },
-     "text": "A child who glimpses futures"
+     "text": "Lorieta's predictions"
     }
    ]
   },
@@ -5201,6 +5208,146 @@
       "w05": "end"
      },
      "text": "A tale of a walled people"
+    }
+   ]
+  },
+  {
+   "id": "e0760",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w11": "end"
+     },
+     "text": "The flute song"
+    }
+   ]
+  },
+  {
+   "id": "e0761",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w11": "end"
+     },
+     "text": "Derethil's voyage"
+    }
+   ]
+  },
+  {
+   "id": "e0730",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w18": "end"
+     },
+     "text": "The Words of Founding"
+    }
+   ]
+  },
+  {
+   "id": "e0731",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w27": "end"
+     },
+     "text": "Sandlings"
+    }
+   ]
+  },
+  {
+   "id": "e0700",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w07": "end"
+     },
+     "text": "Aluminum on Roshar"
+    }
+   ]
+  },
+  {
+   "id": "e0701",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "end"
+     },
+     "text": "A promise between Shards"
+    }
+   ]
+  },
+  {
+   "id": "e0800",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "Virtuosity"
+    }
+   ]
+  },
+  {
+   "id": "e0802",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "93"
+     },
+     "text": "A pool in the Horneater Peaks"
+    }
+   ]
+  },
+  {
+   "id": "e0803",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "33"
+     },
+     "text": "Fabrials"
+    }
+   ]
+  },
+  {
+   "id": "e0806",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w30": "13",
+      "w03": "end"
+     },
+     "text": "Measuring Investiture"
+    }
+   ]
+  },
+  {
+   "id": "e0809",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "end"
+     },
+     "text": "The Oathgates"
     }
    ]
   }

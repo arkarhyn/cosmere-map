@@ -1,0 +1,27 @@
+[
+ {
+  "id": "f0761",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=%27koloss%27",
+  "set": {
+   "answer": "Koloss, huge blue brutes once made with metal spikes to serve as an army steered by others, now live in clans of their own, free of that control. In Jak's account one clan took him as its \"king\", a place he had to defend against challengers. So the koloss outlived their old masters and became a people in their own right."
+  }
+ },
+ {
+  "id": "f0831",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://beyondhogwarts.com/cosmere/books/all-of-hoids-appearances-cosmere/",
+  "set": {
+   "gate": { "w01": "end", "w27": "end" },
+   "at": { "work": "w27", "ch": "end" },
+   "approx": true,
+   "sources": [
+    { "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/", "via": "fetched", "names_chapter": false }
+   ]
+  }
+ }
+]

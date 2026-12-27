@@ -1,0 +1,229 @@
+[
+ {
+  "id": "f0247",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/",
+  "set": {
+   "class": "theory",
+   "title": "Strange words on the practice grounds",
+   "answer": "Odd sayings can mark a visitor. Some readers take Zahel's strange idioms, such as one about eating a flower, as a sign that he is from elsewhere. The author has explained that many travellers between worlds pick up a new language through Connection, a spiritual tie to a place, and that words can then come out wrong. Zahel's sayings are not proven to be that slip, but they are worth noticing."
+  }
+ },
+ {
+  "id": "f0248",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/words-of-radiance-reread-chapter-31/",
+  "set": {
+   "answer": "The loitering ardent, a member of Roshar's religious order, appears to be Nazh, whose signed notes turn up on the art. Nazh comes from Threnody, the world of Shadows for Silence, where the dead linger as shades. So that dangerous frontier world has sent a traveller to work quietly inside Roshar's war camps.",
+   "nudge": "The visitor wanted to draw the bridge crew. Find a drawing of their tattoos, and check who signed the remarks on it."
+  }
+ },
+ {
+  "id": "f0250",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.tor.com/2015/06/25/words-of-radiance-reread-chapter-44/"
+ },
+ {
+  "id": "f0252",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-ars-arcanum"
+ },
+ {
+  "id": "f0313",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/preservation-ruin-harmony/"
+ },
+ {
+  "id": "f0317",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/hero-of-ages"
+ },
+ {
+  "id": "f0319",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension"
+ },
+ {
+  "id": "f0323",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://alchetron.com/Magic-in-the-Mistborn-series"
+ },
+ {
+  "id": "f0348",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+  "set": {
+   "answer": "Guards at the Ire fortress wonder whether the figure they glimpsed was a Threnodite, from the world Threnody, though that seems a long way to come, and their general says none is within a day's march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near."
+  }
+ },
+ {
+  "id": "f0450",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/pages/elantris-glossary"
+ },
+ {
+  "id": "f0470",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/questions/6414-why-is-the-emperor-s-soul-considered-to-be",
+  "set": {
+   "class": "theory",
+   "answer": "In Elantris, Fjorden sends a gyorn, a high priest of its religion Shu-Dereth, to convert a kingdom, with war as the other choice. Shai passes a man in red priest's armor at the Rose Empire's palace, which readers take as the mark of that faith. If so, it has reached this empire too, though the story does not say why he is there. Watch for faiths that serve as tools of empire."
+  }
+ },
+ {
+  "id": "f0623",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Cosmere",
+  "set": {
+   "answer": "A war between gods can leave a world harsh long afterwards. An essay on Threnody, home of the haunted forests, says its star system was warped by an ancient conflict. The forest settlers there fled a continent overrun by something called the Evil. Their refuge is deadly, yet they stay."
+  }
+ },
+ {
+  "id": "f0626",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://madscientistbooks.wordpress.com/2015/02/03/sixth-of-the-dusk-brandon-sanderson/"
+ },
+ {
+  "id": "f0643",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://grokipedia.com/page/Elsecaller_novella",
+  "set": {
+   "title": "A child who sees ahead",
+   "answer": "Seeing the future can turn up in unexpected company. Lorieta, a child travelling with Tyvneri, a historian from another world, makes predictions about what is to come and shares some with Jasnah. So when visitors arrive, do not assume that only the local powers can see ahead.",
+   "nudge": "Weigh the child's stray remarks to Jasnah, and ask whether they are more than childish chatter."
+  }
+ },
+ {
+  "id": "f0700",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/Dawnshard",
+  "set": {
+   "title": "A metal that can stop a Shardblade",
+   "answer": "Aluminum can stop a Shardblade, a magic sword that cuts through stone and souls, if the piece is thick enough. On Roshar it is rare, got mainly by Soulcasting, the art of changing one material into another, though some comes through trade. A metal that can stand against magic is worth tracking wherever powers clash, on this world or any other."
+  }
+ },
+ {
+  "id": "f0701",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+  "set": {
+   "answer": "A letter in the Oathbringer headings says the Shards, pieces of godhood, agreed not to interfere with one another, and that few have held to this. The same writer warns that no good comes of two Shards settling in one place. So a god reaching into another's world is worth noticing, and so is any world that holds two."
+  }
+ },
+ {
+  "id": "t0520",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=%27nightblood%27"
+ },
+ {
+  "id": "t0521",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+ },
+ {
+  "id": "t0522",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
+ },
+ {
+  "id": "t0523",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/hero-of-ages"
+ },
+ {
+  "id": "t0524",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://grokipedia.com/page/Elsecaller_novella",
+  "set": {
+   "answer": "Lorieta, a child on Roshar, makes predictions about what is to come, and Atium shows a Mistborn what others are about to do. Sight of the future is found on separate worlds and in very different forms, so it is never safe to assume an enemy lacks it."
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "title": "Who the Diagram asks about",
+   "answer": "Even a book of predictions may have blind spots. The Diagram, written by Taravangian, asks about a person that many readers take to be Hoid, the wanderer also called Wit, though others disagree. If they are right, its careful foresight did not fully account for him, so watch him closely."
+  }
+ },
+ {
+  "id": "f0305",
+  "keep": true,
+  "set": {
+   "title": "A beggar with a familiar name",
+   "answer": "One wanderer may turn up on more than one world. The street informant who sells rumours to Kelsier, leader of a crew planning to topple an empire, is named Hoid, like the man three strangers hunt in The Way of Kings. If they are one, this man can travel between worlds, playing a small part that is easy to miss."
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "title": "A teacher who knows too much",
+   "answer": "A god can guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel knows things about Kelsier, and about a secret metal, that he could hardly have learned alone. So a hero's teacher may serve a higher power long before anyone knows it exists."
+  }
+ },
+ {
+  "id": "f0472",
+  "keep": true,
+  "set": {
+   "answer": "Blood taken from a body can still lead back to its owner. A Bloodsealer, who works magic with blood, seals Shai's door using blood taken from her, so that she can be hunted down if she flees, and the seal must be renewed often. Here magic treats blood as a thread tied to one particular person."
+  }
+ },
+ {
+  "id": "f0524",
+  "keep": true,
+  "set": {
+   "title": "Dye that feeds magic",
+   "answer": "Whoever supplies what a magic uses up can hold real power. Awakening, which works with Breath (life force), also drains away color. The Tears of Edgli, flowers that give cheap rich dyes, bring Hallandren wealth and a ready stock of color. Raw materials for magic can shape trade and politics, so watch who controls them."
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "answer": "Some dangerous magic is buried on purpose. Zahel appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, to stop the making of more swords like Nightblood, a talking black blade. Zahel's wish to have picked the choice that let him sleep may look back on this. A traveller can carry dangerous knowledge between worlds."
+  }
+ }
+]

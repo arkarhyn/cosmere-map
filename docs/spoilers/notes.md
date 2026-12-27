@@ -376,3 +376,50 @@ Pages below were read as WebSearch excerpts unless marked "local" (saved in tmp/
 - f0693: dropped the upper ribbon number (wiki only, may be from the prose draft); "ten or more" rests on an independent review.
 - f0694: cut the white-hot metal detail from nudge and answer. "Heat into objects" rests on the wiki only; the forum thread supports bond, heat and soul cost, and some posters dispute how the soul cost works.
 - f0691: the story text was read only on the author's Goodreads post; independent support is a wiki search excerpt.
+
+## Batch p2 (f0730 to f0739, t0530), points for the second checker
+- f0739: the dog question and the axehound comparison rest on one fan-quoted excerpt; the publisher page supports only the scene. Also confirm that w13 and the w06 chapter are the right gate and location.
+- f0732: wiki search excerpts only; confirm The Alloy of Law itself shows the city using those writings (gate and location).
+- f0733, f0734: wiki search excerpts only; confirm both appear in the graphic novel, not only in the prose draft or glossary. f0734: the sun-recharge half matches f0522.
+- f0730: author-said; the spikes rest on the chapter fifteen annotation alone.
+- f0738: the chapter 57 story details come from search excerpts.
+- f0736: "a person can have an Aon of their own" comes from the story; the meanings of the two names too.
+
+## Batch p1 (Pass 4, list 1), points for the second checker
+- f0247: author FAQ supports the language mechanism only; tying the colour talk to it is inference. Now class author.
+- f0248: home world of the visitor rests on a wiki search excerpt; "later books show" needs a book-side check.
+- f0250: the game identification is forum theory only. Now class theory.
+- f0252: threshold figure from a search excerpt of the author's Ars Arcanum page.
+- f0323, f0700, f0701: search excerpts mostly; chapter not placed, gated at end of work. f0701: the writer of the letter is deliberately left unnamed.
+- f0450: the restriction comes from the author's glossary page (saved in tmp/pages/).
+- f0470: "may well be working on this court" is inference from the Elantris role of that office.
+- f0643: the Roshar attitude to foresight rests on the books' general taboo; the added url is a forum excerpt.
+
+## Publisher site
+dragonsteelbooks.com: its Terms of Service forbid automated access, although robots.txt allows it. Noticed on 2026-12-27; on the fetcher's deny list from then on.
+The sample chapters there were not read. Four facts (f0202, f0739, f0763, f0767) cite pages of it that were opened before the terms were noticed.
+
+## p3b second check (2026-12-27)
+- f0761: rewritten by the checker. The "choice when grown" claim had no support in any legitimate page the checker could read (it appeared only in a search excerpt of uncertain, possibly unofficial, origin). The new claim needs another second check.
+- f0769: the Hemalurgy part still rests only on the writer's source (marked only: true, text hedged). Aon and Breath-like parts have a second source.
+- f0764: the radio/invention detail was cut (unsupported). f0762: gate moved later (w08 112). f0765: identification hedged.
+- f0768, f0769: at.ch positions rest on the writer's sources only.
+- Web search budget ran out during this check, so several details were checked from fetched pages only.
+
+## Batch p2b (second check of p2)
+- f0739: WEAK. No legitimate independent source for the dog question; only the writer's fan thread (my search found a mirror of it and pirate book pages, not opened). Recorded only: true. A reader with the book should confirm.
+- f0734: the sun-as-divine half rests on grokipedia (machine-written); the Sand Lord and "unholy" half on the parapith White Sand summary. A check against the graphic novel would be worth it.
+- f0730: the text no longer says the spikes move power (the annotation only says spikes; they look like pierced metalminds).
+- f0733: dropped "and skin" and the feeding-on-plants claim (unsupported).
+- f0732: now located at The Alloy of Law ch. 3 (official publisher excerpt); city plans dropped.
+
+## Batch v3 (three weak facts, 2026-12-27)
+- f0739: now rests on a Goodreads review page (reader reviews: one mentions the "what's a dog?" interjections, another places the telling in Rhythm of War chapter 80). Moved to w06 ch 80 because the review says the picture book leaves the question out. Gate unchanged. Axehound comparison cut. Only one independent page.
+- f0830 not written. Unrecorded lead for w13: reviewers on the same Goodreads page say a Sleepless appears in the illustrations (another calls the bug a caterpillar). Reader identification, art not seen.
+- f0734 dropped: the sun-worship core had no confirmed human-written source (storytellingdb.com/taldain states it but I could not tell who or what wrote it).
+- f0831: rests on manatoastmedia (bylined) and the parapith page, which says its summary comes from Coppermind. Needs a second check, including that the earlier background appearances are real.
+- f0761: eagerness for fresh spikes and the captive-made-leader wording cut. "King" and challengers come from the story post on the author's Goodreads blog; freedom from outside control also from adyxax.org.
+- v6 f0761: the "king" and challenger detail rests only on the author's Goodreads story post (no other readable source). Free-living koloss also supported by theoryland and adyxax. Last sentence reworded to stay apart from f0373.
+- v6 f0831: chapter gate moved to end of work (only the Coppermind-derived parapith page named the chapter; parapith removed from sources). Second check url is a search excerpt (beyondhogwarts, with a fan wiki excerpt agreeing); the page itself answers 403. Fan-guide identification of an unnamed figure.
+
+- v4: f0200 now also gated on A Demon Ethnography (only human page found for the home world). Cut as unsupported by any page read this pass: a rescue detail (f0200, t0530) and an age detail (f0643, e0629; the writer's wiki excerpts could not be re-read).

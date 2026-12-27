@@ -1,0 +1,326 @@
+{
+ "subjects": [
+  {
+   "id": "e0700",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w07": "end"
+     },
+     "text": "Aluminum on Roshar"
+    }
+   ]
+  },
+  {
+   "id": "e0701",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "end"
+     },
+     "text": "A promise between Shards"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "place": "p01",
+   "class": "book",
+   "id": "f0700",
+   "gate": {
+    "w01": "end",
+    "w07": "end"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "end"
+   },
+   "approx": true,
+   "subject": "e0700",
+   "kind": "magic",
+   "title": "A plain metal that resists magic",
+   "hint": "Hardly anything stops a Shardblade. In Dawnshard, catch the exception that someone mentions.",
+   "nudge": "The exception is a material Roshar mostly gets by changing other things into it. Note the condition about thickness.",
+   "answer": "Aluminum can block a Shardblade, a magic sword that cuts stone and souls, if the piece is thick enough. It also resists Soulcasting, the art of changing one material into another. A common-looking metal that shrugs off magic is a rare tool, worth tracking wherever powers clash, on this world or any other.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Aluminium",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/54511226-dawnshard/28837959-chris/a719f7af-4709-45e7-a124-768188be8acd",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "place": "p01",
+   "class": "book",
+   "id": "f0701",
+   "gate": {
+    "w01": "end",
+    "w05": "end"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "end"
+   },
+   "approx": true,
+   "subject": "e0701",
+   "kind": "shard",
+   "title": "The gods agreed to stay apart",
+   "hint": "Read the headings in the second part of Oathbringer as one letter. What does its writer say others agreed to?",
+   "nudge": "The writer complains about neighbours who did not do as they had said. What had they said?",
+   "answer": "A letter in the Oathbringer headings says the Shards, pieces of godhood, agreed not to interfere with one another, and that few have held to this. It seems to have been an understanding rather than a binding oath. That helps explain why many gods keep their distance, and why two sharing a world is a serious matter.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/The_Letter",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0700": [
+   {
+    "w": 3,
+    "any": [
+     "aluminum",
+     "aluminium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shardblade",
+     "blade",
+     "block",
+     "stops a blade"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "resists magic",
+     "magic proof",
+     "immune",
+     "cannot cut",
+     "anti magic"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "soulcasting",
+     "soulcast"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "metal",
+     "thick"
+    ]
+   }
+  ],
+  "f0701": [
+   {
+    "w": 3,
+    "any": [
+     "agreement",
+     "pact",
+     "promise",
+     "agreed",
+     "deal between shards"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "not interfere",
+     "stay apart",
+     "keep apart",
+     "separate",
+     "non interference"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shards",
+     "shard",
+     "gods"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "letter",
+     "epigraph",
+     "heading",
+     "reply"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "oathbringer",
+     "cephandrius",
+     "old friend"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0520",
+   "a": "f0020",
+   "b": "f0165",
+   "gate": {
+    "w01": "end",
+    "w02": "88",
+    "w03": "end",
+    "w05": "end",
+    "w07": "end"
+   },
+   "title": "Appetites for power",
+   "hint": "A black sword and a little winged creature share more than a big appetite.",
+   "answer": "Nightblood and the larkin, a rare winged creature, both consume Investiture, the power behind magic, though one is a forged sword and the other a living animal. The ability to drain power is real, dangerous and found on more than one world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Dawnshard_(novella)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0521",
+   "a": "f0700",
+   "b": "f0377",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "title": "One metal, two kinds of magic",
+   "hint": "Compare what defeats a Shardblade with what defeats a Coinshot far away.",
+   "answer": "Aluminum blocks a Shardblade on Roshar and ignores the Pushes of metal magic in the Mistborn books. The powers come from different gods, yet the same plain metal frustrates both. It is worth watching for on every world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Aluminium",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0522",
+   "a": "f0701",
+   "b": "f0434",
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w14": "end",
+    "w16": "end",
+    "w23": "19"
+   },
+   "title": "A promise and a trespasser",
+   "hint": "Set what the gods once agreed beside who is meddling in the city of Elendel.",
+   "answer": "The Shards agreed not to interfere with one another. Autonomy, one of them, is reaching into the world of another through the figure called Trell. So the old understanding cannot be relied on to keep any world safe.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0523",
+   "a": "f0317",
+   "b": "f0330",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "title": "Two gods, two bodies",
+   "hint": "A hoard and a single bead have something in common.",
+   "answer": "Atium, which the kandra guard, is the solid body of Ruin. The bead at the Well is the solid power of Preservation. Both of this world's gods can be held in the hand as metal, and whoever holds it holds part of a god.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0524",
+   "a": "f0643",
+   "b": "f0303",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w09": "end",
+    "w14": "end"
+   },
+   "title": "Two ways to see ahead",
+   "hint": "A child in one story and a rare metal in another offer the same glimpse.",
+   "answer": "Lorieta sees pieces of possible futures, and Atium shows a Mistborn what others are about to do. Sight of the future is found on separate worlds and in very different forms, so it is never safe to assume an enemy lacks it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirteen/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+[
+ {
+  "id": "f0380",
+  "drop": true
+ },
+ {
+  "id": "f0381",
+  "drop": true
+ },
+ {
+  "id": "f0693",
+  "drop": true
+ },
+ {
+  "id": "f0516",
+  "drop": true
+ },
+ {
+  "id": "f0463",
+  "drop": true
+ },
+ {
+  "id": "f0464",
+  "drop": true
+ },
+ {
+  "id": "f0642",
+  "drop": true
+ },
+ {
+  "id": "f0246",
+  "drop": true
+ },
+ {
+  "id": "f0647",
+  "drop": true
+ },
+ {
+  "id": "f0373",
+  "keep": true,
+  "set": {
+   "title": "Made weapons, now ordinary neighbours",
+   "answer": "What magic once built as a weapon can end up unremarked in city life. Koloss, the huge blue brutes of the first Mistborn trilogy, were made from humans with metal spikes. Centuries later, one of these armed robbers is koloss-blooded, meaning partly descended from them. So the creations of an old war can leave traits in anyone you meet."
+  }
+ },
+ {
+  "id": "f0378",
+  "keep": true,
+  "set": {
+   "title": "Legends may be living people",
+   "answer": "A legend on these worlds can be a living witness. The figure called Ironeyes, spoken of as Death, is Marsh, Kelsier's brother. Marsh became an Inquisitor, a servant changed by metal spikes, and is still alive centuries later, handing Marasi a book for Wax. So magic can stretch a life across ages, and people who saw ancient events may still be acting."
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "title": "A god's servants are still around",
+   "answer": "Those who served a god at the start of history can still be found. Kalak, one of the ten immortal Heralds of the Almighty, later lives under the name Restares, and a secret society is hunting for Restares. So ancient history here has living witnesses, and what they know is valuable enough to be worth chasing."
+  }
+ },
+ {
+  "id": "f0237",
+  "keep": true,
+  "set": {
+   "title": "The worshipped can reject worship",
+   "answer": "People at the heart of a religion can be alive and want no part of it. Baxil's mysterious employer is Shalash, one of the ten immortal Heralds, who destroys images of herself wherever she finds them. So holy art may show real, long-lived people who would tell the story very differently. Read every faith with that in mind."
+  }
+ },
+ {
+  "id": "f0239",
+  "keep": true,
+  "set": {
+   "title": "A wonder that runs on a mind",
+   "answer": "A great magical structure can depend on a living being. Urithiru, the old tower city of the Knights Radiant, has a spren (living idea) of its own, called the Sibling. The tower's wonders work through the Sibling, which can bond a person. So magic on the scale of a city may need not only fuel but a partner with a will."
+  }
+ },
+ {
+  "id": "f0241",
+  "keep": true,
+  "set": {
+   "title": "Seeing things that are really there",
+   "answer": "What looks like madness can be magic arriving. Elhokar was not imagining the faces in the mirrors: a Cryptic, a kind of spren (living idea) that forms magical bonds, was drawing near. The spren makes the first move, long before any oath is sworn. So take strange sightings seriously in these books: another being may be trying to reach someone."
+  }
+ },
+ {
+  "id": "f0244",
+  "keep": true,
+  "set": {
+   "title": "One people, very different bodies",
+   "answer": "A single people can wear bodies so different that others treat them as separate kinds. Shen, the quiet worker given to Bridge Four, is really Rlain, one of the listeners, a free people. In dullform, a plain body shape, a listener passes for a parshman, one of the servant people. Listeners change forms by taking in spren (living ideas)."
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "title": "Long use of magic remakes people",
+   "answer": "Magic can reshape the person who wields it. Long use of a Soulcaster, a device that changes one material into another, slowly turns its user into the things it makes. Kaza is sailing to Aimia, once the source of knowledge about these devices, in search of help. So watch what years of power do to anyone, on any world."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "title": "Magic fuel can come from food",
+   "answer": "The fuel for magic need not be collected from outside. Lift turns food into Stormlight inside her own body, while others must draw that power from gems. Her gift is rare, perhaps unique. So a person who has been magically altered can break a rule that seemed fixed, which raises the question of what else could make this power."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "title": "A traveller hands over evidence",
+   "answer": "This world holds peoples its known lands have never heard of. A beggar, taken to be the wanderer Hoid, throws Wax a coin as change, marked with unfamiliar writing and a face with a spike through one eye. Hoid travels between worlds and places such clues in local hands, so watch what this wanderer chooses to pass on."
+  }
+ },
+ {
+  "id": "f0412",
+  "keep": true,
+  "set": {
+   "title": "Outsiders are researching this magic",
+   "answer": "Someone from outside this society is studying how its magic works. A woman knows exactly how rare Wax's pair of metal powers is, asks him to run experiments for her research, and leaves a card, though the doorman never admitted anyone like her. So each world's magic can be a research subject for visitors, who gather findings quietly."
+  }
+ },
+ {
+  "id": "f0567",
+  "keep": true,
+  "set": {
+   "title": "Memory is part of the soul",
+   "answer": "A person's memory is part of their soul, so someone can cut it out. Memories have been removed from Yumi, and the wound shows in her spiritweb, the spiritual pattern that makes up a person. So in these books a gap in memory can be damage done to the spirit on purpose, which skilled people are able to detect."
+  }
+ },
+ {
+  "id": "f0589",
+  "keep": true,
+  "set": {
+   "title": "The dead can still shape matter",
+   "answer": "Spirits of the dead are not only a danger: they can be builders. The people of Beacon keep shades sealed in a Reliquary. These shades, called a Chorus, turn raw material into machine parts from drawings, and Aux, Nomad's shapechanging companion, suspects this works as his own changes do. So what survives death can still reshape the physical world."
+  }
+ },
+ {
+  "id": "f0593",
+  "keep": true,
+  "set": {
+   "title": "Worship that outlived its god",
+   "answer": "Faith in a god can continue long after the catastrophe that broke that god. Contemplation prays to Adonalsium, and her people hold that even the Shattering belongs to a larger plan. Far from the older stories, ordinary people still give thanks to this god. So the oldest event in the Cosmere is remembered very differently from world to world."
+  }
+ }
+]
