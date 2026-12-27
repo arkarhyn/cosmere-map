@@ -19,7 +19,7 @@ if (mode === 'draft') {
   Object.assign(keys, d.keys || {});
   if (d.tour) { const tm = j('docs/spoilers/tour-map.json'); for (const [line, fact] of Object.entries(d.tour)) { const m = tm.find(x => x.line === +line); if (!m) odd.push('line' + line); else if (fact === null) m.unidentified = true; else { m.fact = fact; delete m.unidentified; } } writeFileSync(u('docs/spoilers/tour-map.json'), JSON.stringify(tm, null, 1) + '\n'); }
   for (const [id, revs] of Object.entries(d.addRevisions || {})) { const f = facts.find(x => x.id === id); if (!f) { odd.push(id); continue; } f.revisions = [...(f.revisions || []).filter(r => !revs.some(n => n.id === r.id)), ...revs]; changed++; }
-  for (const [id, names] of Object.entries(d.addNames || {})) { const o = all(id); if (!o?.names) { odd.push(id); continue; } for (const n of names) if (!o.names.some(x => x.text === n.text)) o.names.push(n); changed++; }
+  for (const [id, names] of Object.entries(d.addNames || {})) { const o = all(id); if (!o?.names) { odd.push(id); continue; } for (const n of names) if (!o.names.some(x => x.text === n.text && JSON.stringify(x.gate) === JSON.stringify(n.gate))) o.names.push(n); changed++; }
 } else if (mode === 'check') {
   for (const c of j(`docs/spoilers/checks/${batch}.json`)) {
     const o = all(c.id); if (!o) { odd.push(c.id); continue; }

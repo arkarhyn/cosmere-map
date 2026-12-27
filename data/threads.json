@@ -975,5 +975,575 @@
    "gate": true,
    "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/"
   }
+ },
+ {
+  "id": "t0320",
+  "a": "f0377",
+  "b": "f0166",
+  "gate": {
+   "w01": "end",
+   "w07": "5",
+   "w14": "end",
+   "w16": "end",
+   "w18": "end"
+  },
+  "title": "One plain metal, two magics",
+  "hint": "Two very different worlds pay close attention to the same ordinary-looking material.",
+  "answer": "Aluminum defeats Allomancy on one world and disturbs fabrials (spren-powered devices) on another. The same metal interfering with both suggests a rule that holds across the Cosmere.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0321",
+  "a": "f0384",
+  "b": "f0185",
+  "gate": {
+   "w01": "end",
+   "w08": "I-7",
+   "w16": "end",
+   "w14": "end",
+   "w20": "7"
+  },
+  "title": "Spikes that open a mind",
+  "hint": "Something driven into a body changes what can reach, or be seen by, its owner.",
+  "answer": "Wax's earring lets a god into his thoughts; spikes on Roshar give a man a new kind of sight. Piercing the body with the right material touches the spiritual side of a person on both worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0322",
+  "a": "f0385",
+  "b": "f0102",
+  "gate": {
+   "w01": "end",
+   "w05": "57",
+   "w14": "end",
+   "w16": "end",
+   "w20": "7"
+  },
+  "title": "Why one writer moves slowly",
+  "hint": "A letter read far away sounds different once you have heard its likely author in person.",
+  "answer": "The same Sazed appears to write across worlds and to ask Wax for help. Holding two opposed Shards pulls toward caution, which affects how much aid he can offer anywhere.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0323",
+  "a": "f0391",
+  "b": "f0147",
+  "gate": {
+   "w01": "end",
+   "w06": "97",
+   "w18": "end",
+   "w14": "end",
+   "w16": "end",
+   "w20": "epilogue"
+  },
+  "title": "When a god leaves metal behind",
+  "hint": "An unfamiliar metal in one story brings to mind a weapon in another.",
+  "answer": "Odium's power can take solid form as a metal. That makes an unknown metal a serious clue: it may be the physical trace of a power nobody on that world has identified.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0324",
+  "a": "f0386",
+  "b": "f0027",
+  "gate": {
+   "w01": "I-1",
+   "w03": "32",
+   "w14": "end",
+   "w16": "end",
+   "w20": "7"
+  },
+  "title": "Storyteller, then coachman",
+  "hint": "Two humble jobs in two series are filled under one name.",
+  "answer": "Hoid appears as a storyteller in one city and a coachman in another, on different worlds. He takes ordinary roles that put him next to people who matter.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0310",
+  "a": "f0335",
+  "b": "f0010",
+  "gate": {
+   "w01": "54",
+   "w14": "end",
+   "w16": "39"
+  },
+  "title": "The same old word twice",
+  "hint": "A question asked in one book, a lone answer in another.",
+  "answer": "The word a jester asks about on one world is the only name a searching writer on another can find. Both worlds seem to share something older than their own gods.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-nine/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-53-and-54/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0311",
+  "a": "f0339",
+  "b": "f0005",
+  "gate": {
+   "w01": "11",
+   "w14": "end",
+   "w16": "71"
+  },
+  "title": "Sixteen keeps turning up",
+  "hint": "Two careful counts in two very different places.",
+  "answer": "A dying voice on one world speaks of sixteen rulers, and on another the sick are exactly sixteen in a hundred. The number seems built into things that reach beyond either world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Mistfallen",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://tor.com/2013/05/16/the-way-of-kings-reread-chapter-11",
+    "via": "search",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0312",
+  "a": "f0340",
+  "b": "f0147",
+  "gate": {
+   "w01": "end",
+   "w06": "97",
+   "w14": "end",
+   "w16": "78"
+  },
+  "title": "Metal made of a god",
+  "hint": "A rare treasure and a strange weapon may be kin.",
+  "answer": "Atium is part of Ruin's body, and raysium is Odium's power made solid. On both worlds a god can leave physical metal behind, with its own special uses.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Hero_of_Ages",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-seven/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0313",
+  "a": "f0346",
+  "b": "f0255",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w14": "end",
+   "w15": "end",
+   "w16": "end",
+   "w22": "end"
+  },
+  "title": "The note writer in person",
+  "hint": "A signature you have seen belongs to someone who speaks.",
+  "answer": "The man at the campfire is the same Nazh who signed notes on drawings in Roshar's story. He and the scholar he works for gather knowledge on world after world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Interior_art",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://tor.com/2020/05/07/the-art-of-the-cosmere-an-interview-with-isaac-stewart",
+    "via": "search",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0314",
+  "a": "f0351",
+  "b": "f0007",
+  "gate": {
+   "w01": "45",
+   "w14": "end",
+   "w15": "end",
+   "w22": "end"
+  },
+  "title": "The other side of two worlds",
+  "hint": "A sea of beads and a pocketed fire share a rule.",
+  "answer": "Both travellers have slipped into the side of reality shaped by minds, where objects have inner selves that can be asked or nudged. It lies alongside more than one world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-45/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_1",
+    "via": "search",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0330",
+  "a": "f0432",
+  "b": "f0147",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "13",
+   "w01": "end",
+   "w06": "97"
+  },
+  "title": "Each god has a metal",
+  "hint": "Compare what a basement test identified with what a certain weapon is made of.",
+  "answer": "Trellium and raysium are both god metals: a Shard's power in solid form. Autonomy and Odium each leave one, so such metals are a general rule, and they can be recognised and used as tools on any world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-seven/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0331",
+  "a": "f0439",
+  "b": "f0168",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "42",
+   "w01": "end",
+   "w07": "19"
+  },
+  "title": "Older than the breaking",
+  "hint": "One speaks of an age; the other shows the event that ended it.",
+  "answer": "The aether TwinSoul carries dates from before the Shattering pictured in the mural. Not everything magical descends from the Shards: some things were already there when the original god was broken.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+    "via": "search",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0332",
+  "a": "f0444",
+  "b": "f0198",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "64",
+   "w01": "end",
+   "w08": "end"
+  },
+  "title": "Pools that are doorways",
+  "hint": "Two glowing pools, on two different worlds.",
+  "answer": "Where a Shard's power gathers as liquid, it can act as a way between realms. The pool under the Plains and the one under Bilming belong to different gods but work on the same principle.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0333",
+  "a": "f0415",
+  "b": "f0249",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "end",
+   "w01": "end",
+   "w02": "43"
+  },
+  "title": "Where that mask comes from",
+  "hint": "A custom of dress on one world, explained on another.",
+  "answer": "The masked woman among the Ghostbloods on Roshar dresses like these southern Scadrians. Their mask custom is the clue: people from the far south of one planet are working on another.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/words-of-radiance-reread-chapter-43/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0334",
+  "a": "f0418",
+  "b": "f0142",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "3",
+   "w01": "end",
+   "w06": "end"
+  },
+  "title": "The tie that keeps power home",
+  "hint": "A spiritual quality one side stores and the other struggles against.",
+  "answer": "Connection, the tie to places and people, is what holds Stormlight to Roshar. Metalminds on Scadrial can store that very quality. One world's metal magic handles the thing that blocks another world's export.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Ghostbloods",
+    "via": "search",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0335",
+  "a": "f0430",
+  "b": "f0027",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "5",
+   "w01": "I-1",
+   "w03": "32"
+  },
+  "title": "The storyteller takes a job",
+  "hint": "A name from the reins, or rather the wheel, has been heard around a king.",
+  "answer": "The driver shares a name with the master storyteller of Warbreaker. It is the same wanderer, taking whatever role puts him next to the people who matter on each world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ]
+ },
+ {
+  "id": "t0300",
+  "a": "f0305",
+  "b": "f0004",
+  "gate": {
+   "w14": "19",
+   "w01": "I-1"
+  },
+  "title": "One name on two worlds",
+  "hint": "A man sought on one side, a man selling gossip on the other.",
+  "answer": "Hoid is wanted by foreigners on Roshar and sells rumours to Kelsier on the Mistborn world. These are separate planets, so he has a way to travel between them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Hoid",
+    "via": "search",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0301",
+  "a": "f0301",
+  "b": "f0002",
+  "gate": {
+   "w14": "7",
+   "w01": "prologue"
+  },
+  "title": "Fuel you take into yourself",
+  "hint": "Two people top themselves up before doing the impossible.",
+  "answer": "Stormlight is breathed in and metal is swallowed. Both give a limited supply of power that runs out. The books of this wider universe share a logic of fuel, user and rules, even where the effects look nothing alike.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cosmere",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0302",
+  "a": "f0323",
+  "b": "f0147",
+  "gate": {
+   "w01": "end",
+   "w06": "97",
+   "w14": "end",
+   "w15": "end",
+   "w16": "end"
+  },
+  "title": "Gods leave metal behind",
+  "hint": "Compare a small bead with the point of a weapon.",
+  "answer": "Both are a god's power made solid: lerasium from Preservation, raysium from Odium. Shards, the pieces of a shattered god, can each take form as a metal, on any world where they act.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/God_Metal",
+    "via": "search",
+    "names_chapter": false
+   }
+  ]
+ },
+ {
+  "id": "t0303",
+  "a": "f0321",
+  "b": "f0198",
+  "gate": {
+   "w01": "end",
+   "w08": "end",
+   "w14": "end",
+   "w15": "57",
+   "w16": "end"
+  },
+  "title": "Where a god pools",
+  "hint": "Two hidden reservoirs, each under somewhere people thought they knew.",
+  "answer": "The Well and the golden pool on Roshar are both places where a Shard's power collects as liquid. Such pools, called perpendicularities, can join the realms and serve as doorways.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Shardpool",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Chamber_of_Ascension",
+    "via": "search",
+    "names_chapter": false
+   }
+  ]
  }
 ]

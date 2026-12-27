@@ -109,6 +109,15 @@ The reader watches the build chat, so lore must never appear in anything it disp
   card, and choosing from up to three hints after typing all stay as they are.
 - Sample: with a card open, that star's own map label hides; the card carries the title.
 
+- 2026-12-27, full run: "either book" gates stay unsupported. Every work in a gate must be met, so an item is at worst late, never early.
+- Picture-book and card-release short works (Elsecaller, King Lopen, Wandersail, The Girl Who Looked Up, The Dog and the Dragon,
+  A Demon Ethnography) count as published works and are in the list.
+- Series on the book list: The Stormlight Archive, Mistborn, Elantris, Other novels, Other short works. "Different series" for threads uses
+  these groups, which undercounts links between stand-alone books.
+- A card names the extra books a fact needs only when they are later in the series or from another one.
+- The Guided Tour list counts as a source naming a chapter; the claim itself still needs its own source link.
+- `tools/fetch.mjs` enforces the source rules in code: blocked sites, robots.txt (ours and AI crawler rules), no disguise.
+
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
 - Checks: `node --test tests/*.test.mjs` 14 of 14, `node tools/uibot.mjs` all pass at 1366x768 and 390x844.

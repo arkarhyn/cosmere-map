@@ -1,0 +1,1940 @@
+{
+ "subjects": [
+  {
+   "id": "e0310",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "8"
+     },
+     "text": "Ash and brown leaves"
+    }
+   ]
+  },
+  {
+   "id": "e0311",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "9"
+     },
+     "text": "Trell"
+    }
+   ]
+  },
+  {
+   "id": "e0312",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "10"
+     },
+     "text": "The Keepers"
+    }
+   ]
+  },
+  {
+   "id": "e0314",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "8"
+     },
+     "text": "A shape in the mist"
+    }
+   ]
+  },
+  {
+   "id": "e0315",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "27"
+     },
+     "text": "Zane's voice"
+    }
+   ]
+  },
+  {
+   "id": "e0316",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "58"
+     },
+     "text": "What the Well held"
+    }
+   ]
+  },
+  {
+   "id": "e0317",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "59"
+     },
+     "text": "The bead at the Well"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "Lerasium"
+    }
+   ]
+  },
+  {
+   "id": "e0318",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "epilogue"
+     },
+     "text": "Altered prophecy"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0300",
+   "gate": {
+    "w14": "8"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "8"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0310",
+   "kind": "place",
+   "title": "A world without green",
+   "hint": "Someone has to explain what a plant ought to look like. Why would that need explaining?",
+   "nudge": "Listen to the talk about colours and growing things, around the time the crew's newest pupil gets her training.",
+   "answer": "Plants here are not green and nothing flowers. Ash falls from the sky, and people think this is normal. A world this far from healthy suggests something was done to it, so the condition of each world is worth comparing as you travel.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-eight-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0301",
+   "gate": {
+    "w14": "7"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "7"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0300",
+   "kind": "magic",
+   "title": "Swallow metal, gain a power",
+   "hint": "A lesson insists that nothing can simply be flung about. Only two directions are on offer.",
+   "nudge": "Hear how the teacher explains what a swallowed metal can and cannot move.",
+   "answer": "Allomancy is the art of burning swallowed metals for set powers. Some of them Push or Pull on metal, only directly away or toward you. This world runs its magic on a fuel and firm physical rules, a useful yardstick for magic elsewhere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-seven-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0302",
+   "gate": {
+    "w14": "9"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "9"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0311",
+   "kind": "shard",
+   "title": "A god with a thousand eyes",
+   "hint": "A lost faith looks up after dark and finds that someone is looking back.",
+   "nudge": "Recall the old religions offered to Vin, and the one that suited a person who likes the night.",
+   "answer": "Sazed describes a dead religion that saw the stars as the thousand eyes of its god, Trell. It sounds like one more forgotten faith among hundreds. Keep the name: not every old god in these books stays in the past.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Trelagism",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-nine/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "A faith from long ago",
+   "revisions": [
+    {
+     "id": "r0300",
+     "gate": {
+      "w14": "end",
+      "w23": "end"
+     },
+     "status": "A Shard is behind the name",
+     "text": "Trell turns out to be tied to Autonomy, one of the Shards (pieces of a shattered god). The old star faith was an early foothold for a power from outside this world.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Trell_(Trelagism)",
+       "via": "search",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Autonomy",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0303",
+   "gate": {
+    "w14": "13"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "13"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0303",
+   "kind": "magic",
+   "title": "A rare metal that sees ahead",
+   "hint": "For a moment someone sheds shadows that move before the body does.",
+   "nudge": "Watch the first fight where one side burns the metal that everyone is so keen to steal.",
+   "answer": "Atium lets its user see a moment into the future: others trail shadows showing what they will do. It is extremely rare and gets used up. A metal unlike all the ordinary ones raises the question of where it comes from.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirteen/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0304",
+   "gate": {
+    "w14": "19"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0304",
+   "kind": "magic",
+   "title": "The mists answer to magic",
+   "hint": "The weather seems to take an interest when certain people get to work.",
+   "nudge": "On a night outing, watch what the mist does around someone who is burning metals.",
+   "answer": "The mists swirl around people who use Allomancy, the magic of burning swallowed metals. They are not ordinary weather but part of the magic of this world. Something in the air itself responds to power, which hints at a source behind it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-nineteen-part-one/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0305",
+   "gate": {
+    "w14": "19",
+    "w01": "I-1"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A beggar with a familiar name",
+   "hint": "A man who claims poor eyesight seems to miss very little, and his name may ring a bell.",
+   "nudge": "Follow Kelsier's night errands and look hard at the person he pays for gossip.",
+   "answer": "Kelsier buys rumours from a street informant named Hoid. That is the name of a man wanted by travellers on Roshar, in The Stormlight Archive. He turns up in unconnected worlds, often near important events, playing whatever small part suits him.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_The_Final_Empire",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0306",
+   "gate": {
+    "w14": "38"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "38"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0304",
+   "kind": "open",
+   "title": "Mist that keeps its distance",
+   "hint": "Near certain figures, something that usually draws close does the opposite.",
+   "nudge": "In the final confrontation, compare how the air behaves around Vin and around her captor.",
+   "answer": "The mists are drawn to Allomancers, users of metal magic, yet they are pushed away from Inquisitors, the spike-eyed hunters. Both use powers, so something about how the Inquisitors got theirs must differ. Where a power comes from can matter as much as what it does.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0307",
+   "gate": {
+    "w14": "38"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "38"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0304",
+   "kind": "magic",
+   "title": "Drinking in the mist",
+   "hint": "With nothing left in her stomach to burn, someone finds another supply.",
+   "nudge": "At the climax, ask where Vin gets her strength once her metals run short.",
+   "answer": "Vin draws the mists into herself and uses them as fuel for Allomancy, with far more strength than metals give. So the mists are a reserve of power. A magic that normally needs metal can be fed directly by a greater source.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-three/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0308",
+   "gate": {
+    "w14": "38"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "38"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0301",
+   "kind": "magic",
+   "title": "Two arts that feed each other",
+   "hint": "An old man is very attached to some jewellery. Watch what happens without it.",
+   "nudge": "Look at what Vin takes from her enemy at the end, and at what follows.",
+   "answer": "The Lord Ruler stores traits such as youth in metal he wears, the Terris art called Feruchemy, then burns that metal with Allomancy for far greater returns. That kept him alive for ages. Combining two magic systems can break the limits of both.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-four/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-fifteen/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0309",
+   "gate": {
+    "w14": "29"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "29"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0301",
+   "kind": "magic",
+   "title": "Power you must save up first",
+   "hint": "A borrowed bit of metal gives its borrower nothing at all. Why not?",
+   "nudge": "Watch what Vin tries with a piece of Sazed's metal, and why it fails.",
+   "answer": "Terris Keepers store their own traits in metal and draw them out later. Vin can get nothing from Sazed's piece, because she put nothing there. Unlike burning metals, this art creates no extra power: it only saves what you already have.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-twenty-nine/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0310",
+   "gate": {
+    "w14": "38"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "38"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0300",
+   "kind": "open",
+   "title": "More metals than anyone taught",
+   "hint": "The rulebook everyone recites keeps turning out to be short a few pages.",
+   "nudge": "Think about the odd extra metal the crew was chasing, and what its working implies about the list.",
+   "answer": "The accepted list of Allomantic metals, the ones that grant powers when swallowed and burned, is incomplete. What people know has been limited, partly on purpose. In these books, a tidy chart of magic is best treated as a map with blank spaces.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-three/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-one/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0311",
+   "gate": {
+    "w14": "10"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "10"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0312",
+   "kind": "place",
+   "title": "Collectors of dead religions",
+   "hint": "A servant carries far more faiths in his head than any one person could practise.",
+   "nudge": "Think about what Sazed keeps offering to share, and why anyone would need to save it.",
+   "answer": "Sazed belongs to the Keepers, a secret order of Terris people who preserve the religions the empire wiped out. Their records are a memory of the world before. Old beliefs saved this way may hold true information about powers that are still around.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-ten-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0312",
+   "gate": {
+    "w14": "end"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0308",
+   "kind": "place",
+   "title": "A nobleman played by another",
+   "hint": "A dignified gentleman of the crew is not who, or what, he appears to be.",
+   "nudge": "Think about the old lord who lends the crew a house and a name.",
+   "answer": "Lord Renoux is played by a kandra, a creature that takes on the look of a person after consuming their body. Such shape-takers live quietly among people here. Across these books, never assume a face tells you who someone is.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-eight-part-one/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-four-part-one/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0313",
+   "gate": {
+    "w14": "end",
+    "w15": "8"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "8"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0314",
+   "kind": "open",
+   "title": "A shape made of mist",
+   "hint": "Something watches that has an outline but not much else.",
+   "nudge": "On a night out, notice the second unexplained figure, the one that is not a man.",
+   "answer": "A figure formed of mist appears to Vin and watches her. It is neither an Allomancer nor the man spying on her. The mists here may have a mind, or hold one, which would make the weather a participant in events.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-eight/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "status": "Unexplained"
+  },
+  {
+   "id": "f0314",
+   "gate": {
+    "w14": "end",
+    "w15": "15"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "15"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0304",
+   "kind": "open",
+   "title": "The mists turn dangerous",
+   "hint": "What a people were raised to fear may not have been a silly tale after all.",
+   "nudge": "Follow the report of a village and what befell the people who went outdoors.",
+   "answer": "People are being harmed by the mists: some die, some have fits and recover. For ages they seemed harmless. Why a power would strike some and spare others is an open question worth holding, since magic on other worlds can also arrive through harm.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifteen/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "status": "Cause unknown"
+  },
+  {
+   "id": "f0315",
+   "gate": {
+    "w14": "end",
+    "w15": "5"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "5"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0300",
+   "kind": "magic",
+   "title": "A metal nobody listed",
+   "hint": "A new vial, a cautious swallow, and a result that no lesson had covered.",
+   "nudge": "Early on, follow the testing of an unfamiliar alloy.",
+   "answer": "Vin learns of duralumin, an Allomantic metal unknown to the crew: it makes whatever else she is burning go off in one huge burst. A thousand years of practice missed it because the ruler controlled what people knew. Magic charts in these books can grow.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-five/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0316",
+   "gate": {
+    "w14": "end",
+    "w15": "19"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0309",
+   "kind": "place",
+   "title": "An army that is not human",
+   "hint": "A scholar on the road learns that a fourth party is coming, and it is not made up of people.",
+   "nudge": "Follow the man hurrying home, and what he saw on the way.",
+   "answer": "Koloss are huge, violent creatures that the empire used as soldiers and that even its ruler kept away from towns. With him gone, they are loose. Peoples made or shaped for a purpose are worth watching: ask who made them and how.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-nineteen/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0317",
+   "gate": {
+    "w14": "end",
+    "w15": "33"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "33"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0308",
+   "kind": "place",
+   "title": "A servant with beliefs of its own",
+   "hint": "Asked about faith, a hired companion says more than expected and less than all.",
+   "nudge": "Listen to Vin question the one who wears the dog about what its people believe.",
+   "answer": "The kandra, shape-taking creatures, serve humans under a binding Contract, and they have a religion that they mostly keep to themselves. A people with their own secret traditions may remember things about this world that humans have lost.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0318",
+   "gate": {
+    "w14": "end",
+    "w15": "47"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "47"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0308",
+   "kind": "magic",
+   "title": "A grip on another creature",
+   "hint": "Pressing on feelings is supposed to nudge. Once it does far more than that.",
+   "nudge": "Watch what Vin does to her companion at a moment of betrayal.",
+   "answer": "Using a strong burst of emotional Allomancy (metal magic that tugs at feelings), Vin seizes control of a kandra completely. Creatures that can be taken over like this have a weak point built into them, which raises the question of who built it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-forty-seven/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0319",
+   "gate": {
+    "w14": "end",
+    "w15": "54"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "54"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0309",
+   "kind": "magic",
+   "title": "The same key fits twice",
+   "hint": "A trick learned on a single companion works on a great many enemies.",
+   "nudge": "Consider what Vin tries against the army once her strength is failing.",
+   "answer": "Vin takes control of koloss the same way she once seized a kandra, by pushing on their emotions with metal magic. Two very different peoples share one weakness. That points to a shared method, and possibly a shared maker.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-four/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0320",
+   "gate": {
+    "w14": "end",
+    "w15": "27"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "27"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0315",
+   "kind": "open",
+   "title": "Pain that quiets a voice",
+   "hint": "A man has found an odd way to get some peace inside his head.",
+   "nudge": "Look at why Zane cuts himself, and what changes when he does.",
+   "answer": "Zane hears a voice he calls God, and pain makes it weaker. He believes he is mad. A voice that can be turned down from outside may not be imagined at all, so take care with any voice that claims to be divine.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-twenty-seven/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "status": "Zane calls it God"
+  },
+  {
+   "id": "f0321",
+   "gate": {
+    "w14": "end",
+    "w15": "57"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "57"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0307",
+   "kind": "place",
+   "title": "The pool was under the city",
+   "hint": "Everyone has been heading for the mountains. The thing was much closer.",
+   "nudge": "Follow the search for the source of the pulsing that only Vin can feel.",
+   "answer": "The Well of Ascension, a pool of liquid power, lies beneath the capital: the Lord Ruler moved it and built over it. Power on this world can gather in one physical spot, so watch for other places where it pools.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-seven/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0322",
+   "gate": {
+    "w14": "end",
+    "w15": "58"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "58"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0316",
+   "kind": "open",
+   "title": "Something shouts that it is free",
+   "hint": "Doing the selfless thing draws a very unwelcome thank-you.",
+   "nudge": "At the Well, listen to what is said just after the power is let go.",
+   "answer": "When Vin releases the power, something held there escapes, crying that it is free. The Well was tied to a prison, and the old prophecies led people to open it. There are beings here far larger than any ruler.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-eight/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "Freed, and unnamed"
+  },
+  {
+   "id": "f0323",
+   "gate": {
+    "w14": "end",
+    "w15": "59"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "58"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0317",
+   "kind": "magic",
+   "title": "A bead that makes a Mistborn",
+   "hint": "A very small thing sits waiting in the chamber, easy to overlook beside a whole pool of power.",
+   "nudge": "Think about what saves Elend, and where it was found.",
+   "answer": "A bead of metal from the chamber turns Elend, who had no powers, into a Mistborn, someone who can burn every Allomantic metal. So power can be handed to a person in solid form. This suggests where the first metal users got theirs.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-nine/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "An unnamed metal",
+   "revisions": [
+    {
+     "id": "r0301",
+     "gate": {
+      "w14": "end",
+      "w15": "end",
+      "w16": "end"
+     },
+     "status": "Named: a god metal",
+     "text": "The metal is lerasium, the solid form of the power of Preservation, one of the two gods of this world. A god's power can be held in the hand and passed to a person.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Lerasium",
+       "via": "search",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Preservation",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0324",
+   "gate": {
+    "w14": "end",
+    "w15": "epilogue"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0318",
+   "kind": "open",
+   "title": "The prophecy was tampered with",
+   "hint": "Two careful copies disagree with what their maker remembers writing.",
+   "nudge": "Follow Sazed and the passage that goes missing from his rubbing.",
+   "answer": "Words that Sazed copied have changed, and the Terris prophecies that guided everyone had been bent by the imprisoned thing to get itself freed. Some power here can alter writing and belief. Treat any prophecy in these books with suspicion.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-epilogue/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0325",
+   "gate": {
+    "w14": "end",
+    "w15": "12"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "12"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0302",
+   "kind": "magic",
+   "title": "Where Inquisitors are made",
+   "hint": "A lone walker with a metal memory describes rooms that were never meant for visitors.",
+   "nudge": "Follow Sazed through the old stronghold in the south and mind what he finds on the way down.",
+   "answer": "Sazed explores the Conventical, where Inquisitors are made. The signs are grisly: metal spikes, and a process that costs other people their lives. There is a third way to get power here, taken from others, unlike burning or storing metal.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-twelve/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-two/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0326",
+   "gate": {
+    "w14": "end",
+    "w15": "50"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "50"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0301",
+   "kind": "magic",
+   "title": "What is stored must be missed",
+   "hint": "Giving something back to oneself becomes a small ceremony when it has been gone so long.",
+   "nudge": "Watch Sazed with the woman he loves, when he recovers what he had been putting aside.",
+   "answer": "To store a sense or strength in metal, a Feruchemist must go without it for that time. The magic balances: nothing is free. Comparing what each magic system charges its user is a good way to understand how they relate.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0300": [
+   {
+    "w": 3,
+    "any": [
+     "not green",
+     "no green",
+     "green plants",
+     "brown plants"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "flowers",
+     "flower"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ash",
+     "ashfall"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "plants",
+     "leaves"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "broken world",
+     "unhealthy"
+    ]
+   }
+  ],
+  "f0301": [
+   {
+    "w": 3,
+    "any": [
+     "allomancy",
+     "allomancer"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "push and pull",
+     "pushing",
+     "pulling",
+     "steelpush"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "metals",
+     "metal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "swallow",
+     "burn",
+     "burning"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "rules",
+     "physics"
+    ]
+   }
+  ],
+  "f0302": [
+   {
+    "w": 3,
+    "any": [
+     "trell",
+     "trelagism"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "thousand eyes"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stars",
+     "night sky"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "religion",
+     "faith",
+     "god"
+    ]
+   }
+  ],
+  "f0303": [
+   {
+    "w": 3,
+    "any": [
+     "atium"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "see the future",
+     "atium shadows",
+     "sees ahead"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "rare metal",
+     "precious metal"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "used up",
+     "mined"
+    ]
+   }
+  ],
+  "f0304": [
+   {
+    "w": 3,
+    "any": [
+     "mists swirl",
+     "mist swirls",
+     "mist reacts"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mist",
+     "mists"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "allomancer",
+     "allomancy",
+     "burning metals"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "not weather",
+     "alive",
+     "magic"
+    ]
+   }
+  ],
+  "f0305": [
+   {
+    "w": 3,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "informant",
+     "beggar"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "worldhopper",
+     "other worlds",
+     "another world"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "rumours",
+     "rumors",
+     "gossip"
+    ]
+   }
+  ],
+  "f0306": [
+   {
+    "w": 3,
+    "any": [
+     "mists pushed away",
+     "mist pushed away",
+     "mists repelled",
+     "mists avoid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "inquisitor",
+     "inquisitors"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mist",
+     "mists"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "spikes",
+     "different power"
+    ]
+   }
+  ],
+  "f0307": [
+   {
+    "w": 3,
+    "any": [
+     "draws on the mists",
+     "drew in the mist",
+     "burned the mist",
+     "fuel from mist"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mist",
+     "mists"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "vin"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "extra power",
+     "without metals"
+    ]
+   }
+  ],
+  "f0308": [
+   {
+    "w": 3,
+    "any": [
+     "feruchemy and allomancy",
+     "compounding",
+     "combine both"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "bracelets",
+     "bracers",
+     "metalminds"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "immortal",
+     "immortality",
+     "young",
+     "age"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "lord ruler"
+    ]
+   }
+  ],
+  "f0309": [
+   {
+    "w": 3,
+    "any": [
+     "feruchemy",
+     "metalmind",
+     "metalminds"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "store",
+     "stored",
+     "storing"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sazed"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "own traits",
+     "save",
+     "bank"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "metal"
+    ]
+   }
+  ],
+  "f0310": [
+   {
+    "w": 3,
+    "any": [
+     "unknown metals",
+     "more metals",
+     "secret metals"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "eleventh metal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "allomancy"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "incomplete",
+     "hidden knowledge"
+    ]
+   }
+  ],
+  "f0311": [
+   {
+    "w": 3,
+    "any": [
+     "keepers",
+     "keeper"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "religions",
+     "religion"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sazed",
+     "terris"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "preserve",
+     "collect",
+     "remember"
+    ]
+   }
+  ],
+  "f0312": [
+   {
+    "w": 3,
+    "any": [
+     "kandra",
+     "mistwraith"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "renoux"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shapeshifter",
+     "impostor",
+     "imposter",
+     "takes their shape"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bones",
+     "body"
+    ]
+   }
+  ],
+  "f0313": [
+   {
+    "w": 3,
+    "any": [
+     "mist spirit",
+     "spirit in the mists",
+     "figure made of mist"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mist",
+     "mists"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "watches",
+     "watching",
+     "shape"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "alive",
+     "mind"
+    ]
+   }
+  ],
+  "f0314": [
+   {
+    "w": 3,
+    "any": [
+     "mists kill",
+     "mist kills",
+     "mist deaths",
+     "killed by the mists"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "seizures",
+     "fits",
+     "sick"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mist",
+     "mists"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "some survive",
+     "spares"
+    ]
+   }
+  ],
+  "f0315": [
+   {
+    "w": 3,
+    "any": [
+     "duralumin"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "new metal",
+     "unknown metal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "burst",
+     "flare"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "allomancy",
+     "aluminum",
+     "aluminium"
+    ]
+   }
+  ],
+  "f0316": [
+   {
+    "w": 3,
+    "any": [
+     "koloss"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "army",
+     "soldiers"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "monsters",
+     "creatures",
+     "giants",
+     "blue"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "lord ruler",
+     "empire"
+    ]
+   }
+  ],
+  "f0317": [
+   {
+    "w": 3,
+    "any": [
+     "kandra religion",
+     "kandra faith",
+     "kandra beliefs"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "contract"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "kandra",
+     "oreseur"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "secret",
+     "religion"
+    ]
+   }
+  ],
+  "f0318": [
+   {
+    "w": 3,
+    "any": [
+     "control the kandra",
+     "controls a kandra",
+     "take control"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "kandra"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "soothing",
+     "rioting",
+     "emotion",
+     "emotions"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "weakness",
+     "flaw"
+    ]
+   }
+  ],
+  "f0319": [
+   {
+    "w": 3,
+    "any": [
+     "control the koloss",
+     "controls koloss",
+     "soothing koloss"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "koloss"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "kandra"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "same weakness",
+     "emotion",
+     "soothe"
+    ]
+   }
+  ],
+  "f0320": [
+   {
+    "w": 3,
+    "any": [
+     "voice in his head",
+     "zane voice",
+     "hears a voice"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "zane"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cutting",
+     "pain",
+     "cuts himself"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "god",
+     "mad",
+     "madness"
+    ]
+   }
+  ],
+  "f0321": [
+   {
+    "w": 3,
+    "any": [
+     "well of ascension",
+     "the well"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "under the city",
+     "beneath luthadel",
+     "under kredik shaw"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "pool",
+     "liquid power"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "moved",
+     "pulsing"
+    ]
+   }
+  ],
+  "f0322": [
+   {
+    "w": 3,
+    "any": [
+     "i am free",
+     "it is free",
+     "shouts it is free"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "prison",
+     "imprisoned",
+     "released",
+     "escaped"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "voice",
+     "entity",
+     "something"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "well"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "trick",
+     "manipulated"
+    ]
+   }
+  ],
+  "f0323": [
+   {
+    "w": 3,
+    "any": [
+     "bead",
+     "nugget of metal"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "elend becomes mistborn",
+     "makes him mistborn"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "elend"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "first mistborn",
+     "origin of allomancy"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "metal",
+     "chamber"
+    ]
+   }
+  ],
+  "f0324": [
+   {
+    "w": 3,
+    "any": [
+     "prophecy changed",
+     "words changed",
+     "text altered",
+     "prophecies altered"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "rubbing",
+     "transcription"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "prophecy",
+     "prophecies"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sazed",
+     "terris"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "lied",
+     "manipulated"
+    ]
+   }
+  ],
+  "f0325": [
+   {
+    "w": 3,
+    "any": [
+     "conventical",
+     "where inquisitors are made"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "spikes",
+     "spike"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "inquisitor",
+     "inquisitors"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sacrifice",
+     "killing",
+     "deaths"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sazed"
+    ]
+   }
+  ],
+  "f0326": [
+   {
+    "w": 3,
+    "any": [
+     "store senses",
+     "stored senses",
+     "senses back"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "cost",
+     "price",
+     "go without"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "feruchemy",
+     "metalmind"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sazed",
+     "tindwyl"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "balance"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0300",
+   "a": "f0305",
+   "b": "f0004",
+   "gate": {
+    "w14": "19",
+    "w01": "I-1"
+   },
+   "title": "One name on two worlds",
+   "hint": "A man sought on one side, a man selling gossip on the other.",
+   "answer": "Hoid is wanted by foreigners on Roshar and sells rumours to Kelsier on the Mistborn world. These are separate planets, so he has a way to travel between them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0301",
+   "a": "f0301",
+   "b": "f0002",
+   "gate": {
+    "w14": "7",
+    "w01": "prologue"
+   },
+   "title": "Fuel you take into yourself",
+   "hint": "Two people top themselves up before doing the impossible.",
+   "answer": "Stormlight is breathed in and metal is swallowed. Both give a limited supply of power that runs out. The books of this wider universe share a logic of fuel, user and rules, even where the effects look nothing alike.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Cosmere",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0302",
+   "a": "f0323",
+   "b": "f0147",
+   "gate": {
+    "w01": "end",
+    "w06": "97",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "title": "Gods leave metal behind",
+   "hint": "Compare a small bead with the point of a weapon.",
+   "answer": "Both are a god's power made solid: lerasium from Preservation, raysium from Odium. Shards, the pieces of a shattered god, can each take form as a metal, on any world where they act.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/God_Metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0303",
+   "a": "f0321",
+   "b": "f0198",
+   "gate": {
+    "w01": "end",
+    "w08": "end",
+    "w14": "end",
+    "w15": "57",
+    "w16": "end"
+   },
+   "title": "Where a god pools",
+   "hint": "Two hidden reservoirs, each under somewhere people thought they knew.",
+   "answer": "The Well and the golden pool on Roshar are both places where a Shard's power collects as liquid. Such pools, called perpendicularities, can join the realms and serve as doorways.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Shardpool",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Chamber_of_Ascension",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "24": "f0302",
+  "25": "f0305",
+  "28": "f0323",
+  "29": "f0322"
+ }
+}

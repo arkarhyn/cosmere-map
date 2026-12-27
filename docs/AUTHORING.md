@@ -56,3 +56,15 @@ Write `docs/spoilers/checks/<batch>.json`: `[{ id, ok, claim, gate, url, only?, 
 - If something is wrong and fixable, put corrected fields in `set` (for example `{ "gate": {...}, "at": {...}, "approx": true, "hint": "..." }`), and mark true for the corrected version.
 - If the claim cannot be supported, `drop: true`. If only the chapter cannot be supported, set the gate to the end of the work.
 Then run `node tools/merge.mjs check <batch>`, `node tools/layout.mjs`, and `node tools/check-data.mjs --draft`.
+
+More for second checkers:
+- Assume errors exist. Search for each claim yourself, with a source other than the writer's where one exists; do not just reopen theirs.
+- Author annotations often explain things the chapter itself does not reveal yet. The gate follows what a careful READER can know from the book
+  at that point, not what the annotation adds. If the answer needs the later reveal, gate it there and keep `at` where the clue is.
+- Every name shown (places, subjects, sections, systems the facts use) must be known by its own gate. Two facts under one subject must not reveal
+  a link too early. A name may have two entries with the same text and different gates when either book is enough.
+- Hints and nudges must not give the answer away; no two hints could be swapped; no answer uses something revealed later than its gate.
+- A `status` or revision added to an older fact is checked like a fact: record it under the revision id, and re-confirm the fact it hangs on.
+- Name and chapter-list fixes go in `docs/spoilers/drafts/<batch>fix.json` (draft format), merged with `node tools/merge.mjs draft <batch>fix`.
+- Confirm the chapter lists of the works in your batch (count, order, interludes).
+- Do not commit. Other checkers work on other batches at the same time.

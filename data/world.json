@@ -777,70 +777,456 @@
    "title": "The Final Empire",
    "series": "Mistborn",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "epilogue"
+   ]
   },
   {
    "id": "w15",
    "title": "The Well of Ascension",
    "series": "Mistborn",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "epilogue"
+   ]
   },
   {
    "id": "w16",
    "title": "The Hero of Ages",
    "series": "Mistborn",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "epilogue"
+   ]
   },
   {
    "id": "w17",
    "title": "The Eleventh Metal",
    "series": "Mistborn",
    "kind": "short",
-   "chapters": []
+   "chapters": [
+    "1"
+   ]
   },
   {
    "id": "w18",
    "title": "The Alloy of Law",
    "series": "Mistborn",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "epilogue"
+   ]
   },
   {
    "id": "w19",
    "title": "Allomancer Jak and the Pits of Eltania",
    "series": "Mistborn",
    "kind": "short",
-   "chapters": []
+   "chapters": [
+    "1"
+   ]
   },
   {
    "id": "w20",
    "title": "Shadows of Self",
    "series": "Mistborn",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "epilogue"
+   ]
   },
   {
    "id": "w21",
    "title": "The Bands of Mourning",
    "series": "Mistborn",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "epilogue"
+   ]
   },
   {
    "id": "w22",
    "title": "Mistborn: Secret History",
    "series": "Mistborn",
    "kind": "novella",
-   "chapters": []
+   "chapters": [
+    "1-1",
+    "1-2",
+    "2-1",
+    "2-2",
+    "2-3",
+    "2-4",
+    "3-1",
+    "3-2",
+    "3-3",
+    "4-1",
+    "4-2",
+    "4-3",
+    "4-4",
+    "5-1",
+    "5-2",
+    "5-3",
+    "6-1",
+    "6-2",
+    "6-3",
+    "6-4",
+    "6-5",
+    "6-6",
+    "6-7",
+    "6-8",
+    "6-9",
+    "epilogue"
+   ]
   },
   {
    "id": "w23",
    "title": "The Lost Metal",
    "series": "Mistborn",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "epilogue 1",
+    "epilogue 2",
+    "epilogue 3",
+    "epilogue 4",
+    "epilogue 5",
+    "epilogue 6",
+    "epilogue 7"
+   ]
   },
   {
    "id": "w24",
@@ -1177,6 +1563,78 @@
    "hue": 38,
    "x": -2496,
    "y": 801
+  },
+  {
+   "id": "p20",
+   "kind": "world",
+   "gate": {
+    "w14": "prologue"
+   },
+   "works": [
+    "w14",
+    "w15",
+    "w16",
+    "w17",
+    "w18",
+    "w19",
+    "w20",
+    "w21",
+    "w22",
+    "w23"
+   ],
+   "system": "y20",
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "The world of ash and mist"
+    },
+    {
+     "gate": {
+      "w14": "prologue",
+      "w22": "end"
+     },
+     "text": "Scadrial"
+    },
+    {
+     "gate": {
+      "w14": "prologue",
+      "w35": "end"
+     },
+     "text": "Scadrial"
+    }
+   ],
+   "hue": 38,
+   "x": 2391,
+   "y": 680
+  },
+  {
+   "id": "p27",
+   "kind": "region",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "20"
+   },
+   "system": "y20",
+   "works": [
+    "w21",
+    "w23"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "20"
+     },
+     "text": "Lands to the south"
+    }
+   ],
+   "hue": 280,
+   "x": 1207,
+   "y": -2005
   }
  ],
  "sections": [
@@ -1184,6 +1642,12 @@
    "id": "s01",
    "order": 1,
    "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "Powers and what fuels them"
+    },
     {
      "gate": {
       "w01": "prelude"
@@ -1204,6 +1668,12 @@
    "names": [
     {
      "gate": {
+      "w14": "prologue"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
       "w01": "prelude"
      },
      "text": "Gods and higher powers"
@@ -1220,6 +1690,12 @@
    "id": "s03",
    "order": 3,
    "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "People to watch"
+    },
     {
      "gate": {
       "w01": "prelude"
@@ -1247,6 +1723,12 @@
    "names": [
     {
      "gate": {
+      "w14": "prologue"
+     },
+     "text": "Other realms"
+    },
+    {
+     "gate": {
       "w01": "45"
      },
      "text": "Other realms"
@@ -1257,6 +1739,12 @@
    "id": "s19",
    "order": 19,
    "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "Peoples and their past"
+    },
     {
      "gate": {
       "w01": "I-4"
@@ -1414,6 +1902,13 @@
       "w01": "I-1"
      },
      "text": "Hoid"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "27"
+     },
+     "text": "Hoid"
     }
    ]
   },
@@ -1554,6 +2049,22 @@
       "w01": "74"
      },
      "text": "The Ghostbloods"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "20"
+     },
+     "text": "The Ghostbloods on Scadrial"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "40"
+     },
+     "text": "Kelsier's Ghostbloods"
     }
    ]
   },
@@ -1780,6 +2291,14 @@
       "w18": "end"
      },
      "text": "Harmony"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "3"
+     },
+     "text": "Harmony, god of Scadrial"
     }
    ]
   },
@@ -1828,6 +2347,14 @@
       "w05": "120"
      },
      "text": "Where realms join"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "50"
+     },
+     "text": "Doorways between realms"
     }
    ]
   },
@@ -2005,6 +2532,629 @@
      "text": "Cultivation"
     }
    ]
+  },
+  {
+   "id": "e0300",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "6"
+     },
+     "text": "Powers from metals"
+    },
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Allomancy"
+    }
+   ]
+  },
+  {
+   "id": "e0301",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Feruchemy"
+    }
+   ]
+  },
+  {
+   "id": "e0302",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end"
+     },
+     "text": "Hemalurgy"
+    }
+   ]
+  },
+  {
+   "id": "e0303",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Atium"
+    }
+   ]
+  },
+  {
+   "id": "e0304",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "The mists"
+    }
+   ]
+  },
+  {
+   "id": "e0305",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end"
+     },
+     "text": "Preservation"
+    }
+   ]
+  },
+  {
+   "id": "e0306",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end"
+     },
+     "text": "Ruin"
+    }
+   ]
+  },
+  {
+   "id": "e0307",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "The Well of Ascension"
+    }
+   ]
+  },
+  {
+   "id": "e0308",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Kandra"
+    }
+   ]
+  },
+  {
+   "id": "e0309",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Koloss"
+    }
+   ]
+  },
+  {
+   "id": "e0370",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w18": "10"
+     },
+     "text": "The God Beyond"
+    }
+   ]
+  },
+  {
+   "id": "e0371",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w18": "epilogue"
+     },
+     "text": "Ironeyes"
+    }
+   ]
+  },
+  {
+   "id": "e0372",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w18": "epilogue"
+     },
+     "text": "Men of gold and red"
+    }
+   ]
+  },
+  {
+   "id": "e0373",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w18": "end"
+     },
+     "text": "Trell"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "19"
+     },
+     "text": "Trell, who is Autonomy"
+    }
+   ]
+  },
+  {
+   "id": "e0374",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w18": "prologue"
+     },
+     "text": "Twinborn"
+    }
+   ]
+  },
+  {
+   "id": "e0375",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w20": "5"
+     },
+     "text": "The Terris"
+    }
+   ]
+  },
+  {
+   "id": "e0376",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w20": "21"
+     },
+     "text": "The Pits of Hathsin"
+    }
+   ]
+  },
+  {
+   "id": "e0377",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w20": "end"
+     },
+     "text": "New faiths"
+    }
+   ]
+  },
+  {
+   "id": "e0331",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "end",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "Nazh"
+    }
+   ]
+  },
+  {
+   "id": "e0332",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "1-2"
+     },
+     "text": "Those who linger"
+    }
+   ]
+  },
+  {
+   "id": "e0333",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "39"
+     },
+     "text": "Adonalsium"
+    }
+   ]
+  },
+  {
+   "id": "e0334",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "71"
+     },
+     "text": "The number sixteen"
+    }
+   ]
+  },
+  {
+   "id": "e0336",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "82"
+     },
+     "text": "Two powers, one holder"
+    }
+   ]
+  },
+  {
+   "id": "e0337",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "3-2",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "The sixteen Shards"
+    }
+   ]
+  },
+  {
+   "id": "e0338",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "5-2",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "The Ire"
+    }
+   ]
+  },
+  {
+   "id": "e0339",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "5-2",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "Threnody"
+    }
+   ]
+  },
+  {
+   "id": "e0340",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "end",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "A Connecting orb"
+    }
+   ]
+  },
+  {
+   "id": "e0341",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "end",
+      "w15": "end"
+     },
+     "text": "The side of minds"
+    }
+   ]
+  },
+  {
+   "id": "e0410",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "21"
+     },
+     "text": "The people of the south"
+    }
+   ]
+  },
+  {
+   "id": "e0411",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "epilogue"
+     },
+     "text": "Kelsier, after death"
+    }
+   ]
+  },
+  {
+   "id": "e0412",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "22"
+     },
+     "text": "Ettmetal"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "13"
+     },
+     "text": "God metals"
+    }
+   ]
+  },
+  {
+   "id": "e0414",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "42"
+     },
+     "text": "Aethers"
+    }
+   ]
+  },
+  {
+   "id": "e0415",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "12"
+     },
+     "text": "Beyond this planet"
+    }
+   ]
+  },
+  {
+   "id": "e0416",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w02": "end",
+      "w23": "32"
+     },
+     "text": "Traces of Roshar on Scadrial"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w01": "end",
+      "w23": "39"
+     },
+     "text": "Traces of Roshar on Scadrial"
+    }
+   ]
+  },
+  {
+   "id": "e0417",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "12"
+     },
+     "text": "A curious stranger"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w27": "end",
+      "w21": "12"
+     },
+     "text": "Khriss"
+    }
+   ]
+  },
+  {
+   "id": "e0418",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w26": "end",
+      "w23": "42"
+     },
+     "text": "Forging abroad"
+    }
+   ]
+  },
+  {
+   "id": "e0310",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "8"
+     },
+     "text": "Ash and brown leaves"
+    }
+   ]
+  },
+  {
+   "id": "e0311",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "9"
+     },
+     "text": "Trell"
+    }
+   ]
+  },
+  {
+   "id": "e0312",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "10"
+     },
+     "text": "The Keepers"
+    }
+   ]
+  },
+  {
+   "id": "e0314",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "8"
+     },
+     "text": "A shape in the mist"
+    }
+   ]
+  },
+  {
+   "id": "e0315",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "27"
+     },
+     "text": "Zane's voice"
+    }
+   ]
+  },
+  {
+   "id": "e0316",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "58"
+     },
+     "text": "What the Well held"
+    }
+   ]
+  },
+  {
+   "id": "e0317",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "59"
+     },
+     "text": "The bead at the Well"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "Lerasium"
+    }
+   ]
+  },
+  {
+   "id": "e0318",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w15": "epilogue"
+     },
+     "text": "Altered prophecy"
+    }
+   ]
   }
  ],
  "systems": [
@@ -2023,6 +3173,18 @@
       "w35": "end"
      },
      "text": "The Rosharan system"
+    }
+   ]
+  },
+  {
+   "id": "y20",
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue",
+      "w35": "end"
+     },
+     "text": "The Scadrian system"
     }
    ]
   }

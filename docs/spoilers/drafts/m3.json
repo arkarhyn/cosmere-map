@@ -1,0 +1,2049 @@
+{
+ "works": [
+  {
+   "id": "w18",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w19",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w20",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "epilogue"
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0370",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w18": "10"
+     },
+     "text": "The God Beyond"
+    }
+   ]
+  },
+  {
+   "id": "e0371",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w18": "epilogue"
+     },
+     "text": "Ironeyes"
+    }
+   ]
+  },
+  {
+   "id": "e0372",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w18": "epilogue"
+     },
+     "text": "Men of gold and red"
+    }
+   ]
+  },
+  {
+   "id": "e0373",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w18": "end"
+     },
+     "text": "Trell"
+    }
+   ]
+  },
+  {
+   "id": "e0374",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w18": "prologue"
+     },
+     "text": "Twinborn"
+    }
+   ]
+  },
+  {
+   "id": "e0375",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w20": "5"
+     },
+     "text": "The Terris"
+    }
+   ]
+  },
+  {
+   "id": "e0376",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w20": "21"
+     },
+     "text": "The Pits of Hathsin"
+    }
+   ]
+  },
+  {
+   "id": "e0377",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w20": "end"
+     },
+     "text": "New faiths"
+    }
+   ]
+  }
+ ],
+ "addNames": {
+  "e100": [
+   {
+    "gate": {
+     "w16": "end",
+     "w18": "3"
+    },
+    "text": "Harmony"
+   }
+  ],
+  "e0150": [
+   {
+    "gate": {
+     "w18": "end"
+    },
+    "text": "Aluminum"
+   }
+  ]
+ },
+ "facts": [
+  {
+   "id": "f0370",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "prologue"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "prologue"
+   },
+   "subject": "e0374",
+   "kind": "magic",
+   "title": "Two arts in one person",
+   "hint": "In the opening gunfight out on the frontier, the lawman has more than one trick.",
+   "nudge": "Follow Wax in the prologue. He pushes on metal, but what else is he doing to himself?",
+   "answer": "Wax is Twinborn: born with one power of Allomancy (burning swallowed metals) and one of Feruchemy (storing a trait in worn metal). Three centuries on, the two arts meet in ordinary people, showing that inherited magic mixes and changes as bloodlines do.",
+   "sources": [
+    {
+     "url": "https://recaptains.co.uk/2017/11/the-alloy-of-law-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0371",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "3"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "3"
+   },
+   "subject": "e100",
+   "kind": "shard",
+   "title": "A scholar now worshipped as god",
+   "hint": "A small piece of jewellery carries more meaning than fashion for its owner.",
+   "nudge": "Look at what Wax wears in his ear, and which faith it belongs to. Who does that faith pray to?",
+   "answer": "Wax's earring marks him as a follower of the Path. Its god, Harmony, is Sazed, the scholar from the first trilogy, who now holds two Shards (pieces of godhood), Ruin and Preservation. A character from an earlier story is now a power watching the whole world.",
+   "status": "Watches over his world",
+   "revisions": [
+    {
+     "id": "r0370",
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w18": "end"
+     },
+     "status": "Speaks directly to a believer",
+     "text": "Near the end, Harmony speaks to Wax. The god does not take sides for him by force, but is willing to help, and can reach a mind that has opened itself through the earring.",
+     "sources": [
+      {
+       "url": "https://www.theoryland.com/intvmain.php?i=708",
+       "via": "fetched",
+       "names_chapter": false
+      },
+      {
+       "url": "https://marloyonocruz.com/2026/11/18/book-notes-the-alloy-of-law-by-brandon-sanderson/",
+       "via": "fetched",
+       "names_chapter": false
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0372",
+   "approx": false,
+   "place": "p20",
+   "class": "author",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "3"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "3"
+   },
+   "subject": "e100",
+   "kind": "shard",
+   "title": "A god looking beyond his world",
+   "hint": "The one watching over this world may have his eyes on something farther off.",
+   "nudge": "The author wrote notes on the early chapters. What is this world's god said to be busy with?",
+   "answer": "The author says Harmony is working hard to learn what the other Shards (pieces of godhood held elsewhere) are doing, to keep another disaster from his world. He also avoids interfering much. So the god of this series has a wider game to play.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0373",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "5"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "5"
+   },
+   "subject": "e0309",
+   "kind": "place",
+   "title": "Koloss blood in ordinary people",
+   "hint": "One of the armed intruders at a celebration looks oddly built and oddly coloured.",
+   "nudge": "Study the gang during the attack on the wedding dinner. What ancestry does one of them seem to have?",
+   "answer": "Some people are koloss-blooded: partly descended from koloss, the huge blue brutes of the first trilogy, which were made from humans with metal spikes. Their line now runs through ordinary society. A people created as weapons can end up with children and a place in the world.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-five",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0374",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "10"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "10"
+   },
+   "subject": "e0370",
+   "kind": "open",
+   "title": "A God above the god",
+   "hint": "Someone who knows the local religions speaks of something that none of them quite covers.",
+   "nudge": "In a Wayne chapter about an old guilt, listen for where he thinks the dead go and who is there.",
+   "answer": "Wayne speaks of a God Beyond: a greater god of everything, above Harmony and the other powers people can name. It leaves open a big Cosmere question, whether anything stands behind the Shards (the pieces of godhood) and what lies past death.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-ten",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0375",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "15"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "15"
+   },
+   "subject": "e0301",
+   "kind": "magic",
+   "title": "Feeding one art with another",
+   "hint": "A man takes wounds that should end him, and keeps arguing as if nothing happened.",
+   "nudge": "Think about which metal Miles uses twice over. Which ancient ruler healed the same way?",
+   "answer": "Miles can burn gold and store health in gold. Burning his own charged metal multiplies what was stored, called compounding, so he heals almost any wound. The Lord Ruler's seeming immortality worked this way. Two magic arts can feed each other far past their normal limits.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-eleven",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0376",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "17"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "17"
+   },
+   "subject": "e0304",
+   "kind": "magic",
+   "title": "The mists never left",
+   "hint": "The weather after dark would feel familiar to someone from three centuries earlier.",
+   "nudge": "Watch the night during the later action. What still comes, though the world was remade?",
+   "answer": "The mists still come at night, though no longer every night. In the old world they were tied to Preservation, one of the two powers Sazed now holds. The new world kept them, a sign that a god's power lingers in the weather itself.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-seventeen",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0377",
+   "approx": true,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "end"
+   },
+   "subject": "e0150",
+   "kind": "magic",
+   "title": "A metal that powers cannot touch",
+   "hint": "Thieves seem far more interested in one kind of cargo than its ordinary uses would explain.",
+   "nudge": "What are the Vanishers stockpiling, and what happens when someone tries to Push on it?",
+   "answer": "Aluminum cannot be Pushed or Pulled by Allomancy (power from swallowed metals), so aluminum guns and bullets are deadly against its users. It is precious for that reason. A metal that shrugs off magic matters wherever magic is found.",
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0378",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "epilogue"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "epilogue"
+   },
+   "subject": "e0371",
+   "kind": "person",
+   "title": "Death is an old acquaintance",
+   "hint": "After an execution, a stranger out of legend has a delivery to make.",
+   "nudge": "Read the last pages with Marasi. Look closely at the face and at what the figure says about family.",
+   "answer": "Ironeyes, spoken of as Death, is Marsh, Kelsier's brother and a spiked Inquisitor from the first trilogy. He is still alive centuries later and hands Marasi a book for Wax. People from the old story survive as legends, and still act.",
+   "sources": [
+    {
+     "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0379",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "epilogue"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "epilogue"
+   },
+   "subject": "e0372",
+   "kind": "open",
+   "title": "A warning of gold and red",
+   "hint": "A condemned man uses his last breath to make a promise about who is coming.",
+   "nudge": "At the execution, listen to the colours Miles names and what he says those people carry.",
+   "answer": "Before dying, Miles warns that men of gold and red, bearers of the final metal, will come and rule. The book does not say who they are. It hints that powers outside this society, and a metal it does not know, are moving toward it.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Miles_Dagouter",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0380",
+   "approx": true,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "end"
+   },
+   "subject": "e0373",
+   "kind": "shard",
+   "title": "An unfamiliar god named Trell",
+   "hint": "The villain swears by a name that does not belong to any of the usual faiths.",
+   "nudge": "Listen to what Miles says he worships. The name once appeared in a scholar's list of dead religions.",
+   "answer": "Miles calls on Trell, a god from one of the old religions that Sazed studied. It should be long dead, yet someone is following it now. Something is using that name against Harmony's world, and the question of who reaches beyond this book.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0381",
+   "approx": false,
+   "place": "p20",
+   "class": "author",
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w18": "5"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "4"
+   },
+   "subject": "e11",
+   "kind": "person",
+   "title": "A beggar at the wedding",
+   "hint": "Amid the fine clothes at a society celebration, one guest seems dressed for a different sort of evening.",
+   "nudge": "Before the trouble starts, watch who is speaking with the bride and groom.",
+   "answer": "The scruffy man in black talking with the newlyweds is not named, but the author has confirmed he is Hoid, the wanderer who turns up across many worlds. He seems to have friends here too.",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.theoryland.com/intvmain.php?i=632",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0382",
+   "approx": true,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w19": "end"
+   },
+   "at": {
+    "work": "w19",
+    "ch": "end"
+   },
+   "subject": "e0309",
+   "kind": "place",
+   "title": "Wild koloss keep their word",
+   "hint": "The adventurer's faithful companion seems much safer among the captors than his employer is.",
+   "nudge": "Read the footnotes and Jak's worries about his steward. What promise protects one of them?",
+   "answer": "The koloss, huge blue people first made as weapons, live on in the Roughs as clans with rulers and customs. They have vowed not to harm the Terris, the people of the old Keepers. Creatures once seen as mindless now keep agreements.",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0383",
+   "approx": true,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w19": "end"
+   },
+   "at": {
+    "work": "w19",
+    "ch": "end"
+   },
+   "subject": "e0302",
+   "kind": "magic",
+   "title": "Spikes are still in use",
+   "hint": "The treasure at the end of the adventure is not the sort a gentleman hopes for.",
+   "nudge": "Look at what lies in the pool, and what the captors intend to do with it to their guests.",
+   "answer": "The prize is a cache of iron spikes, and the koloss mean to use them on their guests. This is Hemalurgy, the art of moving power or changing people with metal spikes. It did not die with the old empire, and it can still make new koloss.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Survivor's_Treasure",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Jak",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0384",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "6"
+   },
+   "subject": "e0302",
+   "kind": "magic",
+   "title": "The earring is a spike",
+   "hint": "A keepsake turns out to let someone listen as well as be listened to.",
+   "nudge": "When Wax puts his earring in and talks, notice what it is made to do and what can be overheard.",
+   "answer": "The earring is a small Hemalurgic spike (metal that pierces the body to carry power). While Wax wears it, Harmony can speak to him and read his thoughts. The same craft that once let Ruin whisper to people is how this god now reaches his followers.",
+   "sources": [
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0385",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "7"
+   },
+   "subject": "e100",
+   "kind": "shard",
+   "title": "A god with blind spots",
+   "hint": "Someone who should be able to do almost anything asks a mortal for help.",
+   "nudge": "In the carriage, listen to why Harmony cannot simply find the killer himself.",
+   "answer": "Harmony says his hands are tied. A servant who has removed a spike is hidden from him, and holding two opposed powers pulls him toward neutrality. A Shard holder, one who wields a piece of godhood, is limited by it and needs people to act.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0386",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "7"
+   },
+   "subject": "e11",
+   "kind": "person",
+   "title": "A familiar name holds the reins",
+   "hint": "As a carriage sets off, someone wants to ride up top and calls out to the man there.",
+   "nudge": "Who drives Wax in this chapter? Catch the name Wayne uses for the new coachman.",
+   "answer": "Wax's new coachman is called Hoid. That is the name of the wanderer seen on other worlds, here quietly working for the household while its master speaks with a god. When Hoid takes a small job, it is worth asking what he is near.",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0387",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "5"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "5"
+   },
+   "subject": "e0375",
+   "kind": "place",
+   "title": "Keepers' heirs keep to themselves",
+   "hint": "One part of the city runs on its own rules and is wary of visitors with weapons.",
+   "nudge": "Follow Wax to the Village. Who leads the people there, and what were their ancestors known for?",
+   "answer": "The Village is home to Terris people who govern themselves through elders called the Synod. Their ancestors were the Keepers, who stored lost knowledge and religions using Feruchemy (keeping traits in metal). A people who once preserved the world's memory now mostly guard their own way of life.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0388",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "21"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "21"
+   },
+   "subject": "e0376",
+   "kind": "place",
+   "title": "Light returns to the Pits",
+   "hint": "Deep underground, a dropped lamp turns out to matter less than expected.",
+   "nudge": "On the way out of the caves with TenSoon, what glows, and which famous place is this?",
+   "answer": "The caves are the Pits of Hathsin, where Kelsier was once a prisoner and atium was mined. They now glow with fungus, because Harmony did not want anyone to suffer darkness there again. The new god reshaped small details of the world out of memory.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0389",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "21"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "21"
+   },
+   "subject": "e0308",
+   "kind": "person",
+   "title": "A very old guide",
+   "hint": "A four-legged companion talks about a former master as someone he actually knew.",
+   "nudge": "Who leads Wax below the city, and what does he say about the Ascendant Warrior?",
+   "answer": "TenSoon, a kandra (a shapeshifter given life by metal spikes) from the first trilogy, is still alive and remembers Vin as his last and greatest master. Kandra can live for centuries, so some witnesses to the old story can still be asked about it.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0390",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "21"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "21"
+   },
+   "subject": "e0302",
+   "kind": "magic",
+   "title": "New creatures made with spikes",
+   "hint": "Something waiting in the dark does not match any of the known kinds of being.",
+   "nudge": "Look at what attacks Wax and TenSoon underground. How were these things put together?",
+   "answer": "The attackers are new Hemalurgic creations: beings built using metal spikes, unlike the koloss, kandra and Inquisitors of old. The spike art can still be experimented with, and someone who understands it can invent new things, a danger for any world that learns it.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0391",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "epilogue",
+    "w18": "end"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "epilogue"
+   },
+   "subject": "e0373",
+   "kind": "open",
+   "title": "A metal even god cannot name",
+   "hint": "A small item recovered after the chase puzzles someone who should know every kind.",
+   "nudge": "In the closing talk with Marasi, what does MeLaan say about one of the recovered spikes?",
+   "answer": "One spike taken from the killer is made of a metal that even Harmony has never seen. Metals are the basis of magic on this world, so an unknown one suggests a source outside its god's knowledge. Marasi starts looking into the name Trell.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0392",
+   "approx": true,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "end"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "end"
+   },
+   "subject": "e0377",
+   "kind": "place",
+   "title": "The old crew became faiths",
+   "hint": "People in this city invoke certain names the way others invoke saints.",
+   "nudge": "Watch the religious unrest. Who do the worshippers call the Survivor and the Ascendant Warrior?",
+   "answer": "Kelsier is worshipped as the Survivor and Vin as the Ascendant Warrior, alongside faith in Harmony. Within three centuries, people from the first trilogy became scripture, and rival faiths can be stirred into riots. History on these worlds turns into religion.",
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0393",
+   "approx": false,
+   "place": "p20",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "6"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "6"
+   },
+   "subject": "e0308",
+   "kind": "magic",
+   "title": "A shapeshifter with borrowed powers",
+   "hint": "Two friends work out that a skill seen at a crime scene was taken from someone.",
+   "nudge": "Wax shows Wayne the book he was given. What happened to the woman who could move so fast?",
+   "answer": "The killer is a kandra, a shapeshifter, who used a metal spike to take a victim's Feruchemy (the art of storing traits in metal), here stored speed. Kandra were not thought of as wielders of such powers. Spikes can move abilities into very unexpected hands.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0370": [
+   {
+    "w": 3,
+    "any": [
+     "twinborn",
+     "twin born"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "two powers",
+     "both powers",
+     "both arts"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "allomancy",
+     "allomancer",
+     "pushing metal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "feruchemy",
+     "feruchemist",
+     "storing weight"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bloodline",
+     "inherited",
+     "born with"
+    ]
+   }
+  ],
+  "f0371": [
+   {
+    "w": 3,
+    "any": [
+     "harmony"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "sazed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "earring",
+     "ear ring"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "god",
+     "deity",
+     "pray",
+     "prayer"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "path",
+     "pathian"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ruin and preservation",
+     "two shards",
+     "two powers"
+    ]
+   }
+  ],
+  "f0372": [
+   {
+    "w": 3,
+    "any": [
+     "other shards",
+     "other gods"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harmony",
+     "sazed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "keeping watch",
+     "keep an eye",
+     "looking outward",
+     "investigating"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "disaster",
+     "danger",
+     "threat"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "not interfere",
+     "holds back"
+    ]
+   }
+  ],
+  "f0373": [
+   {
+    "w": 3,
+    "any": [
+     "koloss",
+     "koloss blood",
+     "koloss blooded"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "blue",
+     "blue skin",
+     "grey skin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "descendants",
+     "half",
+     "mixed",
+     "ancestry"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "gang",
+     "bandit",
+     "vanisher"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "brute",
+     "big man"
+    ]
+   }
+  ],
+  "f0374": [
+   {
+    "w": 3,
+    "any": [
+     "god beyond",
+     "the beyond"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "higher god",
+     "greater god",
+     "above harmony",
+     "above the gods"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "afterlife",
+     "after death",
+     "dead go"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "wayne"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "faith",
+     "belief"
+    ]
+   }
+  ],
+  "f0375": [
+   {
+    "w": 3,
+    "any": [
+     "compounding",
+     "compounder",
+     "compound"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "gold"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "heal",
+     "healing",
+     "regenerate"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "lord ruler",
+     "immortal"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "burn and store",
+     "both arts",
+     "feruchemy"
+    ]
+   }
+  ],
+  "f0376": [
+   {
+    "w": 3,
+    "any": [
+     "mist",
+     "mists",
+     "mistcloak"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "still come",
+     "still there",
+     "returned",
+     "remain"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "night",
+     "dark"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "preservation",
+     "harmony",
+     "god power"
+    ]
+   }
+  ],
+  "f0377": [
+   {
+    "w": 3,
+    "any": [
+     "aluminum",
+     "aluminium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "immune",
+     "cannot push",
+     "no effect",
+     "blocks"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "allomancy",
+     "allomancer"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "guns",
+     "bullets"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "valuable",
+     "expensive",
+     "stolen"
+    ]
+   }
+  ],
+  "f0378": [
+   {
+    "w": 3,
+    "any": [
+     "marsh"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "ironeyes",
+     "iron eyes",
+     "death"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "inquisitor",
+     "spikes in eyes",
+     "spiked eyes"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "book",
+     "gift"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "kelsier brother",
+     "still alive"
+    ]
+   }
+  ],
+  "f0379": [
+   {
+    "w": 3,
+    "any": [
+     "gold and red",
+     "red and gold"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "final metal",
+     "last metal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "warning",
+     "prophecy",
+     "last words"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "miles",
+     "execution"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "rule you",
+     "invasion"
+    ]
+   }
+  ],
+  "f0380": [
+   {
+    "w": 3,
+    "any": [
+     "trell"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "old religion",
+     "ancient god",
+     "dead religion"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "worship",
+     "god"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "miles"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sazed",
+     "keeper"
+    ]
+   }
+  ],
+  "f0381": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "beggar",
+     "scruffy man",
+     "man in black"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wedding",
+     "reception"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cameo",
+     "worldhopper"
+    ]
+   }
+  ],
+  "f0382": [
+   {
+    "w": 3,
+    "any": [
+     "koloss"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "terris"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "vow",
+     "promise",
+     "oath",
+     "will not harm"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "clan",
+     "tribe",
+     "society"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "handerwym",
+     "steward"
+    ]
+   }
+  ],
+  "f0383": [
+   {
+    "w": 3,
+    "any": [
+     "spike",
+     "spikes"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hemalurgy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "treasure",
+     "survivor treasure"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "make koloss",
+     "become koloss",
+     "transform"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "pool",
+     "pits"
+    ]
+   }
+  ],
+  "f0384": [
+   {
+    "w": 3,
+    "any": [
+     "hemalurgy",
+     "hemalurgic"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "earring",
+     "ear ring"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spike"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "read thoughts",
+     "hear thoughts",
+     "mind",
+     "speak to"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "harmony",
+     "sazed"
+    ]
+   }
+  ],
+  "f0385": [
+   {
+    "w": 3,
+    "any": [
+     "hands tied",
+     "cannot act",
+     "limited",
+     "limits"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "harmony",
+     "sazed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "blind",
+     "cannot see",
+     "hidden from"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "neutral",
+     "balance",
+     "ruin and preservation"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "asks for help",
+     "needs wax"
+    ]
+   }
+  ],
+  "f0386": [
+   {
+    "w": 3,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "coachman",
+     "carriage driver",
+     "driver"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "carriage",
+     "coach"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "wayne"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "new hire",
+     "servant"
+    ]
+   }
+  ],
+  "f0387": [
+   {
+    "w": 3,
+    "any": [
+     "terris",
+     "village"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "synod",
+     "elders"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "keepers",
+     "feruchemists"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "enclave",
+     "own rules",
+     "separate"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "grandmother"
+    ]
+   }
+  ],
+  "f0388": [
+   {
+    "w": 3,
+    "any": [
+     "pits of hathsin",
+     "hathsin",
+     "the pits"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "glowing fungus",
+     "glow",
+     "light"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "kelsier",
+     "atium"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cave",
+     "cavern",
+     "underground"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "darkness"
+    ]
+   }
+  ],
+  "f0389": [
+   {
+    "w": 3,
+    "any": [
+     "tensoon",
+     "ten soon"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "kandra"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "vin",
+     "ascendant warrior"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "centuries",
+     "ancient",
+     "still alive"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dog",
+     "wolfhound",
+     "guide"
+    ]
+   }
+  ],
+  "f0390": [
+   {
+    "w": 3,
+    "any": [
+     "new creatures",
+     "new monsters",
+     "chimera"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hemalurgy",
+     "hemalurgic",
+     "spikes"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ambush",
+     "attack"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cave",
+     "underground"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "experiment",
+     "invented"
+    ]
+   }
+  ],
+  "f0391": [
+   {
+    "w": 3,
+    "any": [
+     "unknown metal",
+     "strange metal",
+     "new metal"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "spike"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harmony never seen",
+     "unknown to harmony"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trell"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "melaan",
+     "marasi"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "another god",
+     "outside"
+    ]
+   }
+  ],
+  "f0392": [
+   {
+    "w": 3,
+    "any": [
+     "survivorism",
+     "survivor",
+     "survivorist"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "ascendant warrior"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "kelsier",
+     "vin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "religion",
+     "worship",
+     "church",
+     "faith"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "riot",
+     "unrest"
+    ]
+   }
+  ],
+  "f0393": [
+   {
+    "w": 3,
+    "any": [
+     "kandra",
+     "bleeder"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "stolen power",
+     "stole ability",
+     "steelrunner"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spike",
+     "hemalurgy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "speed",
+     "fast"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shapeshifter"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0320",
+   "a": "f0377",
+   "b": "f0166",
+   "gate": {
+    "w01": "end",
+    "w07": "5",
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "title": "One plain metal, two magics",
+   "hint": "Two very different worlds pay close attention to the same ordinary-looking material.",
+   "answer": "Aluminum defeats Allomancy on one world and disturbs fabrials (spren-powered devices) on another. The same metal interfering with both suggests a rule that holds across the Cosmere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0321",
+   "a": "f0384",
+   "b": "f0185",
+   "gate": {
+    "w01": "end",
+    "w08": "I-7",
+    "w16": "end",
+    "w14": "end",
+    "w20": "7"
+   },
+   "title": "Spikes that open a mind",
+   "hint": "Something driven into a body changes what can reach, or be seen by, its owner.",
+   "answer": "Wax's earring lets a god into his thoughts; spikes on Roshar give a man a new kind of sight. Piercing the body with the right material touches the spiritual side of a person on both worlds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0322",
+   "a": "f0385",
+   "b": "f0102",
+   "gate": {
+    "w01": "end",
+    "w05": "57",
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   },
+   "title": "Why one writer moves slowly",
+   "hint": "A letter read far away sounds different once you have heard its likely author in person.",
+   "answer": "The same Sazed appears to write across worlds and to ask Wax for help. Holding two opposed Shards pulls toward caution, which affects how much aid he can offer anywhere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0323",
+   "a": "f0391",
+   "b": "f0147",
+   "gate": {
+    "w01": "end",
+    "w06": "97",
+    "w18": "end",
+    "w14": "end",
+    "w16": "end",
+    "w20": "epilogue"
+   },
+   "title": "When a god leaves metal behind",
+   "hint": "An unfamiliar metal in one story brings to mind a weapon in another.",
+   "answer": "Odium's power can take solid form as a metal. That makes an unknown metal a serious clue: it may be the physical trace of a power nobody on that world has identified.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0324",
+   "a": "f0386",
+   "b": "f0027",
+   "gate": {
+    "w01": "I-1",
+    "w03": "32",
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   },
+   "title": "Storyteller, then coachman",
+   "hint": "Two humble jobs in two series are filled under one name.",
+   "answer": "Hoid appears as a storyteller in one city and a coachman in another, on different worlds. He takes ordinary roles that put him next to people who matter.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "40": "f0381",
+  "41": "f0380",
+  "44": "f0386"
+ }
+}

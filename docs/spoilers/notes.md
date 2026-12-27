@@ -119,3 +119,52 @@ Points for the second-agent check, by id.
 - w11 Wandersail: the tale is the one told in The Way of Kings; the island people and their Emperor, and the search for where the Voidbringers came from. No source found for what it mirrors. https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection
 - w12 The Girl Who Looked Up: (a) a forum report that the author said the teller heard it from someone and did not invent it (author class); (b) two endings on Roshar, one where the wall contains rather than protects. https://www.17thshard.com/forums/topic/61819-ob-the-girl-who-looked-up/ and https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/the-girl-who-looked-up-hoids-storybook-collection
 - w13 The Dog and the Dragon: (a) the signs of a dragon given in the tale match the wiki's account of real Cosmere dragons, and another dragon stayed on Hoid's home world (needs a book gate for that); (b) a reread says the chapter touches on non-human Shard holders. https://coppermind.net/wiki/Dragon_(cosmere) and https://tor.com/2022/05/26/rhythm-of-war-reread-chapter-eighty
+
+## Batch m0 (shared Mistborn basics, writer m1)
+- p20 gate is w14 prologue, so every fact placed there (any Mistborn work) must include w14 in its gate at prologue or later. Same for using sections s01-s04, s19 by a Mistborn-only reader (their new first names are gated at w14 prologue).
+- Sections were written as full name lists: a later draft that includes an older copy of s01-s04/s19 would drop the w14 names.
+- Shared subjects: e0300 to e0309. Name gates are deliberately late (end of w14 or w16); before that the app shows the fact title.
+- p20 name Scadrial gated on w22 or w35 (not sure the w23 text says it); y20 on w35 only.
+- w14/w15 chapter lists were set in m0.
+
+## Batch m3 (w18, w19, w20), writer notes for the check
+- Chapter lists: w18 (prologue, 1-20, epilogue) and w20 (prologue, 1-26, epilogue) rest on search excerpts of study-guide / wiki summaries, no publisher contents page. w19 is three "episodes" treated as one position.
+- meta.audiosilo.app recap chapter numbers do not match the books; used only for end-of-work claims.
+- f0381 (tour line 40): sources split between ch 4 and ch 5. "at" ch 4, gate ch 5, class author. If ch 4 is right the gate could move earlier.
+- f0380 (tour line 41): placed at end of work because the tour line says "end"; the name is also mentioned at ch 15.
+- f0384, f0385, f0388, f0389, f0390, f0393, f0387: chapter numbers come from search excerpts of wiki summaries. Confirm each.
+- f0373, f0374, f0375, f0376, f0371: chapter comes from the author's annotation for that chapter; confirm the detail is on page there.
+- f0382, f0383 (w19): single thin sources; f0383 rests on search excerpts only.
+- f0379: Miles's words from a wiki search excerpt.
+- e100 given an extra name entry for w18 ch 3 readers; e0150 one for w18 end.
+
+## Batch m2 (writer, 2026-12-27): points for the second-agent check
+- coppermind (epigraphs, summaries, Gemmel, Malatium, Ire, Alonoe) used only as WebSearch excerpts; most w16 chapter placements rest on them. brandonsanderson.com annotations fetched.
+- w22 chapter list (2,4,3,4,3,9 per part, then epilogue): counts from a search excerpt of a table of contents, total agrees with a fetched recap (audiosilo). No publisher contents page read. w16 has 82 chapters plus epilogue, no prologue (annotations).
+- w22 parts-to-chapter placement of f0344, f0345, f0347, f0348 rests on the tour list plus part-level summaries. Which passage tour lines 53 and 54 mean is my reading.
+- f0343 gate 1-2 comes from a recap that names a chapter range. f0346, f0349, f0351: chapter not sourced, end of work.
+- f0342: end of work; excerpts disagree on the heading chapters. f0339: that ch 71 already credits the god rests on a summary plus a wiki excerpt.
+- f0335: check the context of the ch 39 heading (what was being searched for).
+- f0352 and r0330 rest on wiki excerpts of inferences; f0348 part rests on a recap and a forum thread.
+- e11 has a second name "Hoid " (trailing space) gated at w16 ch 27: merge.mjs skips a repeated name text, and the w01 gate alone would leave a Mistborn-only reader without the name.
+- Subjects of other batches used here (e0300 to e0306) have some names gated at w16 end, later than the chapter facts under them; those entries show unnamed until then. e100 was not reused for f0341 (its names need Stormlight); e0336 is new.
+
+## Batch m4 (w21, w23), writer notes for the check
+- Chapter lists: w21 (prologue, 1-31, epilogue) rests on wiki search excerpts; the infobox excerpt says 31 may include prologue and epilogue, but another excerpt describes a chapter 31. w23 (prologue, 1-74, seven epilogues as "epilogue 1".."epilogue 7") rests on a fetched summary plus excerpts.
+- w21 chapter numbers past 22 in the parapith summary drift by one (two chapters merged); wiki numbering was used (f0419).
+- f0420, f0422, r0410 epilogue naming: f0420/f0422 left at end; r0410 and f0421 rest on manatoast saying "epilogue".
+- f0412 / r0411: the dancer's identity is wiki and forum level. f0411: beggar identification is from a Hoid overview article, not the book text.
+- r0431: Thaidakar = Kelsier is wiki level (search excerpt); the w23 text shows only who leads.
+- First `status` added to f0157, f0142, f0102, f0378, f0379, f0380, f0391 so later statuses could attach (other batches' facts).
+- Added e0373 later name; my Trell subject was merged into it (removed from world.json by hand, as was a redundant e11 name). Do not restore.
+- e100 has no Mistborn-only name before w21 ch 3: w18 facts under it show unnamed to a reader who has not read Stormlight. Owner of those facts should decide.
+- w21 facts gate on w14 (the p20 place requires it).
+
+## Batch m1 (w14, w15), writer notes for the check
+- Annotations on brandonsanderson.com are author commentary: several say more than the book has revealed by that chapter. Check wording against the book-level claim, especially f0308, f0315, f0318, f0320, f0325.
+- f0302: ch 9 and the name of the god rest on a search excerpt of a wiki page; the annotation does not mention it. r0300 (w23) is already written for that fact, so the w23 writer should not repeat it.
+- f0305: chapter 19 from a search excerpt. Tour line 25 tied to it; line 24 to f0302, 28 to f0323, 29 to f0322. Lines 25 and 29 are inferences about which conversation is meant.
+- f0323: tour line says ch 58, the annotation that covers the bead is ch 59: at ch 58 approx, gate 59.
+- f0315: the alloy may first be tried near ch 2; annotation used is ch 5 (approx).
+- f0312: kandra reveal chapter not pinned, gated at end of w14.
+- All w15 facts require w14 end.

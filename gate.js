@@ -36,12 +36,15 @@ export function createGate(data) {
   const nameOf = (state, o) => (o?.names || []).filter(n => met(state, n.gate)).at(-1)?.text ?? null;
   // A star system is known only once its name is; until then its worlds stand alone.
   const systemOf = (state, p) => { const s = systems.get(p.system), name = nameOf(state, s); return name ? { id: s.id, name } : null; };
+  // Books beyond the one it points to: another series, or later in the same one. Earlier books of the same series go without saying.
+  const order = new Map(data.works.map((w, i) => [w.id, i]));
+  const beyond = f => Object.keys(f.gate).filter(w => w !== f.at.work && (works.get(w).series !== works.get(f.at.work).series || order.get(w) > order.get(f.at.work))).sort((a, b) => order.get(a) - order.get(b));
   const spot = at => ({ work: at.work, title: works.get(at.work).title, ch: at.ch });
   const lastGate = gate => { const ids = Object.keys(gate).sort((a, b) => data.works.indexOf(works.get(a)) - data.works.indexOf(works.get(b))); return ids.map(id => spot({ work: id, ch: gate[id] })); };
 
   function glow(state, f) {
     return { id: f.id, x: f.x, y: f.y, hint: f.hint, at: spot(f.at), approx: !!f.approx, cls: f.class,
-      also: Object.keys(f.gate).filter(w => w !== f.at.work).map(w => works.get(w).title) };
+      also: beyond(f).map(w => works.get(w).title) };
   }
   function entry(state, f) {
     const s = subjects.get(f.subject), sec = sections.get(s.section), rec = state.found[f.id];
@@ -81,7 +84,7 @@ export function createGate(data) {
     reread(state, workId) {
       const w = works.get(workId); if (!w || reached(state, workId) < 0) return [];
       return data.facts.filter(f => f.at.work === workId && allowed(state, f)).sort((a, b) => position(w, a.at.ch) - position(w, b.at.ch) || (a.id < b.id ? -1 : 1))
-        .map(f => ({ ...glow(state, f), found: isFound(state, f.id), title: isFound(state, f.id) ? f.title : null, later: Object.keys(f.gate).length > 1 }));
+        .map(f => ({ ...glow(state, f), found: isFound(state, f.id), title: isFound(state, f.id) ? f.title : null, later: beyond(f).length > 0 }));
     },
     // What the typing matcher may see: findable and found facts only.
     matchable(state) {

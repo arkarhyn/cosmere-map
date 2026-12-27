@@ -1,0 +1,2154 @@
+{
+ "works": [
+  {
+   "id": "w16",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w17",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w22",
+   "chapters": [
+    "1-1",
+    "1-2",
+    "2-1",
+    "2-2",
+    "2-3",
+    "2-4",
+    "3-1",
+    "3-2",
+    "3-3",
+    "4-1",
+    "4-2",
+    "4-3",
+    "4-4",
+    "5-1",
+    "5-2",
+    "5-3",
+    "6-1",
+    "6-2",
+    "6-3",
+    "6-4",
+    "6-5",
+    "6-6",
+    "6-7",
+    "6-8",
+    "6-9",
+    "epilogue"
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0331",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "end",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "Nazh"
+    }
+   ]
+  },
+  {
+   "id": "e0332",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "1-2"
+     },
+     "text": "Those who linger"
+    }
+   ]
+  },
+  {
+   "id": "e0333",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "39"
+     },
+     "text": "Adonalsium"
+    }
+   ]
+  },
+  {
+   "id": "e0334",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "71"
+     },
+     "text": "The number sixteen"
+    }
+   ]
+  },
+  {
+   "id": "e0336",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "82"
+     },
+     "text": "Two powers, one holder"
+    }
+   ]
+  },
+  {
+   "id": "e0337",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "3-2",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "The sixteen Shards"
+    }
+   ]
+  },
+  {
+   "id": "e0338",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "5-2",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "The Ire"
+    }
+   ]
+  },
+  {
+   "id": "e0339",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "5-2",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "Threnody"
+    }
+   ]
+  },
+  {
+   "id": "e0340",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "end",
+      "w15": "end",
+      "w16": "end"
+     },
+     "text": "A Connecting orb"
+    }
+   ]
+  },
+  {
+   "id": "e0341",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w22": "end",
+      "w15": "end"
+     },
+     "text": "The side of minds"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0330",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "10"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "10"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0303",
+   "kind": "magic",
+   "title": "A nugget of pure godly power",
+   "hint": "The small words above one early chapter wonder why something precious was left lying at the Well.",
+   "nudge": "Read the heading over chapter ten. It thinks back to a small piece of metal that once saved a life, and asks what it really was.",
+   "answer": "The nugget left at the Well of Ascension, which grants Allomancy (power from swallowed metals) to whoever takes it, is pure Preservation in solid form. It shows that the power of a god can take a physical shape that a person can pick up and swallow.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0331",
+   "gate": {
+    "w14": "end",
+    "w16": "27"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "27"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A beggar worth avoiding",
+   "hint": "Sent to meet two people who sell what they know, someone visits only one of them.",
+   "nudge": "In the besieged city, watch the second contact in the square. What do the visitor's instincts say?",
+   "answer": "Vin goes to meet an informant, a beggar called Hoid, but something about him feels wrong to her and she leaves without speaking. A sharp observer senses that this is no ordinary beggar. Remember the name.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-twenty-seven/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "revisions": [
+    {
+     "id": "r0331",
+     "gate": {
+      "w01": "I-1",
+      "w14": "end",
+      "w16": "27"
+     },
+     "status": "A name shared with another story",
+     "text": "The beggar has the same name as the man that three foreigners were hunting on another world. If it is one person, he moves between worlds, and this brief near meeting is one of his appearances.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+       "via": "search",
+       "names_chapter": true
+      },
+      {
+       "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
+       "via": "search",
+       "names_chapter": true
+      }
+     ]
+    }
+   ],
+   "status": "Seen only in passing"
+  },
+  {
+   "id": "f0332",
+   "gate": {
+    "w14": "end",
+    "w16": "32"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "32"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0300",
+   "kind": "magic",
+   "title": "Metal powers draw from outside",
+   "hint": "A heading asks where the extra strength comes from when a swallowed metal is burned.",
+   "nudge": "Look above the chapter where an emperor attends a ball in a hostile city. It is about gaining something for nothing.",
+   "answer": "Allomancy (burning swallowed metals for powers) gives a person more than they put in. The extra comes from outside, from Preservation itself; the metal only opens the way. Magic here is a god lending its own strength, a useful test for power on any world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0333",
+   "gate": {
+    "w14": "end",
+    "w16": "33"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "33"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0302",
+   "kind": "magic",
+   "title": "Spikes are the other god's art",
+   "hint": "One heading says what a brutal art involving metal spikes really serves, and what it always costs.",
+   "nudge": "Find the note that ties Hemalurgy to one of the two opposed powers. Compare what goes in with what comes out.",
+   "answer": "Hemalurgy (moving abilities between people with metal spikes) belongs to Ruin, the god of destruction. It grants great gifts but always loses something along the way, breaking things smaller. Each way of using power here carries the character of the god behind it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0334",
+   "gate": {
+    "w14": "end",
+    "w16": "34"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "34"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0301",
+   "kind": "magic",
+   "title": "The art that only saves up",
+   "hint": "A heading describes a kind of power where nothing is gained and nothing is lost.",
+   "nudge": "This one concerns the Terris art. Read the words above chapter thirty-four and compare it with its two sister arts.",
+   "answer": "Feruchemy (storing a personal quality in metal to draw out later) is the power of balance: you only get back what you put in. With one art gaining, one losing and one balanced, the three metal arts mirror the two gods and the middle ground between them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0335",
+   "gate": {
+    "w14": "end",
+    "w16": "39"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "39"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0333",
+   "kind": "open",
+   "title": "One name, and no explanation",
+   "hint": "After much searching, the writer of the headings admits to finding only a single word.",
+   "nudge": "Check the heading of chapter thirty-nine. The writer has been digging into where things came from.",
+   "answer": "The writer of the headings has delved and searched and can offer only one name: Adonalsium. Nothing explains who or what it was. It hints at something older and larger behind the two powers of this world, and the name is worth listening for anywhere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-nine/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0336",
+   "gate": {
+    "w14": "end",
+    "w16": "53"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "53"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0305",
+   "kind": "shard",
+   "title": "Two gods struck a bargain",
+   "hint": "The headings speak of an arrangement that neither side could be fully happy with.",
+   "nudge": "Around chapter fifty-three, read about a deal made long ago between two opposites. What did each give up?",
+   "answer": "Preservation and Ruin made a pact: Preservation could not keep things perfect and unchanging, and Ruin could not destroy them completely. Even gods bargain, and a deal between them can set the rules a whole world lives under.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0337",
+   "gate": {
+    "w14": "end",
+    "w16": "55"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "55"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0305",
+   "kind": "shard",
+   "title": "A god spends its own mind",
+   "hint": "A heading explains what it took to shut something away, and which promise was broken doing it.",
+   "nudge": "Read the words above chapter fifty-five. Ask what the jailer paid to build the jail.",
+   "answer": "Preservation gave up most of its own mind to build a prison for Ruin, breaking their bargain to stop it destroying what they had made. A god can be worn down, can cheat another god, and can give away part of itself.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0338",
+   "gate": {
+    "w14": "end",
+    "w16": "60"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "60"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0305",
+   "kind": "shard",
+   "title": "A trace of god in everyone",
+   "hint": "A heading traces what people owe to two makers, and what only one of them added.",
+   "nudge": "Above chapter sixty, look at how mankind was made and what gives people awareness.",
+   "answer": "Both gods had a hand in making mankind, but a trace of Preservation's own soul gives people awareness and honor. A piece of a god lives in ordinary people, which helps explain why some of them can use power at all.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-eight/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0339",
+   "gate": {
+    "w14": "end",
+    "w16": "71"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "71"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0334",
+   "kind": "open",
+   "title": "Exactly sixteen in a hundred",
+   "hint": "Someone keeps a tally of the sick, and the figure comes out far too neat.",
+   "nudge": "Follow the counting of those struck down in the mists, and what the headings and characters make of the number.",
+   "answer": "The share of people struck down by the mists is exactly sixteen in a hundred, matching the sixteen metals. It is a deliberate sign left by Preservation, in a form Ruin could not alter. Sixteen is a number to watch for.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Mistfallen",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0340",
+   "gate": {
+    "w14": "end",
+    "w16": "78"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "78"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0303",
+   "kind": "magic",
+   "title": "The rare metal is a body",
+   "hint": "A heading points out something very strange about where the most precious metal comes from.",
+   "nudge": "Read the note above chapter seventy-eight about what was hidden in the pits, and by whom.",
+   "answer": "Atium, the most prized metal, is wholly Ruin: part of a god's body. Preservation stole that piece and hid it in the Pits of Hathsin to weaken Ruin. A god's power can be solid, mined, traded and spent without anyone knowing what it is.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Hero_of_Ages",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0341",
+   "gate": {
+    "w14": "end",
+    "w16": "82"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "82"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0336",
+   "kind": "shard",
+   "title": "One person holds both powers",
+   "hint": "Near the very end, two forces that have always fought find a single home.",
+   "nudge": "Watch who picks up what is left after the last clash, and what he does with all his stored learning.",
+   "answer": "Sazed takes up the powers of both Preservation and Ruin at once and uses what he stored about many faiths and places to remake the world. Opposite powers of gods can be combined in one holder, who becomes something new.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-eighty-two/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Hero_of_Ages",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0342",
+   "gate": {
+    "w14": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w16",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0307",
+   "kind": "place",
+   "title": "A world moved by hand",
+   "hint": "The headings explain why the sky rains ash, and it started with someone trying to help.",
+   "nudge": "Gather the notes about what the first man at the Well did to get rid of the mists.",
+   "answer": "With the power at the Well, Rashek moved the whole planet closer to its sun to burn off the mists, overshot, then raised the ashmounts to shade and cool it. A god's power in human hands can reshape a planet, mistakes and all.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ascension_of_the_Lord_Ruler",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0343",
+   "gate": {
+    "w14": "end",
+    "w22": "1-2"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "1-2"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0332",
+   "kind": "magic",
+   "title": "Not every soul leaves at once",
+   "hint": "A man who should be gone throws a punch at the one sent to see him off.",
+   "nudge": "Stay with the very first chapters. What are the other newly dead doing, and what is he refusing to do?",
+   "answer": "The dead pass through an in-between place before going on to what lies Beyond. A strong enough will, helped by the power he held in life, lets Kelsier linger there. Death on this world has a waiting room, and it can be gamed.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/secret-history/recap",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0344",
+   "gate": {
+    "w14": "end",
+    "w22": "2-1",
+    "w15": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "2-1"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A traveller crosses the pool",
+   "hint": "A prisoner gets a visitor who arrives by a very odd sort of boat and will not stay to chat.",
+   "nudge": "Early in the second part, watch the newcomer at the Well. What does he take, and which way does he go?",
+   "answer": "Hoid arrives, beats Kelsier in a scuffle, steps into the pool of power, crosses into the living world and takes a bead of metal. Such pools are doorways between the two sides, and some travellers know how to use them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0345",
+   "gate": {
+    "w14": "end",
+    "w22": "3-2",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "3-2"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0337",
+   "kind": "shard",
+   "title": "Sixteen pieces of one god",
+   "hint": "Beside a campfire on a lake, a cautious scholar is pushed into saying more than she meant to.",
+   "nudge": "In the third part, listen to the woman from elsewhere explain what Kelsier's two quarrelling gods really are.",
+   "answer": "Khriss, a scholar from another world, explains that sixteen people killed a god called Adonalsium and each took a piece of its power, a Shard. Preservation and Ruin are two of them, and the rest are elsewhere. This is the frame behind world after world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0346",
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0331",
+   "kind": "person",
+   "title": "The assistant from a shadowed world",
+   "hint": "The scholar does not travel alone, and her companion is particular about his knife.",
+   "nudge": "Watch the man at the campfire who comes back after the others have gone. What does he hand over, and what does he advise?",
+   "answer": "Nazh, who assists the scholar Khriss, comes from Threnody, another world. He gives Kelsier a knife and points him toward help. People from several planets move through the in-between realm, working, studying and keeping their own secrets.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0347",
+   "gate": {
+    "w14": "end",
+    "w22": "5-2",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "5-2"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0338",
+   "kind": "person",
+   "title": "Old outsiders with a plan",
+   "hint": "Far across an ocean that should not be crossable, robed elders discuss a death they are waiting for.",
+   "nudge": "In the fifth part, eavesdrop inside the fortress. Who are these people and what do they hope to become?",
+   "answer": "The Ire are a long-lived group from elsewhere who have built a fortress in the in-between realm. They wait for Preservation to die so one of them can take its power. Outsiders can covet a world's god and prepare to replace it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Alonoe",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "A society waiting to seize power",
+   "revisions": [
+    {
+     "id": "r0330",
+     "gate": {
+      "w14": "end",
+      "w15": "end",
+      "w16": "end",
+      "w22": "end",
+      "w24": "end"
+     },
+     "status": "They come from the world of Elantris",
+     "text": "The Ire are Elantrians, from the world Sel. Their names echo its written symbols and they swear by its god. Its people have reached far beyond their home.",
+     "sources": [
+      {
+       "url": "https://www.coppermind.net/wiki/Alonoe",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0348",
+   "gate": {
+    "w14": "end",
+    "w22": "5-2",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "5-2"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0339",
+   "kind": "place",
+   "title": "Guards fear the wrong kind of ghost",
+   "hint": "Someone on watch glimpses a shape, and a superior insists it cannot have come so far.",
+   "nudge": "As Kelsier sneaks about the fortress, listen to what the guards think he might be.",
+   "answer": "The guards who glimpse Kelsier think he may be a Threnodite, a spirit from the world Threnody, though their leader doubts one could travel that far. Wandering dead from other planets are a known hazard, and each world treats its dead differently.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/52912-secret-history-threnody-spoilerswhats-happening-on-threnody/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0349",
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0340",
+   "kind": "magic",
+   "title": "A device for claiming godhood",
+   "hint": "A thief sets his sights on something its owners will not let out of their reach.",
+   "nudge": "Think about what the elders carry in a satchel on their journey, and why they cannot manage without it.",
+   "answer": "The Ire built an orb that supplies Connection (a spiritual tie) to a power, so someone who lacks it can take that power up. Kelsier steals it and uses it on Preservation. Who may hold a god's power depends on ties that can be engineered.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Ire",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0350",
+   "gate": {
+    "w14": "end",
+    "w22": "6-4",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "6-4"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0305",
+   "kind": "shard",
+   "title": "The power will not destroy",
+   "hint": "A man with sudden vast strength swings at his enemy and finds his new hands will not cooperate.",
+   "nudge": "In the last part, see what Kelsier tries first once he has what he was saving for another.",
+   "answer": "Holding Preservation, Kelsier at once tries to destroy Ruin and cannot, because that power does not destroy. Each of these powers has its own nature, which limits whoever holds it, however clever or angry they are.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0351",
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0341",
+   "kind": "place",
+   "title": "Where wishes of objects linger",
+   "hint": "On a long run west, a traveller pockets something warm that should not fit in a pocket.",
+   "nudge": "During the journey, watch what he does with a hearth he finds in a poor home.",
+   "answer": "In the Cognitive Realm (the side of reality made of how things are thought of), a fire has a spirit that wants to burn again, and Kelsier can rekindle it and carry it. Things have inner selves there that can be persuaded, a rule to remember.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0352",
+   "gate": {
+    "w14": "end",
+    "w17": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w17",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0306",
+   "kind": "shard",
+   "title": "A teacher who knows too much",
+   "hint": "A ragged instructor mutters to himself and somehow knows things nobody told him.",
+   "nudge": "Consider where Kelsier's mentor gets his information, and who on this world whispers to people.",
+   "answer": "Gemmel, who taught Kelsier, knows things about him and about a secret metal that he could hardly have learned on his own. Ruin was steering him. A god can guide events through a damaged person, long before anyone knows it exists.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Gemmel",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Malatium",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0353",
+   "gate": {
+    "w14": "end",
+    "w17": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w17",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0303",
+   "kind": "magic",
+   "title": "The legendary metal has a parent",
+   "hint": "A rumor of one more metal sends a student breaking into a noble's home.",
+   "nudge": "Think about what the sought metal does when it is finally used, and what it is made from.",
+   "answer": "The Eleventh Metal is malatium, an alloy of atium and gold that shows other lives a person might have led. Since atium is Ruin's own substance, the hopeful legend that drives Kelsier rests on a piece of a destructive god.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Malatium",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://mistborn.fandom.com/wiki/Malatium",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0330": [
+   {
+    "w": 3,
+    "any": [
+     "nugget",
+     "bead"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "preservation"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "solid",
+     "physical",
+     "metal form"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "allomancy",
+     "mistborn"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "well",
+     "ascension"
+    ]
+   }
+  ],
+  "f0331": [
+   {
+    "w": 3,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "beggar",
+     "informant"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "instincts",
+     "felt wrong",
+     "uneasy",
+     "avoids",
+     "leaves"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "vin"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "square",
+     "city"
+    ]
+   }
+  ],
+  "f0332": [
+   {
+    "w": 3,
+    "any": [
+     "allomancy",
+     "burning metals"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "preservation"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "outside",
+     "external source",
+     "source of power"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "net gain",
+     "gain",
+     "extra",
+     "more than"
+    ]
+   }
+  ],
+  "f0333": [
+   {
+    "w": 3,
+    "any": [
+     "hemalurgy",
+     "spikes",
+     "spike"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "ruin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "loses",
+     "net loss",
+     "cost",
+     "destroys"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "steals",
+     "stolen",
+     "moves abilities"
+    ]
+   }
+  ],
+  "f0334": [
+   {
+    "w": 3,
+    "any": [
+     "feruchemy",
+     "metalminds"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "balance",
+     "balanced",
+     "neutral"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "store",
+     "stored",
+     "draw later",
+     "save up"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "nothing gained",
+     "nothing lost",
+     "no gain"
+    ]
+   }
+  ],
+  "f0335": [
+   {
+    "w": 3,
+    "any": [
+     "adonalsium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "name",
+     "word"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "older",
+     "origin",
+     "came before",
+     "creator"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mystery",
+     "unknown"
+    ]
+   }
+  ],
+  "f0336": [
+   {
+    "w": 3,
+    "any": [
+     "pact",
+     "bargain",
+     "deal",
+     "agreement"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "preservation"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "ruin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "compromise",
+     "neither",
+     "both gave up"
+    ]
+   }
+  ],
+  "f0337": [
+   {
+    "w": 3,
+    "any": [
+     "prison",
+     "imprisoned",
+     "cage",
+     "trapped"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "mind",
+     "consciousness"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sacrificed",
+     "gave up",
+     "paid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "broke",
+     "betrayed",
+     "cheated"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "preservation"
+    ]
+   }
+  ],
+  "f0338": [
+   {
+    "w": 3,
+    "any": [
+     "soul",
+     "sliver",
+     "piece",
+     "trace"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "people",
+     "mankind",
+     "humans"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "preservation"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "created",
+     "made",
+     "creation"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sentience",
+     "awareness",
+     "honor"
+    ]
+   }
+  ],
+  "f0339": [
+   {
+    "w": 3,
+    "any": [
+     "sixteen",
+     "16"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mists",
+     "mist sickness",
+     "mistfallen"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "percent",
+     "percentage",
+     "share",
+     "tally"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sign",
+     "clue",
+     "message"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "metals"
+    ]
+   }
+  ],
+  "f0340": [
+   {
+    "w": 3,
+    "any": [
+     "atium"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "body",
+     "solid power"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ruin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "pits",
+     "hathsin",
+     "hidden",
+     "stolen"
+    ]
+   }
+  ],
+  "f0341": [
+   {
+    "w": 3,
+    "any": [
+     "sazed"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "both powers",
+     "two powers",
+     "combined",
+     "merged"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "preservation and ruin",
+     "opposites"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "remakes",
+     "rebuilds",
+     "new world"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hero of ages",
+     "god"
+    ]
+   }
+  ],
+  "f0342": [
+   {
+    "w": 3,
+    "any": [
+     "moved the planet",
+     "planet",
+     "orbit"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "sun"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ashmounts",
+     "ash"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "rashek",
+     "lord ruler"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mistake",
+     "overshot"
+    ]
+   }
+  ],
+  "f0343": [
+   {
+    "w": 3,
+    "any": [
+     "dead",
+     "death",
+     "afterlife",
+     "ghost",
+     "spirit"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "beyond",
+     "pass on",
+     "move on"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "refuses",
+     "stays",
+     "lingers",
+     "hold on"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "kelsier"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "punch",
+     "fuzz"
+    ]
+   }
+  ],
+  "f0344": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "drifter",
+     "cephandrius"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "pool",
+     "well",
+     "doorway",
+     "perpendicularity"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "crosses",
+     "travels",
+     "passes through"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "boat",
+     "visitor",
+     "traveller"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bead",
+     "steals",
+     "takes"
+    ]
+   }
+  ],
+  "f0345": [
+   {
+    "w": 3,
+    "any": [
+     "sixteen shards",
+     "shards",
+     "sixteen"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "adonalsium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "killed",
+     "shattered",
+     "split",
+     "broke"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "khriss",
+     "scholar"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "preservation",
+     "ruin"
+    ]
+   }
+  ],
+  "f0346": [
+   {
+    "w": 3,
+    "any": [
+     "nazh"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "threnody",
+     "another world"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "knife",
+     "dagger"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "assistant",
+     "companion"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "khriss"
+    ]
+   }
+  ],
+  "f0347": [
+   {
+    "w": 3,
+    "any": [
+     "ire",
+     "eyree"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "take the power",
+     "ascend",
+     "replace",
+     "steal preservation"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "fortress",
+     "outsiders",
+     "worldhoppers"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "waiting",
+     "plotting",
+     "plan"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "alonoe"
+    ]
+   }
+  ],
+  "f0348": [
+   {
+    "w": 3,
+    "any": [
+     "threnody",
+     "threnodite"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "mistaken",
+     "mistake",
+     "think he is"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shade",
+     "ghost",
+     "spirit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "guards",
+     "sentries"
+    ]
+   }
+  ],
+  "f0349": [
+   {
+    "w": 3,
+    "any": [
+     "orb",
+     "device",
+     "artifact"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "connection"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "steals",
+     "heist",
+     "con"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ascend",
+     "hold the power",
+     "godhood"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ire"
+    ]
+   }
+  ],
+  "f0350": [
+   {
+    "w": 3,
+    "any": [
+     "cannot destroy",
+     "will not destroy",
+     "limited",
+     "nature"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "preservation"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "kelsier"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "holds",
+     "takes up",
+     "vessel"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ruin"
+    ]
+   }
+  ],
+  "f0351": [
+   {
+    "w": 3,
+    "any": [
+     "fire",
+     "flame"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "cognitive realm",
+     "cognitive"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spirit",
+     "soul"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wants to burn",
+     "persuade",
+     "will"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "pocket",
+     "carry"
+    ]
+   }
+  ],
+  "f0352": [
+   {
+    "w": 3,
+    "any": [
+     "gemmel",
+     "mentor",
+     "teacher"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "ruin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "voices",
+     "talks to himself",
+     "mad",
+     "crazy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "manipulated",
+     "steered",
+     "influenced"
+    ]
+   }
+  ],
+  "f0353": [
+   {
+    "w": 3,
+    "any": [
+     "eleventh metal",
+     "malatium"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "atium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "alloy",
+     "gold"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "legend",
+     "rumor"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "past",
+     "vision"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0310",
+   "a": "f0335",
+   "b": "f0010",
+   "gate": {
+    "w01": "54",
+    "w14": "end",
+    "w16": "39"
+   },
+   "title": "The same old word twice",
+   "hint": "A question asked in one book, a lone answer in another.",
+   "answer": "The word a jester asks about on one world is the only name a searching writer on another can find. Both worlds seem to share something older than their own gods.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-nine/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/the-way-of-kings-reread-chapters-53-and-54/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0311",
+   "a": "f0339",
+   "b": "f0005",
+   "gate": {
+    "w01": "11",
+    "w14": "end",
+    "w16": "71"
+   },
+   "title": "Sixteen keeps turning up",
+   "hint": "Two careful counts in two very different places.",
+   "answer": "A dying voice on one world speaks of sixteen rulers, and on another the sick are exactly sixteen in a hundred. The number seems built into things that reach beyond either world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Mistfallen",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://tor.com/2013/05/16/the-way-of-kings-reread-chapter-11",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0312",
+   "a": "f0340",
+   "b": "f0147",
+   "gate": {
+    "w01": "end",
+    "w06": "97",
+    "w14": "end",
+    "w16": "78"
+   },
+   "title": "Metal made of a god",
+   "hint": "A rare treasure and a strange weapon may be kin.",
+   "answer": "Atium is part of Ruin's body, and raysium is Odium's power made solid. On both worlds a god can leave physical metal behind, with its own special uses.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Hero_of_Ages",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-seven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0313",
+   "a": "f0346",
+   "b": "f0255",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end"
+   },
+   "title": "The note writer in person",
+   "hint": "A signature you have seen belongs to someone who speaks.",
+   "answer": "The man at the campfire is the same Nazh who signed notes on drawings in Roshar's story. He and the scholar he works for gather knowledge on world after world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Interior_art",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://tor.com/2020/05/07/the-art-of-the-cosmere-an-interview-with-isaac-stewart",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0314",
+   "a": "f0351",
+   "b": "f0007",
+   "gate": {
+    "w01": "45",
+    "w14": "end",
+    "w15": "end",
+    "w22": "end"
+   },
+   "title": "The other side of two worlds",
+   "hint": "A sea of beads and a pocketed fire share a rule.",
+   "answer": "Both travellers have slipped into the side of reality shaped by minds, where objects have inner selves that can be asked or nudged. It lies alongside more than one world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/the-way-of-kings-reread-chapter-45/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_1",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "32": "f0330",
+  "33": "f0331",
+  "34": "f0332",
+  "35": "f0335",
+  "36": "f0336",
+  "37": "f0339",
+  "51": "f0344",
+  "52": "f0345",
+  "53": "f0348",
+  "54": "f0347"
+ },
+ "addNames": {
+  "e11": [
+   {
+    "gate": {
+     "w14": "end",
+     "w16": "27"
+    },
+    "text": "Hoid "
+   }
+  ]
+ }
+}

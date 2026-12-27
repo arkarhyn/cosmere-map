@@ -1549,7 +1549,38 @@
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/6214063-nathan/e7e1178e-d99d-4030-90c0-9d2a818f5cb8"
-  }
+  },
+  "revisions": [
+   {
+    "id": "r0430",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w01": "end",
+     "w06": "115",
+     "w23": "40"
+    },
+    "status": "Also in use on Scadrial",
+    "text": "The Ghostbloods on Scadrial also speak with their leader through a companion being of this kind. The same beings carry messages on more than one world.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Ghostbloods",
+      "via": "search",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "f0142",
@@ -1589,7 +1620,36 @@
    "claim": true,
    "gate": true,
    "url": "https://www.wikiwand.com/en/articles/Rhythm_of_War"
-  }
+  },
+  "status": "Trying to move power off world",
+  "revisions": [
+   {
+    "id": "r0432",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w01": "end",
+     "w06": "end",
+     "w24": "end",
+     "w26": "end",
+     "w23": "54"
+    },
+    "status": "Another world's power already travels",
+    "text": "On Scadrial, Ghostblood agents carry jars of liquid Investiture, including purified Dor from the world of Elantris. Moving power between worlds can be done for at least some kinds.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "f0143",
@@ -2113,7 +2173,39 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Talk:Kelsier"
-  }
+  },
+  "status": "A hidden leader",
+  "revisions": [
+   {
+    "id": "r0431",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w01": "end",
+     "w06": "115",
+     "w23": "40"
+    },
+    "status": "The master is Kelsier",
+    "text": "Kelsier, the Survivor, leads the Ghostbloods on Scadrial. That makes Kelsier the master called Thaidakar: a man from another world, who died long ago, directs agents on Roshar.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Ghostbloods",
+      "via": "search",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "f0165",
@@ -3453,7 +3545,34 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Letters"
-  }
+  },
+  "status": "Writing about other worlds",
+  "revisions": [
+   {
+    "id": "r0433",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w01": "end",
+     "w05": "57",
+     "w23": "26"
+    },
+    "status": "Struggling under two powers",
+    "text": "On Scadrial, Harmony is blinded by another Shard and may be growing weaker as Ruin and Preservation pull apart. The friend who writes letters has troubles at home.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "f0103",
@@ -5202,5 +5321,3835 @@
    "gate": true,
    "url": "https://coppermind.net/wiki/Nazrilof"
   }
+ },
+ {
+  "id": "f0370",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "prologue"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "prologue"
+  },
+  "subject": "e0374",
+  "kind": "magic",
+  "title": "Two arts in one person",
+  "hint": "In the opening gunfight out on the frontier, the lawman has more than one trick.",
+  "nudge": "Follow Wax in the prologue. He pushes on metal, but what else is he doing to himself?",
+  "answer": "Wax is Twinborn: born with one power of Allomancy (burning swallowed metals) and one of Feruchemy (storing a trait in worn metal). Three centuries on, the two arts meet in ordinary people, showing that inherited magic mixes and changes as bloodlines do.",
+  "sources": [
+   {
+    "url": "https://recaptains.co.uk/2017/11/the-alloy-of-law-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2108,
+  "y": 818
+ },
+ {
+  "id": "f0371",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "3"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "3"
+  },
+  "subject": "e100",
+  "kind": "shard",
+  "title": "A scholar now worshipped as god",
+  "hint": "A small piece of jewellery carries more meaning than fashion for its owner.",
+  "nudge": "Look at what Wax wears in his ear, and which faith it belongs to. Who does that faith pray to?",
+  "answer": "Wax's earring marks him as a follower of the Path. Its god, Harmony, is Sazed, the scholar from the first trilogy, who now holds two Shards (pieces of godhood), Ruin and Preservation. A character from an earlier story is now a power watching the whole world.",
+  "status": "Watches over his world",
+  "revisions": [
+   {
+    "id": "r0370",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w18": "end"
+    },
+    "status": "Speaks directly to a believer",
+    "text": "Near the end, Harmony speaks to Wax. The god does not take sides for him by force, but is willing to help, and can reach a mind that has opened itself through the earring.",
+    "sources": [
+     {
+      "url": "https://www.theoryland.com/intvmain.php?i=708",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://marloyonocruz.com/2026/11/18/book-notes-the-alloy-of-law-by-brandon-sanderson/",
+      "via": "fetched",
+      "names_chapter": false
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2512,
+  "y": 389
+ },
+ {
+  "id": "f0372",
+  "approx": false,
+  "place": "p20",
+  "class": "author",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "3"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "3"
+  },
+  "subject": "e100",
+  "kind": "shard",
+  "title": "A god looking beyond his world",
+  "hint": "The one watching over this world may have his eyes on something farther off.",
+  "nudge": "The author wrote notes on the early chapters. What is this world's god said to be busy with?",
+  "answer": "The author says Harmony is working hard to learn what the other Shards (pieces of godhood held elsewhere) are doing, to keep another disaster from his world. He also avoids interfering much. So the god of this series has a wider game to play.",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2493,
+  "y": 978
+ },
+ {
+  "id": "f0373",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "5"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "5"
+  },
+  "subject": "e0309",
+  "kind": "place",
+  "title": "Koloss blood in ordinary people",
+  "hint": "One of the armed intruders at a celebration looks oddly built and oddly coloured.",
+  "nudge": "Study the gang during the attack on the wedding dinner. What ancestry does one of them seem to have?",
+  "answer": "Some people are koloss-blooded: partly descended from koloss, the huge blue brutes of the first trilogy, which were made from humans with metal spikes. Their line now runs through ordinary society. A people created as weapons can end up with children and a place in the world.",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-five",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2117,
+  "y": 525
+ },
+ {
+  "id": "f0374",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "10"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "10"
+  },
+  "subject": "e0370",
+  "kind": "open",
+  "title": "A God above the god",
+  "hint": "Someone who knows the local religions speaks of something that none of them quite covers.",
+  "nudge": "In a Wayne chapter about an old guilt, listen for where he thinks the dead go and who is there.",
+  "answer": "Wayne speaks of a God Beyond: a greater god of everything, above Harmony and the other powers people can name. It leaves open a big Cosmere question, whether anything stands behind the Shards (the pieces of godhood) and what lies past death.",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-ten",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2699,
+  "y": 615
+ },
+ {
+  "id": "f0375",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "15"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "15"
+  },
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "Feeding one art with another",
+  "hint": "A man takes wounds that should end him, and keeps arguing as if nothing happened.",
+  "nudge": "Think about which metal Miles uses twice over. Which ancient ruler healed the same way?",
+  "answer": "Miles can burn gold and store health in gold. Burning his own charged metal multiplies what was stored, called compounding, so he heals almost any wound. The Lord Ruler's seeming immortality worked this way. Two magic arts can feed each other far past their normal limits.",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-eleven",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2203,
+  "y": 933
+ },
+ {
+  "id": "f0376",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "17"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "17"
+  },
+  "subject": "e0304",
+  "kind": "magic",
+  "title": "The mists never left",
+  "hint": "The weather after dark would feel familiar to someone from three centuries earlier.",
+  "nudge": "Watch the night during the later action. What still comes, though the world was remade?",
+  "answer": "The mists still come at night, though no longer every night. In the old world they were tied to Preservation, one of the two powers Sazed now holds. The new world kept them, a sign that a god's power lingers in the weather itself.",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-seventeen",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2364,
+  "y": 366
+ },
+ {
+  "id": "f0377",
+  "approx": true,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "end"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "end"
+  },
+  "subject": "e0150",
+  "kind": "magic",
+  "title": "A metal that powers cannot touch",
+  "hint": "Thieves seem far more interested in one kind of cargo than its ordinary uses would explain.",
+  "nudge": "What are the Vanishers stockpiling, and what happens when someone tries to Push on it?",
+  "answer": "Aluminum cannot be Pushed or Pulled by Allomancy (power from swallowed metals), so aluminum guns and bullets are deadly against its users. It is precious for that reason. A metal that shrugs off magic matters wherever magic is found.",
+  "sources": [
+   {
+    "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2619,
+  "y": 897
+ },
+ {
+  "id": "f0378",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "epilogue"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "epilogue"
+  },
+  "subject": "e0371",
+  "kind": "person",
+  "title": "Death is an old acquaintance",
+  "hint": "After an execution, a stranger out of legend has a delivery to make.",
+  "nudge": "Read the last pages with Marasi. Look closely at the face and at what the figure says about family.",
+  "answer": "Ironeyes, spoken of as Death, is Marsh, Kelsier's brother and a spiked Inquisitor from the first trilogy. He is still alive centuries later and hands Marasi a book for Wax. People from the old story survive as legends, and still act.",
+  "sources": [
+   {
+    "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2076,
+  "y": 669,
+  "status": "Still alive centuries later",
+  "revisions": [
+   {
+    "id": "r0437",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w18": "epilogue",
+     "w23": "28"
+    },
+    "status": "Running out of what sustains him",
+    "text": "Marsh is now visibly failing: without atium, the rare metal that has kept him alive for centuries, he will wither and die.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f0379",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "epilogue"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "epilogue"
+  },
+  "subject": "e0372",
+  "kind": "open",
+  "title": "A warning of gold and red",
+  "hint": "A condemned man uses his last breath to make a promise about who is coming.",
+  "nudge": "At the execution, listen to the colours Miles names and what he says those people carry.",
+  "answer": "Before dying, Miles warns that men of gold and red, bearers of the final metal, will come and rule. The book does not say who they are. It hints that powers outside this society, and a metal it does not know, are moving toward it.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Miles_Dagouter",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2634,
+  "y": 480,
+  "status": "A threat not yet seen",
+  "revisions": [
+   {
+    "id": "r0434",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w18": "epilogue",
+     "w23": "40"
+    },
+    "status": "Autonomy's invading army",
+    "text": "The men of red and gold are an army that Autonomy, a Shard (a piece of godhood) from beyond Scadrial, means to send if its other plan fails.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f0380",
+  "approx": true,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w18": "end"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "end"
+  },
+  "subject": "e0373",
+  "kind": "shard",
+  "title": "An unfamiliar god named Trell",
+  "hint": "The villain swears by a name that does not belong to any of the usual faiths.",
+  "nudge": "Listen to what Miles says he worships. The name once appeared in a scholar's list of dead religions.",
+  "answer": "Miles calls on Trell, a god from one of the old religions that Sazed studied. It should be long dead, yet someone is following it now. Something is using that name against Harmony's world, and the question of who reaches beyond this book.",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2336,
+  "y": 990,
+  "status": "A forgotten god, followed again",
+  "revisions": [
+   {
+    "id": "r0435",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w18": "end",
+     "w23": "19"
+    },
+    "status": "Trell is another Shard",
+    "text": "Harmony says Trell is Autonomy, another Shard of Adonalsium (a piece of the original god), acting on Scadrial through a chosen avatar.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f0381",
+  "approx": false,
+  "place": "p20",
+  "class": "author",
+  "gate": {
+   "w01": "I-1",
+   "w14": "end",
+   "w16": "end",
+   "w18": "5"
+  },
+  "at": {
+   "work": "w18",
+   "ch": "4"
+  },
+  "subject": "e11",
+  "kind": "person",
+  "title": "A beggar at the wedding",
+  "hint": "Amid the fine clothes at a society celebration, one guest seems dressed for a different sort of evening.",
+  "nudge": "Before the trouble starts, watch who is speaking with the bride and groom.",
+  "answer": "The scruffy man in black talking with the newlyweds is not named, but the author has confirmed he is Hoid, the wanderer who turns up across many worlds. He seems to have friends here too.",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.theoryland.com/intvmain.php?i=632",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2227,
+  "y": 411
+ },
+ {
+  "id": "f0382",
+  "approx": true,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w19": "end"
+  },
+  "at": {
+   "work": "w19",
+   "ch": "end"
+  },
+  "subject": "e0309",
+  "kind": "place",
+  "title": "Wild koloss keep their word",
+  "hint": "The adventurer's faithful companion seems much safer among the captors than his employer is.",
+  "nudge": "Read the footnotes and Jak's worries about his steward. What promise protects one of them?",
+  "answer": "The koloss, huge blue people first made as weapons, live on in the Roughs as clans with rulers and customs. They have vowed not to harm the Terris, the people of the old Keepers. Creatures once seen as mindless now keep agreements.",
+  "sources": [
+   {
+    "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2692,
+  "y": 772
+ },
+ {
+  "id": "f0383",
+  "approx": true,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w19": "end"
+  },
+  "at": {
+   "work": "w19",
+   "ch": "end"
+  },
+  "subject": "e0302",
+  "kind": "magic",
+  "title": "Spikes are still in use",
+  "hint": "The treasure at the end of the adventure is not the sort a gentleman hopes for.",
+  "nudge": "Look at what lies in the pool, and what the captors intend to do with it to their guests.",
+  "answer": "The prize is a cache of iron spikes, and the koloss mean to use them on their guests. This is Hemalurgy, the art of moving power or changing people with metal spikes. It did not die with the old empire, and it can still make new koloss.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Survivor's_Treasure",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Jak",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 2576,
+  "y": 553
+ },
+ {
+  "id": "f0384",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "7"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "6"
+  },
+  "subject": "e0302",
+  "kind": "magic",
+  "title": "The earring is a spike",
+  "hint": "A keepsake turns out to let someone listen as well as be listened to.",
+  "nudge": "When Wax puts his earring in and talks, notice what it is made to do and what can be overheard.",
+  "answer": "The earring is a small Hemalurgic spike (metal that pierces the body to carry power). While Wax wears it, Harmony can speak to him and read his thoughts. The same craft that once let Ruin whisper to people is how this god now reaches his followers.",
+  "sources": [
+   {
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2337,
+  "y": 898
+ },
+ {
+  "id": "f0385",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "7"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "7"
+  },
+  "subject": "e100",
+  "kind": "shard",
+  "title": "A god with blind spots",
+  "hint": "Someone who should be able to do almost anything asks a mortal for help.",
+  "nudge": "In the carriage, listen to why Harmony cannot simply find the killer himself.",
+  "answer": "Harmony says his hands are tied. A servant who has removed a spike is hidden from him, and holding two opposed powers pulls him toward neutrality. A Shard holder, one who wields a piece of godhood, is limited by it and needs people to act.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2169,
+  "y": 641
+ },
+ {
+  "id": "f0386",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w01": "I-1",
+   "w14": "end",
+   "w16": "end",
+   "w20": "7"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "7"
+  },
+  "subject": "e11",
+  "kind": "person",
+  "title": "A familiar name holds the reins",
+  "hint": "As a carriage sets off, someone wants to ride up top and calls out to the man there.",
+  "nudge": "Who drives Wax in this chapter? Catch the name Wayne uses for the new coachman.",
+  "answer": "Wax's new coachman is called Hoid. That is the name of the wanderer seen on other worlds, here quietly working for the household while its master speaks with a god. When Hoid takes a small job, it is worth asking what he is near.",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2291,
+  "y": 479
+ },
+ {
+  "id": "f0387",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "5"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "5"
+  },
+  "subject": "e0375",
+  "kind": "place",
+  "title": "Keepers' heirs keep to themselves",
+  "hint": "One part of the city runs on its own rules and is wary of visitors with weapons.",
+  "nudge": "Follow Wax to the Village. Who leads the people there, and what were their ancestors known for?",
+  "answer": "The Village is home to Terris people who govern themselves through elders called the Synod. Their ancestors were the Keepers, who stored lost knowledge and religions using Feruchemy (keeping traits in metal). A people who once preserved the world's memory now mostly guard their own way of life.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2180,
+  "y": 759
+ },
+ {
+  "id": "f0388",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "21"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "21"
+  },
+  "subject": "e0376",
+  "kind": "place",
+  "title": "Light returns to the Pits",
+  "hint": "Deep underground, a dropped lamp turns out to matter less than expected.",
+  "nudge": "On the way out of the caves with TenSoon, what glows, and which famous place is this?",
+  "answer": "The caves are the Pits of Hathsin, where Kelsier was once a prisoner and atium was mined. They now glow with fungus, because Harmony did not want anyone to suffer darkness there again. The new god reshaped small details of the world out of memory.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2497,
+  "y": 481
+ },
+ {
+  "id": "f0389",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "21"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "21"
+  },
+  "subject": "e0308",
+  "kind": "person",
+  "title": "A very old guide",
+  "hint": "A four-legged companion talks about a former master as someone he actually knew.",
+  "nudge": "Who leads Wax below the city, and what does he say about the Ascendant Warrior?",
+  "answer": "TenSoon, a kandra (a shapeshifter given life by metal spikes) from the first trilogy, is still alive and remembers Vin as his last and greatest master. Kandra can live for centuries, so some witnesses to the old story can still be asked about it.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2443,
+  "y": 899
+ },
+ {
+  "id": "f0390",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "21"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "21"
+  },
+  "subject": "e0302",
+  "kind": "magic",
+  "title": "New creatures made with spikes",
+  "hint": "Something waiting in the dark does not match any of the known kinds of being.",
+  "nudge": "Look at what attacks Wax and TenSoon underground. How were these things put together?",
+  "answer": "The attackers are new Hemalurgic creations: beings built using metal spikes, unlike the koloss, kandra and Inquisitors of old. The spike art can still be experimented with, and someone who understands it can invent new things, a danger for any world that learns it.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2243,
+  "y": 850
+ },
+ {
+  "id": "f0391",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "epilogue",
+   "w18": "end"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "epilogue"
+  },
+  "subject": "e0373",
+  "kind": "open",
+  "title": "A metal even god cannot name",
+  "hint": "A small item recovered after the chase puzzles someone who should know every kind.",
+  "nudge": "In the closing talk with Marasi, what does MeLaan say about one of the recovered spikes?",
+  "answer": "One spike taken from the killer is made of a metal that even Harmony has never seen. Metals are the basis of magic on this world, so an unknown one suggests a source outside its god's knowledge. Marasi starts looking into the name Trell.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2615,
+  "y": 658,
+  "status": "A metal nobody can name",
+  "revisions": [
+   {
+    "id": "r0436",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w18": "end",
+     "w20": "epilogue",
+     "w23": "13"
+    },
+    "status": "Identified as a god's metal",
+    "text": "Tests show the unknown metal, trellium, is a God Metal: a Shard's power in solid form, from a god foreign to Scadrial.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f0392",
+  "approx": true,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "end"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "end"
+  },
+  "subject": "e0377",
+  "kind": "place",
+  "title": "The old crew became faiths",
+  "hint": "People in this city invoke certain names the way others invoke saints.",
+  "nudge": "Watch the religious unrest. Who do the worshippers call the Survivor and the Ascendant Warrior?",
+  "answer": "Kelsier is worshipped as the Survivor and Vin as the Ascendant Warrior, alongside faith in Harmony. Within three centuries, people from the first trilogy became scripture, and rival faiths can be stirred into riots. History on these worlds turns into religion.",
+  "sources": [
+   {
+    "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2214,
+  "y": 541
+ },
+ {
+  "id": "f0393",
+  "approx": false,
+  "place": "p20",
+  "class": "book",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w20": "6"
+  },
+  "at": {
+   "work": "w20",
+   "ch": "6"
+  },
+  "subject": "e0308",
+  "kind": "magic",
+  "title": "A shapeshifter with borrowed powers",
+  "hint": "Two friends work out that a skill seen at a crime scene was taken from someone.",
+  "nudge": "Wax shows Wayne the book he was given. What happened to the woman who could move so fast?",
+  "answer": "The killer is a kandra, a shapeshifter, who used a metal spike to take a victim's Feruchemy (the art of storing traits in metal), here stored speed. Kandra were not thought of as wielders of such powers. Spikes can move abilities into very unexpected hands.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2397,
+  "y": 455
+ },
+ {
+  "id": "f0330",
+  "gate": {
+   "w14": "end",
+   "w15": "end",
+   "w16": "10"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "10"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0303",
+  "kind": "magic",
+  "title": "A nugget of pure godly power",
+  "hint": "The small words above one early chapter wonder why something precious was left lying at the Well.",
+  "nudge": "Read the heading over chapter ten. It thinks back to a small piece of metal that once saved a life, and asks what it really was.",
+  "answer": "The nugget left at the Well of Ascension, which grants Allomancy (power from swallowed metals) to whoever takes it, is pure Preservation in solid form. It shows that the power of a god can take a physical shape that a person can pick up and swallow.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2586,
+  "y": 793
+ },
+ {
+  "id": "f0331",
+  "gate": {
+   "w14": "end",
+   "w16": "27"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "27"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e11",
+  "kind": "person",
+  "title": "A beggar worth avoiding",
+  "hint": "Sent to meet two people who sell what they know, someone visits only one of them.",
+  "nudge": "In the besieged city, watch the second contact in the square. What do the visitor's instincts say?",
+  "answer": "Vin goes to meet an informant, a beggar called Hoid, but something about him feels wrong to her and she leaves without speaking. A sharp observer senses that this is no ordinary beggar. Remember the name.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-twenty-seven/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "revisions": [
+   {
+    "id": "r0331",
+    "gate": {
+     "w01": "I-1",
+     "w14": "end",
+     "w16": "27"
+    },
+    "status": "A name shared with another story",
+    "text": "The beggar has the same name as the man that three foreigners were hunting on another world. If it is one person, he moves between worlds, and this brief near meeting is one of his appearances.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
+      "via": "search",
+      "names_chapter": true
+     }
+    ]
+   }
+  ],
+  "status": "Seen only in passing",
+  "x": 2259,
+  "y": 707
+ },
+ {
+  "id": "f0332",
+  "gate": {
+   "w14": "end",
+   "w16": "32"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "32"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0300",
+  "kind": "magic",
+  "title": "Metal powers draw from outside",
+  "hint": "A heading asks where the extra strength comes from when a swallowed metal is burned.",
+  "nudge": "Look above the chapter where an emperor attends a ball in a hostile city. It is about gaining something for nothing.",
+  "answer": "Allomancy (burning swallowed metals for powers) gives a person more than they put in. The extra comes from outside, from Preservation itself; the metal only opens the way. Magic here is a god lending its own strength, a useful test for power on any world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2529,
+  "y": 857
+ },
+ {
+  "id": "f0333",
+  "gate": {
+   "w14": "end",
+   "w16": "33"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "33"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0302",
+  "kind": "magic",
+  "title": "Spikes are the other god's art",
+  "hint": "One heading says what a brutal art involving metal spikes really serves, and what it always costs.",
+  "nudge": "Find the note that ties Hemalurgy to one of the two opposed powers. Compare what goes in with what comes out.",
+  "answer": "Hemalurgy (moving abilities between people with metal spikes) belongs to Ruin, the god of destruction. It grants great gifts but always loses something along the way, breaking things smaller. Each way of using power here carries the character of the god behind it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2474,
+  "y": 574
+ },
+ {
+  "id": "f0334",
+  "gate": {
+   "w14": "end",
+   "w16": "34"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "34"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "The art that only saves up",
+  "hint": "A heading describes a kind of power where nothing is gained and nothing is lost.",
+  "nudge": "This one concerns the Terris art. Read the words above chapter thirty-four and compare it with its two sister arts.",
+  "answer": "Feruchemy (storing a personal quality in metal to draw out later) is the power of balance: you only get back what you put in. With one art gaining, one losing and one balanced, the three metal arts mirror the two gods and the middle ground between them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2399,
+  "y": 815
+ },
+ {
+  "id": "f0335",
+  "gate": {
+   "w14": "end",
+   "w16": "39"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "39"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0333",
+  "kind": "open",
+  "title": "One name, and no explanation",
+  "hint": "After much searching, the writer of the headings admits to finding only a single word.",
+  "nudge": "Check the heading of chapter thirty-nine. The writer has been digging into where things came from.",
+  "answer": "The writer of the headings has delved and searched and can offer only one name: Adonalsium. Nothing explains who or what it was. It hints at something older and larger behind the two powers of this world, and the name is worth listening for anywhere.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-nine/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2706,
+  "y": 694
+ },
+ {
+  "id": "f0336",
+  "gate": {
+   "w14": "end",
+   "w16": "53"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "53"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0305",
+  "kind": "shard",
+  "title": "Two gods struck a bargain",
+  "hint": "The headings speak of an arrangement that neither side could be fully happy with.",
+  "nudge": "Around chapter fifty-three, read about a deal made long ago between two opposites. What did each give up?",
+  "answer": "Preservation and Ruin made a pact: Preservation could not keep things perfect and unchanging, and Ruin could not destroy them completely. Even gods bargain, and a deal between them can set the rules a whole world lives under.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2297,
+  "y": 583
+ },
+ {
+  "id": "f0337",
+  "gate": {
+   "w14": "end",
+   "w16": "55"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "55"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0305",
+  "kind": "shard",
+  "title": "A god spends its own mind",
+  "hint": "A heading explains what it took to shut something away, and which promise was broken doing it.",
+  "nudge": "Read the words above chapter fifty-five. Ask what the jailer paid to build the jail.",
+  "answer": "Preservation gave up most of its own mind to build a prison for Ruin, breaking their bargain to stop it destroying what they had made. A god can be worn down, can cheat another god, and can give away part of itself.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2526,
+  "y": 691
+ },
+ {
+  "id": "f0338",
+  "gate": {
+   "w14": "end",
+   "w16": "60"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "60"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0305",
+  "kind": "shard",
+  "title": "A trace of god in everyone",
+  "hint": "A heading traces what people owe to two makers, and what only one of them added.",
+  "nudge": "Above chapter sixty, look at how mankind was made and what gives people awareness.",
+  "answer": "Both gods had a hand in making mankind, but a trace of Preservation's own soul gives people awareness and honor. A piece of a god lives in ordinary people, which helps explain why some of them can use power at all.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-eight/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2303,
+  "y": 782
+ },
+ {
+  "id": "f0339",
+  "gate": {
+   "w14": "end",
+   "w16": "71"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "71"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0334",
+  "kind": "open",
+  "title": "Exactly sixteen in a hundred",
+  "hint": "Someone keeps a tally of the sick, and the figure comes out far too neat.",
+  "nudge": "Follow the counting of those struck down in the mists, and what the headings and characters make of the number.",
+  "answer": "The share of people struck down by the mists is exactly sixteen in a hundred, matching the sixteen metals. It is a deliberate sign left by Preservation, in a form Ruin could not alter. Sixteen is a number to watch for.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Mistfallen",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 2706,
+  "y": 935
+ },
+ {
+  "id": "f0340",
+  "gate": {
+   "w14": "end",
+   "w16": "78"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "78"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0303",
+  "kind": "magic",
+  "title": "The rare metal is a body",
+  "hint": "A heading points out something very strange about where the most precious metal comes from.",
+  "nudge": "Read the note above chapter seventy-eight about what was hidden in the pits, and by whom.",
+  "answer": "Atium, the most prized metal, is wholly Ruin: part of a god's body. Preservation stole that piece and hid it in the Pits of Hathsin to weaken Ruin. A god's power can be solid, mined, traded and spent without anyone knowing what it is.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Hero_of_Ages",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2488,
+  "y": 774
+ },
+ {
+  "id": "f0341",
+  "gate": {
+   "w14": "end",
+   "w16": "82"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "82"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0336",
+  "kind": "shard",
+  "title": "One person holds both powers",
+  "hint": "Near the very end, two forces that have always fought find a single home.",
+  "nudge": "Watch who picks up what is left after the last clash, and what he does with all his stored learning.",
+  "answer": "Sazed takes up the powers of both Preservation and Ruin at once and uses what he stored about many faiths and places to remake the world. Opposite powers of gods can be combined in one holder, who becomes something new.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-eighty-two/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Hero_of_Ages",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2581,
+  "y": 1038
+ },
+ {
+  "id": "f0342",
+  "gate": {
+   "w14": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w16",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0307",
+  "kind": "place",
+  "title": "A world moved by hand",
+  "hint": "The headings explain why the sky rains ash, and it started with someone trying to help.",
+  "nudge": "Gather the notes about what the first man at the Well did to get rid of the mists.",
+  "answer": "With the power at the Well, Rashek moved the whole planet closer to its sun to burn off the mists, overshot, then raised the ashmounts to shade and cool it. A god's power in human hands can reshape a planet, mistakes and all.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Ascension_of_the_Lord_Ruler",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 2012,
+  "y": 538
+ },
+ {
+  "id": "f0343",
+  "gate": {
+   "w14": "end",
+   "w22": "1-2"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "1-2"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0332",
+  "kind": "magic",
+  "title": "Not every soul leaves at once",
+  "hint": "A man who should be gone throws a punch at the one sent to see him off.",
+  "nudge": "Stay with the very first chapters. What are the other newly dead doing, and what is he refusing to do?",
+  "answer": "The dead pass through an in-between place before going on to what lies Beyond. A strong enough will, helped by the power he held in life, lets Kelsier linger there. Death on this world has a waiting room, and it can be gamed.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://meta.audiosilo.app/works/secret-history/recap",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2769,
+  "y": 535
+ },
+ {
+  "id": "f0344",
+  "gate": {
+   "w14": "end",
+   "w22": "2-1",
+   "w15": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "2-1"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e11",
+  "kind": "person",
+  "title": "A traveller crosses the pool",
+  "hint": "A prisoner gets a visitor who arrives by a very odd sort of boat and will not stay to chat.",
+  "nudge": "Early in the second part, watch the newcomer at the Well. What does he take, and which way does he go?",
+  "answer": "Hoid arrives, beats Kelsier in a scuffle, steps into the pool of power, crosses into the living world and takes a bead of metal. Such pools are doorways between the two sides, and some travellers know how to use them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2204,
+  "y": 1039
+ },
+ {
+  "id": "f0345",
+  "gate": {
+   "w14": "end",
+   "w22": "3-2",
+   "w15": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "3-2"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0337",
+  "kind": "shard",
+  "title": "Sixteen pieces of one god",
+  "hint": "Beside a campfire on a lake, a cautious scholar is pushed into saying more than she meant to.",
+  "nudge": "In the third part, listen to the woman from elsewhere explain what Kelsier's two quarrelling gods really are.",
+  "answer": "Khriss, a scholar from another world, explains that sixteen people killed a god called Adonalsium and each took a piece of its power, a Shard. Preservation and Ruin are two of them, and the rest are elsewhere. This is the frame behind world after world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2293,
+  "y": 287
+ },
+ {
+  "id": "f0346",
+  "gate": {
+   "w14": "end",
+   "w22": "end",
+   "w15": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0331",
+  "kind": "person",
+  "title": "The assistant from a shadowed world",
+  "hint": "The scholar does not travel alone, and her companion is particular about his knife.",
+  "nudge": "Watch the man at the campfire who comes back after the others have gone. What does he hand over, and what does he advise?",
+  "answer": "Nazh, who assists the scholar Khriss, comes from Threnody, another world. He gives Kelsier a knife and points him toward help. People from several planets move through the in-between realm, working, studying and keeping their own secrets.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1990,
+  "y": 736
+ },
+ {
+  "id": "f0347",
+  "gate": {
+   "w14": "end",
+   "w22": "5-2",
+   "w15": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "5-2"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0338",
+  "kind": "person",
+  "title": "Old outsiders with a plan",
+  "hint": "Far across an ocean that should not be crossable, robed elders discuss a death they are waiting for.",
+  "nudge": "In the fifth part, eavesdrop inside the fortress. Who are these people and what do they hope to become?",
+  "answer": "The Ire are a long-lived group from elsewhere who have built a fortress in the in-between realm. They wait for Preservation to die so one of them can take its power. Outsiders can covet a world's god and prepare to replace it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Alonoe",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "status": "A society waiting to seize power",
+  "revisions": [
+   {
+    "id": "r0330",
+    "gate": {
+     "w14": "end",
+     "w15": "end",
+     "w16": "end",
+     "w22": "end",
+     "w24": "end"
+    },
+    "status": "They come from the world of Elantris",
+    "text": "The Ire are Elantrians, from the world Sel. Their names echo its written symbols and they swear by its god. Its people have reached far beyond their home.",
+    "sources": [
+     {
+      "url": "https://www.coppermind.net/wiki/Alonoe",
+      "via": "search",
+      "names_chapter": false
+     }
+    ]
+   }
+  ],
+  "x": 2654,
+  "y": 372
+ },
+ {
+  "id": "f0348",
+  "gate": {
+   "w14": "end",
+   "w22": "5-2",
+   "w15": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "5-2"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0339",
+  "kind": "place",
+  "title": "Guards fear the wrong kind of ghost",
+  "hint": "Someone on watch glimpses a shape, and a superior insists it cannot have come so far.",
+  "nudge": "As Kelsier sneaks about the fortress, listen to what the guards think he might be.",
+  "answer": "The guards who glimpse Kelsier think he may be a Threnodite, a spirit from the world Threnody, though their leader doubts one could travel that far. Wandering dead from other planets are a known hazard, and each world treats its dead differently.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.17thshard.com/forums/topic/52912-secret-history-threnody-spoilerswhats-happening-on-threnody/",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 2398,
+  "y": 1085
+ },
+ {
+  "id": "f0349",
+  "gate": {
+   "w14": "end",
+   "w22": "end",
+   "w15": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0340",
+  "kind": "magic",
+  "title": "A device for claiming godhood",
+  "hint": "A thief sets his sights on something its owners will not let out of their reach.",
+  "nudge": "Think about what the elders carry in a satchel on their journey, and why they cannot manage without it.",
+  "answer": "The Ire built an orb that supplies Connection (a spiritual tie) to a power, so someone who lacks it can take that power up. Kelsier steals it and uses it on Preservation. Who may hold a god's power depends on ties that can be engineered.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Ire",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2118,
+  "y": 381
+ },
+ {
+  "id": "f0350",
+  "gate": {
+   "w14": "end",
+   "w22": "6-4",
+   "w15": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "6-4"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0305",
+  "kind": "shard",
+  "title": "The power will not destroy",
+  "hint": "A man with sudden vast strength swings at his enemy and finds his new hands will not cooperate.",
+  "nudge": "In the last part, see what Kelsier tries first once he has what he was saving for another.",
+  "answer": "Holding Preservation, Kelsier at once tries to destroy Ruin and cannot, because that power does not destroy. Each of these powers has its own nature, which limits whoever holds it, however clever or angry they are.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2061,
+  "y": 915
+ },
+ {
+  "id": "f0351",
+  "gate": {
+   "w14": "end",
+   "w22": "end",
+   "w15": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0341",
+  "kind": "place",
+  "title": "Where wishes of objects linger",
+  "hint": "On a long run west, a traveller pockets something warm that should not fit in a pocket.",
+  "nudge": "During the journey, watch what he does with a hearth he finds in a poor home.",
+  "answer": "In the Cognitive Realm (the side of reality made of how things are thought of), a fire has a spirit that wants to burn again, and Kelsier can rekindle it and carry it. Things have inner selves there that can be persuaded, a rule to remember.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2792,
+  "y": 736
+ },
+ {
+  "id": "f0352",
+  "gate": {
+   "w14": "end",
+   "w17": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w17",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0306",
+  "kind": "shard",
+  "title": "A teacher who knows too much",
+  "hint": "A ragged instructor mutters to himself and somehow knows things nobody told him.",
+  "nudge": "Consider where Kelsier's mentor gets his information, and who on this world whispers to people.",
+  "answer": "Gemmel, who taught Kelsier, knows things about him and about a secret metal that he could hardly have learned on his own. Ruin was steering him. A god can guide events through a damaged person, long before anyone knows it exists.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Gemmel",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Malatium",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 2489,
+  "y": 287
+ },
+ {
+  "id": "f0353",
+  "gate": {
+   "w14": "end",
+   "w17": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w17",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0303",
+  "kind": "magic",
+  "title": "The legendary metal has a parent",
+  "hint": "A rumor of one more metal sends a student breaking into a noble's home.",
+  "nudge": "Think about what the sought metal does when it is finally used, and what it is made from.",
+  "answer": "The Eleventh Metal is malatium, an alloy of atium and gold that shows other lives a person might have led. Since atium is Ruin's own substance, the hopeful legend that drives Kelsier rests on a piece of a destructive god.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Malatium",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://mistborn.fandom.com/wiki/Malatium",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 1990,
+  "y": 626
+ },
+ {
+  "id": "f0410",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "3"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "3"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e100",
+  "kind": "shard",
+  "title": "A god with something on the mind",
+  "hint": "Early on, a visitor explaining a mission lets slip that someone far above them has been busy.",
+  "nudge": "Listen to VenDell in the study. Who has been distracted lately, and why might that person want people to struggle on their own?",
+  "answer": "Harmony, the god who was once Sazed, has been preoccupied by something big, and wants people able to survive what is coming. Harmony holds two Shards (pieces of godhood). Whatever worries a god that strong probably comes from beyond this one world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "status": "Watching something nobody else can see",
+  "x": 2753,
+  "y": 862
+ },
+ {
+  "id": "f0411",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "12"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "11"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e11",
+  "kind": "person",
+  "title": "A beggar with unusual change",
+  "hint": "On the way into a party, a small act of charity ends with something flying back.",
+  "nudge": "Wax hands money to a man in the bushes. Look at how the man aims what he returns, and at what it turns out to be.",
+  "answer": "The beggar is taken to be Hoid, a wanderer who turns up in book after book across different worlds. He throws Wax an odd coin as change, with strange writing and a face with a spiked eye. Hoid chose who would receive it: he steers events, not only watches them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "status": "Handing out clues in disguise",
+  "revisions": [
+   {
+    "id": "r0410",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w21": "epilogue"
+    },
+    "status": "His gift was a stored memory",
+    "text": "The coin is a coppermind, a piece of metal that stores memories. Hoid gave Wax a way to see something no history recorded.",
+    "sources": [
+     {
+      "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+      "via": "fetched",
+      "names_chapter": true
+     },
+     {
+      "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+      "via": "fetched",
+      "names_chapter": false
+     }
+    ]
+   }
+  ],
+  "x": 2795,
+  "y": 646
+ },
+ {
+  "id": "f0412",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "12"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "12"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0417",
+  "kind": "person",
+  "title": "A dance partner who takes notes",
+  "hint": "Someone cuts in on a dance and seems far more interested in her partner than in dancing.",
+  "nudge": "At the party, a woman interrupts Wax. What does she know about rare metal powers, what does she ask him to try, and who let her in?",
+  "answer": "A stranger knows exactly how rare Wax's pair of metal powers is, asks him to run experiments for her research, and leaves a card. The doorman never admitted anyone like her. Someone outside this society is studying how powers work, much as a scholar of many worlds would.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "status": "An uninvited researcher",
+  "revisions": [
+   {
+    "id": "r0411",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w27": "end",
+     "w21": "12"
+    },
+    "status": "Khriss, from the world of White Sand",
+    "text": "She is Khriss, the scholar from White Sand, who is from another world. She has travelled to Scadrial to study its metal powers in person.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://www.17thshard.com/forums/topic/52549-strange-woman-who-danced-with-wax-at-the-party-in-new-seran-bands-spoilers/",
+      "via": "search",
+      "names_chapter": false
+     }
+    ]
+   }
+  ],
+  "x": 1967,
+  "y": 425
+ },
+ {
+  "id": "f0413",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "22"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "20"
+  },
+  "approx": false,
+  "place": "p27",
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "Speaking a language by wearing it",
+  "hint": "A man who could not be understood changes one small thing, and suddenly can be.",
+  "nudge": "After the escape, watch the masked man. What does he swap on his arm, and what can he do a moment later?",
+  "answer": "The masked man puts on a different medallion and can speak the others' language. It works through Connection, a spiritual tie between a person and a place or people. If a tie like that can be stored in metal and borrowed, strangers from anywhere could be understood.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 940,
+  "y": -2172
+ },
+ {
+  "id": "f0414",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "21"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "21"
+  },
+  "approx": false,
+  "place": "p27",
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "Powers handed to anyone",
+  "hint": "The newcomers pass around small items, and people with no gifts suddenly have some.",
+  "nudge": "On the little ship, Allik hands out discs. Think about what people had to be born with before, and what these do instead.",
+  "answer": "Southern medallions are metalminds (metal that stores a trait) which give their wearer a power or two they were not born with, such as storing weight or heat. It breaks a rule that seemed fixed: magic once set by birth can be made, shared and traded.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1518,
+  "y": -2057
+ },
+ {
+  "id": "f0415",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "21"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "21"
+  },
+  "approx": false,
+  "place": "p27",
+  "subject": "e0410",
+  "kind": "place",
+  "title": "A whole people nobody knew about",
+  "hint": "The maps the heroes grew up with turn out to stop well short of the edge of the story.",
+  "nudge": "Allik explains where he comes from. What happened to his people when the world was remade, and who came to save them?",
+  "answer": "A civilization of masked people lives far to the south. When Harmony remade the world, their lands froze, until a figure with a spike through one eye taught them to use metalminds and survive. Scadrial is far larger than the northern Basin, with its own history.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1009,
+  "y": -1760
+ },
+ {
+  "id": "f0416",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "22"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "22"
+  },
+  "approx": false,
+  "place": "p27",
+  "subject": "e100",
+  "kind": "shard",
+  "title": "Old powers under other names",
+  "hint": "A late-night talk about a people's beliefs sounds oddly familiar.",
+  "nudge": "Marasi stays up with Allik. Listen to the two names in his people's stories, and compare them with the gods you already know.",
+  "answer": "Allik's people speak of Herr and Frue, a sibling pair of spouses, their own version of Ruin and Preservation: the two god-powers behind Scadrial. Cultures that never met remember the same powers in different shapes, so local religion may be an echo of real Shards.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1193,
+  "y": -2320
+ },
+ {
+  "id": "f0417",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "22"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "22"
+  },
+  "approx": false,
+  "place": "p27",
+  "subject": "e0412",
+  "kind": "magic",
+  "title": "A metal that hates water",
+  "hint": "Listen when the pilot explains what keeps his ship in the air, and what must never touch it.",
+  "nudge": "Allik shows Marasi the core of his vessel. Notice how the metal reacts to getting wet, and what else his people have built with it.",
+  "answer": "The ship runs on ettmetal, a strange metal that explodes when wet and can be built into bombs. It is not one of the familiar metals used for powers. A material with this much energy in it can drive machines, and it can also destroy on a huge scale.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "status": "Fuel and explosive",
+  "revisions": [
+   {
+    "id": "r0412",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w21": "22",
+     "w23": "15"
+    },
+    "status": "It is harmonium, a god's own metal",
+    "text": "Ettmetal is harmonium, the metal of Harmony: a god metal, meaning a Shard's power in solid form. The southern ships fly on a piece of their god.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ],
+  "x": 1426,
+  "y": -1778
+ },
+ {
+  "id": "f0418",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "3"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "3"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "Metals that store invisible things",
+  "hint": "A slideshow briefing mentions some traits you cannot see or weigh.",
+  "nudge": "VenDell lectures about rare metals. Besides strength and speed, what stranger qualities of a person can apparently be put aside and saved?",
+  "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and Investiture (the raw power behind magic). These are spiritual traits, not bodily ones. Metal magic reaches the same hidden layer that other worlds' powers seem to work on.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2120,
+  "y": 981
+ },
+ {
+  "id": "f0419",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "28"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "28"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e100",
+  "kind": "shard",
+  "title": "Something red around the world",
+  "hint": "Between life and death, look at what surrounds the planet, and what is being held away.",
+  "nudge": "Harmony shows Wax the world from above. What is around it, and how much does even Harmony know about it?",
+  "answer": "Harmony has been holding off an outside threat, a red haze around Scadrial that even Harmony does not fully understand. A god of two Shards is on the defensive, so another great power is reaching in from beyond the planet. Gods in this universe act against each other's worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2009,
+  "y": 814
+ },
+ {
+  "id": "f0420",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "end"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "Every power in one object",
+  "hint": "The thing everyone crossed mountains for was not where the story pointed.",
+  "nudge": "Near the end, Marasi rethinks what was on the statue outside. What did everyone walk past, and why could Wax not push on it?",
+  "answer": "The Bands of Mourning are a spearhead: a metalmind so full it cannot be Pushed, granting all the metal powers and great stores of strength to whoever taps it. Someone assembled a near-godlike tool. Power that can be packed into an object can be moved, stolen or fought over.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2144,
+  "y": 251
+ },
+ {
+  "id": "f0421",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "epilogue"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "epilogue"
+  },
+  "approx": false,
+  "place": "p27",
+  "subject": "e0411",
+  "kind": "person",
+  "title": "The face behind the Sovereign",
+  "hint": "After everything is over, a souvenir turns out to hold somebody else's point of view.",
+  "nudge": "Wax studies the coin again. Look at the arm that reaches out in the vision, and the single word spoken.",
+  "answer": "The memory shows that the Sovereign, who saved the southern people, was Kelsier, not the Lord Ruler. Kelsier died in the first Mistborn book, yet acted centuries later with a spike through one eye. Death on these worlds is not always the end of a person.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1054,
+  "y": -2281
+ },
+ {
+  "id": "f0422",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "end"
+  },
+  "at": {
+   "work": "w21",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0373",
+  "kind": "shard",
+  "title": "A visitor to a prison cell",
+  "hint": "A locked-up man expects his friends and gets a very different caller.",
+  "nudge": "Edwarn has a visitor in the final pages. Note the eyes, whom the visitor serves, and where the prisoner is said to be going next.",
+  "answer": "A red-eyed immortal serving Trell, the god the Set follows, tells Edwarn the Set is no longer needed and that Edwarn will serve in another realm, then kills them both. Trell commands its own immortals and discards allies. A foreign power is now moving openly against Scadrial.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2201,
+  "y": 322
+ },
+ {
+  "id": "f0430",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "5"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "5"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e11",
+  "kind": "person",
+  "title": "The family driver's familiar name",
+  "hint": "A minor household employee gets one very short mention by name.",
+  "nudge": "When Wax takes off with Max, check who is left to drive Steris. Have you seen that name elsewhere?",
+  "answer": "Wax's driver is called Hoid. Hoid is the wanderer who turns up on world after world across these books, often in humble jobs. Finding him beside this family means events here are being watched closely by someone who has seen many planets and picks his moments.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2400,
+  "y": 185
+ },
+ {
+  "id": "f0431",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "12"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "12"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0415",
+  "kind": "place",
+  "title": "An assignment off the planet",
+  "hint": "A breakup comes with a travel plan that goes farther than any train.",
+  "nudge": "MeLaan tells Wayne why she is leaving. Where is Harmony sending her, and which kind of place will she pass through?",
+  "answer": "Harmony sends MeLaan, a kandra (shapeshifter), on a mission off Scadrial, the first of her kind to go, through Shadesmar, the realm of thought. A god can send agents to other worlds. Travel between planets is a real, planned thing, not just rumor.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2712,
+  "y": 1056
+ },
+ {
+  "id": "f0432",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "13"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "13"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0412",
+  "kind": "magic",
+  "title": "A metal made by a god",
+  "hint": "Basement tests on an odd spike give a reading that goes off the chart.",
+  "nudge": "Look at what Wax and Steris learn with the spectroscope, and what category of metal they decide the sample belongs to.",
+  "answer": "Trellium is a God Metal: the solid form of a Shard's power, with a reading beyond the top of the scale in red. Each great power can leave its own metal behind. Finding one that is foreign to Scadrial is physical proof another god is at work here.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2300,
+  "y": 1075
+ },
+ {
+  "id": "f0433",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "17"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "17"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0412",
+  "kind": "magic",
+  "title": "When two god metals are forced together",
+  "hint": "An experiment left on a timer does much more damage than planned.",
+  "nudge": "Check the lab afterward. What is left of the bead, and what do they think the blast was made from?",
+  "answer": "Pushing trellium into harmonium (Harmony's metal) wrecked the lab, likely by turning matter or Investiture, the power behind magic, straight into energy. Metals of rival gods repel each other violently. The same effect could make a weapon able to destroy a city.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "status": "A new and terrible weapon",
+  "revisions": [
+   {
+    "id": "r0420",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w23": "epilogue 4"
+    },
+    "status": "The split worked after all",
+    "text": "Atium dust was found in the lab: the experiment did split harmonium into its two parent metals, those of Ruin and Preservation. A merged god's metal can be taken apart.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ],
+  "x": 2729,
+  "y": 457
+ },
+ {
+  "id": "f0434",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "19"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "19"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0373",
+  "kind": "shard",
+  "title": "The mystery god gets a real name",
+  "hint": "A direct question to a god finally gets a direct answer.",
+  "nudge": "Wax asks Harmony about the one the Set worships. Note the second name Harmony gives, and what kind of being it is.",
+  "answer": "Trell is Autonomy, another Shard of Adonalsium: one of the pieces of the original god. It acts through avatars, faces or chosen vessels with some independence, and wants Scadrial. So a Shard from elsewhere can invade another's world, and old local gods may be its masks.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapter-nineteen/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2263,
+  "y": 1158
+ },
+ {
+  "id": "f0435",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "20"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "20"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0149",
+  "kind": "person",
+  "title": "A recruiter from another planet",
+  "hint": "A chatty truck driver turns out to know exactly who is in the passenger seat.",
+  "nudge": "On the ride to Bilming, look at the driver's forearm and listen to where she says she is from.",
+  "answer": "Moonlight shows a red Ghostblood tattoo and says she is from a different planet. So the Ghostbloods, a secret society, have members from other worlds working on Scadrial, and they have been sizing up Marasi. The struggle over this planet draws in outsiders.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 1905,
+  "y": 585
+ },
+ {
+  "id": "f0436",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "26"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "26"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e100",
+  "kind": "shard",
+  "title": "A god quietly losing strength",
+  "hint": "A loyal servant admits something worrying about an employer who is not in the room.",
+  "nudge": "In custody at the station, listen to VenDell on why Harmony may be hard to reach, and what has started to appear.",
+  "answer": "VenDell suggests Harmony may be hiding a decline, with a dark shadow of Harmony showing itself. Holding two opposed Shards, Ruin and Preservation, does not simply make a god twice as strong. The two can strain against each other, leaving Scadrial's protector weaker than it looks.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2616,
+  "y": 239
+ },
+ {
+  "id": "f0437",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w02": "end",
+   "w23": "32"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "32"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0416",
+  "kind": "place",
+  "title": "Street food from another world",
+  "hint": "Somebody is very happy with a greasy snack while a case is going on.",
+  "nudge": "Outside the broadsheet office, check what Wayne is eating and what he calls it. Where have you heard that word before?",
+  "answer": "Wayne is eating chouta, a flatbread wrap that comes from Herdaz on Roshar, the world of The Stormlight Archive. It is now sold on Scadrial. Ordinary things, even recipes, travel between worlds, so ordinary people must be crossing with them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Chouta",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2514,
+  "y": 1159
+ },
+ {
+  "id": "f0438",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w01": "end",
+   "w23": "39"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "39"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0416",
+  "kind": "person",
+  "title": "Office work in a foreign script",
+  "hint": "At a hideout, a member is busy with a letter in a language from very far away.",
+  "nudge": "When the team reaches the safehouse, note what the woman there is translating. Which language is it, and whose world speaks it?",
+  "answer": "A Ghostblood is translating a letter written in Thaylen, a language of Roshar. The society on Scadrial is in regular written contact with people on another planet. The same organisation spans both series, sharing news, orders and interests across worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2826,
+  "y": 444
+ },
+ {
+  "id": "f0439",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "42"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "42"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0414",
+  "kind": "magic",
+  "title": "A partner older than the gods",
+  "hint": "On a train ride, a man explains the limits of what he builds and lets something ancient slip.",
+  "nudge": "TwinSoul describes the source of his crystal constructs. What does he carry, and how old does he say it is?",
+  "answer": "TwinSoul is an aetherbound: he carries a bud of a being called an aether, which lets him grow solid crystal shapes. The entity dates from before the Shattering, when one god broke into the Shards. So some magic does not come from any Shard at all.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2072,
+  "y": 1059
+ },
+ {
+  "id": "f0440",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "40"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "40"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0411",
+  "kind": "person",
+  "title": "Who is giving the orders",
+  "hint": "A call to an absent boss shows a face that one team member knows from childhood.",
+  "nudge": "At the safehouse, watch the likeness that appears. Why does it matter that Marasi was raised Survivorist?",
+  "answer": "The Ghostbloods on Scadrial are led by Kelsier, the Survivor, still active centuries after dying. A woman uses a companion being to show his likeness from far away. A dead hero worshipped as a religious figure now runs a secret society that deals with many worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2870,
+  "y": 805
+ },
+ {
+  "id": "f0441",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w26": "end",
+   "w23": "42"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "42"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0418",
+  "kind": "magic",
+  "title": "Stamps that rewrite a wall",
+  "hint": "A teammate has packed a few small tools that do not come from any metal.",
+  "nudge": "On the train to the factory, ask Moonlight what she carries and what each one does. Which other story used tools like these?",
+  "answer": "Moonlight carries soulstamps: carved seals that rewrite an object's history so it becomes something else, such as a wall with a door. This is Forging, the art from The Emperor's Soul, whose world is Sel. Her magic works far from home.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 1950,
+  "y": 904
+ },
+ {
+  "id": "f0442",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w24": "end",
+   "w26": "end",
+   "w23": "54"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "54"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0418",
+  "kind": "person",
+  "title": "A forger becomes someone else",
+  "hint": "Cornered, an ally uses the one tool she had been saving, and no longer knows her friend.",
+  "nudge": "Look at what Moonlight turns herself into, what fuels it, and the name she gives afterward.",
+  "answer": "Moonlight stamps her own past so that she is an Elantrian, the glowing magic users of Elantris, powered by bottled Dor, their world's power. She calls herself Shay-I: the forger Shai from The Emperor's Soul. Power can be carried off-world and used.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2867,
+  "y": 545
+ },
+ {
+  "id": "f0443",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "50"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "50"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e104",
+  "kind": "place",
+  "title": "The back door for an army",
+  "hint": "After a rescue, someone explains which route the invaders are expected to take.",
+  "nudge": "Moonlight talks about how Autonomy's troops will arrive. Which realm will they cross, and what can Autonomy open for them?",
+  "answer": "The army would likely come through Shadesmar, the realm of thought. Autonomy can open perpendicularities, gateways between that realm and the physical one, away from the usual crossing. A Shard can therefore move soldiers from world to world, so distance is little protection.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2726,
+  "y": 316
+ },
+ {
+  "id": "f0444",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "64"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "64"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e104",
+  "kind": "magic",
+  "title": "Draining a pool to shut a door",
+  "hint": "Beneath a house, something glows, and many people are asked to get to work at once.",
+  "nudge": "Watch what Marasi asks the other metal users to do with the pool while troops wait on the far side.",
+  "answer": "The glowing pool is a doorway fed by a god's power. The Allomancers (people who fuel magic with swallowed metals) burn up that power until it is spent, closing the way. A gateway between realms is not permanent: the power holding it open can be used up.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2018,
+  "y": 355
+ },
+ {
+  "id": "f0445",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "epilogue 6"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "epilogue 6"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0415",
+  "kind": "place",
+  "title": "A courier with a company name",
+  "hint": "Well over a year later, bad news reaches a traveller by an unusual delivery service.",
+  "nudge": "Find MeLaan in the boat. Who hands her the letter, and what is the service called?",
+  "answer": "A letter reaches MeLaan in Shadesmar through the Silverlight Mercantile, carried by an Invested being (one filled with magical power). Silverlight is a name tied to scholars who study many worlds. There is a working postal service between planets, run from within the realm of thought.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "x": 2390,
+  "y": 275
+ },
+ {
+  "id": "f0300",
+  "gate": {
+   "w14": "8"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "8"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0310",
+  "kind": "place",
+  "title": "A world without green",
+  "hint": "Someone has to explain what a plant ought to look like. Why would that need explaining?",
+  "nudge": "Listen to the talk about colours and growing things, around the time the crew's newest pupil gets her training.",
+  "answer": "Plants here are not green and nothing flowers. Ash falls from the sky, and people think this is normal. A world this far from healthy suggests something was done to it, so the condition of each world is worth comparing as you travel.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-eight-part-two/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 1896,
+  "y": 684
+ },
+ {
+  "id": "f0301",
+  "gate": {
+   "w14": "7"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "7"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0300",
+  "kind": "magic",
+  "title": "Swallow metal, gain a power",
+  "hint": "A lesson insists that nothing can simply be flung about. Only two directions are on offer.",
+  "nudge": "Hear how the teacher explains what a swallowed metal can and cannot move.",
+  "answer": "Allomancy is the art of burning swallowed metals for set powers. Some of them Push or Pull on metal, only directly away or toward you. This world runs its magic on a fuel and firm physical rules, a useful yardstick for magic elsewhere.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-seven-part-two/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2524,
+  "y": 203
+ },
+ {
+  "id": "f0302",
+  "gate": {
+   "w14": "9"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "9"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0311",
+  "kind": "shard",
+  "title": "A god with a thousand eyes",
+  "hint": "A lost faith looks up after dark and finds that someone is looking back.",
+  "nudge": "Recall the old religions offered to Vin, and the one that suited a person who likes the night.",
+  "answer": "Sazed describes a dead religion that saw the stars as the thousand eyes of its god, Trell. It sounds like one more forgotten faith among hundreds. Keep the name: not every old god in these books stays in the past.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Trelagism",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-nine/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "status": "A faith from long ago",
+  "revisions": [
+   {
+    "id": "r0300",
+    "gate": {
+     "w14": "end",
+     "w23": "end"
+    },
+    "status": "A Shard is behind the name",
+    "text": "Trell turns out to be tied to Autonomy, one of the Shards (pieces of a shattered god). The old star faith was an early foothold for a power from outside this world.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Trell_(Trelagism)",
+      "via": "search",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/Autonomy",
+      "via": "search",
+      "names_chapter": false
+     }
+    ]
+   }
+  ],
+  "x": 2607,
+  "y": 1125
+ },
+ {
+  "id": "f0303",
+  "gate": {
+   "w14": "13"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "13"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0303",
+  "kind": "magic",
+  "title": "A rare metal that sees ahead",
+  "hint": "For a moment someone sheds shadows that move before the body does.",
+  "nudge": "Watch the first fight where one side burns the metal that everyone is so keen to steal.",
+  "answer": "Atium lets its user see a moment into the future: others trail shadows showing what they will do. It is extremely rare and gets used up. A metal unlike all the ordinary ones raises the question of where it comes from.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirteen/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2161,
+  "y": 1119
+ },
+ {
+  "id": "f0304",
+  "gate": {
+   "w14": "19"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "19"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0304",
+  "kind": "magic",
+  "title": "The mists answer to magic",
+  "hint": "The weather seems to take an interest when certain people get to work.",
+  "nudge": "On a night outing, watch what the mist does around someone who is burning metals.",
+  "answer": "The mists swirl around people who use Allomancy, the magic of burning swallowed metals. They are not ordinary weather but part of the magic of this world. Something in the air itself responds to power, which hints at a source behind it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-nineteen-part-one/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2272,
+  "y": 199
+ },
+ {
+  "id": "f0305",
+  "gate": {
+   "w14": "19",
+   "w01": "I-1"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "19"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e11",
+  "kind": "person",
+  "title": "A beggar with a familiar name",
+  "hint": "A man who claims poor eyesight seems to miss very little, and his name may ring a bell.",
+  "nudge": "Follow Kelsier's night errands and look hard at the person he pays for gossip.",
+  "answer": "Kelsier buys rumours from a street informant named Hoid. That is the name of a man wanted by travellers on Roshar, in The Stormlight Archive. He turns up in unconnected worlds, often near important events, playing whatever small part suits him.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Mistborn:_The_Final_Empire",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Hoid",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "x": 2415,
+  "y": 1174
+ },
+ {
+  "id": "f0306",
+  "gate": {
+   "w14": "38"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "38"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0304",
+  "kind": "open",
+  "title": "Mist that keeps its distance",
+  "hint": "Near certain figures, something that usually draws close does the opposite.",
+  "nudge": "In the final confrontation, compare how the air behaves around Vin and around her captor.",
+  "answer": "The mists are drawn to Allomancers, users of metal magic, yet they are pushed away from Inquisitors, the spike-eyed hunters. Both use powers, so something about how the Inquisitors got theirs must differ. Where a power comes from can matter as much as what it does.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-two/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2885,
+  "y": 707
+ },
+ {
+  "id": "f0307",
+  "gate": {
+   "w14": "38"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "38"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0304",
+  "kind": "magic",
+  "title": "Drinking in the mist",
+  "hint": "With nothing left in her stomach to burn, someone finds another supply.",
+  "nudge": "At the climax, ask where Vin gets her strength once her metals run short.",
+  "answer": "Vin draws the mists into herself and uses them as fuel for Allomancy, with far more strength than metals give. So the mists are a reserve of power. A magic that normally needs metal can be fed directly by a greater source.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-three/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2003,
+  "y": 987
+ },
+ {
+  "id": "f0308",
+  "gate": {
+   "w14": "38"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "38"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "Two arts that feed each other",
+  "hint": "An old man is very attached to some jewellery. Watch what happens without it.",
+  "nudge": "Look at what Vin takes from her enemy at the end, and at what follows.",
+  "answer": "The Lord Ruler stores traits such as youth in metal he wears, the Terris art called Feruchemy, then burns that metal with Allomancy for far greater returns. That kept him alive for ages. Combining two magic systems can break the limits of both.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-four/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-fifteen/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2727,
+  "y": 201
+ },
+ {
+  "id": "f0309",
+  "gate": {
+   "w14": "29"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "29"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "Power you must save up first",
+  "hint": "A borrowed bit of metal gives its borrower nothing at all. Why not?",
+  "nudge": "Watch what Vin tries with a piece of Sazed's metal, and why it fails.",
+  "answer": "Terris Keepers store their own traits in metal and draw them out later. Vin can get nothing from Sazed's piece, because she put nothing there. Unlike burning metals, this art creates no extra power: it only saves what you already have.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-twenty-nine/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2778,
+  "y": 989
+ },
+ {
+  "id": "f0310",
+  "gate": {
+   "w14": "38"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "38"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0300",
+  "kind": "open",
+  "title": "More metals than anyone taught",
+  "hint": "The rulebook everyone recites keeps turning out to be short a few pages.",
+  "nudge": "Think about the odd extra metal the crew was chasing, and what its working implies about the list.",
+  "answer": "The accepted list of Allomantic metals, the ones that grant powers when swallowed and burned, is incomplete. What people know has been limited, partly on purpose. In these books, a tidy chart of magic is best treated as a map with blank spaces.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-three/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-one/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2827,
+  "y": 914
+ },
+ {
+  "id": "f0311",
+  "gate": {
+   "w14": "10"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "10"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0312",
+  "kind": "place",
+  "title": "Collectors of dead religions",
+  "hint": "A servant carries far more faiths in his head than any one person could practise.",
+  "nudge": "Think about what Sazed keeps offering to share, and why anyone would need to save it.",
+  "answer": "Sazed belongs to the Keepers, a secret order of Terris people who preserve the religions the empire wiped out. Their records are a memory of the world before. Old beliefs saved this way may hold true information about powers that are still around.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-ten-part-two/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 1909,
+  "y": 794
+ },
+ {
+  "id": "f0312",
+  "gate": {
+   "w14": "end"
+  },
+  "at": {
+   "work": "w14",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0308",
+  "kind": "place",
+  "title": "A nobleman played by another",
+  "hint": "A dignified gentleman of the crew is not who, or what, he appears to be.",
+  "nudge": "Think about the old lord who lends the crew a house and a name.",
+  "answer": "Lord Renoux is played by a kandra, a creature that takes on the look of a person after consuming their body. Such shape-takers live quietly among people here. Across these books, never assume a face tells you who someone is.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-eight-part-one/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-four-part-one/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2578,
+  "y": 321
+ },
+ {
+  "id": "f0313",
+  "gate": {
+   "w14": "end",
+   "w15": "8"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "8"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0314",
+  "kind": "open",
+  "title": "A shape made of mist",
+  "hint": "Something watches that has an outline but not much else.",
+  "nudge": "On a night out, notice the second unexplained figure, the one that is not a man.",
+  "answer": "A figure formed of mist appears to Vin and watches her. It is neither an Allomancer nor the man spying on her. The mists here may have a mind, or hold one, which would make the weather a participant in events.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-eight/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "status": "Unexplained",
+  "x": 2205,
+  "y": 1235
+ },
+ {
+  "id": "f0314",
+  "gate": {
+   "w14": "end",
+   "w15": "15"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "15"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0304",
+  "kind": "open",
+  "title": "The mists turn dangerous",
+  "hint": "What a people were raised to fear may not have been a silly tale after all.",
+  "nudge": "Follow the report of a village and what befell the people who went outdoors.",
+  "answer": "People are being harmed by the mists: some die, some have fits and recover. For ages they seemed harmless. Why a power would strike some and spare others is an open question worth holding, since magic on other worlds can also arrive through harm.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifteen/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "status": "Cause unknown",
+  "x": 2163,
+  "y": 141
+ },
+ {
+  "id": "f0315",
+  "gate": {
+   "w14": "end",
+   "w15": "5"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "5"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0300",
+  "kind": "magic",
+  "title": "A metal nobody listed",
+  "hint": "A new vial, a cautious swallow, and a result that no lesson had covered.",
+  "nudge": "Early on, follow the testing of an unfamiliar alloy.",
+  "answer": "Vin learns of duralumin, an Allomantic metal unknown to the crew: it makes whatever else she is burning go off in one huge burst. A thousand years of practice missed it because the ruler controlled what people knew. Magic charts in these books can grow.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-five/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 1831,
+  "y": 851
+ },
+ {
+  "id": "f0316",
+  "gate": {
+   "w14": "end",
+   "w15": "19"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "19"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0309",
+  "kind": "place",
+  "title": "An army that is not human",
+  "hint": "A scholar on the road learns that a fourth party is coming, and it is not made up of people.",
+  "nudge": "Follow the man hurrying home, and what he saw on the way.",
+  "answer": "Koloss are huge, violent creatures that the empire used as soldiers and that even its ruler kept away from towns. With him gone, they are loose. Peoples made or shaped for a purpose are worth watching: ask who made them and how.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-nineteen/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2502,
+  "y": 1254
+ },
+ {
+  "id": "f0317",
+  "gate": {
+   "w14": "end",
+   "w15": "33"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "33"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0308",
+  "kind": "place",
+  "title": "A servant with beliefs of its own",
+  "hint": "Asked about faith, a hired companion says more than expected and less than all.",
+  "nudge": "Listen to Vin question the one who wears the dog about what its people believe.",
+  "answer": "The kandra, shape-taking creatures, serve humans under a binding Contract, and they have a religion that they mostly keep to themselves. A people with their own secret traditions may remember things about this world that humans have lost.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 1927,
+  "y": 323
+ },
+ {
+  "id": "f0318",
+  "gate": {
+   "w14": "end",
+   "w15": "47"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "47"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0308",
+  "kind": "magic",
+  "title": "A grip on another creature",
+  "hint": "Pressing on feelings is supposed to nudge. Once it does far more than that.",
+  "nudge": "Watch what Vin does to her companion at a moment of betrayal.",
+  "answer": "Using a strong burst of emotional Allomancy (metal magic that tugs at feelings), Vin seizes control of a kandra completely. Creatures that can be taken over like this have a weak point built into them, which raises the question of who built it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-forty-seven/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2925,
+  "y": 442
+ },
+ {
+  "id": "f0319",
+  "gate": {
+   "w14": "end",
+   "w15": "54"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "54"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0309",
+  "kind": "magic",
+  "title": "The same key fits twice",
+  "hint": "A trick learned on a single companion works on a great many enemies.",
+  "nudge": "Consider what Vin tries against the army once her strength is failing.",
+  "answer": "Vin takes control of koloss the same way she once seized a kandra, by pushing on their emotions with metal magic. Two very different peoples share one weakness. That points to a shared method, and possibly a shared maker.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-four/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2900,
+  "y": 968
+ },
+ {
+  "id": "f0320",
+  "gate": {
+   "w14": "end",
+   "w15": "27"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "27"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0315",
+  "kind": "open",
+  "title": "Pain that quiets a voice",
+  "hint": "A man has found an odd way to get some peace inside his head.",
+  "nudge": "Look at why Zane cuts himself, and what changes when he does.",
+  "answer": "Zane hears a voice he calls God, and pain makes it weaker. He believes he is mad. A voice that can be turned down from outside may not be imagined at all, so take care with any voice that claims to be divine.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-twenty-seven/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "status": "Zane calls it God",
+  "x": 2976,
+  "y": 670
+ },
+ {
+  "id": "f0321",
+  "gate": {
+   "w14": "end",
+   "w15": "57"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "57"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0307",
+  "kind": "place",
+  "title": "The pool was under the city",
+  "hint": "Everyone has been heading for the mountains. The thing was much closer.",
+  "nudge": "Follow the search for the source of the pulsing that only Vin can feel.",
+  "answer": "The Well of Ascension, a pool of liquid power, lies beneath the capital: the Lord Ruler moved it and built over it. Power on this world can gather in one physical spot, so watch for other places where it pools.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-seven/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1960,
+  "y": 1075
+ },
+ {
+  "id": "f0322",
+  "gate": {
+   "w14": "end",
+   "w15": "58"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "58"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0316",
+  "kind": "open",
+  "title": "Something shouts that it is free",
+  "hint": "Doing the selfless thing draws a very unwelcome thank-you.",
+  "nudge": "At the Well, listen to what is said just after the power is let go.",
+  "answer": "When Vin releases the power, something held there escapes, crying that it is free. The Well was tied to a prison, and the old prophecies led people to open it. There are beings here far larger than any ruler.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-eight/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "status": "Freed, and unnamed",
+  "x": 2452,
+  "y": 98
+ },
+ {
+  "id": "f0323",
+  "gate": {
+   "w14": "end",
+   "w15": "59"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "58"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0317",
+  "kind": "magic",
+  "title": "A bead that makes a Mistborn",
+  "hint": "A very small thing sits waiting in the chamber, easy to overlook beside a whole pool of power.",
+  "nudge": "Think about what saves Elend, and where it was found.",
+  "answer": "A bead of metal from the chamber turns Elend, who had no powers, into a Mistborn, someone who can burn every Allomantic metal. So power can be handed to a person in solid form. This suggests where the first metal users got theirs.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-nine/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "status": "An unnamed metal",
+  "revisions": [
+   {
+    "id": "r0301",
+    "gate": {
+     "w14": "end",
+     "w15": "end",
+     "w16": "end"
+    },
+    "status": "Named: a god metal",
+    "text": "The metal is lerasium, the solid form of the power of Preservation, one of the two gods of this world. A god's power can be held in the hand and passed to a person.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Lerasium",
+      "via": "search",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/Preservation",
+      "via": "search",
+      "names_chapter": false
+     }
+    ]
+   }
+  ],
+  "x": 2731,
+  "y": 1156
+ },
+ {
+  "id": "f0324",
+  "gate": {
+   "w14": "end",
+   "w15": "epilogue"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "epilogue"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0318",
+  "kind": "open",
+  "title": "The prophecy was tampered with",
+  "hint": "Two careful copies disagree with what their maker remembers writing.",
+  "nudge": "Follow Sazed and the passage that goes missing from his rubbing.",
+  "answer": "Words that Sazed copied have changed, and the Terris prophecies that guided everyone had been bent by the imprisoned thing to get itself freed. Some power here can alter writing and belief. Treat any prophecy in these books with suspicion.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-epilogue/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 2968,
+  "y": 584
+ },
+ {
+  "id": "f0325",
+  "gate": {
+   "w14": "end",
+   "w15": "12"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "12"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0302",
+  "kind": "magic",
+  "title": "Where Inquisitors are made",
+  "hint": "A lone walker with a metal memory describes rooms that were never meant for visitors.",
+  "nudge": "Follow Sazed through the old stronghold in the south and mind what he finds on the way down.",
+  "answer": "Sazed explores the Conventical, where Inquisitors are made. The signs are grisly: metal spikes, and a process that costs other people their lives. There is a third way to get power here, taken from others, unlike burning or storing metal.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-twelve/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-two/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "x": 1823,
+  "y": 538
+ },
+ {
+  "id": "f0326",
+  "gate": {
+   "w14": "end",
+   "w15": "50"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "50"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0301",
+  "kind": "magic",
+  "title": "What is stored must be missed",
+  "hint": "Giving something back to oneself becomes a small ceremony when it has been gone so long.",
+  "nudge": "Watch Sazed with the woman he loves, when he recovers what he had been putting aside.",
+  "answer": "To store a sense or strength in metal, a Feruchemist must go without it for that time. The magic balances: nothing is free. Comparing what each magic system charges its user is a good way to understand how they relate.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "x": 2804,
+  "y": 1095
  }
 ]

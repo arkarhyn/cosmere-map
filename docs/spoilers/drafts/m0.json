@@ -1,0 +1,420 @@
+{
+ "works": [
+  {
+   "id": "w14",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w15",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "epilogue"
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "y20",
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue",
+      "w35": "end"
+     },
+     "text": "The Scadrian system"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p20",
+   "kind": "world",
+   "gate": {
+    "w14": "prologue"
+   },
+   "works": [
+    "w14",
+    "w15",
+    "w16",
+    "w17",
+    "w18",
+    "w19",
+    "w20",
+    "w21",
+    "w22",
+    "w23"
+   ],
+   "system": "y20",
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "The world of ash and mist"
+    },
+    {
+     "gate": {
+      "w14": "prologue",
+      "w22": "end"
+     },
+     "text": "Scadrial"
+    },
+    {
+     "gate": {
+      "w14": "prologue",
+      "w35": "end"
+     },
+     "text": "Scadrial"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "order": 1,
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w01": "prelude"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "Powers and what fuels them"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "order": 2,
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w01": "prelude"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "Gods and higher powers"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "order": 3,
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w01": "prelude"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w03": "prologue"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w01": "I-1",
+      "w03": "32"
+     },
+     "text": "Visitors between worlds"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "order": 4,
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w01": "45"
+     },
+     "text": "Other realms"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "order": 19,
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "Peoples and their past"
+    },
+    {
+     "gate": {
+      "w01": "I-4"
+     },
+     "text": "Peoples and their past"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0300",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "6"
+     },
+     "text": "Powers from metals"
+    },
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Allomancy"
+    }
+   ]
+  },
+  {
+   "id": "e0301",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Feruchemy"
+    }
+   ]
+  },
+  {
+   "id": "e0302",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end"
+     },
+     "text": "Hemalurgy"
+    }
+   ]
+  },
+  {
+   "id": "e0303",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Atium"
+    }
+   ]
+  },
+  {
+   "id": "e0304",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "prologue"
+     },
+     "text": "The mists"
+    }
+   ]
+  },
+  {
+   "id": "e0305",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end"
+     },
+     "text": "Preservation"
+    }
+   ]
+  },
+  {
+   "id": "e0306",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end"
+     },
+     "text": "Ruin"
+    }
+   ]
+  },
+  {
+   "id": "e0307",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "The Well of Ascension"
+    }
+   ]
+  },
+  {
+   "id": "e0308",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Kandra"
+    }
+   ]
+  },
+  {
+   "id": "e0309",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w14": "end"
+     },
+     "text": "Koloss"
+    }
+   ]
+  }
+ ]
+}
