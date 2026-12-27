@@ -1472,43 +1472,6 @@
   }
  },
  {
-  "id": "t0442",
-  "a": "f0545",
-  "b": "f0105",
-  "gate": {
-   "w01": "end",
-   "w05": "30",
-   "w28": "31"
-  },
-  "title": "Two kinds of midnight",
-  "hint": "The black shape Tress grows in her cabin may remind you of something that stalked a warcamp on Roshar.",
-  "answer": "Midnight spores grow a copy shaped by the grower's mind. The Midnight Mother, an ancient hostile spren, forms copies of people from a black substance called Midnight Essence. The name and the trick match, though neither book says they are the same magic.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Re-Shephir",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://reactormag.com/oathbringer-reread-chapters-twenty-nine-and-thirty/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Aether_spores"
-  }
- },
- {
   "id": "t0443",
   "a": "f0549",
   "b": "f0186",

@@ -3509,59 +3509,6 @@
    ]
   }
  ],
- "f0105": [
-  {
-   "w": 3,
-   "any": [
-    "re-shephir",
-    "midnight mother",
-    "re shephir",
-    "midnight mom"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "unmade"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "copies",
-    "mimics",
-    "imitates",
-    "creepy copies",
-    "copying",
-    "duplicates",
-    "clones",
-    "black blobs"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "tower",
-    "urithiru",
-    "chased off",
-    "drove away",
-    "escaped",
-    "fled"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "spren"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "shallan"
-   ]
-  }
- ],
  "f0107": [
   {
    "w": 3,
@@ -11352,67 +11299,6 @@
    ]
   }
  ],
- "f0581": [
-  {
-   "w": 3,
-   "any": [
-    "night brigade",
-    "nightbrigade",
-    "night guard",
-    "night bridge"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "skip",
-    "skipping",
-    "skips",
-    "jump worlds",
-    "jumping",
-    "teleport",
-    "hop worlds",
-    "world hop"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "between worlds",
-    "world hopping",
-    "jumps worlds",
-    "another planet",
-    "between planets",
-    "planet hopping",
-    "another world",
-    "leaps"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "hunted",
-    "chased",
-    "fleeing",
-    "running",
-    "pursuers",
-    "pursued",
-    "on the run",
-    "escape",
-    "chasing",
-    "fugitive"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "needs power",
-    "charge up",
-    "lots of investiture",
-    "fuel"
-   ]
-  }
- ],
  "f0582": [
   {
    "w": 3,
@@ -12734,52 +12620,6 @@
     "born magic",
     "not learned",
     "part of nature"
-   ]
-  }
- ],
- "f0504": [
-  {
-   "w": 3,
-   "any": [
-    "compliment",
-    "flattery",
-    "praise",
-    "compliments",
-    "complimenting",
-    "praising"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "feed",
-    "food",
-    "eat",
-    "feeds them",
-    "feeding",
-    "nourish",
-    "nourishes",
-    "makes stronger",
-    "gets stronger",
-    "grows"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "demon",
-    "demons",
-    "demon feeding",
-    "monsters"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "warns",
-    "warning",
-    "dont flatter",
-    "careful what say"
    ]
   }
  ],
@@ -15701,6 +15541,52 @@
     "resist",
     "contest",
     "break free"
+   ]
+  }
+ ],
+ "f0504": [
+  {
+   "w": 3,
+   "any": [
+    "compliment",
+    "flattery",
+    "praise",
+    "compliments",
+    "complimenting",
+    "praising"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "feed",
+    "food",
+    "eat",
+    "feeds them",
+    "feeding",
+    "nourish",
+    "nourishes",
+    "makes stronger",
+    "gets stronger",
+    "grows"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "demon",
+    "demons",
+    "demon feeding",
+    "monsters"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "warns",
+    "warning",
+    "dont flatter",
+    "careful what say"
    ]
   }
  ]

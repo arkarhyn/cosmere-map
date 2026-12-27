@@ -1,0 +1,261 @@
+[
+ {
+  "id": "f0022",
+  "keep": true,
+  "set": {
+   "title": "Wit hears the news first",
+   "answer": "Jasnah returns from Shadesmar, the realm of thought, to find Wit waiting. He already knows about events that have only just happened. So the jester has private means of learning things, faster than the people around him would expect. He is a player with his own sources, not a bystander."
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "answer": "Tyvneri, who helps Jasnah escape, is a very old historian from another world called Relam. The main books have not shown that world. So there are inhabited planets still unseen, and some of their people travel, study and take a hand in events far from home."
+  }
+ },
+ {
+  "id": "f0202",
+  "keep": true,
+  "set": {
+   "title": "One art, two sources",
+   "answer": "Wit could make faint illusions for storytelling long before bonding Design, a spren (living idea) of patterns. The bond lets Wit paint whole scenes with Stormlight, Roshar's stored storm power. So the same art can come from more than one source, and Radiant bonds are not the only road to it."
+  }
+ },
+ {
+  "id": "f0241",
+  "keep": true,
+  "set": {
+   "title": "The bond begins before any oath",
+   "answer": "Elhokar was not imagining the faces in the mirrors. A Cryptic, a kind of spren (living idea) that forms magical bonds, was drawing near. So the spren makes the first move, long before any oath is sworn, and the early signs can look like madness."
+  }
+ },
+ {
+  "id": "f0244",
+  "keep": true,
+  "set": {
+   "title": "Servants and free people are one kind",
+   "answer": "Shen, the quiet worker given to Bridge Four, is really Rlain, one of a free people called the listeners. In dullform, a plain body shape, a listener passes for a parshman, one of Roshar's servant people. So the servants and the enemy are one kind of being in different forms."
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "title": "A curse that points to home",
+   "answer": "Zahel, a swordmaster on Roshar, swears by colors and compares things to colors. That habit fits the world of Warbreaker, where magic drains color from things. So everyday speech is a test for spotting travellers: listen to what a stranger swears by, and you may learn their home world."
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "title": "A watcher in local robes",
+   "answer": "The loitering ardent, a member of Roshar's religious order, appears to be Nazh, a visitor from another world whose signed notes turn up on the art. So outsiders can study a world from inside its trusted institutions, where a robe and a sketchbook draw few questions."
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "title": "Some travellers come to stay",
+   "answer": "Not every worldhopper (someone who crosses between worlds) arrives with a mission. Zahel, a swordmaster from another world, passes time tossing colored stones into a circle and is slow to take a student. So worlds also gather settlers, who want a quiet life and to be left alone."
+  }
+ },
+ {
+  "id": "f0301",
+  "keep": true,
+  "set": {
+   "title": "Magic that obeys physics",
+   "answer": "Allomancy, the art of burning swallowed metals, can Push or Pull on metal, but only directly away from or toward the user. So this magic does not override nature: it adds one force that follows strict rules. Those limits can be studied, and clever users can exploit them."
+  }
+ },
+ {
+  "id": "f0303",
+  "keep": true,
+  "set": {
+   "title": "Magic that sees what comes next",
+   "answer": "Atium, an extremely rare metal, lets its user see a moment into the future: other people trail shadows showing what they are about to do. So seeing ahead is possible here and can be bought at a price. A metal so unlike the ordinary ones also raises the question of its origin."
+  }
+ },
+ {
+  "id": "f0312",
+  "keep": true,
+  "set": {
+   "title": "A people who can wear faces",
+   "answer": "Lord Renoux, the nobleman who fronts for the crew, is played by a kandra. Kandra are a whole people, not human, who take on a person's look after consuming the body. So shape-takers live quietly among humans here. Across these books, never assume that a face tells you who someone is."
+  }
+ },
+ {
+  "id": "f0317",
+  "keep": true,
+  "set": {
+   "title": "A people bound by Contract",
+   "answer": "Kandra, shape-taking creatures, serve humans under a binding Contract that limits what they will do, and they mostly keep their religion to themselves. So a whole people obeys rules of its own behind its service. Such a people may remember things about this world that humans have lost."
+  }
+ },
+ {
+  "id": "f0323",
+  "keep": true,
+  "set": {
+   "revisions": []
+  }
+ },
+ {
+  "id": "f0331",
+  "keep": true,
+  "set": {
+   "title": "Instinct warns against a beggar",
+   "answer": "Vin goes to meet an informant, a beggar called Hoid, but her instincts warn her and she leaves without speaking. Vin is very hard to fool, so a minor figure who unsettles her is worth remembering. He is more than he seems, even before anyone knows why."
+  }
+ },
+ {
+  "id": "f0380",
+  "keep": true,
+  "set": {
+   "title": "A dead faith finds a believer",
+   "answer": "Miles calls on Trell, a god from one of the old religions that Sazed studied and collected. That faith should have died out long ago, yet someone is actively following Trell now. So an old name is being put to new use, and whoever stands behind it is not a matter of the past.",
+   "revisions": []
+  }
+ },
+ {
+  "id": "f0386",
+  "keep": true,
+  "set": {
+   "title": "Within earshot of a god",
+   "answer": "Wax's new coachman is called Hoid, the name of a wanderer seen on other worlds. Hoid drives the carriage while Wax speaks with a god. So this traveller takes humble jobs that put him close to powerful conversations. Notice who is within earshot when gods talk to mortals."
+  }
+ },
+ {
+  "id": "f0388",
+  "keep": true,
+  "set": {
+   "title": "What a god chooses to mend",
+   "answer": "These caves are the Pits of Hathsin, where Kelsier was once a prisoner. Fungus now makes them glow, because Harmony, the god who remade the world, wanted nobody to suffer darkness there again. So a god's human memories and sympathies are written into the planet itself."
+  }
+ },
+ {
+  "id": "f0452",
+  "keep": true,
+  "set": {
+   "answer": "Seons are thinking balls of light, each shaped around an Aon, which is a written character. A seon is bound to one person. When that person is taken by the Shaod, the sudden change into an Elantrian, the seon loses its mind. So a living thing here can be tied to a soul."
+  }
+ },
+ {
+  "id": "f0463",
+  "keep": true,
+  "set": {
+   "title": "Seons outlive their people",
+   "answer": "When Elantris is restored, the seons, thinking balls of light that serve people, recover their lost minds. Some whose masters have died are left with no one to serve, and can join a new person. So a seon is a lasting being with a life of its own, able to begin again."
+  }
+ },
+ {
+  "id": "f0470",
+  "keep": true,
+  "set": {
+   "title": "A church with a long arm",
+   "answer": "The priest in blood red armor is a gyorn, a high priest of Shu-Dereth. That religion comes from the nation of Fjorden and pressed hard on Arelon in Elantris. Now its priest is at work in another empire's court. So this organisation reaches far beyond one country, and beyond one book."
+  }
+ },
+ {
+  "id": "f0516",
+  "keep": true,
+  "set": {
+   "title": "A magic that divides faiths",
+   "answer": "People on the day side of this world worship the Sand Lord, and a split over that faith is believed to have separated the nations of Kerzta and Lossand. Whether sand masters may use their power is a religious question. So how people explain a magic can draw borders between nations."
+  }
+ },
+ {
+  "id": "f0520",
+  "keep": true,
+  "set": {
+   "title": "A world that keeps visitors out",
+   "answer": "This world's Investiture, or magical power, comes from Autonomy, a Shard (a piece of the original god). Autonomy's recent habit of keeping others out has made travel to and from the planet rare. So one god's temperament can close off a whole world from the rest."
+  }
+ },
+ {
+  "id": "f0522",
+  "keep": true,
+  "set": {
+   "title": "A sun that feeds magic",
+   "answer": "In White Sand, sunlight turns drained black sand white again, recharged with power. One side of this world always faces its sun, so the supply never stops there. So here the sky itself is a source of magic, and the shape of a world shapes its magic."
+  }
+ },
+ {
+  "id": "f0524",
+  "keep": true,
+  "set": {
+   "title": "Whoever grows color holds power",
+   "answer": "The Tears of Edgli are flowers that give Hallandren cheap, rich dyes, the source of its trade wealth. Color also fuels Awakening, the local magic that uses Breath (life force). So one plant underpins both a nation's wealth and a kind of magic, which ties power in this country to what it grows."
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w31": "end",
+    "w04": "18"
+   },
+   "title": "Old Roshar folk among the stars",
+   "answer": "Chrysalis, the ship's doctor, is one of the Sleepless, a people also found on Roshar: each is a single mind made of many small creatures. So this hidden people now works far from that world. Others still fear them, and Chrysalis must hide from the Scadrians who come aboard.",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_18",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0642",
+  "keep": true,
+  "set": {
+   "title": "Someone who has met gods",
+   "answer": "Hwynn Tyvneri, who studies cultures on many worlds, mentions having met several gods. So in this universe gods are beings a determined traveller can meet and compare, not only objects of faith. Tyvneri, green-skinned with pointed ears and pale blood, is also proof of how different people can be."
+  }
+ },
+ {
+  "id": "f0645",
+  "keep": true,
+  "set": {
+   "title": "Wit keeps relics of other peoples",
+   "answer": "Wit plays a Trailman's flute, an old instrument meant for storytellers, as he tells of Derethil's voyage. Who the Trailmen were is left unexplained. So Wit carries objects from peoples left unexplained, and even a prop in one of his stories can point to hidden history."
+  }
+ },
+ {
+  "id": "f0646",
+  "keep": true,
+  "set": {
+   "title": "Legends change with the teller",
+   "answer": "The tale of the girl who climbed her people's wall has two endings. Shallan stops where storms destroy the wall, while Wit goes further and has the girl carry light home. So treat Roshar's legends, and its histories, with care: what survives depends on where each teller chose to stop."
+  }
+ },
+ {
+  "id": "f0647",
+  "keep": true,
+  "set": {
+   "title": "Wit reaches into a locked mind",
+   "answer": "Wit appears inside a nightmare that enemies built to break Kaladin, and tells him the story of a dog and a dragon. So a magical hold on someone's mind is not sealed: another skilled person can get inside it. Magical attacks on the mind can be answered."
+  }
+ },
+ {
+  "id": "f0105",
+  "drop": true
+ },
+ {
+  "id": "f0581",
+  "drop": true
+ }
+]

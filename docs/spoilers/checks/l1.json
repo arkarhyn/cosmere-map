@@ -1,0 +1,88 @@
+[
+ {
+  "id": "f0301",
+  "keep": true,
+  "set": {
+   "answer": "Allomancy, the art of burning swallowed metals, can Push or Pull on metal, but only directly away from or toward the user. So these powers do not override nature: they add a force that follows strict rules. Those limits can be studied, and clever users can exploit them."
+  }
+ },
+ {
+  "id": "f0331",
+  "keep": true,
+  "set": {
+   "answer": "Vin goes to meet an informant, a beggar called Hoid, but her instincts warn her and she leaves without speaking. Vin is hard to fool, so a minor figure who unsettles her is worth remembering."
+  }
+ },
+ {
+  "id": "f0380",
+  "keep": true,
+  "set": {
+   "answer": "Miles calls on Trell, a god from one of the old religions that Sazed studied and collected. That faith should have died out long ago, yet someone is actively following Trell now. So something thought long gone has a believer again, and the name is worth remembering."
+  }
+ },
+ {
+  "id": "f0386",
+  "keep": true,
+  "set": {
+   "answer": "Wax's new coachman is called Hoid, the name of a wanderer seen on other worlds. Hoid drives the carriage while Wax speaks with a god. So this traveller has taken a humble job that puts him close to a god's private conversation. Notice who is within earshot when gods talk to mortals."
+  }
+ },
+ {
+  "id": "f0516",
+  "keep": true,
+  "set": {
+   "answer": "People on the day side of this world worship the Sand Lord, and a split over that faith is believed to have separated the nations of Kerzta and Lossand. Whether sand masters may use their power is a religious question. So beliefs bound up with a magic may help draw borders between nations."
+  }
+ },
+ {
+  "id": "f0520",
+  "keep": true,
+  "set": {
+   "answer": "This world's Investiture, or magical power, comes from Autonomy, a Shard (a piece of the original god). Autonomy's recent habit of keeping others out has made travel to and from the planet rare. So one god's temperament can make a whole world hard to reach."
+  }
+ },
+ {
+  "id": "f0522",
+  "keep": true,
+  "set": {
+   "answer": "In White Sand, sunlight turns drained black sand white again, recharged with power. One side of this world always faces its sun, so the supply never stops there. So here the sky itself is a source of magic, and the way a world turns can decide where its magic is plentiful."
+  }
+ },
+ {
+  "id": "f0593",
+  "keep": true,
+  "set": {
+   "answer": "Contemplation prays to Adonalsium, an old god. Her people's faith holds that everything, even the catastrophe called the Shattering, belongs to a larger plan. Far from the older stories, ordinary people still pray to this god and give it thanks."
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "title": "A Roshar people among the stars",
+   "answer": "Chrysalis, the ship's doctor, is one of the Sleepless, a people also found on Roshar: each is a single mind made of many small creatures. So members of this people also work far from that world. Others fear her kind, and Chrysalis must hide from the Scadrians who come aboard."
+  }
+ },
+ {
+  "id": "f0642",
+  "keep": true,
+  "set": {
+   "answer": "Hwynn Tyvneri, who studies cultures on many worlds, mentions having met several gods. If so, gods here can be beings that a traveller meets, not only objects of faith. Tyvneri, green-skinned with pointed ears and pale blood, is also proof of how different people can be."
+  }
+ },
+ {
+  "id": "f0645",
+  "keep": true,
+  "set": {
+   "title": "Wit's flute has a hidden past",
+   "answer": "Wit plays a Trailman's flute, an old instrument meant for storytellers, as he tells of Derethil's voyage. Who the Trailmen were is left unexplained. So even a prop in one of Wit's stories can point to hidden history."
+  }
+ },
+ {
+  "id": "f0646",
+  "keep": true,
+  "set": {
+   "answer": "The tale of the girl who climbed her people's wall has two endings. Shallan stops where storms destroy the wall, while Wit goes further and has the girl carry light home. So treat Roshar's legends with care: what survives depends on where each teller chose to stop."
+  }
+ }
+]

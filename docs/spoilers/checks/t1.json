@@ -1,0 +1,36 @@
+[
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "answer": "Not every traveller who crosses between worlds arrives with a mission. Zahel, a swordmaster from another world, passes time tossing colored stones into a circle and is slow to take a student. So worlds also gather settlers, who want a quiet life and to be left alone."
+  }
+ },
+ {
+  "id": "f0584",
+  "keep": true,
+  "set": {
+   "answer": "The disc is a key bearing Scadrian writing, so Scadrians, people from another planet, have been here and built something. Nomad expects a small research station, not the safe land the locals hope for. In this age, people from one world run outposts on others."
+  }
+ },
+ {
+  "id": "e0584",
+  "keep": true,
+  "set": {
+   "names": [
+    {
+     "gate": {
+      "w30": "8"
+     },
+     "text": "Scadrian visitors"
+    },
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Scadrian visitors"
+    }
+   ]
+  }
+ }
+]

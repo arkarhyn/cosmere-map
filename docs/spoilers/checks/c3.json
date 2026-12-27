@@ -1,0 +1,320 @@
+[
+ {
+  "id": "f0388",
+  "keep": true,
+  "set": {
+   "answer": "These caves are the Pits of Hathsin, where Kelsier was once a prisoner and the rare metal atium was mined. Fungus now makes them glow, because Harmony, this world's god, wanted nobody to suffer darkness there again. The new god attended to even small details when reshaping the world."
+  }
+ },
+ {
+  "id": "f0392",
+  "keep": true,
+  "set": {
+   "answer": "Kelsier is now worshipped as the Survivor and Vin as the Ascendant Warrior, alongside a faith in the god Harmony. Within a few centuries, people from the first trilogy became scripture, and rival faiths can be stirred into riots. On these worlds, history can turn into religion."
+  }
+ },
+ {
+  "id": "f0415",
+  "keep": true,
+  "set": {
+   "answer": "A civilization of masked people lives far to the south of the lands the heroes know. When the god Harmony remade the world, the south froze, until a mysterious rescuer taught these people to use metalminds (metal that stores traits) and survive. This world has a whole other history."
+  }
+ },
+ {
+  "id": "f0418",
+  "keep": true,
+  "set": {
+   "hint": "VenDell gives a briefing with slides. Pay attention when it turns to the rarest metals."
+  }
+ },
+ {
+  "id": "f0420",
+  "keep": true,
+  "set": {
+   "answer": "The Bands of Mourning are a spearhead: a metalmind (metal that stores traits) so full that it cannot be Pushed (shoved by metal magic), granting every metal power and huge stores of strength to whoever draws on it. Someone assembled a nearly godlike tool. Power packed into an object can be moved, stolen or fought over."
+  }
+ },
+ {
+  "id": "r0420",
+  "keep": true,
+  "set": {
+   "text": "The experiment did split harmonium after all: dust of atium (Ruin's metal) was found in the laboratory. Harmony's merged metal can be taken apart into the separate metals of its two godly powers, Ruin and Preservation."
+  }
+ },
+ {
+  "id": "f0434",
+  "keep": true,
+  "set": {
+   "answer": "Trell is really Autonomy, a Shard of Adonalsium, which means one of the pieces of the original god. Autonomy acts through avatars, partly independent faces of itself or chosen vessels, and wants this world. So a god from elsewhere can invade another's world, and old local gods may be its masks."
+  }
+ },
+ {
+  "id": "f0453",
+  "keep": true,
+  "set": {
+   "hint": "Raoden dreams of the days before the fall. How might those glowing characters actually work?"
+  }
+ },
+ {
+  "id": "f0458",
+  "keep": true,
+  "set": {
+   "answer": "Far from Arelon, Aons (magic drawn as characters) get none of the extra strength that restoring the city of Elantris brought nearby. The city works like a giant conduit that focuses the Dor, the world's magical force, and feeds the land around it. Some magic depends heavily on where you stand."
+  }
+ },
+ {
+  "id": "f0461",
+  "keep": true,
+  "set": {
+   "hint": "Read the Arcanum Unbounded essay on the system where Elantris is set. Where does the magical force come from?"
+  }
+ },
+ {
+  "id": "f0464",
+  "keep": true,
+  "set": {
+   "hint": "Matisse watches a late-night practice with the written characters. What strikes her about them?"
+  }
+ },
+ {
+  "id": "f0465",
+  "keep": true,
+  "set": {
+   "hint": "Shai counts the kinds of stone around her cell. What could she be planning to do with that knowledge?"
+  }
+ },
+ {
+  "id": "f0468",
+  "keep": true,
+  "set": {
+   "answer": "Shai finds Gaotona as hard to read as a book written in Svordish, the language of Svorden, a nation mentioned in Elantris. So The Emperor's Soul takes place on the same world as Elantris, far from the country of Arelon. Magic takes very different forms in the two places."
+  }
+ },
+ {
+  "id": "f0540",
+  "keep": true,
+  "set": {
+   "hint": "Before Tress ever sails, the narrator explains her strange ocean. What is it made of, and where does it come from?"
+  }
+ },
+ {
+  "id": "f0545",
+  "keep": true,
+  "set": {
+   "answer": "Midnight spores are a rogue form of aether, a living magic, and they can form a Luhel bond, a partnership, with a person. The person pays with water from their body, then steers the black shape and sees through it. The narrator says true aethers work as real partners, so there is far more to aethers than the seas."
+  }
+ },
+ {
+  "id": "f0548",
+  "keep": true,
+  "set": {
+   "answer": "Ulaam, the ship's surgeon, says that Hoid is immortal while explaining why the deadliest sea is little danger to some. So the foolish, cursed cabin boy may be far older than anyone aboard. Whatever brings this wanderer to a world, he has little reason to fear dying there."
+  }
+ },
+ {
+  "id": "f0593",
+  "keep": true,
+  "set": {
+   "answer": "Contemplation prays to Adonalsium, an old god. Her people's faith holds that everything, even the catastrophe called the Shattering (that god's breaking into pieces), belongs to a larger plan. Far from the older stories, ordinary people still pray to this god and give it thanks."
+  }
+ },
+ {
+  "id": "f0609",
+  "keep": true,
+  "set": {
+   "answer": "The legend among Dusk's people, the Eelakin, of Cakoban sailing an endless dark sea preserves real history. Their ancestors navigated the emberdark, the unexplored part of the realm of thought, and were allied with dragons. A people treated as primitive once travelled between worlds themselves."
+  }
+ },
+ {
+  "id": "f0610",
+  "keep": true,
+  "set": {
+   "answer": "The Dakwara grew from a fragment of a dead god and was shaped over centuries by the storytelling of the Eelakin, the local people. Leftover power from a god can linger in the world. What people believe and tell each other can then give that power a body and a nature."
+  }
+ },
+ {
+  "id": "f0605",
+  "keep": true,
+  "set": {
+   "hint": "Far from any mapped route lies a flat black plain without landmarks. What is this place, and why would anyone want to cross it?"
+  }
+ },
+ {
+  "id": "f0606",
+  "keep": true,
+  "set": {
+   "answer": "The Dynamic joins technology from three traditions: antigravity from Roshar, thrust from aether spores (living magical growths) and a metal hull from Scadrial. The magics of several worlds have become industries whose products can be combined."
+  }
+ },
+ {
+  "id": "f0602",
+  "keep": true,
+  "set": {
+   "hint": "On the Dynamic, listen to Nazh joking with Starling about punishment. What kind of being is he?"
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "hint": "The crew keep their distance from Chrysalis, who is meant to patch them up. What is their doctor really?",
+   "answer": "Chrysalis, a ship's doctor under a vow of nonviolence, is one of the Sleepless: a single mind made of many small creatures. Others fear her kind, and she must hide from Scadrians (people of the planet Scadrial) who come aboard. Even between the stars, such beings are not easily trusted."
+  }
+ },
+ {
+  "id": "f0500",
+  "keep": true,
+  "set": {
+   "hint": "Think about the voice telling this tale. Who might be speaking, and how would they know it all?"
+  }
+ },
+ {
+  "id": "f0501",
+  "keep": true,
+  "set": {
+   "answer": "Sister Amaal teaches December the first of the mandata, rules handed down from a holy figure called the Prophet. The priesthood still repeats these sayings long after the Prophet's time. In the Cosmere (the shared universe of these books), faiths often preserve blurred memories of real and unusual people, so the Prophet is worth watching."
+  }
+ },
+ {
+  "id": "f0505",
+  "keep": true,
+  "set": {
+   "hint": "While touring the giant's great chest, December sees a huge blade. What job is it still doing?"
+  }
+ },
+ {
+  "id": "f0509",
+  "keep": true,
+  "set": {
+   "answer": "With no way to save the person in front of her, December asks Hoid to send her into the future again, so she can gain the skill she lacks. So Hoid was able to cause the long life she lived earlier. He carries a power that shows possible futures, a tool that could matter anywhere."
+  }
+ },
+ {
+  "id": "f0510",
+  "keep": true,
+  "set": {
+   "answer": "Hoid learns that he was killed by protections on the temple of Valor, a Shard (a piece of godhood): someone had guarded that door even against Hoid. From the temple's artwork, Hoid narrows the search for Valor to three worlds ruled by dragons, ancient and powerful beings. The hunt moves off this world."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "hint": "The demons of this river land must have come from somewhere. Do other books offer a clue?"
+  }
+ },
+ {
+  "id": "f0512",
+  "keep": true,
+  "set": {
+   "hint": "The Prophet's way of talking and what he wears may ring a bell. Which book do they call to mind?"
+  }
+ },
+ {
+  "id": "f0515",
+  "keep": true,
+  "set": {
+   "answer": "Praxton overburns: he spends the last water and life in his body on one huge burst of sand mastery, the mental control of sand, and does not survive. A power can be pushed past its safe limit at the cost of the user. Compare this with desperate uses of magic on other worlds."
+  }
+ },
+ {
+  "id": "f0516",
+  "keep": true,
+  "set": {
+   "answer": "People on the day side of this world worship the Sand Lord, and a split over that faith is believed to have separated the nations of Kerzta and Lossand. Whether sand masters may use their power is a religious question here. As with many faiths in the Cosmere (the shared universe), ask what real power lies behind the god."
+  }
+ },
+ {
+  "id": "f0521",
+  "keep": true,
+  "set": {
+   "hint": "The desert of White Sand turns black and white. What reason does the essay on its star system give for this?",
+   "answer": "The white sand of Taldain is covered in tiny plants that soak up the power of Autonomy, one of the Shards (pieces of a shattered god). Plants full of power are white and drained ones black. Sand masters, who control the sand, feed them water to release that power. Living things can store a god's magic, much like a battery."
+  }
+ },
+ {
+  "id": "f0522",
+  "keep": true,
+  "set": {
+   "hint": "Sand masters leave black sand behind them in White Sand. What becomes of those spent grains?"
+  }
+ },
+ {
+  "id": "f0672",
+  "keep": true,
+  "set": {
+   "answer": "The author has said that Vasher, known on Roshar as Zahel, went there because Stormlight (storm power held in gems) is easy to get. He can live on it instead of Breaths, the life force people give up on Nalthis, the world of Warbreaker. One form of magical power can stand in for another."
+  }
+ },
+ {
+  "id": "f0674",
+  "keep": true,
+  "set": {
+   "hint": "In Elantris, floating lights keep certain people company. What sort of beings might they be?"
+  }
+ },
+ {
+  "id": "f0675",
+  "keep": true,
+  "set": {
+   "hint": "Kelsier refused to move on after death. What exactly has he become?"
+  }
+ },
+ {
+  "id": "f0679",
+  "keep": true,
+  "set": {
+   "hint": "The chapter headings of The Way of Kings quote a letter. Whom might the writer be addressing?"
+  }
+ },
+ {
+  "id": "f0681",
+  "keep": true,
+  "set": {
+   "hint": "Patji behaves like a stern god who tests everyone. Does that manner remind you of any god you have met?",
+   "answer": "Theory, widely held: Patji, the island revered on the planet First of the Sun, is an avatar (a partly independent face) of Autonomy, one of the Shards (pieces of a shattered god). In its favour, Patji makes people survive on their own merit, which matches Autonomy, and the Mistborn books show that Shard working through avatars."
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "hint": "The god who watches over Scadrial is acting strangely in The Lost Metal. What might be happening to him?"
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "hint": "The blast in the laboratory of The Lost Metal may follow a wider rule. Which other books could help explain it?"
+  }
+ },
+ {
+  "id": "f0630",
+  "keep": true,
+  "set": {
+   "hint": "One essay on the star systems includes a personal remark about childhood. What does it tell you about the writer?"
+  }
+ },
+ {
+  "id": "f0637",
+  "keep": true,
+  "set": {
+   "hint": "The essay on Roshar's system counts the planets where one could live. Who lives on the coldest one?"
+  }
+ },
+ {
+  "id": "f0642",
+  "keep": true,
+  "set": {
+   "hint": "Tyvneri's questions about demons are not all that draws stares. What else stands out about this researcher?"
+  }
+ },
+ {
+  "id": "f0647",
+  "keep": true,
+  "set": {
+   "answer": "Wit appears inside a nightmare that enemies built to break Kaladin, and tells him the story of a dog and a dragon. A mind under magical attack can still be reached by a friend, so even magic working inside someone's head can be fought."
+  }
+ }
+]

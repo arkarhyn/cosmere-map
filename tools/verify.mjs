@@ -34,10 +34,10 @@ try { const x = j('docs/reviews/leaks.json'); const now = facts.map(print).join(
 for (const set of ['practice', 'heldout']) { const r = node('tools/phrases.mjs', set); log += r.out; const m = r.out.match(/in top 3 (\d+)\/(\d+).*off-topic matched (\d+)\/(\d+)/); add(6, m && (set === 'practice' || (+m[1] >= 80 && +m[2] >= 100 && +m[3] === 0 && +m[4] >= 30)), m ? `${set}: ${m[1]}/${m[2]} in top 3, ${m[3]}/${m[4]} off-topic matched` : `${set}: no score`); }
 { const r = node('tools/phrases.mjs', '--frozen'); add(6, r.ok, r.out.trim()); }
 
-// browser (1, 3, 5, 7, 8, 9, 12 to 15)
+// browser (1, 3 to 9, 12 to 15)
 const ui = await run(); for (const [n, l] of Object.entries(ui)) for (const x of l) add(n, x.ok, x.what);
 
 const NAMES = ['First run', 'Gate module', 'Nothing locked on the page', 'Typing cannot fish', 'No hint of what is hidden', 'Own words', 'Threads', 'Chronicle over time', 'Real map', 'Coverage', 'Sources and gates', 'Outside-the-books layer', 'Book in progress', 'Reread', 'Nothing lost', 'Writing'];
-const BRIEF = { 1: /taps|one glow|undo/, 3: null, 5: /screens|tests/, 7: /draws|neutral/, 8: /tests|lists|identical/, 9: /fit-all: \d|2x: \d|pan at/, 15: /reload|device|refused|stopped|Update|manifest/ };
+const BRIEF = { 1: /taps|one glow|undo/, 3: null, 5: /screens|tests/, 7: /draws|neutral/, 8: /tests|lists|identical|walked/, 9: /fit-all: \d|2x: \d|pan at/, 15: /reload|device|refused|stopped|Update|manifest/ };
 console.log(''); let good = 0; for (let n = 1; n <= 16; n++) { const l = R[n], ok = l.length > 0 && l.every(x => x.ok); if (ok) good++; const show = ok ? l.filter(x => !BRIEF[n] || BRIEF[n].test(x.what)) : l.filter(x => !x.ok); console.log(`${ok ? 'PASS' : 'FAIL'} ${String(n).padStart(2)} ${NAMES[n - 1]}: ${show.map(x => x.what).join('; ')}`); log += `\n${n} ${ok}\n` + l.map(x => `  ${x.ok} ${x.what}`).join('\n'); }
 writeFileSync(new URL('tmp/verify.log', root), log); console.log(`\n${good} of 16 PASS`); process.exit(good === 16 ? 0 : 1);
