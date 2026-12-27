@@ -1,0 +1,2752 @@
+{
+ "systems": [
+  {
+   "id": "y43",
+   "names": [
+    {
+     "gate": {
+      "w28": "end"
+     },
+     "text": "Lumar's star system"
+    }
+   ]
+  },
+  {
+   "id": "y44",
+   "names": [
+    {
+     "gate": {
+      "w29": "end"
+     },
+     "text": "Komashi's star system"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p45",
+   "kind": "world",
+   "gate": {
+    "w28": "1"
+   },
+   "works": [
+    "w28"
+   ],
+   "system": "y43",
+   "names": [
+    {
+     "gate": {
+      "w28": "1"
+     },
+     "text": "The world of spore seas"
+    },
+    {
+     "gate": {
+      "w28": "end"
+     },
+     "text": "Lumar"
+    }
+   ]
+  },
+  {
+   "id": "p46",
+   "kind": "world",
+   "gate": {
+    "w29": "1"
+   },
+   "works": [
+    "w29"
+   ],
+   "system": "y44",
+   "names": [
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "The world of the hion lines"
+    },
+    {
+     "gate": {
+      "w29": "end"
+     },
+     "text": "Komashi"
+    }
+   ]
+  },
+  {
+   "id": "p47",
+   "kind": "world",
+   "gate": {
+    "w29": "3"
+   },
+   "works": [
+    "w29"
+   ],
+   "system": "y44",
+   "names": [
+    {
+     "gate": {
+      "w29": "3"
+     },
+     "text": "The star in the sky"
+    },
+    {
+     "gate": {
+      "w29": "30"
+     },
+     "text": "The watery planet"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0540",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w28": "1"
+     },
+     "text": "The spore seas"
+    }
+   ]
+  },
+  {
+   "id": "e0541",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w28": "15"
+     },
+     "text": "Goods from other worlds"
+    }
+   ]
+  },
+  {
+   "id": "e0542",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w28": "18"
+     },
+     "text": "Ulaam"
+    }
+   ]
+  },
+  {
+   "id": "e0543",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w28": "59"
+     },
+     "text": "The metal soldiers"
+    }
+   ]
+  },
+  {
+   "id": "e0544",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w28": "5"
+     },
+     "text": "The Sorceress"
+    }
+   ]
+  },
+  {
+   "id": "e0550",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w29": "3"
+     },
+     "text": "The star in the sky"
+    }
+   ]
+  },
+  {
+   "id": "e0551",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "4"
+     },
+     "text": "Stacked stones and spirits"
+    }
+   ]
+  },
+  {
+   "id": "e0552",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w29": "6"
+     },
+     "text": "The storyteller"
+    },
+    {
+     "gate": {
+      "w29": "17"
+     },
+     "text": "Hoid"
+    }
+   ]
+  },
+  {
+   "id": "e0553",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "17"
+     },
+     "text": "Power in a soul"
+    }
+   ]
+  },
+  {
+   "id": "e0554",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "21"
+     },
+     "text": "Connection"
+    }
+   ]
+  },
+  {
+   "id": "e0555",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "32"
+     },
+     "text": "Reading a soul"
+    }
+   ]
+  },
+  {
+   "id": "e0556",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "The shroud"
+    }
+   ]
+  },
+  {
+   "id": "e0557",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "20"
+     },
+     "text": "The scholars' machine"
+    }
+   ]
+  },
+  {
+   "id": "e0558",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "3"
+     },
+     "text": "The art of painting nightmares"
+    }
+   ]
+  },
+  {
+   "id": "e0559",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w29": "another epilogue"
+     },
+     "text": "Stops between worlds"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0540",
+   "gate": {
+    "w28": "1"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0540",
+   "kind": "magic",
+   "title": "Seas poured down from the moons",
+   "hint": "Before anyone sails, the narrator explains why this ocean is not wet, and what you must never spill on it.",
+   "nudge": "Look at what falls from the sky in the opening chapter, what water does to it, and what stops it.",
+   "answer": "Twelve moons hang low and pour down spores, which make up the seas. A drop of water makes spores burst into growth; salt or silver deadens them. Here a whole ocean is stored magic falling from the sky, and silver is a defence worth remembering.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/tress-chapter-one",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0541",
+   "gate": {
+    "w28": "13"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "13"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The teller is in the tale",
+   "hint": "A deckhand helps with a bucket and talks nonsense. Listen to who says they used to be sharper.",
+   "nudge": "Third Part, early on. The voice telling the story admits something about one member of the crew.",
+   "answer": "The cabin boy Hoid is the one telling this story. A Sorceress has cursed away much of the mind and manners. So the narrator is not a distant voice but someone who travels, joins crews and can be caught by magic like anyone.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0542",
+   "gate": {
+    "w28": "15"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "15"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0541",
+   "kind": "place",
+   "title": "A talking board from elsewhere",
+   "hint": "A man who cannot hear still holds conversations. Ask where he got the thing he uses.",
+   "nudge": "Over a bad meal, the quartermaster says how he came by his board. Pay attention to who sold it.",
+   "answer": "Fort speaks through a board that shows words. He traded for it with a wizard who, the narrator says, came from another world. Goods as well as people cross between worlds, and even a small ship can carry something made far away.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "Traded from a visiting wizard",
+   "revisions": [
+    {
+     "id": "r0540",
+     "gate": {
+      "w28": "15",
+      "w03": "end"
+     },
+     "status": "The wizard came from Nalthis",
+     "text": "The narrator places the wizard on Nalthis, the world of Warbreaker, where magic runs on Breath, a kind of life force. Something from that world has travelled here to be bartered.",
+     "sources": [
+      {
+       "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+       "via": "fetched",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0543",
+   "gate": {
+    "w28": "22"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "22"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0542",
+   "kind": "person",
+   "title": "A doctor who came for one patient",
+   "hint": "The crew member least bothered by bullets has a reason for being at sea, and it is not piracy.",
+   "nudge": "When Tress asks the surgeon what is wrong with a shipmate, listen to why the surgeon is on this planet at all.",
+   "answer": "The surgeon Ulaam, a gray, red-eyed being with no heartbeat, travelled to this planet because Hoid asked. Friends and helpers follow Hoid between worlds, so the wanderer is not working entirely alone.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0544",
+   "gate": {
+    "w28": "22"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "22"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0150",
+   "kind": "magic",
+   "title": "A lining against silver",
+   "hint": "A new job comes with a key and a small room. Notice what the room is wrapped in, and why.",
+   "nudge": "The captain shows the new sprouter where the work is done. Silver protects the crew, so what protects the spores?",
+   "answer": "The sprouter's cabin is lined with aluminum so that the silver protecting the ship does not deaden the spores kept inside. A plain metal here blocks a protective effect, a small detail about how one material can shield against another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0545",
+   "gate": {
+    "w28": "31"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "31"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0414",
+   "kind": "magic",
+   "title": "A living aether that trades water",
+   "hint": "Something black grows from a few grains, asks for more, and then lets its grower look through it.",
+   "nudge": "Watch the night experiment in the cabin, and what the narrator says about how this sort of partnership should work.",
+   "answer": "The spores are rogue aethers, living magical things. Midnight ones form a Luhel bond: a person pays in body water and steers the black shape, seeing through it. The narrator says true aethers work as partners like this, so there is more to them than seas.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0546",
+   "gate": {
+    "w28": "31",
+    "w01": "end",
+    "w02": "end"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "31"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0414",
+   "kind": "magic",
+   "title": "Not the bond of a Radiant",
+   "hint": "While explaining one partnership, the teller compares it with another that you have met somewhere else.",
+   "nudge": "Reread the short lecture that comes before the black spores are watered. Which named bond does it set aside?",
+   "answer": "The narrator contrasts the Luhel bond with the Nahel bond, the tie between a Radiant and a spren in the Stormlight books. Nahel trades thought and a hold on the real world; Luhel trades physical stuff. Bonds with living magic come in kinds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0547",
+   "gate": {
+    "w28": "42",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "42"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0542",
+   "kind": "person",
+   "title": "The doctor is a kandra",
+   "hint": "Between attempts to draw a map, someone mentions who let the doctor's people go.",
+   "nudge": "The talk about a curse drifts to the surgeon's relatives. A name from a much older series turns up.",
+   "answer": "Hoid mentions that Sazed released all of Ulaam's kind. That makes Ulaam a kandra, one of the shapeshifters from the Mistborn books who take forms from bodies. They have been free for a long while and at least one now works on another world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0548",
+   "gate": {
+    "w28": "47"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "47"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The cabin boy cannot die",
+   "hint": "A surgeon turns down a plot, and in passing says something startling about who would survive it.",
+   "nudge": "While refusing to join a mutiny, the doctor explains who could come through the worst sea. Listen to the second name.",
+   "answer": "The doctor, explaining why the deadly sea is little danger to some, says that Hoid is immortal. The foolish cabin boy may be far older than anyone aboard, and whatever brings the wanderer to a world, dying is not much of a worry.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0549",
+   "gate": {
+    "w28": "51"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "51"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0184",
+   "kind": "person",
+   "title": "A dragon who trades in servants",
+   "hint": "At the end of a long tunnel below the sea waits someone who will bargain, within rules.",
+   "nudge": "Follow the walk down from the ship. Who receives the captain, and what is offered in exchange for a person?",
+   "answer": "Under the Crimson Sea lives Xisis, a dragon who talks, reasons and follows a formal pact: a boon in return for a new servant. A dragon here is a person with manners and powerful goods, not a beast, and lives hidden on an ordinary-seeming world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0550",
+   "gate": {
+    "w28": "56",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "56"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0334",
+   "kind": "open",
+   "title": "Words once said to sixteen",
+   "hint": "A friend explains a betrayal as being for her own good, and somebody else remembers saying that before.",
+   "nudge": "The food has gone overboard. Watch what the excuse stirs up in the cursed cabin boy, especially the number.",
+   "answer": "Hearing \"for your own good\", Hoid recalls once saying it to sixteen others. Sixteen is the number of people who killed the god Adonalsium and took its pieces, the Shards. If so, Hoid may have known them and argued with them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0551",
+   "gate": {
+    "w28": "59",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "59"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0543",
+   "kind": "magic",
+   "title": "Soldiers of metal given orders",
+   "hint": "The guards on the island are not alive in the usual way. A familiar word tells you how they move.",
+   "nudge": "As the island comes into view, look at what the metal soldiers are called, then think of another book.",
+   "answer": "The Sorceress's metal soldiers are Awakened: the magic of Warbreaker, where an object is given Breath, a kind of life force, and a command. That art, or one very like it, is in use far from the world where you learned it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0552",
+   "gate": {
+    "w28": "60",
+    "w24": "end"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "60"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0544",
+   "kind": "magic",
+   "title": "A drawn symbol on the floor",
+   "hint": "Step through the last door and look down before you climb.",
+   "nudge": "Just inside the tower, a shape marks the ground. Readers of one older book will know the family it belongs to.",
+   "answer": "Inside the tower is an Aon symbol, one of the written characters that Elantrians draw to work magic. It points to the Sorceress knowing the art of Elantris, so a craft tied to one land in its own book has been carried to another world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0553",
+   "gate": {
+    "w28": "64",
+    "w24": "end"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "64"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A bet that pays in power",
+   "hint": "When the door finally opens, watch what the newcomer draws to stop the curse.",
+   "nudge": "At the climax, the old quarrel between the cabin boy and the Sorceress is explained. What did he stand to win?",
+   "answer": "Hoid had a bet with the Sorceress: get into the tower while cursed and be made an Elantrian, one of the magic users of Elantris. Hoid wins and shields Tress with Aons, their drawn symbols. The wanderer collects powers from world after world, on purpose.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0554",
+   "gate": {
+    "w28": "64"
+   },
+   "at": {
+    "work": "w28",
+    "ch": "64"
+   },
+   "approx": false,
+   "place": "p45",
+   "subject": "e0544",
+   "kind": "place",
+   "title": "The tower leaves the planet",
+   "hint": "The loser of the final quarrel has to go away. Notice how, and in what.",
+   "nudge": "After the standoff, the Sorceress is ordered off the world. Think about what the home had been all along.",
+   "answer": "The Sorceress leaves the planet inside the tower, which was a spaceship. Some people in this universe can simply fly between worlds in machines, with no hidden doorway or god needed. That changes who can reach whom.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0560",
+   "gate": {
+    "w29": "3"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "3"
+   },
+   "approx": false,
+   "place": "p47",
+   "subject": "e0550",
+   "kind": "place",
+   "title": "The star is another world",
+   "hint": "A painter has tried more than once to paint a certain light in the sky. Find out why it is news.",
+   "nudge": "On the first patrol, look at the blank wall and what was painted there, and what announcement inspired it.",
+   "answer": "The bright star over the city is really a planet with living things on it, and a spaceship is going to travel there. A world learning to cross space by machine matters in a universe where crossing between worlds is usually secret.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0561",
+   "gate": {
+    "w29": "4"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "4"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0551",
+   "kind": "magic",
+   "title": "Spirits that become useful things",
+   "hint": "After hours of careful work with stones, townspeople line up to ask for something.",
+   "nudge": "Follow the first ritual to its end. What happens to the things that gathered around the stacks?",
+   "answer": "Stacked stones draw spirits, and at the request of a yoki-hijo (a woman trained to call them) a spirit turns into a tool a town needs. Here living magical beings take useful physical shapes when asked, and people build a whole economy on that bargain.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0562",
+   "gate": {
+    "w29": "6"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "6"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0552",
+   "kind": "person",
+   "title": "The teller arrives and stops",
+   "hint": "Before going back to the girl at her window, the narrator says something odd about their own arrival.",
+   "nudge": "Read how the storyteller came to know what these two were thinking. In what state was the storyteller?",
+   "answer": "The narrator says they froze on first reaching this world, and then began to hear and see the two young people. The storyteller is not safely outside the tale: arriving on a new world went badly wrong this time.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "status": "Stuck in place",
+   "revisions": [
+    {
+     "id": "r0541",
+     "gate": {
+      "w29": "another epilogue"
+     },
+     "status": "Thawed and leaving",
+     "text": "Hoid was a statue in the noodle shop all along. A built-in safeguard had locked the body when the machine tried to pull away its Investiture, the power that fuels magic.",
+     "sources": [
+      {
+       "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+       "via": "fetched",
+       "names_chapter": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0563",
+   "gate": {
+    "w29": "17"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "17"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0553",
+   "kind": "magic",
+   "title": "Strong power reshapes a body",
+   "hint": "The keeper of the noodle shop explains why one of them looks, eats and tires the way she does.",
+   "nudge": "Over spilled soup, listen for the reason a borrowed body does not keep its owner's shape.",
+   "answer": "Yumi is in Nikaro's body, yet it looks like her: she is so highly Invested, filled with the power behind magic, that the body changes to match. A strong enough soul can rewrite flesh, which explains much about powerful people elsewhere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0564",
+   "gate": {
+    "w29": "17",
+    "w01": "end",
+    "w06": "80"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "17"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A known spren serves noodles",
+   "hint": "You may have met the cheerful restaurant keeper before, in a very different job.",
+   "nudge": "Think about the name over the counter, and what the keeper turns out to be.",
+   "answer": "Design, who runs the noodle shop, is the Cryptic bonded to Hoid in the Stormlight books. Cryptics are pattern spren from Roshar. So a spren can leave its home world with its partner, live openly elsewhere and even run a business.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0565",
+   "gate": {
+    "w29": "21"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "21"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0554",
+   "kind": "magic",
+   "title": "A spiritual tie can be stretched",
+   "hint": "Two people who cannot walk far apart get a little more room. Ask what was actually adjusted.",
+   "nudge": "At the bar, while the others eat, the keeper works on something that nobody can see.",
+   "answer": "Design lengthens the Connection, a spiritual tie, between Nikaro and the body Yumi is using, so the pair can move farther apart. Ties between souls are real things that a skilled hand can adjust, not just a feeling.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0566",
+   "gate": {
+    "w29": "32",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "32"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0555",
+   "kind": "magic",
+   "title": "A device from home, far away",
+   "hint": "The instrument used to examine two tired people has a name you learned on another world.",
+   "nudge": "When the keeper decides to take measurements, notice what kind of gadget comes out.",
+   "answer": "Design reads their souls with a fabrial, a device of the kind made on Roshar with trapped spren. Roshar's technology is in use on another world, to measure magic that has nothing to do with Roshar. These tools travel and still work.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0567",
+   "gate": {
+    "w29": "32"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "32"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0555",
+   "kind": "open",
+   "title": "Someone cut away memories",
+   "hint": "One of the two readings shows damage that its owner knew nothing about.",
+   "nudge": "Compare what the examination shows for the girl and for the boy. Which of them has something missing?",
+   "answer": "A reading of Yumi's spiritweb, the spiritual pattern of a person, shows a wound: memories have been removed. Memory is part of the soul here, something that can be cut out, and the cut leaves a mark that others can detect.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0568",
+   "gate": {
+    "w29": "33",
+    "w01": "end",
+    "w04": "18"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "33"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e109",
+   "kind": "person",
+   "title": "One friend is many creatures",
+   "hint": "Behind a wall covered in numbers, a friend admits to being something else and begs for silence.",
+   "nudge": "A map of the wasteland is needed. Who has scouted it, and how does that person say they did so?",
+   "answer": "Masaka, one of the painter friends, is not human: Masaka explores through hordelings, small creatures that are parts of a single mind. That makes Masaka one of the Sleepless, met in the Stormlight books, living quietly here and fond of an ordinary life.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0569",
+   "gate": {
+    "w29": "30"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "30"
+   },
+   "approx": false,
+   "place": "p47",
+   "subject": "e0550",
+   "kind": "person",
+   "title": "Four arms on the far world",
+   "hint": "Everyone gathers round a screen in the noodle shop for a landing. Look at who greets the travellers.",
+   "nudge": "The broadcast shows the other planet at last. Note its surface and the shape of the people living there.",
+   "answer": "The explorers land on a watery planet and meet the Sho Del, a people with four arms. Ordinary townsfolk watch first contact on a screen. There are non-human peoples on worlds close by, and now two of them are talking.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0570",
+   "gate": {
+    "w29": "39"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "39"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0556",
+   "kind": "magic",
+   "title": "The darkness was made of people",
+   "hint": "The narrator pauses to say where the black fog came from. It was not weather.",
+   "nudge": "When the history of the machine is laid out, follow what it took first, before it turned to other fuel.",
+   "answer": "The machine, switched on long ago to draw power from spirits, first consumed the souls of the Torish people, and the shroud was left behind. Souls are fuel that a careless invention can burn, and the leftovers can persist for centuries.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0571",
+   "gate": {
+    "w29": "39",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "39"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0557",
+   "kind": "magic",
+   "title": "A machine under a Command",
+   "hint": "The history lesson says what the machine was trying to do. One word is written as if it matters.",
+   "nudge": "Look at why it took people first. What was it straining to fulfil, and where have you seen that term?",
+   "answer": "The machine acted to fulfil its Command. In Warbreaker a Command is the instruction given when something is Awakened, filled with life force and set to work. An invention given magic and vague orders may carry them out in terrible ways.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0572",
+   "gate": {
+    "w29": "40"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "40"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0558",
+   "kind": "magic",
+   "title": "Painting gives a shape back",
+   "hint": "Under attack, the best painter stops using the usual subject and tries something others call foolish.",
+   "nudge": "During the final defence, watch what happens when a face is painted as it used to be.",
+   "answer": "Nikaro paints a nightmare in its original human form, and it changes into that person and stays. What an artist sees and believes can reshape a soul. Art is not decoration here but a way of working magic on what something is.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0573",
+   "gate": {
+    "w29": "another epilogue"
+   },
+   "at": {
+    "work": "w29",
+    "ch": "another epilogue"
+   },
+   "approx": false,
+   "place": "p46",
+   "subject": "e0559",
+   "kind": "place",
+   "title": "A way station out among stars",
+   "hint": "Two old companions plan their exit over a bag of recipes. Listen for where they are heading.",
+   "nudge": "In the very last pages, look at what they mean to borrow and the name of the stop they aim for.",
+   "answer": "Hoid and Design plan to take a new spaceship and fly to the Iron Seven Waystation. There are stops in space for travellers between worlds, so someone has built a route network that most people on these planets know nothing about.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0540": [
+   {
+    "w": 3,
+    "any": [
+     "spores",
+     "spore"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "moons",
+     "twelve moons",
+     "lunagree"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "silver",
+     "salt"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "water",
+     "wet"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ocean",
+     "sea",
+     "seas"
+    ]
+   }
+  ],
+  "f0541": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "cabin boy"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "narrator",
+     "telling the story",
+     "storyteller"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "curse",
+     "cursed"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sorceress"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "fool",
+     "nonsense"
+    ]
+   }
+  ],
+  "f0542": [
+   {
+    "w": 3,
+    "any": [
+     "board",
+     "slate",
+     "tablet"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "fort",
+     "quartermaster",
+     "deaf man"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "another world",
+     "offworld",
+     "wizard"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "trade",
+     "traded",
+     "bought"
+    ]
+   }
+  ],
+  "f0543": [
+   {
+    "w": 3,
+    "any": [
+     "ulaam",
+     "doctor",
+     "surgeon"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "cabin boy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "asked",
+     "sent for",
+     "came for"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "another planet",
+     "another world",
+     "offworld"
+    ]
+   }
+  ],
+  "f0544": [
+   {
+    "w": 3,
+    "any": [
+     "aluminum",
+     "aluminium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "silver"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "blocks",
+     "shields",
+     "lined",
+     "lining"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cabin",
+     "sprouter"
+    ]
+   }
+  ],
+  "f0545": [
+   {
+    "w": 3,
+    "any": [
+     "aether",
+     "aethers"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "midnight",
+     "midnight essence",
+     "black spores"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "luhel",
+     "bond",
+     "symbiosis"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "water"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "spy",
+     "see through"
+    ]
+   }
+  ],
+  "f0546": [
+   {
+    "w": 3,
+    "any": [
+     "nahel"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "luhel"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "radiant",
+     "spren"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "compare",
+     "different",
+     "not like"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bond"
+    ]
+   }
+  ],
+  "f0547": [
+   {
+    "w": 3,
+    "any": [
+     "kandra"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "ulaam",
+     "doctor",
+     "surgeon"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "sazed",
+     "harmony"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shapeshifter",
+     "mistborn",
+     "scadrial"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "released",
+     "freed"
+    ]
+   }
+  ],
+  "f0548": [
+   {
+    "w": 3,
+    "any": [
+     "immortal",
+     "cannot die",
+     "can't die",
+     "lives forever"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "cabin boy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ulaam",
+     "doctor"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "old",
+     "ancient"
+    ]
+   }
+  ],
+  "f0549": [
+   {
+    "w": 3,
+    "any": [
+     "dragon"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "xisis"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bargain",
+     "trade",
+     "boon",
+     "pact"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "servant",
+     "slave"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "under the sea"
+    ]
+   }
+  ],
+  "f0550": [
+   {
+    "w": 3,
+    "any": [
+     "sixteen",
+     "16"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "for your own good"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shards",
+     "adonalsium",
+     "vessels"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "memory",
+     "remembers"
+    ]
+   }
+  ],
+  "f0551": [
+   {
+    "w": 3,
+    "any": [
+     "awakened",
+     "awakening"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "metal men",
+     "metal soldiers",
+     "robots"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "breath",
+     "warbreaker",
+     "nalthis"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "guards",
+     "army"
+    ]
+   }
+  ],
+  "f0552": [
+   {
+    "w": 3,
+    "any": [
+     "aon",
+     "aons",
+     "aonic",
+     "rune",
+     "glyph"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "elantris",
+     "elantrian",
+     "aondor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "symbol",
+     "floor"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "tower",
+     "sorceress"
+    ]
+   }
+  ],
+  "f0553": [
+   {
+    "w": 3,
+    "any": [
+     "elantrian",
+     "elantris",
+     "aondor"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "bet",
+     "wager"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "aons",
+     "aon",
+     "shield"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "power",
+     "powers"
+    ]
+   }
+  ],
+  "f0554": [
+   {
+    "w": 3,
+    "any": [
+     "spaceship",
+     "starship",
+     "ship"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "tower",
+     "fortress"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "flies",
+     "flew",
+     "leaves",
+     "left"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "space travel",
+     "planet"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sorceress"
+    ]
+   }
+  ],
+  "f0560": [
+   {
+    "w": 3,
+    "any": [
+     "star",
+     "daystar"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "planet",
+     "another world"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spaceship",
+     "voyage",
+     "space"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "painting",
+     "wall"
+    ]
+   }
+  ],
+  "f0561": [
+   {
+    "w": 3,
+    "any": [
+     "spirits",
+     "spirit"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "tools",
+     "tool",
+     "transform"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stacking",
+     "stones",
+     "rocks"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "yoki hijo",
+     "yumi"
+    ]
+   }
+  ],
+  "f0562": [
+   {
+    "w": 3,
+    "any": [
+     "froze",
+     "frozen",
+     "statue",
+     "stuck"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "narrator",
+     "storyteller",
+     "teller"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "arrived",
+     "arrival"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "voices",
+     "visions"
+    ]
+   }
+  ],
+  "f0563": [
+   {
+    "w": 3,
+    "any": [
+     "invested",
+     "investiture"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "body",
+     "flesh"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "changes",
+     "changed shape",
+     "reshapes",
+     "looks like her"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "soul"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hungry",
+     "tired"
+    ]
+   }
+  ],
+  "f0564": [
+   {
+    "w": 3,
+    "any": [
+     "design"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "cryptic",
+     "spren",
+     "pattern"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "noodle",
+     "restaurant",
+     "noodle shop"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "roshar"
+    ]
+   }
+  ],
+  "f0565": [
+   {
+    "w": 3,
+    "any": [
+     "connection",
+     "connected"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stretch",
+     "lengthen",
+     "longer",
+     "range",
+     "farther"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "design"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "tether",
+     "leash",
+     "apart"
+    ]
+   }
+  ],
+  "f0566": [
+   {
+    "w": 3,
+    "any": [
+     "fabrial",
+     "fabrials"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "roshar",
+     "stormlight"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "device",
+     "gadget",
+     "reader"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "spiritweb",
+     "soul"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "design"
+    ]
+   }
+  ],
+  "f0567": [
+   {
+    "w": 3,
+    "any": [
+     "memories",
+     "memory"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "spiritweb",
+     "soul"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "removed",
+     "erased",
+     "cut",
+     "missing",
+     "excised"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "wound",
+     "scar"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "yumi"
+    ]
+   }
+  ],
+  "f0568": [
+   {
+    "w": 3,
+    "any": [
+     "sleepless",
+     "hordelings",
+     "horde",
+     "swarm"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "masaka"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "not human",
+     "many creatures",
+     "bugs"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aimian"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "map",
+     "scout"
+    ]
+   }
+  ],
+  "f0569": [
+   {
+    "w": 3,
+    "any": [
+     "four arms",
+     "four armed"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "sho del"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "first contact",
+     "aliens"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "watery",
+     "water planet",
+     "ocean world"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "broadcast",
+     "landing",
+     "spaceship"
+    ]
+   }
+  ],
+  "f0570": [
+   {
+    "w": 3,
+    "any": [
+     "shroud"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "souls",
+     "people"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "machine"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "consumed",
+     "ate",
+     "byproduct",
+     "made of"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "fog",
+     "darkness",
+     "mist"
+    ]
+   }
+  ],
+  "f0571": [
+   {
+    "w": 3,
+    "any": [
+     "command"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "awakened",
+     "awakening",
+     "warbreaker"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "machine"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "instructions",
+     "orders"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "nightblood"
+    ]
+   }
+  ],
+  "f0572": [
+   {
+    "w": 3,
+    "any": [
+     "painting",
+     "paints",
+     "painted"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "human again",
+     "human form",
+     "turns back",
+     "restore"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "nightmare",
+     "nightmares"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "liyun",
+     "art"
+    ]
+   }
+  ],
+  "f0573": [
+   {
+    "w": 3,
+    "any": [
+     "waystation",
+     "way station",
+     "iron seven"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "spaceship",
+     "ship"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "leave",
+     "leaving",
+     "depart"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "design",
+     "space"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0440",
+   "a": "f0544",
+   "b": "f0377",
+   "gate": {
+    "w28": "22",
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "title": "The same stubborn metal",
+   "hint": "A cabin wall and a gunfight have more in common than you might think.",
+   "answer": "Aluminum ignores Allomancy, the metal magic of Mistborn, and in Tress it keeps silver from affecting stored spores. On two worlds the same plain metal gets in the way of unusual effects.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0441",
+   "a": "f0544",
+   "b": "f0166",
+   "gate": {
+    "w01": "end",
+    "w07": "5",
+    "w28": "22"
+   },
+   "title": "A scholar would take notes",
+   "hint": "A study aboard one ship bears on a workroom aboard another.",
+   "answer": "Rushu studies how aluminum upsets fabrials on Roshar, while a sprouter on the spore seas relies on an aluminum lining. What one scholar is still testing, sailors elsewhere already use.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0442",
+   "a": "f0545",
+   "b": "f0105",
+   "gate": {
+    "w01": "end",
+    "w05": "30",
+    "w28": "31"
+   },
+   "title": "Two kinds of midnight",
+   "hint": "Black shapes that imitate what somebody knows turn up in two very different places.",
+   "answer": "The Midnight Mother shapes Midnight Essence into copies of people, and midnight spores grow a copy from the grower's mind. The name and the trick match, though neither book says they are one thing.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Re-Shephir",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapters-twenty-nine-and-thirty/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0443",
+   "a": "f0549",
+   "b": "f0186",
+   "gate": {
+    "w01": "end",
+    "w08": "100",
+    "w28": "51"
+   },
+   "title": "Kin beneath the sea",
+   "hint": "A bargain under the waves may make you think of someone far more powerful.",
+   "answer": "The bargaining dragon under the Crimson Sea and the dragon who held Cultivation are the same kind of being. One trades for servants; the other wielded a god's power. Dragons live at very different heights.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0444",
+   "a": "f0547",
+   "b": "f0197",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w01": "end",
+    "w21": "end",
+    "w08": "epilogue",
+    "w28": "42"
+   },
+   "title": "The same physician on call",
+   "hint": "A helper on one ship shows up again after a much worse day elsewhere.",
+   "answer": "The kandra Ulaam who watches over a cursed Hoid at sea is the one who later regrows Hoid from a kept sample on Roshar. This is a long partnership across worlds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0445",
+   "a": "f0550",
+   "b": "f0345",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end",
+    "w28": "56"
+   },
+   "title": "The number behind the excuse",
+   "hint": "A scholar's history lesson gives weight to a cabin boy's stray memory.",
+   "answer": "Khriss says sixteen people killed Adonalsium and took the Shards. Hoid remembers telling sixteen others it was for their own good. If those are the same sixteen, Hoid was close to the event itself.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0446",
+   "a": "f0552",
+   "b": "f0452",
+   "gate": {
+    "w24": "end",
+    "w28": "60"
+   },
+   "title": "One alphabet, two worlds",
+   "hint": "Something on a floor is related to a glowing companion you have met.",
+   "answer": "Seons are each shaped around an Aon, and the Sorceress's tower is marked with one. The same written characters that shape living lights at home serve a lone magic user on another world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-16",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0447",
+   "a": "f0553",
+   "b": "f0458",
+   "gate": {
+    "w24": "end",
+    "w28": "64"
+   },
+   "title": "Far from where Aons are strong",
+   "hint": "A rule learned about distance seems to be tested at the top of a tower.",
+   "answer": "In their home land, Aons weaken far from Arelon, yet a shield of Aons works on another planet. Something must get around the distance, and the book does not say what. It is a question to carry forward.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/elantris-reread-chapter-sixty-two/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0448",
+   "a": "f0572",
+   "b": "f0469",
+   "gate": {
+    "w26": "12",
+    "w29": "40"
+   },
+   "title": "Seeing what a thing is",
+   "hint": "A forger's lesson may explain why a brush could do what it did.",
+   "answer": "Shai says things have a Cognitive side, how they see themselves, that Forging can work on. Painting a nightmare back into a person looks similar: art persuades a soul about what it is.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0449",
+   "a": "f0568",
+   "b": "f0122",
+   "gate": {
+    "w01": "end",
+    "w04": "18",
+    "w29": "33"
+   },
+   "title": "Another of the hidden people",
+   "hint": "An old man in one book and a young painter in another share a secret.",
+   "answer": "Arclo and Masaka are both single minds made of many creatures, wearing human shapes. The Sleepless are not only a Roshar matter: they can be found on other worlds too.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_18",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0450",
+   "a": "f0561",
+   "b": "f0018",
+   "gate": {
+    "w01": "end",
+    "w02": "86",
+    "w29": "4"
+   },
+   "title": "Living beings that become tools",
+   "hint": "A request made after stacking stones may remind you of something in a soldier's hand.",
+   "answer": "Spirits here turn into tools on request, and a bonded spren can turn into a weapon. In both places a living being made of magic takes a physical shape to serve a person it chooses to help.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_86",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0451",
+   "a": "f0567",
+   "b": "f0108",
+   "gate": {
+    "w01": "end",
+    "w05": "114",
+    "w29": "32"
+   },
+   "title": "Memories can be pruned",
+   "hint": "A wound found by one examination echoes a mercy granted to a highprince.",
+   "answer": "Cultivation took memories from Dalinar, and Yumi's spiritual pattern shows memories cut away. Both books treat memory as something on a person's spirit that another power can remove.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-and-twelve-one-hundred-and-thirteen-and-venli-interlude/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0452",
+   "a": "f0565",
+   "b": "f0349",
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end",
+    "w29": "21"
+   },
+   "title": "Ties that can be engineered",
+   "hint": "A favour done at a counter relates to a stolen device from long before.",
+   "answer": "The Ire built an orb to supply Connection to a power, and Design adjusts the Connection between two people. The spiritual ties behind magic can be worked on by those who know how.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ire",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "addNames": {
+  "s01": [
+   {
+    "gate": {
+     "w28": "1"
+    },
+    "text": "Powers and what fuels them"
+   },
+   {
+    "gate": {
+     "w29": "1"
+    },
+    "text": "Powers and what fuels them"
+   }
+  ],
+  "s02": [
+   {
+    "gate": {
+     "w28": "1"
+    },
+    "text": "Gods and higher powers"
+   },
+   {
+    "gate": {
+     "w29": "1"
+    },
+    "text": "Gods and higher powers"
+   }
+  ],
+  "s03": [
+   {
+    "gate": {
+     "w28": "1"
+    },
+    "text": "People to watch"
+   },
+   {
+    "gate": {
+     "w29": "1"
+    },
+    "text": "People to watch"
+   }
+  ],
+  "s04": [
+   {
+    "gate": {
+     "w28": "1"
+    },
+    "text": "Other realms"
+   },
+   {
+    "gate": {
+     "w29": "1"
+    },
+    "text": "Other realms"
+   }
+  ],
+  "e11": [
+   {
+    "gate": {
+     "w28": "13"
+    },
+    "text": "Hoid"
+   }
+  ],
+  "e0150": [
+   {
+    "gate": {
+     "w28": "22"
+    },
+    "text": "Aluminum"
+   }
+  ],
+  "e0414": [
+   {
+    "gate": {
+     "w28": "31"
+    },
+    "text": "Aethers"
+   }
+  ],
+  "e0184": [
+   {
+    "gate": {
+     "w28": "51"
+    },
+    "text": "Dragons"
+   }
+  ]
+ },
+ "works": [
+  {
+   "id": "w28",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w29",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "epilogue",
+    "another epilogue"
+   ]
+  }
+ ]
+}

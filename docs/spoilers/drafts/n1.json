@@ -1,0 +1,2353 @@
+{
+ "works": [
+  {
+   "id": "w32",
+   "title": "The Fires of December",
+   "series": "Other novels",
+   "kind": "novel",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w27",
+   "title": "White Sand",
+   "series": "Other novels",
+   "kind": "graphic",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "y40",
+   "names": [
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "The Taldain system"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p40",
+   "kind": "world",
+   "gate": {
+    "w32": "1"
+   },
+   "works": [
+    "w32"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w32": "1"
+     },
+     "text": "December's world"
+    },
+    {
+     "gate": {
+      "w32": "end"
+     },
+     "text": "Miral"
+    }
+   ]
+  },
+  {
+   "id": "p41",
+   "kind": "world",
+   "gate": {
+    "w27": "prologue"
+   },
+   "works": [
+    "w27"
+   ],
+   "system": "y40",
+   "names": [
+    {
+     "gate": {
+      "w27": "prologue"
+     },
+     "text": "The world of white sand"
+    },
+    {
+     "gate": {
+      "w27": "end"
+     },
+     "text": "Taldain"
+    },
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "Taldain"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0500",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w32": "3"
+     },
+     "text": "The Prophet"
+    }
+   ]
+  },
+  {
+   "id": "e0501",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w32": "5"
+     },
+     "text": "Demons"
+    }
+   ]
+  },
+  {
+   "id": "e0502",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w32": "25"
+     },
+     "text": "The Ever-Slaying Sword"
+    }
+   ]
+  },
+  {
+   "id": "e0503",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w32": "27"
+     },
+     "text": "Valor"
+    }
+   ]
+  },
+  {
+   "id": "e0504",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w27": "1"
+     },
+     "text": "Sand mastery"
+    }
+   ]
+  },
+  {
+   "id": "e0505",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w27": "prologue"
+     },
+     "text": "Khriss"
+    }
+   ]
+  },
+  {
+   "id": "e0506",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w27": "3"
+     },
+     "text": "The Sand Lord"
+    }
+   ]
+  },
+  {
+   "id": "e0507",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w27": "10"
+     },
+     "text": "Terken oil"
+    }
+   ]
+  },
+  {
+   "id": "e0508",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w27": "11"
+     },
+     "text": "The white sand"
+    }
+   ]
+  },
+  {
+   "id": "e0510",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w03": "1"
+     },
+     "text": "The Royal Locks"
+    }
+   ]
+  },
+  {
+   "id": "e0511",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w03": "25"
+     },
+     "text": "Tears of Edgli"
+    }
+   ]
+  },
+  {
+   "id": "e0509",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w27": "end",
+      "w35": "end"
+     },
+     "text": "Autonomy"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0500",
+   "gate": {
+    "w32": "1"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e11",
+   "kind": "person",
+   "title": "Who is telling this story",
+   "hint": "Before the story settles in, ask whose voice is doing the telling, and why that matters.",
+   "nudge": "Think about the narrator, not the heroine. The series this book belongs to is named for someone.",
+   "answer": "This tale is told by Hoid, a storyteller who turns up across the Cosmere (the shared universe of these books). So this world is part of that universe, even if it looks like a self-contained fairy tale at first. How deep the tie runs is worth watching.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.bookbinge.app/blog/is-the-fires-of-december-part-of-the-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "A narrator with a life elsewhere",
+   "revisions": [
+    {
+     "id": "r0500",
+     "gate": {
+      "w32": "12"
+     },
+     "status": "The narrator is inside the story",
+     "text": "December recognises the stranger she once saw at the inn, from a drawing: it was Hoid. The teller is not only looking back from outside. He crossed her path, and people at court know his face.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+       "via": "search",
+       "names_chapter": true
+      }
+     ]
+    },
+    {
+     "id": "r0501",
+     "gate": {
+      "w32": "27"
+     },
+     "status": "He came here hunting something",
+     "text": "Hoid says he came looking for Valor, a figure of worship here, and remembers nothing after that. His visit had a purpose beyond this kingdom, so the book is a stop on a larger search.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+       "via": "search",
+       "names_chapter": true
+      }
+     ]
+    },
+    {
+     "id": "r0502",
+     "gate": {
+      "w32": "epilogue"
+     },
+     "status": "A real step in a larger search",
+     "text": "The story ends with Hoid piecing together what stopped him and where to look next. The book ties into the wider Cosmere firmly: its narrator leaves with a lead about powers far bigger than one kingdom.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+       "via": "search",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Hoid",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0501",
+   "gate": {
+    "w32": "3"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "3"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0500",
+   "kind": "open",
+   "title": "Sayings left by a Prophet",
+   "hint": "A travelling companion starts teaching lessons someone left behind. Who was that someone?",
+   "nudge": "Aboard the boat upriver, listen to what the priestess quotes, and whom she credits.",
+   "answer": "Sister Amaal teaches December the first of the mandata, rules handed down from a figure called the Prophet. Faiths in the Cosmere often preserve blurred memories of real and unusual people, so these sayings deserve a second look. Who was the Prophet, and where did the wisdom come from?",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "status": "Known only through sayings",
+   "revisions": [
+    {
+     "id": "r0503",
+     "gate": {
+      "w32": "26"
+     },
+     "status": "Credited with beating a giant demon",
+     "text": "The temple tale says the Prophet defeated the great demon and pinned it with a sword. Whoever this was could do far more than preach.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+       "via": "search",
+       "names_chapter": true
+      }
+     ]
+    },
+    {
+     "id": "r0504",
+     "gate": {
+      "w32": "end"
+     },
+     "status": "His rules hide working instructions",
+     "text": "The mandata were more than morals: they also preserved passphrases for the sword that binds the demon. A religion here carried technical instructions down the centuries, disguised as good advice.",
+     "sources": [
+      {
+       "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+       "via": "fetched",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Ever-Slaying_Sword",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0502",
+   "gate": {
+    "w32": "5"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "5"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "Demons that walk and listen",
+   "hint": "Something small with four legs deserves more than a pat on the head.",
+   "nudge": "On the trip upriver, watch the cat-like creature and remember what kind of thing it is.",
+   "answer": "December meets a demon in the shape of a cat. In this land demons are not distant horrors: they are living, thinking things tied to its magic and its colored blood rivers. When power on a world has a mind of its own, ask where that power came from.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Miral",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "Local creatures with their own minds",
+   "revisions": [
+    {
+     "id": "r0505",
+     "gate": {
+      "w32": "end"
+     },
+     "status": "Pieces of one broken giant",
+     "text": "The cat demon, Beautiful, is a splinter: one of the many small demons formed when the soul of the giant demon was broken apart. The small ones and the huge one are the same substance.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Beautiful",
+       "via": "search",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Miral",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0503",
+   "gate": {
+    "w32": "15"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "15"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e11",
+   "kind": "person",
+   "title": "Can the narrator be killed?",
+   "hint": "Gossip about a certain count includes a claim that ought to be impossible.",
+   "nudge": "When the talk turns to the count awaiting trial, note what December most wants to learn from him.",
+   "answer": "December hears about Count Flint and resolves to find out whether he killed Hoid, whom she counts as immortal. The man telling the story is apparently gone from it, and may not be easy to kill. Treat any report of his death with suspicion: it matters far beyond this kingdom.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0504",
+   "gate": {
+    "w32": "19"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "19"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "Flattery is food",
+   "hint": "A warning about manners is really a lesson in how these creatures live.",
+   "nudge": "Listen to what the priestess says after December is kind to a certain creature.",
+   "answer": "Amaal warns that complimenting demons feeds them. These beings are nourished by what people say and think about them, not by meals. Across the Cosmere, magical creatures often respond to human thought and feeling, so this is a clue about what demons are made of.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Beautiful",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0505",
+   "gate": {
+    "w32": "25"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "25"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0502",
+   "kind": "magic",
+   "title": "The sword in the giant",
+   "hint": "Take a careful look at the thing that has been holding the city up and still.",
+   "nudge": "On the tour of the great chest, do not admire the sword only as a monument.",
+   "answer": "December sees the Ever-Slaying Sword, the huge blade fixed in the demon Megalith. It is not just a relic of an old victory: it is what holds the creature down. A made object that keeps a vast being bound for centuries is serious magical engineering, and worth asking who could build it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Megalith",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "It holds the demon down",
+   "revisions": [
+    {
+     "id": "r0506",
+     "gate": {
+      "w32": "end",
+      "w03": "end",
+      "w24": "end",
+      "w14": "end"
+     },
+     "status": "Three worlds of magic in one tool",
+     "text": "The blade joins a metal spike (the idea behind Hemalurgy on Scadrial), an Aon (a power-bearing symbol from Elantris) and Breath (the life force traded in Warbreaker). Someone with knowledge of several worlds built it.",
+     "sources": [
+      {
+       "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+       "via": "fetched",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Ever-Slaying_Sword",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0506",
+   "gate": {
+    "w32": "26"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "26"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0500",
+   "kind": "open",
+   "title": "A legend with odd details",
+   "hint": "A tour guide tells an old victory story. Two details sound stranger than legend needs.",
+   "nudge": "At the great sword, listen for what shape the hero took and what held the blade in place.",
+   "answer": "The guide says the Prophet became a winged serpent to defeat the demon, and fixed the sword with a rune, a written symbol with power. Legends garble things, but changing shape and drawing magic are precise details. Keep both: they may describe real abilities from beyond this kingdom.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    }
+   ],
+   "status": "Legend, with suspicious details",
+   "revisions": [
+    {
+     "id": "r0507",
+     "gate": {
+      "w32": "end",
+      "w08": "end",
+      "w24": "end"
+     },
+     "status": "Read as a dragon and an Aon",
+     "text": "Readers match the winged serpent to dragons, who can take human shape, and the rune to an Aon from Elantris. It points to a dragon working here beside a traveller who knew other worlds' magic.",
+     "sources": [
+      {
+       "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+       "via": "fetched",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Megalith",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0507",
+   "gate": {
+    "w32": "27"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "27"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A face in a lantern",
+   "hint": "Something offered for sale to the witches is not an ordinary household object.",
+   "nudge": "When the count bargains with the hexers, look hard at what he puts on the table.",
+   "answer": "Count Flint offers the hexers a lantern with Hoid in it, and they are tempted by the old magical knowledge he carries. Hoid seems able to persist in forms an ordinary person could not. It also shows how valuable his memory is: people would pay to get at what he knows.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0508",
+   "gate": {
+    "w32": "27"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "27"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0503",
+   "kind": "shard",
+   "title": "What the storyteller was seeking",
+   "hint": "When the narrator finally explains his errand, one name is the whole point.",
+   "nudge": "As Hoid accounts for himself, note whom he says he came to find.",
+   "answer": "Hoid says he came looking for Valor, who is revered here, and remembers nothing afterward. Hoid does not travel for sightseeing. A name that sounds like a local goddess may belong to someone who matters to every world, so keep track of every temple and story about her.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Valor",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "Sought, not found",
+   "revisions": [
+    {
+     "id": "r0508",
+     "gate": {
+      "w32": "end",
+      "w08": "end"
+     },
+     "status": "A Shard, and a possible ally",
+     "text": "Valor is one of the sixteen Shards, the pieces of the original god. The book falls after Wind and Truth, when Hoid needs help against Retribution, the new combined power. That is why finding her is urgent.",
+     "sources": [
+      {
+       "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+       "via": "fetched",
+       "names_chapter": false
+      },
+      {
+       "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+       "via": "fetched",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0509",
+   "gate": {
+    "w32": "40"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "40"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e11",
+   "kind": "magic",
+   "title": "Another look ahead, on request",
+   "hint": "Out of options near the end, December asks the storyteller for something remarkable.",
+   "nudge": "After the worst wound of the book, hear exactly what she asks him to do.",
+   "answer": "With no way to save the person in front of her, December asks Hoid to send her into the future again, to gain the skill she lacks. So her long first life was something he could cause. Hoid carries a power that shows possible futures, a tool that could matter anywhere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sixth_Word",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "Hoid can do this deliberately",
+   "revisions": [
+    {
+     "id": "r0509",
+     "gate": {
+      "w32": "end"
+     },
+     "status": "A Word that reaches the Spiritual",
+     "text": "He does it with the Sixth Word, one of a set of powerful words. It draws her mind into the Spiritual Realm, the plane beyond place and time, where she lives through a possible future. Her first life was such a vision.",
+     "sources": [
+      {
+       "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+       "via": "fetched",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Miral",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0510",
+   "gate": {
+    "w32": "epilogue"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0503",
+   "kind": "shard",
+   "title": "The trap on the temple",
+   "hint": "By the close, the narrator works out what happened to him at a doorway.",
+   "nudge": "In the last pages, follow what Hoid learns about the temple and what its pictures give away.",
+   "answer": "Hoid learns he was killed by protections on Valor's temple. Someone guarded that door against even him. From what the temple's artwork shows, he narrows the hunt for Valor to three worlds ruled by dragons, powerful shape-changing beings. The search moves off this world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0511",
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "Demons from a dead god",
+   "hint": "Ask what kind of ancient wound could leave creatures like these behind.",
+   "nudge": "The demons did not start here. Think about which broken power in the Cosmere sheds living leftovers.",
+   "answer": "This world's demons come from Ambition, a Shard (a piece of the original god) that was destroyed. Its remains spread across worlds and became living Investiture, meaning magic with form and mind. A war between gods long ago still shapes daily life and river color in a distant kingdom.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Miral",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0512",
+   "gate": {
+    "w32": "end",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p40",
+   "subject": "e0500",
+   "kind": "person",
+   "title": "Was the Prophet someone we know?",
+   "hint": "The holy man's habits and tools may ring a bell from another book.",
+   "nudge": "Compare the Prophet's turns of phrase, rope belt and use of Breath with a certain swordsman.",
+   "answer": "Many readers think the Prophet is Vasher from Warbreaker: the rough way of speaking, the rope belt and the use of Breath fit. The book never names him, so this stays a theory. If true, Vasher was travelling between worlds long before that book's events.",
+   "class": "theory",
+   "sources": [
+    {
+     "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0513",
+   "gate": {
+    "w27": "prologue"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "prologue"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0505",
+   "kind": "person",
+   "title": "A scholar from the night side",
+   "hint": "One traveller arrives with a letter, a bodyguard and a great many questions.",
+   "nudge": "Before meeting the sand masters, watch who has come looking for them and how she works.",
+   "answer": "Khriss is a noblewoman and scholar from the dark side of this world, searching for the sand mages a lost prince sought. She studies magic as something to investigate, not fear. Keep an eye on her: a curious mind asking how powers work is a rare and useful thing.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://grokipedia.com/page/White_Sand_(graphic_novel)",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "status": "A scholar on one world's mission",
+   "revisions": [
+    {
+     "id": "r0510",
+     "gate": {
+      "w27": "end",
+      "w35": "end"
+     },
+     "status": "She goes on to study many worlds",
+     "text": "The essays on star systems in Arcanum Unbounded are presented as her work. The visitor learning about sand becomes one of the main scholars of the whole Cosmere, a source for how other worlds work.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Khrissalla",
+       "via": "search",
+       "names_chapter": false
+      },
+      {
+       "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+       "via": "search",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0514",
+   "gate": {
+    "w27": "1"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0504",
+   "kind": "magic",
+   "title": "Magic paid for in water",
+   "hint": "Watch the ration carried into the trial, and what color the ground is afterwards.",
+   "nudge": "During the run for the red spheres, track what each use of power costs the runner's body.",
+   "answer": "Sand mastery, control of white sand with the mind, drains water from the user and leaves the used sand black for a time. The magic has a fuel, a price and a visible gauge. That black and white change is worth remembering wherever strange sand turns up.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/White_Sand",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0515",
+   "gate": {
+    "w27": "2"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "2"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0504",
+   "kind": "magic",
+   "title": "Burning everything at once",
+   "hint": "In a desperate moment, one master does far more than anyone should be able to.",
+   "nudge": "In the ambush, watch the Lord Mastrell's final wave and what it takes from him.",
+   "answer": "Praxton overburns: he releases a tremendous surge of sand mastery and it kills him. A power can be pushed past its safe limit at the price of the user. It is a useful comparison whenever another world's magic lets someone spend themselves to do the impossible.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_mastery",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0516",
+   "gate": {
+    "w27": "3"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "3"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0506",
+   "kind": "open",
+   "title": "A god two nations share",
+   "hint": "A history lesson about faith explains why neighbours stopped being one people.",
+   "nudge": "When locals dislike the sand masters, listen to what Kenton says about the old quarrel.",
+   "answer": "People on the day side worship the Sand Lord, and a split over that faith is believed to have separated Kerzta from Lossand. Whether masters may use the sand is a religious question here. As with many Cosmere faiths, ask what real power lies behind the god.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://grokipedia.com/page/White_Sand_(graphic_novel)",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0517",
+   "gate": {
+    "w27": "10"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "10"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0507",
+   "kind": "magic",
+   "title": "An oil that switches magic off",
+   "hint": "One attacker has prepared their own skin, and the usual defence simply fails.",
+   "nudge": "When the assassin should be thrown aside and is not, find out what she has on her.",
+   "answer": "An assassin coated in terken oil, made from the shell of a deep sand creature, cannot be moved by Kenton's sand. A natural substance cancels the magic. Materials that resist or block powers appear on several worlds and are worth collecting.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_mastery",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0518",
+   "gate": {
+    "w27": "11"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "11"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0508",
+   "kind": "magic",
+   "title": "Wet sand that shines",
+   "hint": "A visitor tries a very simple experiment and gets a surprising glow.",
+   "nudge": "Watch what happens when Khriss and Cynder add a little water to white sand.",
+   "answer": "White sand glows when dabbed with water, and Khriss takes it to show the colors of starmarks, patterns from her own dark side. The same stored power behaves differently when the trigger changes. A magic thought to be only for masters can be studied by anyone patient.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0519",
+   "gate": {
+    "w27": "end",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p41",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The musician by the door",
+   "hint": "Someone making music near an important building is easy to walk straight past.",
+   "nudge": "Around the hearings, and again aboard ship, pay attention to the hooded player.",
+   "answer": "A hooded musician who lingers near the Hall of Judgement is taken to be Hoid, the wandering storyteller of the Cosmere. Sanderson has said he gave him a small part in the comic. Even this cut-off world has had a visit from him.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0520",
+   "gate": {
+    "w27": "end",
+    "w35": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p41",
+   "subject": "e0509",
+   "kind": "shard",
+   "title": "Who is behind the sand",
+   "hint": "The power in the desert has an owner, and it likes to be left alone.",
+   "nudge": "Pair this story with the essay on its star system to learn which Shard is at work.",
+   "answer": "This world's Investiture, or magical power, comes from Autonomy, a Shard (a piece of the original god). Its recent habit of keeping others out has made travel to and from the planet rare. A god's personality can shape who is able to visit a whole world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://grokipedia.com/page/White_Sand_(graphic_novel)",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0521",
+   "gate": {
+    "w27": "end",
+    "w35": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p41",
+   "subject": "e0508",
+   "kind": "magic",
+   "title": "The sand is a garden",
+   "hint": "What looks like grains of mineral has something living on it.",
+   "nudge": "The essay on this star system explains why color changes. Think small and alive.",
+   "answer": "Tiny plants living on the sand soak up Autonomy's power, turning it white when full and black when empty. Giving them water sets off a burst of growth and energy that sand masters steer. Here living things act as the battery, a pattern worth comparing across worlds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0522",
+   "gate": {
+    "w27": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p41",
+   "subject": "e0504",
+   "kind": "magic",
+   "title": "The sun refills the desert",
+   "hint": "Ask why the used ground does not stay dark forever.",
+   "nudge": "Compare the drained sand with what happens to it under this world's unmoving sun.",
+   "answer": "Sand darkened by use is recharged by sunlight and turns white again. One side of this world faces its sun constantly, so the desert is a huge, renewable store of magic. Where a world keeps its power, and how it refills, shapes everything its people do.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://grokipedia.com/page/White_Sand_(graphic_novel)",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0523",
+   "gate": {
+    "w03": "1"
+   },
+   "at": {
+    "work": "w03",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p02",
+   "subject": "e0510",
+   "kind": "magic",
+   "title": "Hair that tells on you",
+   "hint": "In a plain kingdom, one family cannot easily hide how it feels.",
+   "nudge": "At the start in Idris, watch the sisters and their father when emotions run high.",
+   "answer": "Idris's royal family have the Royal Locks: their hair changes color with mood unless they control it. It is a small magic carried in a bloodline, in a land that distrusts magic. When a power runs in families, ask what ancestor put it there.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-one",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Vivenna",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "status": "A family trait, unexplained",
+   "revisions": [
+    {
+     "id": "r0511",
+     "gate": {
+      "w03": "end"
+     },
+     "status": "Inherited from a Returned ancestor",
+     "text": "The royal line descends from a Returned, one of the dead who came back with divine Breath. Some of that nature passes down, so the anti-magic kingdom is led by people who carry magic in their blood.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Vivenna",
+       "via": "search",
+       "names_chapter": false
+      },
+      {
+       "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-chapter-twenty-two",
+       "via": "fetched",
+       "names_chapter": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0524",
+   "gate": {
+    "w03": "25"
+   },
+   "at": {
+    "work": "w03",
+    "ch": "25"
+   },
+   "approx": false,
+   "place": "p02",
+   "subject": "e0511",
+   "kind": "place",
+   "title": "The flowers behind the wealth",
+   "hint": "A city famous for its colors must get them from somewhere. Someone finally notices.",
+   "nudge": "During the raid on a merchant, look at what Vivenna sees growing.",
+   "answer": "The Tears of Edgli are flowers that give Hallandren cheap, rich dyes, the source of its trade wealth. Color also fuels Awakening, this world's Breath magic, so a plant underwrites both economy and power. Local resources tied to magic are worth tracking on every world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-chapter-twenty-five",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Tears_of_Edgli",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0525",
+   "gate": {
+    "w03": "end"
+   },
+   "at": {
+    "work": "w03",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p02",
+   "subject": "e05",
+   "kind": "magic",
+   "title": "A sword that eats",
+   "hint": "Count the cost to whoever holds the black blade once it is out.",
+   "nudge": "When the sword is unsheathed, watch the smoke and the hand holding it.",
+   "answer": "Drawn, Nightblood consumes the Investiture (magical power) of whoever wields it, starting with Breath, while black smoke pours off and destroys what it touches. A weapon that devours power itself threatens magic from any world, not just this one.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Nightblood",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Warbreaker",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0500": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "narrator",
+     "storyteller",
+     "who tells the story"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cosmere",
+     "wider universe",
+     "connected"
+    ]
+   }
+  ],
+  "f0501": [
+   {
+    "w": 3,
+    "any": [
+     "prophet",
+     "mandata",
+     "mandatum"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "amaal",
+     "priestess"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "religion",
+     "faith",
+     "teachings",
+     "sayings",
+     "rules"
+    ]
+   }
+  ],
+  "f0502": [
+   {
+    "w": 3,
+    "any": [
+     "demon",
+     "demons"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cat",
+     "beautiful"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "alive",
+     "living magic",
+     "thinking"
+    ]
+   }
+  ],
+  "f0503": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "immortal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "killed",
+     "death",
+     "murder",
+     "die"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "flint",
+     "count"
+    ]
+   }
+  ],
+  "f0504": [
+   {
+    "w": 3,
+    "any": [
+     "compliment",
+     "flattery",
+     "praise"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "feed",
+     "food",
+     "eat"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "demon",
+     "demons"
+    ]
+   }
+  ],
+  "f0505": [
+   {
+    "w": 3,
+    "any": [
+     "ever-slaying sword",
+     "sword"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "megalith",
+     "giant demon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bind",
+     "holds",
+     "trap",
+     "pin"
+    ]
+   }
+  ],
+  "f0506": [
+   {
+    "w": 3,
+    "any": [
+     "winged serpent",
+     "serpent",
+     "dragon"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "rune",
+     "symbol",
+     "aon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "prophet"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "legend",
+     "story",
+     "guide"
+    ]
+   }
+  ],
+  "f0507": [
+   {
+    "w": 3,
+    "any": [
+     "lantern"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "face",
+     "flame",
+     "fire"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hexers",
+     "sell"
+    ]
+   }
+  ],
+  "f0508": [
+   {
+    "w": 3,
+    "any": [
+     "valor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "looking for",
+     "searching",
+     "seeking",
+     "find"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "goddess",
+     "god",
+     "temple"
+    ]
+   }
+  ],
+  "f0509": [
+   {
+    "w": 3,
+    "any": [
+     "future",
+     "vision"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "sixth word"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "send her",
+     "again",
+     "another life"
+    ]
+   }
+  ],
+  "f0510": [
+   {
+    "w": 3,
+    "any": [
+     "temple",
+     "trap"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "dragon",
+     "dragons"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "three worlds",
+     "murals",
+     "artwork"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "valor"
+    ]
+   }
+  ],
+  "f0511": [
+   {
+    "w": 3,
+    "any": [
+     "ambition"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "demon",
+     "demons"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shard",
+     "dead god",
+     "remains",
+     "leftovers"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "origin",
+     "came from"
+    ]
+   }
+  ],
+  "f0512": [
+   {
+    "w": 3,
+    "any": [
+     "vasher",
+     "zahel"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "prophet"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "breath",
+     "warbreaker"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "rope",
+     "belt"
+    ]
+   }
+  ],
+  "f0513": [
+   {
+    "w": 3,
+    "any": [
+     "khriss",
+     "khrissalla"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "scholar",
+     "scientist"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "darkside",
+     "night side",
+     "dark side"
+    ]
+   }
+  ],
+  "f0514": [
+   {
+    "w": 3,
+    "any": [
+     "sand mastery",
+     "sand master"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "water",
+     "dehydrate",
+     "thirst"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "black sand",
+     "turns black"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cost",
+     "price"
+    ]
+   }
+  ],
+  "f0515": [
+   {
+    "w": 3,
+    "any": [
+     "overburn",
+     "overburning"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "praxton",
+     "lord mastrell"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dies",
+     "killed him",
+     "burst",
+     "surge"
+    ]
+   }
+  ],
+  "f0516": [
+   {
+    "w": 3,
+    "any": [
+     "sand lord"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "religion",
+     "faith",
+     "god",
+     "worship"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "schism",
+     "split",
+     "kerzta",
+     "lossand"
+    ]
+   }
+  ],
+  "f0517": [
+   {
+    "w": 3,
+    "any": [
+     "terken"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "oil",
+     "paste",
+     "shell",
+     "carapace"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "block",
+     "cancel",
+     "resist",
+     "immune"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "assassin"
+    ]
+   }
+  ],
+  "f0518": [
+   {
+    "w": 3,
+    "any": [
+     "glow",
+     "glows",
+     "light",
+     "shine"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "water",
+     "wet"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "starmark",
+     "starmarks"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "white sand"
+    ]
+   }
+  ],
+  "f0519": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "musician",
+     "music",
+     "song",
+     "lute"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hooded",
+     "cloak"
+    ]
+   }
+  ],
+  "f0520": [
+   {
+    "w": 3,
+    "any": [
+     "autonomy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shard",
+     "god"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "isolation",
+     "closed",
+     "keep out"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "taldain"
+    ]
+   }
+  ],
+  "f0521": [
+   {
+    "w": 3,
+    "any": [
+     "microflora",
+     "lichen",
+     "plants",
+     "organisms"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "alive",
+     "living"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "white",
+     "black",
+     "color"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "investiture",
+     "battery"
+    ]
+   }
+  ],
+  "f0522": [
+   {
+    "w": 3,
+    "any": [
+     "sunlight",
+     "sun"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "recharge",
+     "refill",
+     "white again"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sand"
+    ]
+   }
+  ],
+  "f0523": [
+   {
+    "w": 3,
+    "any": [
+     "royal locks",
+     "hair"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "color",
+     "changes",
+     "colour"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "emotion",
+     "mood",
+     "feelings"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "idris",
+     "royal family",
+     "siri"
+    ]
+   }
+  ],
+  "f0524": [
+   {
+    "w": 3,
+    "any": [
+     "tears of edgli",
+     "flowers",
+     "flower"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dye",
+     "dyes",
+     "color",
+     "colour"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trade",
+     "wealth",
+     "economy"
+    ]
+   }
+  ],
+  "f0525": [
+   {
+    "w": 3,
+    "any": [
+     "nightblood"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "eats",
+     "drains",
+     "consumes",
+     "feeds on"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "breath",
+     "investiture"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "black smoke"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0420",
+   "a": "f0514",
+   "b": "f0143",
+   "gate": {
+    "w27": "1",
+    "w01": "end",
+    "w06": "84"
+   },
+   "title": "The same strange sand",
+   "hint": "You have met something like this before, somewhere quite different.",
+   "answer": "The black sand that whitens near Stormlight on Roshar behaves like the sand of this desert world, which darkens when its power is spent. It appears to have been carried from one world to another and used as a meter.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/White_Sand",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0421",
+   "a": "f0520",
+   "b": "f0434",
+   "gate": {
+    "w27": "end",
+    "w35": "end",
+    "w14": "end",
+    "w16": "end",
+    "w23": "19"
+   },
+   "title": "One god, two worlds",
+   "hint": "Two very distant troubles may trace back to a single door.",
+   "answer": "Autonomy, the Shard whose power fills the white sand, is also the force behind Trell on Scadrial. A god said to keep its own world closed is meddling in another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Autonomy",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0422",
+   "a": "f0517",
+   "b": "f0467",
+   "gate": {
+    "w27": "10",
+    "w26": "2"
+   },
+   "title": "Things magic slides off",
+   "hint": "Compare two moments when a skilled user is left helpless.",
+   "answer": "Terken oil stops sand mastery, and ralkalest metal resists Forging. Different worlds each have materials that magic cannot grip, which suggests a wider rule about how Investiture can be blocked.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ralkalest",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0423",
+   "a": "f0511",
+   "b": "f0191",
+   "gate": {
+    "w32": "end",
+    "w01": "end",
+    "w05": "111",
+    "w08": "104"
+   },
+   "title": "What became of Ambition",
+   "hint": "An old boast and a local nuisance belong side by side.",
+   "answer": "The Shard that Odium boasted of eliminating is the source of the demons here. The attack on Ambition scattered living power across worlds, and this kingdom built its life around some of it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Miral",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ambition",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0424",
+   "a": "f0508",
+   "b": "f0345",
+   "gate": {
+    "w32": "end",
+    "w08": "end",
+    "w14": "end",
+    "w22": "3-2",
+    "w15": "end",
+    "w16": "end"
+   },
+   "title": "One of the sixteen",
+   "hint": "Count again what a traveller once explained about the gods.",
+   "answer": "Valor, the one Hoid hunts, is one of the sixteen pieces of the original god that a knowledgeable traveller describes on Scadrial's side of things. A local goddess turns out to be a peer of Ruin and Preservation.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Valor",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0425",
+   "a": "f0509",
+   "b": "f0183",
+   "gate": {
+    "w32": "end",
+    "w01": "end",
+    "w08": "26"
+   },
+   "title": "Minds in the third realm",
+   "hint": "Where did she go, and who else has stood there?",
+   "answer": "December's visions happen in the Spiritual Realm, the same third plane that people physically enter in Wind and Truth. It is where possible futures and the past can be seen.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Spiritual_Realm",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Miral",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0426",
+   "a": "f0505",
+   "b": "f0333",
+   "gate": {
+    "w32": "end",
+    "w03": "end",
+    "w24": "end",
+    "w14": "end",
+    "w16": "33"
+   },
+   "title": "A spike by another name",
+   "hint": "Look closely at what an old weapon is made from.",
+   "answer": "The sword holding the demon is a metal spike used in a way related to Hemalurgy, the spike craft tied to Ruin on Scadrial. Its principles work far from their home.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Ever-Slaying_Sword",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0427",
+   "a": "f0525",
+   "b": "f0165",
+   "gate": {
+    "w03": "end",
+    "w01": "end",
+    "w07": "end"
+   },
+   "title": "Appetites for power",
+   "hint": "A weapon and a pet have more in common than manners.",
+   "answer": "Nightblood and the larkin both consume Investiture, the power behind magic, though one is a forged sword and the other a small living creature. Draining power is a real and dangerous ability in the Cosmere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Larkin",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Nightblood",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "addNames": {
+  "e11": [
+   {
+    "gate": {
+     "w32": "1"
+    },
+    "text": "Hoid"
+   }
+  ],
+  "s01": [
+   {
+    "gate": {
+     "w27": "1"
+    },
+    "text": "Powers and what fuels them"
+   },
+   {
+    "gate": {
+     "w32": "5"
+    },
+    "text": "Powers and what fuels them"
+   }
+  ],
+  "s02": [
+   {
+    "gate": {
+     "w27": "3"
+    },
+    "text": "Gods and higher powers"
+   },
+   {
+    "gate": {
+     "w32": "3"
+    },
+    "text": "Gods and higher powers"
+   }
+  ],
+  "s03": [
+   {
+    "gate": {
+     "w27": "prologue"
+    },
+    "text": "People to watch"
+   },
+   {
+    "gate": {
+     "w32": "1"
+    },
+    "text": "People to watch"
+   }
+  ],
+  "s19": [
+   {
+    "gate": {
+     "w03": "1"
+    },
+    "text": "Peoples and their past"
+   }
+  ]
+ },
+ "tour": {
+  "57": null
+ }
+}

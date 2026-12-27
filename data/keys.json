@@ -9115,5 +9115,2883 @@
     "partner"
    ]
   }
+ ],
+ "f0540": [
+  {
+   "w": 3,
+   "any": [
+    "spores",
+    "spore"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "moons",
+    "twelve moons",
+    "lunagree"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "silver",
+    "salt"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "water",
+    "wet"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "ocean",
+    "sea",
+    "seas"
+   ]
+  }
+ ],
+ "f0541": [
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "cabin boy"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "narrator",
+    "telling the story",
+    "storyteller"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "curse",
+    "cursed"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "sorceress"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "fool",
+    "nonsense"
+   ]
+  }
+ ],
+ "f0542": [
+  {
+   "w": 3,
+   "any": [
+    "board",
+    "slate",
+    "tablet"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "fort",
+    "quartermaster",
+    "deaf man"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "another world",
+    "offworld",
+    "wizard"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "trade",
+    "traded",
+    "bought"
+   ]
+  }
+ ],
+ "f0543": [
+  {
+   "w": 3,
+   "any": [
+    "ulaam",
+    "doctor",
+    "surgeon"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "cabin boy"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "asked",
+    "sent for",
+    "came for"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "another planet",
+    "another world",
+    "offworld"
+   ]
+  }
+ ],
+ "f0544": [
+  {
+   "w": 3,
+   "any": [
+    "aluminum",
+    "aluminium"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "silver"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "blocks",
+    "shields",
+    "lined",
+    "lining"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "cabin",
+    "sprouter"
+   ]
+  }
+ ],
+ "f0545": [
+  {
+   "w": 3,
+   "any": [
+    "aether",
+    "aethers"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "midnight",
+    "midnight essence",
+    "black spores"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "luhel",
+    "bond",
+    "symbiosis"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "water"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "spy",
+    "see through"
+   ]
+  }
+ ],
+ "f0546": [
+  {
+   "w": 3,
+   "any": [
+    "nahel"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "luhel"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "radiant",
+    "spren"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "compare",
+    "different",
+    "not like"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "bond"
+   ]
+  }
+ ],
+ "f0547": [
+  {
+   "w": 3,
+   "any": [
+    "kandra"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "ulaam",
+    "doctor",
+    "surgeon"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "sazed",
+    "harmony"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shapeshifter",
+    "mistborn",
+    "scadrial"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "released",
+    "freed"
+   ]
+  }
+ ],
+ "f0548": [
+  {
+   "w": 3,
+   "any": [
+    "immortal",
+    "cannot die",
+    "can't die",
+    "lives forever"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "cabin boy"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "ulaam",
+    "doctor"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "old",
+    "ancient"
+   ]
+  }
+ ],
+ "f0549": [
+  {
+   "w": 3,
+   "any": [
+    "dragon"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "xisis"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "bargain",
+    "trade",
+    "boon",
+    "pact"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "servant",
+    "slave"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "under the sea"
+   ]
+  }
+ ],
+ "f0550": [
+  {
+   "w": 3,
+   "any": [
+    "sixteen",
+    "16"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "for your own good"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shards",
+    "adonalsium",
+    "vessels"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "memory",
+    "remembers"
+   ]
+  }
+ ],
+ "f0551": [
+  {
+   "w": 3,
+   "any": [
+    "awakened",
+    "awakening"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "metal men",
+    "metal soldiers",
+    "robots"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "breath",
+    "warbreaker",
+    "nalthis"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "guards",
+    "army"
+   ]
+  }
+ ],
+ "f0552": [
+  {
+   "w": 3,
+   "any": [
+    "aon",
+    "aons",
+    "aonic",
+    "rune",
+    "glyph"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "elantris",
+    "elantrian",
+    "aondor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "symbol",
+    "floor"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "tower",
+    "sorceress"
+   ]
+  }
+ ],
+ "f0553": [
+  {
+   "w": 3,
+   "any": [
+    "elantrian",
+    "elantris",
+    "aondor"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "bet",
+    "wager"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "aons",
+    "aon",
+    "shield"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "power",
+    "powers"
+   ]
+  }
+ ],
+ "f0554": [
+  {
+   "w": 3,
+   "any": [
+    "spaceship",
+    "starship",
+    "ship"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "tower",
+    "fortress"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "flies",
+    "flew",
+    "leaves",
+    "left"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "space travel",
+    "planet"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "sorceress"
+   ]
+  }
+ ],
+ "f0560": [
+  {
+   "w": 3,
+   "any": [
+    "star",
+    "daystar"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "planet",
+    "another world"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "spaceship",
+    "voyage",
+    "space"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "painting",
+    "wall"
+   ]
+  }
+ ],
+ "f0561": [
+  {
+   "w": 3,
+   "any": [
+    "spirits",
+    "spirit"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "tools",
+    "tool",
+    "transform"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "stacking",
+    "stones",
+    "rocks"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "yoki hijo",
+    "yumi"
+   ]
+  }
+ ],
+ "f0562": [
+  {
+   "w": 3,
+   "any": [
+    "froze",
+    "frozen",
+    "statue",
+    "stuck"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "narrator",
+    "storyteller",
+    "teller"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "arrived",
+    "arrival"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "voices",
+    "visions"
+   ]
+  }
+ ],
+ "f0563": [
+  {
+   "w": 3,
+   "any": [
+    "invested",
+    "investiture"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "body",
+    "flesh"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "changes",
+    "changed shape",
+    "reshapes",
+    "looks like her"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "soul"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "hungry",
+    "tired"
+   ]
+  }
+ ],
+ "f0564": [
+  {
+   "w": 3,
+   "any": [
+    "design"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "cryptic",
+    "spren",
+    "pattern"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hoid",
+    "wit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "noodle",
+    "restaurant",
+    "noodle shop"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "roshar"
+   ]
+  }
+ ],
+ "f0565": [
+  {
+   "w": 3,
+   "any": [
+    "connection",
+    "connected"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "stretch",
+    "lengthen",
+    "longer",
+    "range",
+    "farther"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "design"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "tether",
+    "leash",
+    "apart"
+   ]
+  }
+ ],
+ "f0566": [
+  {
+   "w": 3,
+   "any": [
+    "fabrial",
+    "fabrials"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "roshar",
+    "stormlight"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "device",
+    "gadget",
+    "reader"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "spiritweb",
+    "soul"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "design"
+   ]
+  }
+ ],
+ "f0567": [
+  {
+   "w": 3,
+   "any": [
+    "memories",
+    "memory"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "spiritweb",
+    "soul"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "removed",
+    "erased",
+    "cut",
+    "missing",
+    "excised"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "wound",
+    "scar"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "yumi"
+   ]
+  }
+ ],
+ "f0568": [
+  {
+   "w": 3,
+   "any": [
+    "sleepless",
+    "hordelings",
+    "horde",
+    "swarm"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "masaka"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "not human",
+    "many creatures",
+    "bugs"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "aimian"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "map",
+    "scout"
+   ]
+  }
+ ],
+ "f0569": [
+  {
+   "w": 3,
+   "any": [
+    "four arms",
+    "four armed"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "sho del"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "first contact",
+    "aliens"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "watery",
+    "water planet",
+    "ocean world"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "broadcast",
+    "landing",
+    "spaceship"
+   ]
+  }
+ ],
+ "f0570": [
+  {
+   "w": 3,
+   "any": [
+    "shroud"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "souls",
+    "people"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "machine"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "consumed",
+    "ate",
+    "byproduct",
+    "made of"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "fog",
+    "darkness",
+    "mist"
+   ]
+  }
+ ],
+ "f0571": [
+  {
+   "w": 3,
+   "any": [
+    "command"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "awakened",
+    "awakening",
+    "warbreaker"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "machine"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "instructions",
+    "orders"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "nightblood"
+   ]
+  }
+ ],
+ "f0572": [
+  {
+   "w": 3,
+   "any": [
+    "painting",
+    "paints",
+    "painted"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "human again",
+    "human form",
+    "turns back",
+    "restore"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "nightmare",
+    "nightmares"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "liyun",
+    "art"
+   ]
+  }
+ ],
+ "f0573": [
+  {
+   "w": 3,
+   "any": [
+    "waystation",
+    "way station",
+    "iron seven"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "spaceship",
+    "ship"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "leave",
+    "leaving",
+    "depart"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "design",
+    "space"
+   ]
+  }
+ ],
+ "f0580": [
+  {
+   "w": 3,
+   "any": [
+    "taldain"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "invested",
+    "investiture",
+    "charged with magic"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "sunlight",
+    "sun",
+    "dawn"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "plants",
+    "crops",
+    "harvest"
+   ]
+  }
+ ],
+ "f0581": [
+  {
+   "w": 3,
+   "any": [
+    "night brigade"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "skip",
+    "skipping"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "between worlds",
+    "world hopping",
+    "jumps worlds",
+    "another planet"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "hunted",
+    "chased",
+    "fleeing",
+    "running"
+   ]
+  }
+ ],
+ "f0582": [
+  {
+   "w": 3,
+   "any": [
+    "investiture"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "absorb",
+    "breathes in",
+    "feeds on",
+    "eats",
+    "drains"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "power source",
+    "energy core",
+    "engine",
+    "core"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "heal",
+    "healing",
+    "fuel"
+   ]
+  }
+ ],
+ "f0583": [
+  {
+   "w": 3,
+   "any": [
+    "threnodites",
+    "threnody",
+    "threnodite"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "shades",
+    "shade"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "settlers",
+    "colony",
+    "offshoot",
+    "descendants"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "names"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dead",
+    "death",
+    "ghosts"
+   ]
+  }
+ ],
+ "f0594": [
+  {
+   "w": 3,
+   "any": [
+    "connection",
+    "connected"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "language",
+    "speak",
+    "understand",
+    "translate"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "soul",
+    "spiritual tie",
+    "bond to the land"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "grew up there",
+    "native"
+   ]
+  }
+ ],
+ "f0584": [
+  {
+   "w": 3,
+   "any": [
+    "scadrian",
+    "scadrial",
+    "scadrians"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "key",
+    "disc",
+    "disk"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "research",
+    "station",
+    "ship",
+    "outpost"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "refuge"
+   ]
+  }
+ ],
+ "f0585": [
+  {
+   "w": 3,
+   "any": [
+    "yolen"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "wit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "before god died",
+    "older than the shards",
+    "ancient",
+    "very old"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "childhood",
+    "boy"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "stars"
+   ]
+  }
+ ],
+ "f0586": [
+  {
+   "w": 3,
+   "any": [
+    "dawnshard"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "torment"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "cannot harm",
+    "cannot fight",
+    "locks up",
+    "no weapons"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "wit",
+    "hoid"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "curse",
+    "after effect",
+    "side effect"
+   ]
+  }
+ ],
+ "f0587": [
+  {
+   "w": 3,
+   "any": [
+    "sunheart",
+    "sunhearts"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "soul",
+    "souls"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "fuel",
+    "power source",
+    "engine"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "stone",
+    "crystal"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "mother"
+   ]
+  }
+ ],
+ "f0588": [
+  {
+   "w": 3,
+   "any": [
+    "silverlight"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "guidebook",
+    "guide",
+    "book",
+    "handbook"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "travelers",
+    "visitors",
+    "offworlders",
+    "worldhoppers"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "cinder king"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "learned",
+    "read"
+   ]
+  }
+ ],
+ "f0589": [
+  {
+   "w": 3,
+   "any": [
+    "chorus"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "shades",
+    "shade",
+    "spirits",
+    "ghosts"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "build",
+    "fabricate",
+    "make parts",
+    "manufacture"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "reliquary",
+    "tank"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "ancestors",
+    "dead"
+   ]
+  }
+ ],
+ "f0590": [
+  {
+   "w": 3,
+   "any": [
+    "spike"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "night brigade"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "track",
+    "trace",
+    "find",
+    "lead them"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dawnshard"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "link",
+    "connection",
+    "turned himself in"
+   ]
+  }
+ ],
+ "f0591": [
+  {
+   "w": 3,
+   "any": [
+    "sigzil"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "bridge four"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "salute"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "roshar",
+    "stormlight",
+    "way of kings"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "kaladin"
+   ]
+  }
+ ],
+ "f0592": [
+  {
+   "w": 3,
+   "any": [
+    "dor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "jar",
+    "bottle",
+    "container"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "purified",
+    "investiture",
+    "power"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "elantris",
+    "sel"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "skip",
+    "travel",
+    "fuel"
+   ]
+  }
+ ],
+ "f0593": [
+  {
+   "w": 3,
+   "any": [
+    "adonalsium"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "shattering"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "pray",
+    "prayer",
+    "worship",
+    "faith"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "plan",
+    "destiny"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "god",
+    "broken god"
+   ]
+  }
+ ],
+ "f0595": [
+  {
+   "w": 3,
+   "any": [
+    "night brigade"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "shades",
+    "shade",
+    "spirits"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "admiral"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "spy",
+    "infiltrate",
+    "sergeant"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "scadrian",
+    "ship"
+   ]
+  }
+ ],
+ "f0600": [
+  {
+   "w": 3,
+   "any": [
+    "dragon",
+    "dragons"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "thirty years",
+    "30 years"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "human form",
+    "human shape"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "yolen"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "adonalsium",
+    "empathy",
+    "transformation"
+   ]
+  }
+ ],
+ "f0609": [
+  {
+   "w": 3,
+   "any": [
+    "cakoban"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "legend",
+    "story",
+    "myth"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dragons",
+    "dragon",
+    "frost"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "emberdark",
+    "shadesmar",
+    "dark sea"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "ancestors",
+    "navigators"
+   ]
+  }
+ ],
+ "f0607": [
+  {
+   "w": 3,
+   "any": [
+    "drominad"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "planet name",
+    "name for the world"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "governor",
+    "colony",
+    "occupied",
+    "colonial"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "ones above",
+    "visitors",
+    "aliens"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "vision",
+    "uniform",
+    "vathi"
+   ]
+  }
+ ],
+ "f0610": [
+  {
+   "w": 3,
+   "any": [
+    "dakwara"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "dead god"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "serpent",
+    "monster",
+    "snake"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "stories",
+    "belief",
+    "storytelling",
+    "legends"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "fragment",
+    "remnant",
+    "splinter"
+   ]
+  }
+ ],
+ "f0611": [
+  {
+   "w": 3,
+   "any": [
+    "worm",
+    "worms",
+    "parasite",
+    "parasites"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "aviar",
+    "bird",
+    "birds"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "talent",
+    "talents",
+    "power",
+    "ability"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "pool"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "bond"
+   ]
+  }
+ ],
+ "f0612": [
+  {
+   "w": 3,
+   "any": [
+    "perpendicularity"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "pool",
+    "patji's eye"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "portal",
+    "door",
+    "gateway",
+    "passage"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shadesmar",
+    "cognitive realm",
+    "other side"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "vanish",
+    "disappear"
+   ]
+  }
+ ],
+ "f0605": [
+  {
+   "w": 3,
+   "any": [
+    "emberdark"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "shadesmar",
+    "cognitive realm"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "unexplored",
+    "uncharted",
+    "unmapped"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "navigate",
+    "navigation",
+    "navigator"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "darkness",
+    "black plane"
+   ]
+  }
+ ],
+ "f0606": [
+  {
+   "w": 3,
+   "any": [
+    "aether",
+    "aethers",
+    "spores"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dynamic",
+    "ship",
+    "starship"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "antigravity",
+    "rosharan"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hull",
+    "scadrian"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "technology",
+    "three worlds",
+    "mixed"
+   ]
+  }
+ ],
+ "f0613": [
+  {
+   "w": 3,
+   "any": [
+    "ones above"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "scadrian",
+    "scadrial",
+    "scadrians"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "trap",
+    "bait",
+    "plant technology",
+    "left machines"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "law",
+    "rules",
+    "conquer"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "advanced",
+    "technology"
+   ]
+  }
+ ],
+ "f0602": [
+  {
+   "w": 3,
+   "any": [
+    "nazh"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "shade",
+    "ghost",
+    "spirit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dead",
+    "died"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "security",
+    "guard"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "crew",
+    "dynamic"
+   ]
+  }
+ ],
+ "f0603": [
+  {
+   "w": 3,
+   "any": [
+    "sleepless"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "chrysalis"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "many creatures",
+    "swarm",
+    "hive",
+    "collective"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "doctor",
+    "surgeon"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "vow",
+    "hiding"
+   ]
+  }
+ ],
+ "f0604": [
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "wit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "captain"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "apprentice",
+    "student",
+    "teacher",
+    "master"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "dynamic",
+    "crew",
+    "ship"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "absent",
+    "missing"
+   ]
+  }
+ ],
+ "f0614": [
+  {
+   "w": 3,
+   "any": [
+    "xisis"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "dragon"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "owner",
+    "owns the ship"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "contract",
+    "servitude",
+    "debt",
+    "wager"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "fifty years"
+   ]
+  }
+ ],
+ "f0617": [
+  {
+   "w": 3,
+   "any": [
+    "navigator",
+    "navigators",
+    "navigation"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "eelakin"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "trade",
+    "sell",
+    "leverage",
+    "independence"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "emberdark",
+    "dark sea"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "train",
+    "school"
+   ]
+  }
+ ],
+ "f0500": [
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "wit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "narrator",
+    "storyteller",
+    "who tells the story"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "cosmere",
+    "wider universe",
+    "connected"
+   ]
+  }
+ ],
+ "f0501": [
+  {
+   "w": 3,
+   "any": [
+    "prophet",
+    "mandata",
+    "mandatum"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "amaal",
+    "priestess"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "religion",
+    "faith",
+    "teachings",
+    "sayings",
+    "rules"
+   ]
+  }
+ ],
+ "f0502": [
+  {
+   "w": 3,
+   "any": [
+    "demon",
+    "demons"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "cat",
+    "beautiful"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "alive",
+    "living magic",
+    "thinking"
+   ]
+  }
+ ],
+ "f0503": [
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "immortal"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "killed",
+    "death",
+    "murder",
+    "die"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "flint",
+    "count"
+   ]
+  }
+ ],
+ "f0504": [
+  {
+   "w": 3,
+   "any": [
+    "compliment",
+    "flattery",
+    "praise"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "feed",
+    "food",
+    "eat"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "demon",
+    "demons"
+   ]
+  }
+ ],
+ "f0505": [
+  {
+   "w": 3,
+   "any": [
+    "ever-slaying sword",
+    "sword"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "megalith",
+    "giant demon"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "bind",
+    "holds",
+    "trap",
+    "pin"
+   ]
+  }
+ ],
+ "f0506": [
+  {
+   "w": 3,
+   "any": [
+    "winged serpent",
+    "serpent",
+    "dragon"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "rune",
+    "symbol",
+    "aon"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "prophet"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "legend",
+    "story",
+    "guide"
+   ]
+  }
+ ],
+ "f0507": [
+  {
+   "w": 3,
+   "any": [
+    "lantern"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "face",
+    "flame",
+    "fire"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "hexers",
+    "sell"
+   ]
+  }
+ ],
+ "f0508": [
+  {
+   "w": 3,
+   "any": [
+    "valor"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "looking for",
+    "searching",
+    "seeking",
+    "find"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "goddess",
+    "god",
+    "temple"
+   ]
+  }
+ ],
+ "f0509": [
+  {
+   "w": 3,
+   "any": [
+    "future",
+    "vision"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "sixth word"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "hoid"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "send her",
+    "again",
+    "another life"
+   ]
+  }
+ ],
+ "f0510": [
+  {
+   "w": 3,
+   "any": [
+    "temple",
+    "trap"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "dragon",
+    "dragons"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "three worlds",
+    "murals",
+    "artwork"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "valor"
+   ]
+  }
+ ],
+ "f0511": [
+  {
+   "w": 3,
+   "any": [
+    "ambition"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "demon",
+    "demons"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shard",
+    "dead god",
+    "remains",
+    "leftovers"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "origin",
+    "came from"
+   ]
+  }
+ ],
+ "f0512": [
+  {
+   "w": 3,
+   "any": [
+    "vasher",
+    "zahel"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "prophet"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "breath",
+    "warbreaker"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "rope",
+    "belt"
+   ]
+  }
+ ],
+ "f0513": [
+  {
+   "w": 3,
+   "any": [
+    "khriss",
+    "khrissalla"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "scholar",
+    "scientist"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "darkside",
+    "night side",
+    "dark side"
+   ]
+  }
+ ],
+ "f0514": [
+  {
+   "w": 3,
+   "any": [
+    "sand mastery",
+    "sand master"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "water",
+    "dehydrate",
+    "thirst"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "black sand",
+    "turns black"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "cost",
+    "price"
+   ]
+  }
+ ],
+ "f0515": [
+  {
+   "w": 3,
+   "any": [
+    "overburn",
+    "overburning"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "praxton",
+    "lord mastrell"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dies",
+    "killed him",
+    "burst",
+    "surge"
+   ]
+  }
+ ],
+ "f0516": [
+  {
+   "w": 3,
+   "any": [
+    "sand lord"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "religion",
+    "faith",
+    "god",
+    "worship"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "schism",
+    "split",
+    "kerzta",
+    "lossand"
+   ]
+  }
+ ],
+ "f0517": [
+  {
+   "w": 3,
+   "any": [
+    "terken"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "oil",
+    "paste",
+    "shell",
+    "carapace"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "block",
+    "cancel",
+    "resist",
+    "immune"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "assassin"
+   ]
+  }
+ ],
+ "f0518": [
+  {
+   "w": 3,
+   "any": [
+    "glow",
+    "glows",
+    "light",
+    "shine"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "water",
+    "wet"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "starmark",
+    "starmarks"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "white sand"
+   ]
+  }
+ ],
+ "f0519": [
+  {
+   "w": 3,
+   "any": [
+    "hoid",
+    "wit"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "musician",
+    "music",
+    "song",
+    "lute"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "hooded",
+    "cloak"
+   ]
+  }
+ ],
+ "f0520": [
+  {
+   "w": 3,
+   "any": [
+    "autonomy"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "shard",
+    "god"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "isolation",
+    "closed",
+    "keep out"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "taldain"
+   ]
+  }
+ ],
+ "f0521": [
+  {
+   "w": 3,
+   "any": [
+    "microflora",
+    "lichen",
+    "plants",
+    "organisms"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "alive",
+    "living"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "white",
+    "black",
+    "color"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "investiture",
+    "battery"
+   ]
+  }
+ ],
+ "f0522": [
+  {
+   "w": 3,
+   "any": [
+    "sunlight",
+    "sun"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "recharge",
+    "refill",
+    "white again"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "sand"
+   ]
+  }
+ ],
+ "f0523": [
+  {
+   "w": 3,
+   "any": [
+    "royal locks",
+    "hair"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "color",
+    "changes",
+    "colour"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "emotion",
+    "mood",
+    "feelings"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "idris",
+    "royal family",
+    "siri"
+   ]
+  }
+ ],
+ "f0524": [
+  {
+   "w": 3,
+   "any": [
+    "tears of edgli",
+    "flowers",
+    "flower"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "dye",
+    "dyes",
+    "color",
+    "colour"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "trade",
+    "wealth",
+    "economy"
+   ]
+  }
+ ],
+ "f0525": [
+  {
+   "w": 3,
+   "any": [
+    "nightblood"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "eats",
+    "drains",
+    "consumes",
+    "feeds on"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "breath",
+    "investiture"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "black smoke"
+   ]
+  }
  ]
 }

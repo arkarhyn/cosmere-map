@@ -1,0 +1,387 @@
+[
+ {
+  "id": "f0580",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+  "only": true
+ },
+ {
+  "id": "f0581",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksthatslay.com/the-sunlit-man-summary-characters-and-themes/",
+  "set": {
+   "gate": {
+    "w30": "2"
+   }
+  }
+ },
+ {
+  "id": "f0582",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+ },
+ {
+  "id": "f0583",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1"
+ },
+ {
+  "id": "f0594",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nomad"
+ },
+ {
+  "id": "f0584",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1"
+ },
+ {
+  "id": "f0585",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+  "only": true
+ },
+ {
+  "id": "f0586",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+ },
+ {
+  "id": "f0587",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+  "set": {
+   "hint": "A question about what is under the hood shows why this little vehicle means so much to its owner."
+  }
+ },
+ {
+  "id": "f0588",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Cinder_King"
+ },
+ {
+  "id": "f0589",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+ },
+ {
+  "id": "f0590",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2",
+  "set": {
+   "nudge": "Read the memory Aux raises on the mountaintop. What could the hunters still do with him?",
+   "answer": "Nomad once turned himself in, thinking the Night Brigade would lose interest once he no longer held the Dawnshard, a primal Command. Instead, they could kill him and make a spike from his soul that would lead them to its next holder. A former bearer stays linked, and that link can be used."
+  }
+ },
+ {
+  "id": "f0591",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/122062408-devin",
+  "set": {
+   "gate": {
+    "w30": "39",
+    "w01": "end"
+   }
+  }
+ },
+ {
+  "id": "f0592",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Scadrian_research_facility"
+ },
+ {
+  "id": "f0593",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+ },
+ {
+  "id": "f0595",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+ },
+ {
+  "id": "r0580",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Scadrian_research_facility"
+ },
+ {
+  "id": "f0600",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+  "set": {
+   "place": "p18"
+  }
+ },
+ {
+  "id": "f0609",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Cakoban",
+  "set": {
+   "place": "p51",
+   "hint": "Listen closely to a story told to schoolchildren about a sailor and a missing sun."
+  }
+ },
+ {
+  "id": "f0607",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Vathi",
+  "set": {
+   "place": "p51"
+  }
+ },
+ {
+  "id": "f0610",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Dakwara",
+  "set": {
+   "place": "p51"
+  }
+ },
+ {
+  "id": "f0611",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Patji's_Eye",
+  "set": {
+   "place": "p51",
+   "nudge": "Think about what Dusk and Vathi learn about where talents come from, and why birds raised elsewhere stayed ordinary.",
+   "answer": "Aviar get their talents from glowing parasitic worms found on their sacred island, not from their bloodline. A creature can take in a living thing that grants it magic, so a power thought to belong to one place can be farmed, copied and fought over."
+  }
+ },
+ {
+  "id": "f0612",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Patji's_Eye",
+  "set": {
+   "place": "p51"
+  }
+ },
+ {
+  "id": "f0605",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson"
+ },
+ {
+  "id": "f0606",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+  "only": true
+ },
+ {
+  "id": "f0613",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+  "only": true,
+  "set": {
+   "place": "p51"
+  }
+ },
+ {
+  "id": "f0602",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nazrilof"
+ },
+ {
+  "id": "f0603",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Chrysalis"
+ },
+ {
+  "id": "f0604",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson"
+ },
+ {
+  "id": "f0614",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Illistandrista"
+ },
+ {
+  "id": "f0617",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Patji's_Eye",
+  "set": {
+   "place": "p51"
+  }
+ },
+ {
+  "id": "t0460",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+ },
+ {
+  "id": "t0461",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Cinder_King"
+ },
+ {
+  "id": "t0462",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Scadrian_research_facility"
+ },
+ {
+  "id": "t0463",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2",
+  "set": {
+   "hint": "One world's cruellest craft has a cousin within reach of a hunting party.",
+   "answer": "On Scadrial, metal spikes steal and move powers. The Night Brigade could make a spike from Nomad's soul to lead them to the Dawnshard he once held. Spikes can act on the soul's ties, well beyond one world's use of them."
+  }
+ },
+ {
+  "id": "t0464",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nomad"
+ },
+ {
+  "id": "t0465",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+  "only": true
+ },
+ {
+  "id": "t0466",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+ },
+ {
+  "id": "t0467",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1"
+ },
+ {
+  "id": "t0468",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nazrilof",
+  "only": true,
+  "set": {
+   "hint": "The man who once handed over a knife turns up again, changed."
+  }
+ },
+ {
+  "id": "t0469",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+  "set": {
+   "hint": "A power behind one series and a child on a special morning have more in common than expected.",
+   "answer": "Cultivation's holder, Koravellium Avast, is a dragon from another world. The prologue on Yolen shows how dragons grow: decades as humans first, learning empathy. A dragon who takes a Shard likely carries that upbringing into godhood."
+  }
+ },
+ {
+  "id": "t0470",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Chrysalis",
+  "set": {
+   "hint": "A helper on one ship and a doctor on another, far apart in time, have something in common."
+  }
+ },
+ {
+  "id": "t0471",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson"
+ },
+ {
+  "id": "t0472",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+  "only": true
+ },
+ {
+  "id": "t0473",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson",
+  "set": {
+   "hint": "A frozen land in one series casts a long shadow over a distant island.",
+   "answer": "The masked southern people of Scadrial once needed metalminds to survive the cold. Far later, the Malwish among them cross space and press on First of the Sun. Those who were rescued became a power that others fear."
+  }
+ }
+]

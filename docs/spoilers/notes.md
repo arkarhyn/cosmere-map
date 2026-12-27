@@ -220,3 +220,57 @@ Points for the second-agent check, by id.
 - f0459 (ChayShan and the Dor) and f0453 (what the book says by ch 19) rest on wiki-level or summary support.
 - r0450: that the collection essay names the skaze was not confirmed from the essay itself.
 - w26 day list: count (16) and days 2, 3, 12, 59, 85, 98 seen elsewhere; the other day numbers rest on the writer's source.
+
+## Batch n2 (writer): points for the second-agent check
+- Every w28/w29 chapter gate rests on one chapter-by-chapter blog summary (parapith.weebly.com), which says its text comes from the Coppermind wiki. Check each against a different source.
+- Chapter lists: w28 1 to 64 plus "epilogue"; w29 1 to 41 plus "epilogue" and "another epilogue" (search excerpts of the wiki, and the blog).
+- f0545, f0546: the word "aether" and the bond names are placed at ch 31 from the summary's wording; confirm the book says them there.
+- f0547: gated where the summary mentions who freed the doctor's people (ch 42); the word "kandra" is the Wikipedia identification.
+- f0550, t0445: that the sixteen are the sixteen who took the Shards is an inference, worded as "if so".
+- f0551, f0552, f0571: the Warbreaker and Elantris links rest on the summary's wording ("Awakened", "aonic", "Command").
+- t0442: a search excerpt of a forum post says the author has called the two related but not the same; not used as a source.
+- Place names "Lumar" and "Komashi" and both system names are gated at end of book (not confirmed where the text first says them).
+- s03: added names follow the existing pattern, so a later-listed "People to watch" can override "Visitors between worlds" (already true for w24 and w26).
+
+## Batch n3 (w30, w31)
+- Shared world with w34: a place has one gate, so p50 (First of the Sun) is gated on w31. p51 (The Pantheon islands, gate w34 end, same system y46) is for w34 facts. If w34 facts should sit on p50 instead, its gate needs a decision.
+- p54 is a second Yolen entry (region, gate w31 prologue) because p18's gate needs Stormlight. Checker: decide whether two entries are acceptable on the map.
+- Chapter lists: w30 is 1 to 52 plus epilogue (the book also has an author postscript, left out). w31 is prologue, 1 to 61, epilogue; no source reports interludes (coppermind search excerpt).
+- w30 chapter gates rest mostly on the parapith chapter summary page, which says its notes come from the coppermind; the author's preview on brandonsanderson.com covers chapters 1 to 10. Second checker: use another source.
+- Name gates that are cautious guesses: "Canticle" (w30 end), "First of the Sun" (w31 end or w35), Sigzil's name in e0581 (w30 ch 37, not confirmed as the first use).
+- System names y46 and y47 have no attached source (names carry none); y46 follows the Arcanum Unbounded essay title seen in a search excerpt.
+- Sources conflict on what the guardian creature in w31 is (one excerpt ties it to Threnody); f0610 uses the dead-god account only.
+- Not revised: f0346 has no first status, so the later state of that person is f0602 plus thread t0468.
+- check-data --draft at write time: tour line 57 (w03) "maps to no fact" is not from this batch.
+
+## Batch n1 (writer, 2026-12-27): w32, w27, w03, points for the second-agent check
+- w32 chapter list: 1 to 43 plus epilogue, from search excerpts of the Coppermind chapter summary (final chapter XLIII). No prologue or interludes seen; confirm against the book's contents page.
+- w32 chapter gates rest mostly on search excerpts of that one summary page. Excerpts for ch 5 (cat demon) and ch 40 are single-source; ch 40 wording of the request deserves a check.
+- w32: the official free sample (ch 1 to 8) is a PDF that tools/fetch.mjs cannot read as text, so it was not used.
+- w27 numbered straight through 1 to 18 (parts of six match the three volumes) plus prologue. Whether there is a separate epilogue is unconfirmed, so none is listed.
+- f0519 (musician is Hoid): identification from wiki and fan pages, no chapter found, gated at end.
+- e0505 (Khriss) kept apart from e0417, whose name gate needs later books; grouping them would reveal that link early.
+- f0512 is class theory (Prophet's identity is never stated).
+- w03 tour line 57 (ch 22): not identified. Read search results, the ch 22 and ch 25 annotations; reread page refused the fetch. Marked unidentified.
+
+## Batch n1 (second check, 2026-12-27)
+- Line 57 (w03) identified from the official chapter 22 page: it is the fact f0524, so it was tied there and moved to 22. No f0526 (would duplicate).
+- f0503 moved 15 to 16 and f0505 moved 25 to 26: the chapter summary excerpts disagree on the boundary.
+- Gates resting on the one chapter summary only: w32 3, 12 (r0500), 16, 19, 26, 27, 40. Independent text confirms 1, 5 and the epilogue.
+- w32 chapter count (43) has no second source; chapters 40, 42 and the epilogue were seen. Confirm against the contents page.
+- w27: added "epilogue" after 18 (chapter summary has one).
+- check-data --draft: the remaining FAILs are w33 to w36 incomplete (other batches).
+
+## Batch n2, second-agent check (2026-12-27)
+- f0561 gate moved w29 4 -> 32 (t0450 with it): it sits on p46 (the hion-lines world), so at ch 4 the map showed that Yumi's village and Painter's city share a planet, which the book holds back until about ch 32. `at` stays ch 4. A ch 4 gate would need its own place for Yumi's land, which breaks "one world is one place": owner's call.
+- f0541: Hoid as narrator is stated in ch 4 (author's sample); the fact stays at 13, where the curse comes in.
+- Duplicate entry name: a reader of both can see two "Hoid" subjects (e11 and e0552, the latter used by f0562). Not merged, since merging would name the narrator at ch 6.
+- only (no source independent of the blog, which copies the Coppermind summary): f0543, f0544, f0548, f0552, f0565, f0570, f0571, f0572, t0440, t0441, t0446, t0447, t0448, t0452.
+- t0442, t0443, t0444: the outside source supports one side; the other side rests on the approved fact it links to.
+- t0444: removed the claim that the Roshar regrowth came after the sea voyage (book order in time not supported).
+- The w28 list (64 + epilogue) and w29 list (41 + two epilogues) confirmed by search excerpts.
+
+## Second check n3 (w30, w31)
+- p50 merged into p51 and p54 into p18 (scripted). drafts/n3.json still holds the old places: do not re-merge it.
+- p18's older name entry needs four works at once, so a reader with only w08 (or only w30) sees no name. Not changed (not from n3); needs a look.
+- f0611: summaries disagree on where on the island the parasites come from (pool or tree fruit), so the answer now says only "on their sacred island".

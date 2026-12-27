@@ -1408,42 +1408,336 @@
    "title": "White Sand",
    "series": "Other novels",
    "kind": "graphic",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "epilogue"
+   ]
   },
   {
    "id": "w28",
    "title": "Tress of the Emerald Sea",
    "series": "Other novels",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "epilogue"
+   ]
   },
   {
    "id": "w29",
    "title": "Yumi and the Nightmare Painter",
    "series": "Other novels",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "epilogue",
+    "another epilogue"
+   ]
   },
   {
    "id": "w30",
    "title": "The Sunlit Man",
    "series": "Other novels",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "epilogue"
+   ]
   },
   {
    "id": "w31",
    "title": "Isles of the Emberdark",
    "series": "Other novels",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "epilogue"
+   ]
   },
   {
    "id": "w32",
    "title": "The Fires of December",
    "series": "Other novels",
    "kind": "novel",
-   "chapters": []
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "epilogue"
+   ]
   },
   {
    "id": "w33",
@@ -1588,12 +1882,18 @@
   {
    "id": "p18",
    "kind": "world",
-   "gate": {
-    "w01": "end",
-    "w08": "100"
-   },
+   "gate": [
+    {
+     "w01": "end",
+     "w08": "100"
+    },
+    {
+     "w31": "prologue"
+    }
+   ],
    "works": [
-    "w08"
+    "w08",
+    "w31"
    ],
    "names": [
     {
@@ -1602,6 +1902,12 @@
       "w08": "end",
       "w30": "end",
       "w35": "end"
+     },
+     "text": "Yolen"
+    },
+    {
+     "gate": {
+      "w31": "prologue"
      },
      "text": "Yolen"
     }
@@ -1786,6 +2092,254 @@
    "hue": 340,
    "x": -2697,
    "y": -1217
+  },
+  {
+   "id": "p45",
+   "kind": "world",
+   "gate": {
+    "w28": "1"
+   },
+   "works": [
+    "w28"
+   ],
+   "system": "y43",
+   "names": [
+    {
+     "gate": {
+      "w28": "1"
+     },
+     "text": "The world of spore seas"
+    },
+    {
+     "gate": {
+      "w28": "end"
+     },
+     "text": "Lumar"
+    }
+   ],
+   "hue": 95,
+   "x": 3170,
+   "y": -541
+  },
+  {
+   "id": "p46",
+   "kind": "world",
+   "gate": {
+    "w29": "1"
+   },
+   "works": [
+    "w29"
+   ],
+   "system": "y44",
+   "names": [
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "The world of the hion lines"
+    },
+    {
+     "gate": {
+      "w29": "end"
+     },
+     "text": "Komashi"
+    }
+   ],
+   "hue": 205,
+   "x": -1938,
+   "y": 2142
+  },
+  {
+   "id": "p47",
+   "kind": "world",
+   "gate": {
+    "w29": "3"
+   },
+   "works": [
+    "w29"
+   ],
+   "system": "y44",
+   "names": [
+    {
+     "gate": {
+      "w29": "3"
+     },
+     "text": "The star in the sky"
+    },
+    {
+     "gate": {
+      "w29": "30"
+     },
+     "text": "The watery planet"
+    }
+   ],
+   "hue": 38,
+   "x": -446,
+   "y": -2689
+  },
+  {
+   "id": "p51",
+   "kind": "world",
+   "gate": [
+    {
+     "w31": "3"
+    },
+    {
+     "w34": "end"
+    }
+   ],
+   "works": [
+    "w31",
+    "w34"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w34": "end"
+     },
+     "text": "The world of the Pantheon islands"
+    },
+    {
+     "gate": {
+      "w31": "3"
+     },
+     "text": "The island world"
+    },
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "First of the Sun"
+    },
+    {
+     "gate": {
+      "w31": "3",
+      "w35": "end"
+     },
+     "text": "First of the Sun"
+    },
+    {
+     "gate": {
+      "w34": "end",
+      "w35": "end"
+     },
+     "text": "First of the Sun"
+    }
+   ],
+   "system": "y46",
+   "hue": 150,
+   "x": -3708,
+   "y": 117
+  },
+  {
+   "id": "p52",
+   "kind": "world",
+   "gate": {
+    "w30": "1"
+   },
+   "works": [
+    "w30"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "A world of deadly sunlight"
+    },
+    {
+     "gate": {
+      "w30": "end"
+     },
+     "text": "Canticle"
+    }
+   ],
+   "system": "y47",
+   "hue": 340,
+   "x": 2708,
+   "y": -2093
+  },
+  {
+   "id": "p53",
+   "kind": "realm",
+   "gate": {
+    "w31": "end"
+   },
+   "works": [
+    "w31"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "The emberdark"
+    }
+   ],
+   "hue": 95,
+   "x": -184,
+   "y": 3048
+  },
+  {
+   "id": "p40",
+   "kind": "world",
+   "gate": {
+    "w32": "1"
+   },
+   "works": [
+    "w32"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w32": "1"
+     },
+     "text": "December's world"
+    },
+    {
+     "gate": {
+      "w32": "end"
+     },
+     "text": "Miral"
+    }
+   ],
+   "hue": 38,
+   "x": 4087,
+   "y": 430
+  },
+  {
+   "id": "p41",
+   "kind": "world",
+   "gate": {
+    "w27": "prologue"
+   },
+   "works": [
+    "w27"
+   ],
+   "system": "y40",
+   "names": [
+    {
+     "gate": {
+      "w27": "prologue"
+     },
+     "text": "The world of white sand"
+    },
+    {
+     "gate": {
+      "w27": "end"
+     },
+     "text": "Taldain"
+    },
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "Taldain"
+    }
+   ],
+   "hue": 280,
+   "x": -3467,
+   "y": 1873
   }
  ],
  "sections": [
@@ -1822,6 +2376,42 @@
       "w26": "2"
      },
      "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w28": "1"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w31": "prologue"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w27": "1"
+     },
+     "text": "Powers and what fuels them"
+    },
+    {
+     "gate": {
+      "w32": "5"
+     },
+     "text": "Powers and what fuels them"
     }
    ]
   },
@@ -1856,6 +2446,42 @@
     {
      "gate": {
       "w26": "2"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w28": "1"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w31": "prologue"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w27": "3"
+     },
+     "text": "Gods and higher powers"
+    },
+    {
+     "gate": {
+      "w32": "3"
      },
      "text": "Gods and higher powers"
     }
@@ -1901,6 +2527,42 @@
       "w26": "2"
      },
      "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w28": "1"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w31": "prologue"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w27": "prologue"
+     },
+     "text": "People to watch"
+    },
+    {
+     "gate": {
+      "w32": "1"
+     },
+     "text": "People to watch"
     }
    ]
   },
@@ -1931,6 +2593,30 @@
       "w26": "2"
      },
      "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w28": "1"
+     },
+     "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "Other realms"
+    },
+    {
+     "gate": {
+      "w31": "prologue"
+     },
+     "text": "Other realms"
     }
    ]
   },
@@ -1959,6 +2645,24 @@
     {
      "gate": {
       "w26": "2"
+     },
+     "text": "Peoples and their past"
+    },
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "Peoples and their past"
+    },
+    {
+     "gate": {
+      "w31": "prologue"
+     },
+     "text": "Peoples and their past"
+    },
+    {
+     "gate": {
+      "w03": "1"
      },
      "text": "Peoples and their past"
     }
@@ -2118,6 +2822,24 @@
      "gate": {
       "w14": "end",
       "w16": "27"
+     },
+     "text": "Hoid"
+    },
+    {
+     "gate": {
+      "w28": "13"
+     },
+     "text": "Hoid"
+    },
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Hoid"
+    },
+    {
+     "gate": {
+      "w32": "1"
      },
      "text": "Hoid"
     }
@@ -2294,6 +3016,12 @@
       "w18": "end"
      },
      "text": "Aluminum"
+    },
+    {
+     "gate": {
+      "w28": "22"
+     },
+     "text": "Aluminum"
     }
    ]
   },
@@ -2376,6 +3104,18 @@
      "gate": {
       "w01": "end",
       "w08": "100"
+     },
+     "text": "Dragons"
+    },
+    {
+     "gate": {
+      "w28": "51"
+     },
+     "text": "Dragons"
+    },
+    {
+     "gate": {
+      "w31": "prologue"
      },
      "text": "Dragons"
     }
@@ -2603,6 +3343,12 @@
       "w23": "50"
      },
      "text": "Doorways between realms"
+    },
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Where realms join"
     }
    ]
   },
@@ -2674,6 +3420,12 @@
     {
      "gate": {
       "w07": "end"
+     },
+     "text": "The Sleepless"
+    },
+    {
+     "gate": {
+      "w31": "end"
      },
      "text": "The Sleepless"
     }
@@ -3034,6 +3786,12 @@
       "w16": "end"
      },
      "text": "Nazh"
+    },
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Nazh"
     }
    ]
   },
@@ -3058,6 +3816,12 @@
      "gate": {
       "w14": "end",
       "w16": "39"
+     },
+     "text": "Adonalsium"
+    },
+    {
+     "gate": {
+      "w30": "47"
      },
      "text": "Adonalsium"
     }
@@ -3222,6 +3986,12 @@
       "w14": "end",
       "w16": "end",
       "w23": "42"
+     },
+     "text": "Aethers"
+    },
+    {
+     "gate": {
+      "w28": "31"
      },
      "text": "Aethers"
     }
@@ -3571,6 +4341,518 @@
      "text": "Bloodsealing"
     }
    ]
+  },
+  {
+   "id": "e0540",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w28": "1"
+     },
+     "text": "The spore seas"
+    }
+   ]
+  },
+  {
+   "id": "e0541",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w28": "15"
+     },
+     "text": "Goods from other worlds"
+    }
+   ]
+  },
+  {
+   "id": "e0542",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w28": "18"
+     },
+     "text": "Ulaam"
+    }
+   ]
+  },
+  {
+   "id": "e0543",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w28": "59"
+     },
+     "text": "The metal soldiers"
+    }
+   ]
+  },
+  {
+   "id": "e0544",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w28": "5"
+     },
+     "text": "The Sorceress"
+    }
+   ]
+  },
+  {
+   "id": "e0550",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w29": "3"
+     },
+     "text": "The star in the sky"
+    }
+   ]
+  },
+  {
+   "id": "e0551",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "4"
+     },
+     "text": "Stacked stones and spirits"
+    }
+   ]
+  },
+  {
+   "id": "e0552",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w29": "6"
+     },
+     "text": "The storyteller"
+    },
+    {
+     "gate": {
+      "w29": "17"
+     },
+     "text": "Hoid"
+    }
+   ]
+  },
+  {
+   "id": "e0553",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "17"
+     },
+     "text": "Power in a soul"
+    }
+   ]
+  },
+  {
+   "id": "e0554",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "21"
+     },
+     "text": "Connection"
+    }
+   ]
+  },
+  {
+   "id": "e0555",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "32"
+     },
+     "text": "Reading a soul"
+    }
+   ]
+  },
+  {
+   "id": "e0556",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "1"
+     },
+     "text": "The shroud"
+    }
+   ]
+  },
+  {
+   "id": "e0557",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "20"
+     },
+     "text": "The scholars' machine"
+    }
+   ]
+  },
+  {
+   "id": "e0558",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w29": "3"
+     },
+     "text": "The art of painting nightmares"
+    }
+   ]
+  },
+  {
+   "id": "e0559",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w29": "another epilogue"
+     },
+     "text": "Stops between worlds"
+    }
+   ]
+  },
+  {
+   "id": "e0580",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "Sunlight that burns"
+    }
+   ]
+  },
+  {
+   "id": "e0581",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "Nomad"
+    },
+    {
+     "gate": {
+      "w30": "39",
+      "w01": "end"
+     },
+     "text": "Sigzil, called Nomad"
+    }
+   ]
+  },
+  {
+   "id": "e0583",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w30": "7"
+     },
+     "text": "The Threnodites"
+    }
+   ]
+  },
+  {
+   "id": "e0584",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w30": "8"
+     },
+     "text": "Visitors from Scadrial"
+    },
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Visitors from Scadrial"
+    }
+   ]
+  },
+  {
+   "id": "e0585",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w30": "12"
+     },
+     "text": "Sunhearts"
+    }
+   ]
+  },
+  {
+   "id": "e0586",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "The Night Brigade"
+    }
+   ]
+  },
+  {
+   "id": "e0587",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w30": "16"
+     },
+     "text": "Silverlight"
+    }
+   ]
+  },
+  {
+   "id": "e0588",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w30": "7"
+     },
+     "text": "Speaking through Connection"
+    }
+   ]
+  },
+  {
+   "id": "e0589",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "The emberdark"
+    }
+   ]
+  },
+  {
+   "id": "e0590",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Ships between worlds"
+    }
+   ]
+  },
+  {
+   "id": "e0591",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "The Dakwara"
+    }
+   ]
+  },
+  {
+   "id": "e0592",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Aviar"
+    }
+   ]
+  },
+  {
+   "id": "e0593",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w31": "3"
+     },
+     "text": "The Eelakin"
+    }
+   ]
+  },
+  {
+   "id": "e0595",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w31": "9"
+     },
+     "text": "A planet others want"
+    }
+   ]
+  },
+  {
+   "id": "e0500",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w32": "3"
+     },
+     "text": "The Prophet"
+    }
+   ]
+  },
+  {
+   "id": "e0501",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w32": "5"
+     },
+     "text": "Demons"
+    }
+   ]
+  },
+  {
+   "id": "e0502",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w32": "25"
+     },
+     "text": "The Ever-Slaying Sword"
+    }
+   ]
+  },
+  {
+   "id": "e0503",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w32": "27"
+     },
+     "text": "Valor"
+    }
+   ]
+  },
+  {
+   "id": "e0504",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w27": "1"
+     },
+     "text": "Sand mastery"
+    }
+   ]
+  },
+  {
+   "id": "e0505",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w27": "prologue"
+     },
+     "text": "Khriss"
+    }
+   ]
+  },
+  {
+   "id": "e0506",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w27": "3"
+     },
+     "text": "The Sand Lord"
+    }
+   ]
+  },
+  {
+   "id": "e0507",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w27": "10"
+     },
+     "text": "Terken oil"
+    }
+   ]
+  },
+  {
+   "id": "e0508",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w27": "11"
+     },
+     "text": "The white sand"
+    }
+   ]
+  },
+  {
+   "id": "e0510",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w03": "1"
+     },
+     "text": "The Royal Locks"
+    }
+   ]
+  },
+  {
+   "id": "e0511",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w03": "22"
+     },
+     "text": "Tears of Edgli"
+    }
+   ]
+  },
+  {
+   "id": "e0509",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w27": "end",
+      "w35": "end"
+     },
+     "text": "Autonomy"
+    }
+   ]
   }
  ],
  "systems": [
@@ -3612,6 +4894,61 @@
       "w35": "end"
      },
      "text": "The Selish system"
+    }
+   ]
+  },
+  {
+   "id": "y43",
+   "names": [
+    {
+     "gate": {
+      "w28": "end"
+     },
+     "text": "Lumar's star system"
+    }
+   ]
+  },
+  {
+   "id": "y44",
+   "names": [
+    {
+     "gate": {
+      "w29": "end"
+     },
+     "text": "Komashi's star system"
+    }
+   ]
+  },
+  {
+   "id": "y46",
+   "names": [
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "The Drominad system"
+    }
+   ]
+  },
+  {
+   "id": "y47",
+   "names": [
+    {
+     "gate": {
+      "w30": "end"
+     },
+     "text": "Canticle's star system"
+    }
+   ]
+  },
+  {
+   "id": "y40",
+   "names": [
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "The Taldain system"
     }
    ]
   }

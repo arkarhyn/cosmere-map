@@ -1996,5 +1996,1153 @@
    "gate": true,
    "url": "https://reactormag.com/everything-we-know-about-worldhoppers-on-roshar/"
   }
+ },
+ {
+  "id": "t0440",
+  "a": "f0544",
+  "b": "f0377",
+  "gate": {
+   "w28": "22",
+   "w14": "end",
+   "w16": "end",
+   "w18": "end"
+  },
+  "title": "The same stubborn metal",
+  "hint": "A cabin wall and a gunfight have more in common than you might think.",
+  "answer": "Aluminum ignores Allomancy, the metal magic of Mistborn, and in Tress it keeps silver from affecting stored spores. On two worlds the same plain metal gets in the way of unusual effects.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+   "only": true
+  }
+ },
+ {
+  "id": "t0441",
+  "a": "f0544",
+  "b": "f0166",
+  "gate": {
+   "w01": "end",
+   "w07": "5",
+   "w28": "22"
+  },
+  "title": "A scholar would take notes",
+  "hint": "A study aboard one ship bears on a workroom aboard another.",
+  "answer": "Rushu studies how aluminum upsets fabrials on Roshar, while a sprouter on the spore seas relies on an aluminum lining. What one scholar is still testing, sailors elsewhere already use.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://es.coppermind.net/wiki/Resumen:Trenza_del_mar_Esmeralda",
+   "only": true
+  }
+ },
+ {
+  "id": "t0442",
+  "a": "f0545",
+  "b": "f0105",
+  "gate": {
+   "w01": "end",
+   "w05": "30",
+   "w28": "31"
+  },
+  "title": "Two kinds of midnight",
+  "hint": "Black shapes that imitate what somebody knows turn up in two very different places.",
+  "answer": "The Midnight Mother shapes Midnight Essence into copies of people, and midnight spores grow a copy from the grower's mind. The name and the trick match, though neither book says they are one thing.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Re-Shephir",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://reactormag.com/oathbringer-reread-chapters-twenty-nine-and-thirty/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Aether_spores"
+  }
+ },
+ {
+  "id": "t0443",
+  "a": "f0549",
+  "b": "f0186",
+  "gate": {
+   "w01": "end",
+   "w08": "100",
+   "w28": "51"
+  },
+  "title": "Kin beneath the sea",
+  "hint": "A bargain under the waves may make you think of someone far more powerful.",
+  "answer": "The bargaining dragon under the Crimson Sea and the dragon who held Cultivation are the same kind of being. One trades for servants; the other wielded a god's power. Dragons live at very different heights.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+  }
+ },
+ {
+  "id": "t0444",
+  "a": "f0547",
+  "b": "f0197",
+  "gate": {
+   "w14": "end",
+   "w15": "end",
+   "w16": "end",
+   "w01": "end",
+   "w21": "end",
+   "w08": "epilogue",
+   "w28": "42"
+  },
+  "title": "The same physician on call",
+  "hint": "A helper on one ship has also been on call for a much worse day elsewhere.",
+  "answer": "The kandra Ulaam who watches over a cursed Hoid at sea is also the one who regrows Hoid from a kept sample on Roshar. This is a long partnership across worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+  }
+ },
+ {
+  "id": "t0445",
+  "a": "f0550",
+  "b": "f0345",
+  "gate": {
+   "w14": "end",
+   "w15": "end",
+   "w16": "end",
+   "w22": "end",
+   "w28": "56"
+  },
+  "title": "The number behind the excuse",
+  "hint": "A scholar's history lesson gives weight to a cabin boy's stray memory.",
+  "answer": "Khriss says sixteen people killed Adonalsium and took the Shards. Hoid remembers telling sixteen others it was for their own good. If those are the same sixteen, Hoid was close to the event itself.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Hoid/Quotes"
+  }
+ },
+ {
+  "id": "t0446",
+  "a": "f0552",
+  "b": "f0452",
+  "gate": {
+   "w24": "end",
+   "w28": "60"
+  },
+  "title": "One alphabet, two worlds",
+  "hint": "Something on a floor is related to a glowing companion you have met.",
+  "answer": "Seons are each shaped around an Aon, and the Sorceress's tower is marked with one. The same written characters that shape living lights at home serve a lone magic user on another world.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-16",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+   "only": true
+  }
+ },
+ {
+  "id": "t0447",
+  "a": "f0553",
+  "b": "f0458",
+  "gate": {
+   "w24": "end",
+   "w28": "64"
+  },
+  "title": "Far from where Aons are strong",
+  "hint": "A rule learned about distance seems to be tested at the top of a tower.",
+  "answer": "In their home land, Aons weaken far from Arelon, yet a shield of Aons works on another planet. Something must get around the distance, and the book does not say what. It is a question to carry forward.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/elantris-reread-chapter-sixty-two/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+   "only": true
+  }
+ },
+ {
+  "id": "t0448",
+  "a": "f0572",
+  "b": "f0469",
+  "gate": {
+   "w26": "12",
+   "w29": "40"
+  },
+  "title": "Seeing what a thing is",
+  "hint": "A forger's lesson may explain why a brush could do what it did.",
+  "answer": "Shai says things have a Cognitive side, how they see themselves, that Forging can work on. Painting a nightmare back into a person looks similar: art persuades a soul about what it is.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+   "only": true
+  }
+ },
+ {
+  "id": "t0449",
+  "a": "f0568",
+  "b": "f0122",
+  "gate": {
+   "w01": "end",
+   "w04": "18",
+   "w29": "33"
+  },
+  "title": "Another of the hidden people",
+  "hint": "An old man in one book and a young painter in another share a secret.",
+  "answer": "Arclo and Masaka are both single minds made of many creatures, wearing human shapes. The Sleepless are not only a Roshar matter: they can be found on other worlds too.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_18",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Masaka"
+  }
+ },
+ {
+  "id": "t0450",
+  "a": "f0561",
+  "b": "f0018",
+  "gate": {
+   "w01": "end",
+   "w02": "86",
+   "w29": "32"
+  },
+  "title": "Living beings that become tools",
+  "hint": "A request made after stacking stones may remind you of something in a soldier's hand.",
+  "answer": "Spirits here turn into tools on request, and a bonded spren can turn into a weapon. In both places a living being made of magic takes a physical shape to serve a person it chooses to help.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_86",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four"
+  }
+ },
+ {
+  "id": "t0451",
+  "a": "f0567",
+  "b": "f0108",
+  "gate": {
+   "w01": "end",
+   "w05": "114",
+   "w29": "32"
+  },
+  "title": "Memories can be pruned",
+  "hint": "A wound found by one examination echoes a mercy granted to a highprince.",
+  "answer": "Cultivation took memories from Dalinar, and Yumi's spiritual pattern shows memories cut away. Both books treat memory as something on a person's spirit that another power can remove.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-and-twelve-one-hundred-and-thirteen-and-venli-interlude/",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Aura_fabrial"
+  }
+ },
+ {
+  "id": "t0452",
+  "a": "f0565",
+  "b": "f0349",
+  "gate": {
+   "w14": "end",
+   "w15": "end",
+   "w16": "end",
+   "w22": "end",
+   "w29": "21"
+  },
+  "title": "Ties that can be engineered",
+  "hint": "A favour done at a counter relates to a stolen device from long before.",
+  "answer": "The Ire built an orb to supply Connection to a power, and Design adjusts the Connection between two people. The spiritual ties behind magic can be worked on by those who know how.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Ire",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+   "only": true
+  }
+ },
+ {
+  "id": "t0460",
+  "a": "f0170",
+  "b": "f0586",
+  "gate": {
+   "w01": "end",
+   "w07": "end",
+   "w30": "10"
+  },
+  "title": "What carrying a Command does",
+  "hint": "Two bearers, far apart in time, are each changed by what they took on.",
+  "answer": "Rysn accepts a Dawnshard under strict conditions. Nomad carried one too and was left unable to harm, and hunted. A primal Command does not just sit inside its bearer: it rewrites them, and the marks can outlast the holding.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Torment",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+  }
+ },
+ {
+  "id": "t0461",
+  "a": "f0445",
+  "b": "f0588",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "epilogue 6",
+   "w30": "16"
+  },
+  "title": "One city, post and guidebooks",
+  "hint": "A delivery in one book and some reading matter in another share an address.",
+  "answer": "The courier company that reaches MeLaan and the guidebook the Cinder King read both come from Silverlight. A place in the realm of thought supplies travelers on many worlds with practical services, and its traces turn up far from home.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Silverlight",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Cinder_King"
+  }
+ },
+ {
+  "id": "t0462",
+  "a": "f0442",
+  "b": "f0592",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w24": "end",
+   "w26": "end",
+   "w23": "54",
+   "w30": "44"
+  },
+  "title": "Power in a jar",
+  "hint": "A forger in disguise and a buried research ship keep the same kind of supply.",
+  "answer": "Shai draws on bottled Dor in Elendel, and Scadrian researchers later keep a jar of it on a sunburnt world. The power of the world of Elantris can be packaged, carried and spent far from where it belongs.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Scadrian_research_facility"
+  }
+ },
+ {
+  "id": "t0463",
+  "a": "f0333",
+  "b": "f0590",
+  "gate": {
+   "w14": "end",
+   "w16": "33",
+   "w30": "28",
+   "w07": "end"
+  },
+  "title": "Spikes that do things",
+  "hint": "One world's cruellest craft has a cousin within reach of a hunting party.",
+  "answer": "On Scadrial, metal spikes steal and move powers. The Night Brigade could make a spike from Nomad's soul to lead them to the Dawnshard he once held. Spikes can act on the soul's ties, well beyond one world's use of them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Hemalurgy",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+  }
+ },
+ {
+  "id": "t0464",
+  "a": "f0413",
+  "b": "f0594",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "22",
+   "w30": "7"
+  },
+  "title": "Borrowing a mother tongue",
+  "hint": "A medallion and a hungry companion solve the same problem in the same way.",
+  "answer": "A masked visitor uses a metal medallion to speak a new language; Aux does it for Nomad with raw power. Both work through Connection, the spiritual tie to a place. Different tools are pulling the same hidden lever.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Connection",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Nomad"
+  }
+ },
+ {
+  "id": "t0465",
+  "a": "f0010",
+  "b": "f0585",
+  "gate": {
+   "w01": "54",
+   "w30": "10"
+  },
+  "title": "He was there before",
+  "hint": "A jester's odd question and a soaked confession point back to the same age.",
+  "answer": "Wit once asked Dalinar about Adonalsium. To Nomad he admits he was a boy on Yolen before god died. His old word is not scholarship: it belongs to a time he lived through.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Hoid",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+   "only": true
+  }
+ },
+ {
+  "id": "t0466",
+  "a": "f0335",
+  "b": "f0593",
+  "gate": {
+   "w14": "end",
+   "w16": "39",
+   "w30": "47"
+  },
+  "title": "The one name, spoken in prayer",
+  "hint": "A word that baffled a lonely scholar is said with reverence somewhere far later.",
+  "answer": "The writer of the chapter headings in The Hero of Ages could offer only the name Adonalsium. Contemplation's people pray to it openly and count its Shattering as part of a plan. What is a riddle on one world is living faith on another.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Adonalsium",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+  }
+ },
+ {
+  "id": "t0467",
+  "a": "f0346",
+  "b": "f0583",
+  "gate": {
+   "w14": "end",
+   "w22": "end",
+   "w15": "end",
+   "w16": "end",
+   "w30": "7"
+  },
+  "title": "A shadowed world and its children",
+  "hint": "A helpful man beside a campfire shares a homeland with the founders of flying cities.",
+  "answer": "Nazh, who helps Kelsier, is from Threnody. The people of the sunburnt world descend from Threnodites too. A small, haunted world has sent its people unexpectedly far.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Threnody",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1"
+  }
+ },
+ {
+  "id": "t0468",
+  "a": "f0346",
+  "b": "f0602",
+  "gate": {
+   "w14": "end",
+   "w22": "end",
+   "w15": "end",
+   "w16": "end",
+   "w31": "end"
+  },
+  "title": "The same Nazh, much later",
+  "hint": "The man who once handed over a knife turns up again, changed.",
+  "answer": "The Nazh who assisted the scholar Khriss and gave Kelsier a knife appears aboard the Dynamic far later as a shade, a lingering spirit. Threnody's dead can persist, so a familiar face can outlast a lifetime.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Nazrilof",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Nazrilof",
+   "only": true
+  }
+ },
+ {
+  "id": "t0469",
+  "a": "f0186",
+  "b": "f0600",
+  "gate": {
+   "w01": "end",
+   "w08": "100",
+   "w31": "prologue"
+  },
+  "title": "What a god once was",
+  "hint": "A power behind one series and a child on a special morning have more in common than expected.",
+  "answer": "Cultivation's holder, Koravellium Avast, is a dragon from another world. The prologue on Yolen shows how dragons grow: decades as humans first, learning empathy. A dragon who takes a Shard likely carries that upbringing into godhood.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Dragon",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha"
+  }
+ },
+ {
+  "id": "t0470",
+  "a": "f0167",
+  "b": "f0603",
+  "gate": {
+   "w01": "end",
+   "w07": "end",
+   "w31": "end"
+  },
+  "title": "Another mind of many parts",
+  "hint": "A helper on one ship and a doctor on another, far apart in time, have something in common.",
+  "answer": "Nikli watched over Rysn as a person made of hordelings. Chrysalis, the Dynamic's doctor, is Sleepless too. The same old people once guarded secrets quietly on Roshar and later live among starfarers.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Sleepless",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Chrysalis"
+  }
+ },
+ {
+  "id": "t0471",
+  "a": "f0111",
+  "b": "f0605",
+  "gate": {
+   "w01": "end",
+   "w05": "102",
+   "w31": "end"
+  },
+  "title": "From harbors to uncharted dark",
+  "hint": "The ships of one book sail waters that are only the settled edge of something.",
+  "answer": "Shadesmar near Roshar has ships, ports and traders. The emberdark is the Rosharan word for its unexplored reaches, which stretch to other worlds. The sea of spren is one shore of a far larger road.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Emberdark",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson"
+  }
+ },
+ {
+  "id": "t0472",
+  "a": "f0439",
+  "b": "f0606",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "42",
+   "w31": "end"
+  },
+  "title": "The same living crystal, industrialised",
+  "hint": "One man's unusual companion is related to what pushes a whole ship along.",
+  "answer": "TwinSoul bonds a bud of an aether, an entity older than the Shattering. The Dynamic runs on aether spores bought through a planetary network. What was a rare personal bond on one visit has become fuel for space travel.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Aether",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+   "only": true
+  }
+ },
+ {
+  "id": "t0473",
+  "a": "f0415",
+  "b": "f0613",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w21": "21",
+   "w31": "end"
+  },
+  "title": "Where the southern path led",
+  "hint": "A frozen land in one series casts a long shadow over a distant island.",
+  "answer": "The masked southern people of Scadrial once needed metalminds to survive the cold. Far later, the Malwish among them cross space and press on First of the Sun. Those who were rescued became a power that others fear.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Southern_Scadrian",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson"
+  }
+ },
+ {
+  "id": "t0420",
+  "a": "f0514",
+  "b": "f0143",
+  "gate": {
+   "w27": "1",
+   "w01": "end",
+   "w06": "84"
+  },
+  "title": "The same strange sand",
+  "hint": "You have met something like this before, somewhere quite different.",
+  "answer": "The black sand that whitens near Stormlight on Roshar behaves like the sand of this desert world, which darkens when its power is spent. It appears to have been carried from one world to another and used as a meter.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/White_Sand",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/topic/98116-white-sand-and-stormlight/"
+  }
+ },
+ {
+  "id": "t0421",
+  "a": "f0520",
+  "b": "f0434",
+  "gate": {
+   "w27": "end",
+   "w35": "end",
+   "w14": "end",
+   "w16": "end",
+   "w23": "19"
+  },
+  "title": "One god, two worlds",
+  "hint": "Two very distant troubles may trace back to a single door.",
+  "answer": "Autonomy, the Shard whose power fills the white sand, is also the force behind Trell on Scadrial. A god said to keep its own world closed is meddling in another.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Autonomy",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/forums/topic/56844-au-spoilers-bavadin-autonomy-and-new-info/"
+  }
+ },
+ {
+  "id": "t0422",
+  "a": "f0517",
+  "b": "f0467",
+  "gate": {
+   "w27": "10",
+   "w26": "2"
+  },
+  "title": "Things magic slides off",
+  "hint": "Compare two moments when a skilled user is left helpless.",
+  "answer": "Terken oil stops sand mastery, and ralkalest metal resists Forging. Different worlds each have materials that magic cannot grip, which suggests a wider rule about how Investiture can be blocked.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:White_Sand",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Ralkalest",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://storytellingdb.com/taldain/"
+  }
+ },
+ {
+  "id": "t0423",
+  "a": "f0511",
+  "b": "f0191",
+  "gate": {
+   "w32": "end",
+   "w01": "end",
+   "w05": "111",
+   "w08": "104"
+  },
+  "title": "What became of Ambition",
+  "hint": "An old boast and a local nuisance belong side by side.",
+  "answer": "The Shard that Odium boasted of eliminating is the source of the demons here. The attack on Ambition scattered living power across worlds, and this kingdom built its life around some of it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Miral",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Ambition",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+  }
+ },
+ {
+  "id": "t0424",
+  "a": "f0508",
+  "b": "f0345",
+  "gate": {
+   "w32": "end",
+   "w08": "end",
+   "w14": "end",
+   "w22": "3-2",
+   "w15": "end",
+   "w16": "end"
+  },
+  "title": "One of the sixteen",
+  "hint": "Count again what a traveller once explained about the gods.",
+  "answer": "Valor, the one Hoid hunts, is one of the sixteen pieces of the original god that a knowledgeable traveller describes on Scadrial's side of things. A local goddess turns out to be a peer of Ruin and Preservation.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Valor",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+  }
+ },
+ {
+  "id": "t0425",
+  "a": "f0509",
+  "b": "f0183",
+  "gate": {
+   "w32": "end",
+   "w01": "end",
+   "w08": "26"
+  },
+  "title": "Minds in the third realm",
+  "hint": "Where did she go, and who else has stood there?",
+  "answer": "December's visions happen in the Spiritual Realm, the same third plane that people physically enter in Wind and Truth. It is where possible futures and the past can be seen.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Spiritual_Realm",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Miral",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+  }
+ },
+ {
+  "id": "t0426",
+  "a": "f0505",
+  "b": "f0333",
+  "gate": {
+   "w32": "end",
+   "w03": "end",
+   "w24": "end",
+   "w14": "end",
+   "w16": "33"
+  },
+  "title": "A spike by another name",
+  "hint": "Look closely at what an old weapon is made from.",
+  "answer": "The sword holding the demon is a metal spike used in a way related to Hemalurgy, the spike craft tied to Ruin on Scadrial. Its principles work far from their home.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Ever-Slaying_Sword",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Megalith"
+  }
+ },
+ {
+  "id": "t0427",
+  "a": "f0525",
+  "b": "f0165",
+  "gate": {
+   "w03": "end",
+   "w01": "end",
+   "w07": "end"
+  },
+  "title": "Appetites for power",
+  "hint": "A weapon and a pet have more in common than manners.",
+  "answer": "Nightblood and the larkin both consume Investiture, the power behind magic, though one is a forged sword and the other a small living creature. Draining power is a real and dangerous ability in the Cosmere.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Larkin",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Nightblood",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/Nightblood"
+  }
  }
 ]

@@ -38,7 +38,7 @@ for (const o of [...world.places, ...world.sections, ...world.subjects, ...(worl
   if (!o.names?.length) err(o.id, 'names missing');
   for (const n of o.names || []) { gateOk(o.id, n.gate, 'name gate'); if (!n.text) err(o.id, 'name text missing'); }
 }
-for (const p of world.places) { gateOk(p.id, p.gate); if (!Number.isFinite(p.x) || !Number.isFinite(p.y)) err(p.id, 'no position'); }
+for (const p of world.places) { [p.gate].flat().forEach(g => gateOk(p.id, g)); if (!Number.isFinite(p.x) || !Number.isFinite(p.y)) err(p.id, 'no position'); }
 for (const s of world.subjects) if (!sections.has(s.section)) err(s.id, 'unknown section');
 // the Guided Tour list is a source that names chapters
 const toured = new Set(); try { for (const m of JSON.parse(readFileSync(new URL('../docs/spoilers/tour-map.json', import.meta.url), 'utf8'))) if (m.fact && !m.not_canon) toured.add(m.fact); } catch {}
@@ -47,7 +47,7 @@ const norm = h => { let s = h.toLowerCase(); for (const w of world.works) s = s.
 for (const f of facts) {
   if (!/^f\d{4}$/.test(f.id)) err(f.id, 'id form');
   const g = gateOk(f.id, f.gate);
-  if (!places.has(f.place)) err(f.id, 'unknown place'); else if (g && !covers(f.gate, places.get(f.place).gate)) err(f.id, 'place gate is later than fact gate');
+  if (!places.has(f.place)) err(f.id, 'unknown place'); else if (g && ![places.get(f.place).gate].flat().some(g => covers(f.gate, g))) err(f.id, 'place gate is later than fact gate');
   if (!subjects.has(f.subject)) err(f.id, 'unknown subject');
   if (!['shard', 'person', 'magic', 'place', 'open'].includes(f.kind)) err(f.id, 'kind');
   text(f.id, f, 'title', 7); text(f.id, f, 'hint', 25); text(f.id, f, 'nudge', 35); text(f.id, f, 'answer', 80);

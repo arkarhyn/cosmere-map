@@ -1,0 +1,2976 @@
+{
+ "works": [
+  {
+   "id": "w30",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "epilogue"
+   ]
+  },
+  {
+   "id": "w31",
+   "chapters": [
+    "prologue",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "epilogue"
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "y46",
+   "names": [
+    {
+     "gate": {
+      "w35": "end"
+     },
+     "text": "The Drominad system"
+    }
+   ]
+  },
+  {
+   "id": "y47",
+   "names": [
+    {
+     "gate": {
+      "w30": "end"
+     },
+     "text": "Canticle's star system"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p50",
+   "kind": "world",
+   "gate": {
+    "w31": "3"
+   },
+   "works": [
+    "w31",
+    "w34"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w31": "3"
+     },
+     "text": "The island world"
+    },
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "First of the Sun"
+    },
+    {
+     "gate": {
+      "w31": "3",
+      "w35": "end"
+     },
+     "text": "First of the Sun"
+    }
+   ],
+   "system": "y46"
+  },
+  {
+   "id": "p51",
+   "kind": "region",
+   "gate": {
+    "w34": "end"
+   },
+   "works": [
+    "w34"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w34": "end"
+     },
+     "text": "The Pantheon islands"
+    }
+   ],
+   "system": "y46"
+  },
+  {
+   "id": "p52",
+   "kind": "world",
+   "gate": {
+    "w30": "1"
+   },
+   "works": [
+    "w30"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "A world of deadly sunlight"
+    },
+    {
+     "gate": {
+      "w30": "end"
+     },
+     "text": "Canticle"
+    }
+   ],
+   "system": "y47"
+  },
+  {
+   "id": "p53",
+   "kind": "realm",
+   "gate": {
+    "w31": "end"
+   },
+   "works": [
+    "w31"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "The emberdark"
+    }
+   ]
+  },
+  {
+   "id": "p54",
+   "kind": "region",
+   "gate": {
+    "w31": "prologue"
+   },
+   "works": [
+    "w31"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w31": "prologue"
+     },
+     "text": "Yolen, a land of dragons"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0580",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "Sunlight that burns"
+    }
+   ]
+  },
+  {
+   "id": "e0581",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "Nomad"
+    },
+    {
+     "gate": {
+      "w30": "37",
+      "w01": "end"
+     },
+     "text": "Sigzil, called Nomad"
+    }
+   ]
+  },
+  {
+   "id": "e0583",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w30": "7"
+     },
+     "text": "The Threnodites"
+    }
+   ]
+  },
+  {
+   "id": "e0584",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w30": "8"
+     },
+     "text": "Visitors from Scadrial"
+    },
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Visitors from Scadrial"
+    }
+   ]
+  },
+  {
+   "id": "e0585",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w30": "12"
+     },
+     "text": "Sunhearts"
+    }
+   ]
+  },
+  {
+   "id": "e0586",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w30": "1"
+     },
+     "text": "The Night Brigade"
+    }
+   ]
+  },
+  {
+   "id": "e0587",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w30": "16"
+     },
+     "text": "Silverlight"
+    }
+   ]
+  },
+  {
+   "id": "e0588",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w30": "7"
+     },
+     "text": "Speaking through Connection"
+    }
+   ]
+  },
+  {
+   "id": "e0589",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "The emberdark"
+    }
+   ]
+  },
+  {
+   "id": "e0590",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Ships between worlds"
+    }
+   ]
+  },
+  {
+   "id": "e0591",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "The Dakwara"
+    }
+   ]
+  },
+  {
+   "id": "e0592",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w31": "end"
+     },
+     "text": "Aviar"
+    }
+   ]
+  },
+  {
+   "id": "e0593",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w31": "3"
+     },
+     "text": "The Eelakin"
+    }
+   ]
+  },
+  {
+   "id": "e0595",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w31": "9"
+     },
+     "text": "A planet others want"
+    }
+   ]
+  }
+ ],
+ "addNames": {
+  "s01": [
+   {
+    "gate": {
+     "w30": "1"
+    },
+    "text": "Powers and what fuels them"
+   },
+   {
+    "gate": {
+     "w31": "prologue"
+    },
+    "text": "Powers and what fuels them"
+   }
+  ],
+  "s02": [
+   {
+    "gate": {
+     "w30": "1"
+    },
+    "text": "Gods and higher powers"
+   },
+   {
+    "gate": {
+     "w31": "prologue"
+    },
+    "text": "Gods and higher powers"
+   }
+  ],
+  "s03": [
+   {
+    "gate": {
+     "w30": "1"
+    },
+    "text": "People to watch"
+   },
+   {
+    "gate": {
+     "w31": "prologue"
+    },
+    "text": "People to watch"
+   }
+  ],
+  "s04": [
+   {
+    "gate": {
+     "w30": "1"
+    },
+    "text": "Other realms"
+   },
+   {
+    "gate": {
+     "w31": "prologue"
+    },
+    "text": "Other realms"
+   }
+  ],
+  "s19": [
+   {
+    "gate": {
+     "w30": "1"
+    },
+    "text": "Peoples and their past"
+   },
+   {
+    "gate": {
+     "w31": "prologue"
+    },
+    "text": "Peoples and their past"
+   }
+  ],
+  "e0184": [
+   {
+    "gate": {
+     "w31": "prologue"
+    },
+    "text": "Dragons"
+   }
+  ],
+  "e0331": [
+   {
+    "gate": {
+     "w31": "end"
+    },
+    "text": "Nazh"
+   }
+  ],
+  "e109": [
+   {
+    "gate": {
+     "w31": "end"
+    },
+    "text": "The Sleepless"
+   }
+  ],
+  "e104": [
+   {
+    "gate": {
+     "w31": "end"
+    },
+    "text": "Where realms join"
+   }
+  ],
+  "e11": [
+   {
+    "gate": {
+     "w31": "end"
+    },
+    "text": "Hoid"
+   }
+  ],
+  "e0333": [
+   {
+    "gate": {
+     "w30": "47"
+    },
+    "text": "Adonalsium"
+   }
+  ]
+ },
+ "facts": [
+  {
+   "id": "f0580",
+   "gate": {
+    "w30": "3"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "3"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0580",
+   "kind": "magic",
+   "title": "Sunlight charged like another world's",
+   "hint": "A newcomer watches seeds go down before daybreak and is reminded of somewhere else entirely.",
+   "nudge": "While the city spreads something over the fields, listen to what Nomad compares the morning light to.",
+   "answer": "The sunlight here is Invested, meaning charged with magical power, which is why crops shoot up and dawn kills. Nomad compares it to Taldain, another world. A sun itself can carry magic, and travelers recognise the pattern from place to place.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0581",
+   "gate": {
+    "w30": "1"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0586",
+   "kind": "person",
+   "title": "A man who flees between worlds",
+   "hint": "The first thing the stranger wonders on waking is how far he has come, and whether it is enough.",
+   "nudge": "Read his first groggy thoughts. What did he just do, and who is behind him?",
+   "answer": "Nomad escapes by Skipping, jumping from one world to another, to stay ahead of the Night Brigade. Each jump needs a great deal of Investiture, the power behind magic. Here, travel between planets is something one person can do, and be hunted across.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0582",
+   "gate": {
+    "w30": "6"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "6"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0581",
+   "kind": "magic",
+   "title": "He can feed on power itself",
+   "hint": "A stolen part is held up to a stranger's face, and it comes back as useless scrap.",
+   "nudge": "During the escape, watch what Nomad does with the core pulled from an engine.",
+   "answer": "Nomad can breathe in Investiture, magical power, from a source such as an engine core and use it to heal or fuel himself. He calls it an after-effect of an old burden. Power from one source can be turned to quite another use.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0583",
+   "gate": {
+    "w30": "7"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "7"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0583",
+   "kind": "place",
+   "title": "Settlers whose dead may linger",
+   "hint": "The local names sound like virtues, and the newcomer knows exactly where he has met that habit.",
+   "nudge": "As Nomad and Aux fly toward the second city, listen to them discuss the names and clothes, and what happens to these people after death.",
+   "answer": "The people here are Threnodites, an offshoot of a culture from another world, whose dead can rise as shades (restless spirits with no memory) under the right conditions. Aux says this group may have left before a Shard, a piece of a broken god, died there.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0594",
+   "gate": {
+    "w30": "7"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "7"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0588",
+   "kind": "magic",
+   "title": "A language borrowed from the land",
+   "hint": "A tongue that was noise a little while ago starts making sense, with no lessons at all.",
+   "nudge": "Before the pilot reaches home, notice what Aux promises to do once fed, and what Nomad can suddenly follow.",
+   "answer": "With enough power, Aux gives Nomad a Connection, a spiritual tie, to the planet. His soul then acts as if he grew up there, so the local language comes naturally. A tie of the soul can be made on purpose, which lets travelers blend in on any world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0584",
+   "gate": {
+    "w30": "8"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "8"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0584",
+   "kind": "place",
+   "title": "Another world left its key",
+   "hint": "A disc from a raid amazes the locals, and the newcomer is shocked for a very different reason.",
+   "nudge": "Watch Nomad read the object Zeal unwraps at the meeting. Whose writing is it?",
+   "answer": "The disc is a key with Scadrian writing: someone from the planet Scadrial has been here and built something. Nomad expects a small research vessel, not the safe land the locals hope for. In this age, people from one world run stations on others.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0585",
+   "gate": {
+    "w30": "10",
+    "w01": "54"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "10"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The jester remembers being a boy",
+   "hint": "In the rain, a visitor who is not really there grows unusually honest about rooftops and stars.",
+   "nudge": "Listen to where Nomad's old master says he was a child, and what had not yet happened.",
+   "answer": "Wit, also called Hoid, says he was a boy on Yolen before god died and worlds started ending, and has walked between stars for eons since. The wandering storyteller is older than the powers that rule these worlds, and remembers the time before them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0586",
+   "gate": {
+    "w30": "10",
+    "w07": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "10"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0153",
+   "kind": "magic",
+   "title": "The price of carrying a Command",
+   "hint": "The stranger cannot strike anyone, and an old teacher admits some share of the blame.",
+   "nudge": "In the rainy conversation, find what Nomad was given, and what he says followed him afterwards.",
+   "answer": "Nomad once held a Dawnshard, a primal Command tied to the making of things, given to him by Wit. It left him with a Torment that stops him doing harm, and hunters still track him for it. Giving a Dawnshard up does not undo what carrying it did.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0587",
+   "gate": {
+    "w30": "12"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "12"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0585",
+   "kind": "magic",
+   "title": "Souls that power the engines",
+   "hint": "What drives a small craft turns out to have been a member of the family two weeks ago.",
+   "nudge": "While searching for the refuge, Rebeke explains what is under the hood. Listen to where it came from.",
+   "answer": "On this world a person left in the sunlight leaves behind a sunheart, a stone holding their soul's power, used as fuel. Investiture, the stuff of souls and magic, can be harvested from people and burned, which makes it a resource a tyrant can farm.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Sunlit_Man",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0588",
+   "gate": {
+    "w30": "16"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "16"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0587",
+   "kind": "place",
+   "title": "A guidebook for travelers between worlds",
+   "hint": "A ruler's grand ideas about kings elsewhere came from something he took off a dead man.",
+   "nudge": "Over drinks, the Cinder King explains how he learned about other places. What did he read?",
+   "answer": "The Cinder King read a guidebook from Silverlight that an off-world visitor carried. Silverlight produces handbooks for people who travel between planets, so worldhopping is common enough to need travel guides, and knowledge leaks to worlds that never asked for it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0589",
+   "gate": {
+    "w30": "22"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "22"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0583",
+   "kind": "magic",
+   "title": "The spirits who build",
+   "hint": "The newest engine parts are ordered from a sealed tank whose occupants mostly talk of killing.",
+   "nudge": "Visit the Reliquary with Nomad. Who receives the drawings and the raw material?",
+   "answer": "The Beaconites keep shades, spirits of their dead, sealed in a Reliquary. This Chorus can turn raw material into machine parts from drawings. Aux suspects it works like his own shape changing: a being made of Investiture, magical power, can reshape matter.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0590",
+   "gate": {
+    "w30": "28",
+    "w07": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "28"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0586",
+   "kind": "open",
+   "title": "Hunters who can follow a spike",
+   "hint": "On a freezing summit, someone recalls walking into custody and believing it would end things.",
+   "nudge": "Read the memory Aux raises on the mountaintop. What did the hunters make?",
+   "answer": "Nomad once turned himself in, thinking the Night Brigade would lose interest once he no longer held the Dawnshard, a primal Command. Instead they could make a spike that would lead them to it. A former bearer stays linked, and a spike can use that link.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0591",
+   "gate": {
+    "w30": "37",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "37"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0581",
+   "kind": "person",
+   "title": "A salute from a bridge crew",
+   "hint": "After a fight without a kill, the victor makes a small gesture nobody present could understand.",
+   "nudge": "Watch how Nomad finishes driving off the attackers: a practice routine, then a sign and a name.",
+   "answer": "Nomad gives the Bridge Four salute: he is Sigzil, who ran bridges with Kaladin on Roshar. A side character from The Stormlight Archive is now an immortal-seeming traveler far in the future, showing that people from early books carry on across worlds and ages.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0592",
+   "gate": {
+    "w30": "44",
+    "w24": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "44"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0453",
+   "kind": "magic",
+   "title": "Bottled power for the road",
+   "hint": "Down in the buried ship, one container interests the visitor more than any person there.",
+   "nudge": "Look around the research vessel with Nomad. What would let him leave at once?",
+   "answer": "The Scadrian researchers keep a jar of Dor, purified Investiture: the power of the world of Elantris, packaged so it can travel. It could fuel Nomad's next jump. What once stayed tied to one world is now a supply carried between them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0593",
+   "gate": {
+    "w30": "47"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "47"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0333",
+   "kind": "shard",
+   "title": "A god they still pray to",
+   "hint": "Someone thanks a higher power for a safe return, and the name makes the visitor stop.",
+   "nudge": "Listen to Contemplation explain her prayer, and how her faith treats the oldest catastrophe.",
+   "answer": "Contemplation prays to Adonalsium, the god that was broken apart. Her people hold that even that breaking, the Shattering, belongs to a larger plan. Far from where it happened, ordinary people still worship the original god and expect it to matter again.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0595",
+   "gate": {
+    "w30": "epilogue"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p52",
+   "subject": "e0586",
+   "kind": "open",
+   "title": "The hunters keep company with shades",
+   "hint": "A man leaves a meeting under false pretences, and others in the room drift out behind him.",
+   "nudge": "At the end, follow the sergeant back to his commander and count who else is present.",
+   "answer": "The Night Brigade, led by an Admiral, moves with shades, restless spirits, and even infiltrates local talks. Having lost Nomad, they turn to the Scadrian research ship. The hunters outlast any one world's story and are still at large.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0600",
+   "gate": {
+    "w31": "prologue"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "prologue"
+   },
+   "approx": false,
+   "place": "p54",
+   "subject": "e0184",
+   "kind": "person",
+   "title": "Dragons grow up as people",
+   "hint": "A child waits a very long time for one morning, and an elder explains why the wait matters.",
+   "nudge": "In the opening pages, listen to Frost explain the years before a young one may change.",
+   "answer": "On Yolen, dragons spend their first thirty years in human form before they can change shape, to learn empathy for mortals. Frost calls this the wisdom of Adonalsium, the old god. So a person met on any world could be a young dragon.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/173382942-katherine-x1faf6-x1f3fc",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0609",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "3"
+   },
+   "approx": false,
+   "place": "p50",
+   "subject": "e0593",
+   "kind": "place",
+   "title": "An old legend that really happened",
+   "hint": "A tale told to children about a sailor without a sun is more than a tale.",
+   "nudge": "Recall the story of Cakoban, then compare it with what is found on the guarded island.",
+   "answer": "The Eelakin legend of Cakoban sailing an endless dark sea preserves real history: their ancestors navigated the emberdark, the unexplored part of the realm of thought, and were allied with dragons. A people treated as primitive once travelled between worlds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Isles_of_the_Emberdark",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0607",
+   "gate": {
+    "w31": "9"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "9"
+   },
+   "approx": false,
+   "place": "p50",
+   "subject": "e0595",
+   "kind": "place",
+   "title": "The visitors' own name for it",
+   "hint": "A bird shows someone's death, and the writing on the uniform is worth copying out.",
+   "nudge": "Follow the foreign symbols Dusk and Vathi copy from the vision, and what they say when read.",
+   "answer": "The writing from the vision calls Vathi colonial governor of the occupied planet Drominad. The visitors from the stars have their own name for this world and can picture it as a possession. Planets are now counted, named and claimed by outside powers.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Isles_of_the_Emberdark",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0610",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p50",
+   "subject": "e0591",
+   "kind": "shard",
+   "title": "A monster made from a dead god",
+   "hint": "The great serpent of the old stories has a more unsettling origin than any storyteller admits.",
+   "nudge": "Ask what the guardian of the guarded island is made from, and what gave it its shape.",
+   "answer": "The Dakwara grew from a fragment of a dead god, shaped over centuries by Eelakin storytelling. Leftover power from a god can linger, and what people believe and tell can give it a body and a nature.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://fanfiaddict.com/review-isles-of-the-emberdark-secret-project-5-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0611",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p50",
+   "subject": "e0592",
+   "kind": "magic",
+   "title": "The talent is not the bird's",
+   "hint": "What makes certain birds special can be caught, which changes who may have it.",
+   "nudge": "Think about what Dusk and Vathi discover in the sacred pool, and why birds raised elsewhere stayed ordinary.",
+   "answer": "Aviar get their talents from glowing parasitic worms found in a sacred pool, not from their bloodline. A creature can take in a living thing that grants it magic, so a power thought to belong to one place can be farmed, copied and fought over.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0612",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p50",
+   "subject": "e104",
+   "kind": "place",
+   "title": "The sacred pool is a door",
+   "hint": "A visitor asks about places where people vanish, and one island has an answer.",
+   "nudge": "Consider the odd pool on the greatest island, and where someone entering it ends up.",
+   "answer": "Patji's pool is a perpendicularity, a spot where the physical world joins Shadesmar, the realm of thought. Outside powers want it because it opens a road to other worlds. Such doors make even a remote island strategically precious.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0605",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p53",
+   "subject": "e0589",
+   "kind": "place",
+   "title": "The unmapped dark beyond the door",
+   "hint": "Past the pool there is no sun and no shore, only a flat black plain without landmarks.",
+   "nudge": "What do travelers call the empty reaches they cross, and how does anyone find the way there?",
+   "answer": "The emberdark is the name, taken from Rosharans, for the unexplored parts of Shadesmar, the realm of thought. It is a road between planets with no landmarks, so whoever can navigate it holds something every power wants.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0606",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p53",
+   "subject": "e0590",
+   "kind": "magic",
+   "title": "A ship built from three worlds",
+   "hint": "One battered vessel borrows its lift, its thrust and its hull from very different places.",
+   "nudge": "Look at how the Dynamic is put together. Where does each part of its technology come from?",
+   "answer": "The Dynamic combines Rosharan antigravity, aether spores (living growths that give thrust) from the Dhatrian network, and a Scadrian metal hull. Each tradition can build starships alone. Several worlds' magics have become industries that can be mixed.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0613",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p50",
+   "subject": "e0584",
+   "kind": "open",
+   "title": "Gifts that are meant as bait",
+   "hint": "Machines seem to be left lying where curious people will find and study them.",
+   "nudge": "Work out with Dusk and Vathi why the visitors want this society to advance.",
+   "answer": "The Ones Above, people from the planet Scadrial, plant technology for locals to copy, because rules let them take a world only once it is advanced enough. Powerful planets are bound by laws about newer ones, and look for ways around them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0602",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p53",
+   "subject": "e0331",
+   "kind": "person",
+   "title": "Nazh is now a shade",
+   "hint": "One crew member guards the others without quite having a body to do it with.",
+   "nudge": "On the Dynamic, look at the one who floats beside Starling and jokes about punishment.",
+   "answer": "Nazh, the ship's security, is a shade: a spirit that has lingered after death. Someone from a world where the dead can persist may keep travelling, working and joking long after dying, and can be captured in a prison made for shades.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Isles_of_the_Emberdark",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0603",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p53",
+   "subject": "e109",
+   "kind": "person",
+   "title": "The ship's doctor is many",
+   "hint": "The crew keep their distance from the one who is supposed to patch them up.",
+   "nudge": "Think about what Chrysalis, the ship's doctor, really is, and why she stays hidden aboard.",
+   "answer": "Chrysalis is one of the Sleepless, a single mind made of many small creatures. She works as ship's doctor under a vow of nonviolence and hides from the Scadrians. These old secretive beings now live among travelers, feared even by their shipmates.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0604",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p53",
+   "subject": "e11",
+   "kind": "person",
+   "title": "The captain who is not aboard",
+   "hint": "The crew were gathered by someone who is not there to lead them.",
+   "nudge": "Ask who assembled the Dynamic's crew, and who taught its young first officer.",
+   "answer": "Hoid, the wanderer of many names, recruited the crew of the Dynamic and is their absent captain, and Starling is his apprentice. Even far in the future he is building teams and training students, and speaks to Starling when she needs a push.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0614",
+   "gate": {
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p53",
+   "subject": "e0184",
+   "kind": "person",
+   "title": "A dragon in the shipping business",
+   "hint": "The crew answer to an owner who can hold a person to decades of work.",
+   "nudge": "Look at who owns the ship, and what Starling stakes when she makes her wager.",
+   "answer": "Xisis, who owns the Dynamic, is a dragon. Starling wagers that she can confirm a new doorway between realms within six months, or serve him fifty years. Dragons are not only ancient sages: some run ships, debts and contracts across worlds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0617",
+   "gate": {
+    "w31": "epilogue"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "epilogue"
+   },
+   "approx": false,
+   "place": "p50",
+   "subject": "e0593",
+   "kind": "place",
+   "title": "Guides instead of goods",
+   "hint": "Half a year on, what one people offer the stars is not what the stars came to take.",
+   "nudge": "At the very end, see what the first newly trained team manages to do.",
+   "answer": "The Eelakin train Navigators who can feel their way through the emberdark, the uncharted realm between worlds. Selling that skill rather than their birds makes them partners instead of prey. A small people now has a place in the dealings of the Cosmere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0580": [
+   {
+    "w": 3,
+    "any": [
+     "taldain"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "invested",
+     "investiture",
+     "charged with magic"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sunlight",
+     "sun",
+     "dawn"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "plants",
+     "crops",
+     "harvest"
+    ]
+   }
+  ],
+  "f0581": [
+   {
+    "w": 3,
+    "any": [
+     "night brigade"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "skip",
+     "skipping"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "between worlds",
+     "world hopping",
+     "jumps worlds",
+     "another planet"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hunted",
+     "chased",
+     "fleeing",
+     "running"
+    ]
+   }
+  ],
+  "f0582": [
+   {
+    "w": 3,
+    "any": [
+     "investiture"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "absorb",
+     "breathes in",
+     "feeds on",
+     "eats",
+     "drains"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "power source",
+     "energy core",
+     "engine",
+     "core"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "heal",
+     "healing",
+     "fuel"
+    ]
+   }
+  ],
+  "f0583": [
+   {
+    "w": 3,
+    "any": [
+     "threnodites",
+     "threnody",
+     "threnodite"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "shades",
+     "shade"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "settlers",
+     "colony",
+     "offshoot",
+     "descendants"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "names"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dead",
+     "death",
+     "ghosts"
+    ]
+   }
+  ],
+  "f0594": [
+   {
+    "w": 3,
+    "any": [
+     "connection",
+     "connected"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "language",
+     "speak",
+     "understand",
+     "translate"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "soul",
+     "spiritual tie",
+     "bond to the land"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "grew up there",
+     "native"
+    ]
+   }
+  ],
+  "f0584": [
+   {
+    "w": 3,
+    "any": [
+     "scadrian",
+     "scadrial",
+     "scadrians"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "key",
+     "disc",
+     "disk"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "research",
+     "station",
+     "ship",
+     "outpost"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "refuge"
+    ]
+   }
+  ],
+  "f0585": [
+   {
+    "w": 3,
+    "any": [
+     "yolen"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "before god died",
+     "older than the shards",
+     "ancient",
+     "very old"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "childhood",
+     "boy"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "stars"
+    ]
+   }
+  ],
+  "f0586": [
+   {
+    "w": 3,
+    "any": [
+     "dawnshard"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "torment"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cannot harm",
+     "cannot fight",
+     "locks up",
+     "no weapons"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "wit",
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "curse",
+     "after effect",
+     "side effect"
+    ]
+   }
+  ],
+  "f0587": [
+   {
+    "w": 3,
+    "any": [
+     "sunheart",
+     "sunhearts"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "soul",
+     "souls"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "fuel",
+     "power source",
+     "engine"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stone",
+     "crystal"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mother"
+    ]
+   }
+  ],
+  "f0588": [
+   {
+    "w": 3,
+    "any": [
+     "silverlight"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "guidebook",
+     "guide",
+     "book",
+     "handbook"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "travelers",
+     "visitors",
+     "offworlders",
+     "worldhoppers"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "cinder king"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "learned",
+     "read"
+    ]
+   }
+  ],
+  "f0589": [
+   {
+    "w": 3,
+    "any": [
+     "chorus"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "shades",
+     "shade",
+     "spirits",
+     "ghosts"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "build",
+     "fabricate",
+     "make parts",
+     "manufacture"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "reliquary",
+     "tank"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ancestors",
+     "dead"
+    ]
+   }
+  ],
+  "f0590": [
+   {
+    "w": 3,
+    "any": [
+     "spike"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "night brigade"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "track",
+     "trace",
+     "find",
+     "lead them"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dawnshard"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "link",
+     "connection",
+     "turned himself in"
+    ]
+   }
+  ],
+  "f0591": [
+   {
+    "w": 3,
+    "any": [
+     "sigzil"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "bridge four"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "salute"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "roshar",
+     "stormlight",
+     "way of kings"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "kaladin"
+    ]
+   }
+  ],
+  "f0592": [
+   {
+    "w": 3,
+    "any": [
+     "dor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "jar",
+     "bottle",
+     "container"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "purified",
+     "investiture",
+     "power"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "elantris",
+     "sel"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "skip",
+     "travel",
+     "fuel"
+    ]
+   }
+  ],
+  "f0593": [
+   {
+    "w": 3,
+    "any": [
+     "adonalsium"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "shattering"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "pray",
+     "prayer",
+     "worship",
+     "faith"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "plan",
+     "destiny"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "god",
+     "broken god"
+    ]
+   }
+  ],
+  "f0595": [
+   {
+    "w": 3,
+    "any": [
+     "night brigade"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "shades",
+     "shade",
+     "spirits"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "admiral"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "spy",
+     "infiltrate",
+     "sergeant"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "scadrian",
+     "ship"
+    ]
+   }
+  ],
+  "f0600": [
+   {
+    "w": 3,
+    "any": [
+     "dragon",
+     "dragons"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "thirty years",
+     "30 years"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "human form",
+     "human shape"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "yolen"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "adonalsium",
+     "empathy",
+     "transformation"
+    ]
+   }
+  ],
+  "f0609": [
+   {
+    "w": 3,
+    "any": [
+     "cakoban"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "legend",
+     "story",
+     "myth"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dragons",
+     "dragon",
+     "frost"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "emberdark",
+     "shadesmar",
+     "dark sea"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ancestors",
+     "navigators"
+    ]
+   }
+  ],
+  "f0607": [
+   {
+    "w": 3,
+    "any": [
+     "drominad"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "planet name",
+     "name for the world"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "governor",
+     "colony",
+     "occupied",
+     "colonial"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ones above",
+     "visitors",
+     "aliens"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "vision",
+     "uniform",
+     "vathi"
+    ]
+   }
+  ],
+  "f0610": [
+   {
+    "w": 3,
+    "any": [
+     "dakwara"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "dead god"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "serpent",
+     "monster",
+     "snake"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "stories",
+     "belief",
+     "storytelling",
+     "legends"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "fragment",
+     "remnant",
+     "splinter"
+    ]
+   }
+  ],
+  "f0611": [
+   {
+    "w": 3,
+    "any": [
+     "worm",
+     "worms",
+     "parasite",
+     "parasites"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "aviar",
+     "bird",
+     "birds"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "talent",
+     "talents",
+     "power",
+     "ability"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "pool"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bond"
+    ]
+   }
+  ],
+  "f0612": [
+   {
+    "w": 3,
+    "any": [
+     "perpendicularity"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "pool",
+     "patji's eye"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "portal",
+     "door",
+     "gateway",
+     "passage"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar",
+     "cognitive realm",
+     "other side"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "vanish",
+     "disappear"
+    ]
+   }
+  ],
+  "f0605": [
+   {
+    "w": 3,
+    "any": [
+     "emberdark"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "shadesmar",
+     "cognitive realm"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "unexplored",
+     "uncharted",
+     "unmapped"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "navigate",
+     "navigation",
+     "navigator"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "darkness",
+     "black plane"
+    ]
+   }
+  ],
+  "f0606": [
+   {
+    "w": 3,
+    "any": [
+     "aether",
+     "aethers",
+     "spores"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dynamic",
+     "ship",
+     "starship"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "antigravity",
+     "rosharan"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hull",
+     "scadrian"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "technology",
+     "three worlds",
+     "mixed"
+    ]
+   }
+  ],
+  "f0613": [
+   {
+    "w": 3,
+    "any": [
+     "ones above"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "scadrian",
+     "scadrial",
+     "scadrians"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trap",
+     "bait",
+     "plant technology",
+     "left machines"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "law",
+     "rules",
+     "conquer"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "advanced",
+     "technology"
+    ]
+   }
+  ],
+  "f0602": [
+   {
+    "w": 3,
+    "any": [
+     "nazh"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "shade",
+     "ghost",
+     "spirit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dead",
+     "died"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "security",
+     "guard"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "crew",
+     "dynamic"
+    ]
+   }
+  ],
+  "f0603": [
+   {
+    "w": 3,
+    "any": [
+     "sleepless"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "chrysalis"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "many creatures",
+     "swarm",
+     "hive",
+     "collective"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "doctor",
+     "surgeon"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "vow",
+     "hiding"
+    ]
+   }
+  ],
+  "f0604": [
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "captain"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "apprentice",
+     "student",
+     "teacher",
+     "master"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "dynamic",
+     "crew",
+     "ship"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "absent",
+     "missing"
+    ]
+   }
+  ],
+  "f0614": [
+   {
+    "w": 3,
+    "any": [
+     "xisis"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "dragon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "owner",
+     "owns the ship"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "contract",
+     "servitude",
+     "debt",
+     "wager"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "fifty years"
+    ]
+   }
+  ],
+  "f0617": [
+   {
+    "w": 3,
+    "any": [
+     "navigator",
+     "navigators",
+     "navigation"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "eelakin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trade",
+     "sell",
+     "leverage",
+     "independence"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "emberdark",
+     "dark sea"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "train",
+     "school"
+    ]
+   }
+  ]
+ },
+ "addRevisions": {
+  "f0142": [
+   {
+    "id": "r0580",
+    "gate": {
+     "w01": "end",
+     "w06": "end",
+     "w30": "44",
+     "w24": "end"
+    },
+    "status": "Far later, bottled power travels",
+    "text": "Far in the future, Scadrian researchers on another planet keep a jar of Dor, purified power from the world of Elantris. At least some Investiture can by then be carried between worlds.",
+    "sources": [
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0460",
+   "a": "f0170",
+   "b": "f0586",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w30": "10"
+   },
+   "title": "What carrying a Command does",
+   "hint": "Two bearers, far apart in time, are each changed by what they took on.",
+   "answer": "Rysn accepts a Dawnshard under strict conditions. Nomad carried one too and was left unable to harm, and hunted. A primal Command does not just sit inside its bearer: it rewrites them, and the marks can outlast the holding.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Torment",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0461",
+   "a": "f0445",
+   "b": "f0588",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "epilogue 6",
+    "w30": "16"
+   },
+   "title": "One city, post and guidebooks",
+   "hint": "A delivery in one book and some reading matter in another share an address.",
+   "answer": "The courier company that reaches MeLaan and the guidebook the Cinder King read both come from Silverlight. A place in the realm of thought supplies travelers on many worlds with practical services, and its traces turn up far from home.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Silverlight",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0462",
+   "a": "f0442",
+   "b": "f0592",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w24": "end",
+    "w26": "end",
+    "w23": "54",
+    "w30": "44"
+   },
+   "title": "Power in a jar",
+   "hint": "A forger in disguise and a buried research ship keep the same kind of supply.",
+   "answer": "Shai draws on bottled Dor in Elendel, and Scadrian researchers later keep a jar of it on a sunburnt world. The power of the world of Elantris can be packaged, carried and spent far from where it belongs.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0463",
+   "a": "f0333",
+   "b": "f0590",
+   "gate": {
+    "w14": "end",
+    "w16": "33",
+    "w30": "28",
+    "w07": "end"
+   },
+   "title": "Spikes that do things",
+   "hint": "One world's cruellest craft has a cousin in the hands of a hunting party.",
+   "answer": "On Scadrial, metal spikes steal and move powers. The Night Brigade can fashion a spike that leads them to a Dawnshard through its old bearer. Spikes can act on the soul's ties, well beyond one world's use of them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hemalurgy",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0464",
+   "a": "f0413",
+   "b": "f0594",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "22",
+    "w30": "7"
+   },
+   "title": "Borrowing a mother tongue",
+   "hint": "A medallion and a hungry companion solve the same problem in the same way.",
+   "answer": "A masked visitor uses a metal medallion to speak a new language; Aux does it for Nomad with raw power. Both work through Connection, the spiritual tie to a place. Different tools are pulling the same hidden lever.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Connection",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0465",
+   "a": "f0010",
+   "b": "f0585",
+   "gate": {
+    "w01": "54",
+    "w30": "10"
+   },
+   "title": "He was there before",
+   "hint": "A jester's odd question and a soaked confession point back to the same age.",
+   "answer": "Wit once asked Dalinar about Adonalsium. To Nomad he admits he was a boy on Yolen before god died. His old word is not scholarship: it belongs to a time he lived through.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0466",
+   "a": "f0335",
+   "b": "f0593",
+   "gate": {
+    "w14": "end",
+    "w16": "39",
+    "w30": "47"
+   },
+   "title": "The one name, spoken in prayer",
+   "hint": "A word that baffled a lonely scholar is said with reverence somewhere far later.",
+   "answer": "The writer of the chapter headings in The Hero of Ages could offer only the name Adonalsium. Contemplation's people pray to it openly and count its Shattering as part of a plan. What is a riddle on one world is living faith on another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Adonalsium",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0467",
+   "a": "f0346",
+   "b": "f0583",
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end",
+    "w30": "7"
+   },
+   "title": "A shadowed world and its children",
+   "hint": "A helpful man beside a campfire shares a homeland with the founders of flying cities.",
+   "answer": "Nazh, who helps Kelsier, is from Threnody. The people of the sunburnt world descend from Threnodites too. A small, haunted world has sent its people unexpectedly far.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0468",
+   "a": "f0346",
+   "b": "f0602",
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end",
+    "w31": "end"
+   },
+   "title": "The same Nazh, much later",
+   "hint": "A man with opinions about his knife turns up again, changed.",
+   "answer": "The Nazh who assisted the scholar Khriss and gave Kelsier a knife appears aboard the Dynamic far later as a shade, a lingering spirit. Threnody's dead can persist, so a familiar face can outlast a lifetime.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Nazrilof",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0469",
+   "a": "f0186",
+   "b": "f0600",
+   "gate": {
+    "w01": "end",
+    "w08": "100",
+    "w31": "prologue"
+   },
+   "title": "What a god once was",
+   "hint": "A golden-scaled question: where did the one who joined Honor learn to look like a person?",
+   "answer": "Cultivation's holder, Koravellium Avast, is a dragon from another world. The prologue on Yolen shows how dragons grow: decades as humans first, learning empathy. A dragon who takes a Shard brings that upbringing to godhood.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dragon",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0470",
+   "a": "f0167",
+   "b": "f0603",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w31": "end"
+   },
+   "title": "Another mind of many parts",
+   "hint": "A scholar of small creatures aboard one ship has a counterpart aboard another, much later.",
+   "answer": "Nikli watched over Rysn as a person made of hordelings. Chrysalis, the Dynamic's doctor, is Sleepless too. The same old people once guarded secrets quietly on Roshar and later live among starfarers.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sleepless",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0471",
+   "a": "f0111",
+   "b": "f0605",
+   "gate": {
+    "w01": "end",
+    "w05": "102",
+    "w31": "end"
+   },
+   "title": "From harbors to uncharted dark",
+   "hint": "The ships of one book sail waters that are only the settled edge of something.",
+   "answer": "Shadesmar near Roshar has ships, ports and traders. The emberdark is the Rosharan word for its unexplored reaches, which stretch to other worlds. The sea of spren is one shore of a far larger road.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Emberdark",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0472",
+   "a": "f0439",
+   "b": "f0606",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "42",
+    "w31": "end"
+   },
+   "title": "The same living crystal, industrialised",
+   "hint": "One man's unusual companion is related to what pushes a whole ship along.",
+   "answer": "TwinSoul bonds a bud of an aether, an entity older than the Shattering. The Dynamic runs on aether spores bought through a planetary network. What was a rare personal bond on one visit has become fuel for space travel.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Aether",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0473",
+   "a": "f0415",
+   "b": "f0613",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "21",
+    "w31": "end"
+   },
+   "title": "Where the southern path led",
+   "hint": "A frozen people saved by masks and metal have descendants with much larger ambitions.",
+   "answer": "The masked southern people of Scadrial once needed metalminds to survive the cold. Far later their Malwish Consortium crosses space, pressing on First of the Sun. Those who were rescued became a power that others fear.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Southern_Scadrian",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ]
+}

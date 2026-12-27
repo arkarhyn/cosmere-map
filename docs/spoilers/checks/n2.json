@@ -1,0 +1,361 @@
+[
+ {
+  "id": "f0540",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/tress-chapter-one"
+ },
+ {
+  "id": "f0541",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/tress-chapter-four"
+ },
+ {
+  "id": "f0542",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
+ },
+ {
+  "id": "f0543",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+  "only": true
+ },
+ {
+  "id": "f0544",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+  "only": true
+ },
+ {
+  "id": "f0545",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Aether_spores"
+ },
+ {
+  "id": "f0546",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/",
+  "set": {
+   "hint": "While explaining one partnership, the teller pauses to say what it is not."
+  }
+ },
+ {
+  "id": "f0547",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+ },
+ {
+  "id": "f0548",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+  "only": true
+ },
+ {
+  "id": "f0549",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+ },
+ {
+  "id": "f0550",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Hoid/Quotes"
+ },
+ {
+  "id": "f0551",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Sorceress's_island",
+  "set": {
+   "nudge": "As the island comes into view, notice what the metal soldiers are called, and weigh that one word."
+  }
+ },
+ {
+  "id": "f0552",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+  "only": true,
+  "set": {
+   "nudge": "Just inside the tower, a shape marks the ground. Look closely at the word used to describe it."
+  }
+ },
+ {
+  "id": "f0553",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
+ },
+ {
+  "id": "f0554",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
+ },
+ {
+  "id": "f0560",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-three"
+ },
+ {
+  "id": "f0561",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four",
+  "set": {
+   "gate": {
+    "w29": "32"
+   }
+  }
+ },
+ {
+  "id": "f0562",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-six",
+  "set": {
+   "hint": "Before returning to the girl in her wagon, the narrator says something odd about their own arrival."
+  }
+ },
+ {
+  "id": "f0563",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter"
+ },
+ {
+  "id": "f0564",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Design",
+  "set": {
+   "hint": "The one who runs the noodle shop has a name and a manner worth a second look."
+  }
+ },
+ {
+  "id": "f0565",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+  "only": true
+ },
+ {
+  "id": "f0566",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Aura_fabrial",
+  "set": {
+   "hint": "Two tired people get examined with an instrument. Notice what the keeper calls it."
+  }
+ },
+ {
+  "id": "f0567",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Aura_fabrial"
+ },
+ {
+  "id": "f0568",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Masaka"
+ },
+ {
+  "id": "f0569",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.supersummary.com/yumi-and-the-nightmare-painter/part-3-chapters-25-30-summary/"
+ },
+ {
+  "id": "f0570",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+  "only": true
+ },
+ {
+  "id": "f0571",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+  "only": true,
+  "set": {
+   "nudge": "Look at why it took people first, and at the word for what it was straining to fulfil."
+  }
+ },
+ {
+  "id": "f0572",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+  "only": true
+ },
+ {
+  "id": "f0573",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Space_bus"
+ },
+ {
+  "id": "r0540",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
+ },
+ {
+  "id": "r0541",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://krenzcreative.org/cosmere/hoid"
+ },
+ {
+  "id": "t0440",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+  "only": true
+ },
+ {
+  "id": "t0441",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://es.coppermind.net/wiki/Resumen:Trenza_del_mar_Esmeralda",
+  "only": true
+ },
+ {
+  "id": "t0442",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Aether_spores"
+ },
+ {
+  "id": "t0443",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+ },
+ {
+  "id": "t0444",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+  "set": {
+   "hint": "A helper on one ship has also been on call for a much worse day elsewhere.",
+   "answer": "The kandra Ulaam who watches over a cursed Hoid at sea is also the one who regrows Hoid from a kept sample on Roshar. This is a long partnership across worlds."
+  }
+ },
+ {
+  "id": "t0445",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Hoid/Quotes"
+ },
+ {
+  "id": "t0446",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+  "only": true
+ },
+ {
+  "id": "t0447",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
+  "only": true
+ },
+ {
+  "id": "t0448",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+  "only": true
+ },
+ {
+  "id": "t0449",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Masaka"
+ },
+ {
+  "id": "t0450",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "86",
+    "w29": "32"
+   }
+  }
+ },
+ {
+  "id": "t0451",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Aura_fabrial"
+ },
+ {
+  "id": "t0452",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
+  "only": true
+ }
+]

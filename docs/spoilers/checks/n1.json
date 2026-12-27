@@ -1,0 +1,430 @@
+[
+ {
+  "id": "f0500",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://arshgoyal.substack.com/p/fires-of-december-standalone-sanderson",
+  "set": {
+   "hint": "Listen to the voice telling this tale, and ask who it belongs to.",
+   "answer": "This tale is told by Hoid, a storyteller who turns up across the Cosmere (the shared universe of these books). So this world is part of that universe, even if it looks like a self-contained fairy tale at first."
+  }
+ },
+ {
+  "id": "f0501",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+  "set": {
+   "answer": "Sister Amaal teaches December the first of the mandata, rules handed down from a figure called the Prophet. Faiths in the Cosmere often preserve blurred memories of real and unusual people.",
+   "status": "A holy figure from centuries past"
+  }
+ },
+ {
+  "id": "f0502",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://se7en.ws/brandon-sanderson-reveals-excerpt-from-new-cosmere-book-the-fires-of-december/?lang=en",
+  "set": {
+   "hint": "Something small with four legs turns up outside a door. What exactly is it?",
+   "answer": "December meets a demon in the shape of a cat. In this land demons are not distant horrors: they are living, thinking things tied to its magic and its colored blood rivers. A world where power can have a mind of its own is worth knowing about."
+  }
+ },
+ {
+  "id": "f0503",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+  "set": {
+   "gate": {
+    "w32": "16"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "16"
+   },
+   "answer": "December hears about Count Flint and resolves to find out whether he killed Hoid, whom she counts as immortal. The man telling the story is apparently gone from it,. A death reported for an immortal is a puzzle that reaches far beyond one kingdom."
+  }
+ },
+ {
+  "id": "f0504",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+  "only": true,
+  "set": {
+   "answer": "Amaal warns that complimenting demons feeds them. These beings are nourished by what people say and think about them, not by meals. Across the Cosmere, magical creatures often respond to human thought and feeling."
+  }
+ },
+ {
+  "id": "f0505",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
+  "set": {
+   "gate": {
+    "w32": "26"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "26"
+   },
+   "answer": "December sees the Ever-Slaying Sword, the huge blade fixed in the demon Megalith. It is not just a relic of an old victory: it is what holds the creature down. A made object that keeps a vast being bound for centuries is serious magical engineering."
+  }
+ },
+ {
+  "id": "f0506",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Megalith",
+  "only": true,
+  "set": {
+   "answer": "The guide says the Prophet became a winged serpent to defeat the demon, and fixed the sword with a rune, a written symbol with power. Legends garble things, but changing shape and writing power into a symbol are unusually precise details for a legend.",
+   "status": "Told as temple legend"
+  }
+ },
+ {
+  "id": "f0507",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+  "only": true
+ },
+ {
+  "id": "f0508",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+  "set": {
+   "answer": "Hoid says he came looking for Valor, who is revered here, and remembers nothing afterward. Hoid does not travel for sightseeing. Someone revered here as a local figure of worship was worth crossing worlds to find."
+  }
+ },
+ {
+  "id": "f0509",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+  "set": {
+   "hint": "In a desperate moment, December asks the storyteller for something remarkable.",
+   "nudge": "When someone is badly hurt and help is beyond her, hear exactly what she asks him to do."
+  }
+ },
+ {
+  "id": "f0510",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+  "set": {
+   "answer": "Hoid learns he was killed by protections on Valor's temple. Someone guarded that door against even him. From what the temple's artwork shows, he narrows the hunt for Valor to three worlds ruled by dragons, ancient and powerful beings. The search moves off this world."
+  }
+ },
+ {
+  "id": "f0511",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+ },
+ {
+  "id": "f0512",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://arshgoyal.substack.com/p/fires-of-december-standalone-sanderson"
+ },
+ {
+  "id": "f0513",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Khrissalla",
+  "set": {
+   "status": "A scholar seeking the sand masters",
+   "answer": "Khriss is a noblewoman and scholar from the dark side of this world, searching for the sand mages a lost prince sought. She studies magic as something to investigate, not fear. A curious mind asking how powers work is a rare thing."
+  }
+ },
+ {
+  "id": "f0514",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/White_Sand_(graphic_novel)",
+  "set": {
+   "nudge": "During the run for the spheres, track what each use of power costs the runner's body.",
+   "answer": "Sand mastery, control of white sand with the mind, drains water from the user and leaves the used sand black for a time. The magic has a fuel, a price and a visible gauge."
+  }
+ },
+ {
+  "id": "f0515",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Praxton",
+  "set": {
+   "answer": "Praxton overburns: he spends the last water and life in his body on one tremendous burst of sand mastery, and does not survive. A power can be pushed past its safe limit at the price of the user. Compare this whenever another world's magic lets someone spend themselves to do the impossible."
+  }
+ },
+ {
+  "id": "f0516",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Los'seen",
+  "only": true
+ },
+ {
+  "id": "f0517",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/taldain/"
+ },
+ {
+  "id": "f0518",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Baon"
+ },
+ {
+  "id": "f0519",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/86243-hoid-in-white-sand/"
+ },
+ {
+  "id": "f0520",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Autonomy"
+ },
+ {
+  "id": "f0521",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Taldain"
+ },
+ {
+  "id": "f0522",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/taldain/"
+ },
+ {
+  "id": "f0523",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/warbreaker-reread-chapter-1/",
+  "set": {
+   "status": "A trait of the royal family"
+  }
+ },
+ {
+  "id": "f0524",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-twenty-two",
+  "set": {
+   "gate": {
+    "w03": "22"
+   },
+   "at": {
+    "work": "w03",
+    "ch": "22"
+   },
+   "nudge": "As Vivenna walks through T'Telir, think about what pays for all those bright colors.",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-chapter-twenty-five",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Tears_of_Edgli",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-twenty-two",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0525",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Nightblood"
+ },
+ {
+  "id": "r0500",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+  "only": true,
+  "set": {
+   "text": "December recognises a picture of the stranger she once saw at the inn: it is Hoid. The teller is not only looking back from outside. He crossed her path, and people at the capital know of him."
+  }
+ },
+ {
+  "id": "r0501",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+ },
+ {
+  "id": "r0502",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+ },
+ {
+  "id": "r0503",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Megalith",
+  "only": true
+ },
+ {
+  "id": "r0504",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
+  "only": true
+ },
+ {
+  "id": "r0505",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+  "set": {
+   "text": "The cat demon, Beautiful, is a splinter: one of the many small demons formed when the soul of the giant demon was broken apart. Such splinters and the huge one are the same substance."
+  }
+ },
+ {
+  "id": "r0506",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis"
+ },
+ {
+  "id": "r0507",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Ever-Slaying_Sword",
+  "set": {
+   "text": "Readers match the winged serpent to a dragon, and the rune to an Aon from Elantris. It points to a dragon working here beside a traveller who knew other worlds' magic."
+  }
+ },
+ {
+  "id": "r0508",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Valor"
+ },
+ {
+  "id": "r0509",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Sixth_Word"
+ },
+ {
+  "id": "r0510",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Taldain"
+ },
+ {
+  "id": "r0511",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Royal_Locks"
+ },
+ {
+  "id": "t0420",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/topic/98116-white-sand-and-stormlight/"
+ },
+ {
+  "id": "t0421",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/56844-au-spoilers-bavadin-autonomy-and-new-info/"
+ },
+ {
+  "id": "t0422",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://storytellingdb.com/taldain/"
+ },
+ {
+  "id": "t0423",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+ },
+ {
+  "id": "t0424",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+ },
+ {
+  "id": "t0425",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
+ },
+ {
+  "id": "t0426",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Megalith"
+ },
+ {
+  "id": "t0427",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Nightblood"
+ }
+]

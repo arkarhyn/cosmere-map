@@ -11,6 +11,7 @@ When unsure how early something is revealed, gate it later. `"end"` needs `"appr
 ## data/world.json
 - `works`: `{ id: "w01", title, series, chapters: ["prologue","1",...,"I-1",...,"epilogue"] }` in reading order inside the book.
 - `places`: `{ id: "p01", kind: "world"|"realm"|"region", gate, x, y, works: ["w01"], names: [{ gate, text }] }`.
+  A place's `gate` may be a list of gates when any one of several books is enough to know the place. One world is always one place.
   Names are ordered earliest first; the last one whose gate is met is shown. If none is met the app says "Unnamed world".
 - `sections`: chronicle sections `{ id: "s01", order, names: [{ gate, text }] }`.
 - `subjects`: chronicle entries `{ id: "e01", section: "s01", names: [{ gate, text }] }`. Several facts may share one subject.

@@ -72,7 +72,7 @@ export function createGate(data) {
       extras: state.extras === true,
       works: data.works.map(w => ({ id: w.id, title: w.title, series: w.series, chapters: w.chapters.slice(),
         s: state.progress[w.id]?.s || 'none', ch: state.progress[w.id]?.ch ?? null })),
-      places: data.places.filter(p => lit.has(p.id) && met(state, p.gate)).map(p => ({ id: p.id, kind: p.kind, x: p.x, y: p.y, hue: p.hue,
+      places: data.places.filter(p => lit.has(p.id) && [p.gate].flat().some(g => met(state, g))).map(p => ({ id: p.id, kind: p.kind, x: p.x, y: p.y, hue: p.hue,
         name: nameOf(state, p), system: systemOf(state, p), works: p.works.filter(w => reached(state, w) >= 0).map(w => works.get(w).title) })),
       glows, found, threads, loose,
     };
