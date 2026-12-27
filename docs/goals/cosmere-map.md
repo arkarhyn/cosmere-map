@@ -169,6 +169,12 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - Eight cited fan pages turned out to be copies of the wiki that is closed to agents (found by the round 8 claims reviewer). They were removed from the cache, a page that
   says it copies the wiki is now refused by tools/fetch.mjs, and the 108 records citing them got other sources, were cut, or were gated to the end of the book.
 - A second record that repeats a page of the first sources is split mechanically; where one page is all there is, it is marked as the only one.
+- Typing keys: 127 facts had clearly changed since the first freeze, so their keys were compared with the text and refreshed, frozen again, and a new agent wrote
+  a fourth held-out set, scored once: 87 of 100, 0 of 30 off-topic. When rebuilt facts change keys again, a new set is written again, never tuned on.
+- Review round 9: typing, writing (2 of 40) and leaks (0) passed; coverage (3 of 40) and gates (1 unclear) failed. A judge read all facts for coverage: 16 failed and
+  were mended, rebuilt or dropped. Every gate, stage and thread was audited: 14 records moved later or lost a detail. Numbers from one summary site that counts
+  prologue and interludes were checked against the books' own numbering: none was wrong.
+- A fact may be dropped when nothing distinct can honestly be said; counts stay above every minimum, and no trivia is added to replace it.
 
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
