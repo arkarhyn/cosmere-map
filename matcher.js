@@ -90,7 +90,7 @@ export function match(cards, input, max = 3) {
   if (topic(out[0]) < TOPIC.bar) return [];
   return out.filter(o => o.score >= out[0].score * 0.4).slice(0, max).map(({ id, found, score }) => ({ id, found, score }));
 
-  function topic({ c, raw, strong, ideas, shared }) {
+  function topic({ c, score, raw, strong, ideas, shared }) {
     const heard = new Set(), entry = inEntry.get(c.id);
     for (const k of c.keys) for (const alias of k.any) {
       const words = clean(alias).split(' ').filter(Boolean), a = words.filter((x, i) => i || !/^(the|a|an)$/.test(x) || words.length === 1).join('');
@@ -104,6 +104,8 @@ export function match(cards, input, max = 3) {
     all.forEach((w, i) => { if (w.length < 3 || STOP.has(w)) return; length++; if (heard.has(i) || entry.has(stem(w))) { covered++; if (!plain(w)) rare++; } else if (!plain(w)) odd++; });
     // a bare name, or a few words that are all explained but for one everyday word
     if ((strong || raw >= 3) && (covered === length || (length < 5 && covered === length - 1 && !odd))) return 1;
+    // three words or more, every one of them explained by this card and at least one of its own ideas among them
+    if (covered === length && length >= 3 && ideas >= 1 && score >= 8) return 1;
     const plainWords = shared.filter(everydayStem).length, T = TOPIC;
     return T.base + (strong ? T.strong : 0) + T.raw * Math.min(raw, 9) / 3 + T.part * covered / Math.max(length, 3) + T.rare * Math.min(rare, 4) / 2 + T.covered * Math.min(covered, 6) / 3 +
       T.ideas * ideas / 3 + T.rareWords * (shared.length - plainWords) / 2 + T.plainWords * plainWords / 2 + T.length * Math.min(length, 12) / 6;

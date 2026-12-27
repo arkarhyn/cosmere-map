@@ -1,0 +1,186 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0347",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories (chapter summary), https://en.wikipedia.org/wiki/Mistborn:_Secret_History and https://storytellingdb.com/sel-cosmere/ (lore guide)"
+  },
+  {
+   "id": "f0549",
+   "claim": true,
+   "too_early": false,
+   "support": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html (chapter-by-chapter review) and https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
+  },
+  {
+   "id": "f0121",
+   "claim": false,
+   "too_early": false,
+   "support": "search \"Lift food turns into Lifelight not Stormlight Rhythm of War\": search excerpts of a wiki page and a reread article",
+   "note": "One term in the answer, naming what the power source is turned into, is superseded by a later book (per search excerpts). Reword it or add a gated revision."
+  },
+  {
+   "id": "f0603",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/edgedancer (chapter summary), https://summaryhive.com/isles-of-the-emberdark-summary/ and https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/"
+  },
+  {
+   "id": "f0585",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/ (author sample chapters); search for the Way of Kings chapter 54 name (reread article excerpt)"
+  },
+  {
+   "id": "f0442",
+   "claim": true,
+   "too_early": false,
+   "support": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html (review), https://en.wikipedia.org/wiki/The_Emperor%27s_Soul"
+  },
+  {
+   "id": "f0600",
+   "claim": true,
+   "too_early": false,
+   "support": "https://summaryhive.com/isles-of-the-emberdark-summary/ (summary) and https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/173382942-katherine-x1faf6-x1f3fc (reader highlights)"
+  },
+  {
+   "id": "f0114",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.whathappened.fyi/books/oathbringer/chapter-136-summary (chapter summary) and https://booksofbrilliance.com/2026/11/29/oathbringer-recap/"
+  },
+  {
+   "id": "f0679",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.dalinar.com/9-things-you-missed-in-words-of-radiance/ (article), https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/, search excerpts on Frost"
+  },
+  {
+   "id": "f0305",
+   "claim": true,
+   "too_early": false,
+   "support": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/ (article) and search excerpt of a fan wiki on the informant"
+  },
+  {
+   "id": "f0561",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four (author sample chapter)"
+  },
+  {
+   "id": "f0606",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha (reader highlights)"
+  },
+  {
+   "id": "f0609",
+   "claim": true,
+   "too_early": false,
+   "support": "https://summaryhive.com/isles-of-the-emberdark-summary/ (summary) and Goodreads reader highlights 173382942"
+  },
+  {
+   "id": "f0373",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-five (author annotation) and https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+  },
+  {
+   "id": "f0110",
+   "claim": true,
+   "too_early": false,
+   "support": "https://bookworm.wiki/stormlight-archive/characters/azure (character page) and https://storytellingdb.com/nalthis-cosmere/"
+  },
+  {
+   "id": "f0682",
+   "claim": true,
+   "too_early": false,
+   "support": "https://storytellingdb.com/preservation-ruin-harmony/ (lore guide) and storeysofstories Lost Metal review"
+  },
+  {
+   "id": "f0840",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-thirty-four (author annotation) and themeltingthought2000.wordpress.com reading guide"
+  },
+  {
+   "id": "f0017",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.whathappened.fyi/books/words-of-radiance/chapter-81-summary and https://www.dalinar.com/words-of-radiance-ending-explained/"
+  },
+  {
+   "id": "f0672",
+   "claim": true,
+   "too_early": false,
+   "support": "https://theoryland.com/intvsresults.php?kwt=vasher (author interview database)"
+  },
+  {
+   "id": "f0500",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december (author sample chapters)"
+  },
+  {
+   "id": "f0202",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.dalinar.com/best-wit-and-hoid-quotes/ (article) and https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary"
+  },
+  {
+   "id": "f0182",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.whathappened.fyi/books/wind-and-truth (chapter list) and https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
+  },
+  {
+   "id": "f0542",
+   "claim": true,
+   "too_early": false,
+   "support": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html (chapter-by-chapter review) and https://townsendwright.com/review-tress-of-the-emerald-sea/"
+  },
+  {
+   "id": "f0806",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1 (reader highlights)"
+  },
+  {
+   "id": "f0440",
+   "claim": true,
+   "too_early": false,
+   "support": "https://meta.audiosilo.app/works/the-lost-metal/characters and https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+  },
+  {
+   "id": "f0587",
+   "claim": true,
+   "too_early": false,
+   "support": "https://en.wikipedia.org/wiki/The_Sunlit_Man and Goodreads reader highlights of The Sunlit Man"
+  },
+  {
+   "id": "f0344",
+   "claim": true,
+   "too_early": false,
+   "support": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories (summary) and https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+  },
+  {
+   "id": "f0024",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue (author sample chapter)"
+  },
+  {
+   "id": "f0809",
+   "claim": true,
+   "too_early": false,
+   "support": "https://en.wikipedia.org/wiki/Oathbringer"
+  },
+  {
+   "id": "f0143",
+   "claim": true,
+   "too_early": false,
+   "support": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-99-summary and https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+  }
+ ]
+}
