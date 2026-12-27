@@ -1,0 +1,457 @@
+[
+ {
+  "id": "f0247",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://preservationandruin.tumblr.com/post/159753490902/words-of-radiance-part-2",
+  "set": {
+   "answer": "Zahel grumbles that having to repeat himself makes him eat the wrong flower, a saying that sounds unlike anything from Roshar, the world of this story. Zahel appears to be Vasher, a swordsman from the world of the novel Warbreaker. So an odd figure of speech is worth noticing: it can be the mark of a traveller from another world.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "eat the wrong flower",
+      "wrong flower",
+      "eating the wrong flower",
+      "eats the wrong flower",
+      "ate the wrong flower",
+      "eat a flower",
+      "eating a flower",
+      "eats flowers",
+      "eat flowers",
+      "flower saying",
+      "flower line",
+      "flower thing",
+      "flower comment"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "idiom",
+      "idioms",
+      "saying",
+      "sayings",
+      "expression",
+      "expressions",
+      "phrase",
+      "phrasing",
+      "figure of speech",
+      "turn of phrase",
+      "metaphor",
+      "slang",
+      "proverb",
+      "odd line",
+      "weird line",
+      "strange line"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "zahel",
+      "zahels",
+      "zaheel",
+      "zahell",
+      "zahil",
+      "sahel",
+      "vasher",
+      "vashar",
+      "vasha",
+      "swordmaster",
+      "sword master",
+      "sword teacher",
+      "sword instructor",
+      "swordsman trainer",
+      "fencing teacher"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "another world",
+      "other world",
+      "different world",
+      "foreign",
+      "foreigner",
+      "outsider",
+      "off worlder",
+      "offworlder",
+      "not from roshar",
+      "not from around here",
+      "from elsewhere"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "flower",
+      "flowers",
+      "words",
+      "speak",
+      "speaks",
+      "speech",
+      "talk",
+      "talks",
+      "talking",
+      "language",
+      "wording",
+      "says",
+      "said"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0252",
+  "keep": true,
+  "set": {
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "perfect pitch",
+      "pitch perfect",
+      "absolute pitch",
+      "pitch",
+      "ear for music",
+      "musical ear"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "heightening",
+      "heightenings",
+      "second heightening"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "breath",
+      "breaths",
+      "two hundred breaths",
+      "biochroma",
+      "bio chroma"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "tuning",
+      "tunes",
+      "tuned",
+      "retuning",
+      "exact note",
+      "right note",
+      "in tune",
+      "musical gift",
+      "musical talent",
+      "playing by ear",
+      "plays so well",
+      "playing music",
+      "instrument",
+      "enthir"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "hoid",
+      "wit",
+      "hoyd",
+      "hoyt",
+      "kings wit",
+      "jester",
+      "storyteller",
+      "musician"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "diagram",
+      "the diagram",
+      "diagrams",
+      "diagramm"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "wanderer",
+      "the wanderer",
+      "wandering man",
+      "wandering piece",
+      "wild piece",
+      "wild card",
+      "wild one"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "blind spot",
+      "blindspot",
+      "gap",
+      "gaps",
+      "hole in the plan",
+      "cannot account",
+      "cant account",
+      "did not predict",
+      "didnt predict",
+      "unpredicted",
+      "unpredictable",
+      "unaccounted",
+      "did not see coming",
+      "didnt see coming",
+      "missed something",
+      "cant see",
+      "doesnt understand",
+      "confused",
+      "stumped",
+      "puzzled",
+      "does not know",
+      "doesnt know",
+      "cant figure out"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "prophecy",
+      "prophecies",
+      "prediction",
+      "predictions",
+      "predict",
+      "predicted",
+      "predicting",
+      "foresight",
+      "foresee",
+      "foreseen",
+      "forecast",
+      "see the future",
+      "seeing the future",
+      "sees ahead",
+      "master plan",
+      "great plan"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "epigraph",
+      "epigraphs",
+      "heading",
+      "headings",
+      "chapter header",
+      "chapter quote"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "taravangian",
+      "taravangians",
+      "taravangan",
+      "mister t",
+      "king of kharbranth"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0379",
+  "keep": true,
+  "set": {
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "gold and red",
+      "red and gold",
+      "red gold",
+      "golden and red",
+      "red and golden",
+      "gold red"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "final metal",
+      "last metal",
+      "ultimate metal",
+      "the last of the metals"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "warning",
+      "warns",
+      "warned",
+      "prophecy",
+      "prophesies",
+      "last words",
+      "final words",
+      "dying words",
+      "golden men",
+      "red men",
+      "gold people",
+      "final speech",
+      "dying speech"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "miles",
+      "miles hundredlives",
+      "hundredlives",
+      "execution",
+      "executed",
+      "executing",
+      "firing squad",
+      "shot to death",
+      "ominous",
+      "foretells",
+      "coming"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "rule you",
+      "rule us",
+      "take over",
+      "invasion",
+      "invaders",
+      "new rulers",
+      "new masters",
+      "before dying",
+      "before he died",
+      "as he dies",
+      "while dying"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "trell",
+      "trel",
+      "trelle",
+      "trells",
+      "another god",
+      "other god",
+      "a different god",
+      "second god",
+      "miles god",
+      "miles prays",
+      "old religion god"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0470",
+  "keep": true,
+  "set": {
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "gyorn",
+      "gyorns",
+      "gyorne",
+      "gjorn",
+      "derethi",
+      "dereti",
+      "shu dereth",
+      "shu-dereth",
+      "shudereth",
+      "fjorden",
+      "fiorden",
+      "fjordell",
+      "fjordel",
+      "hrathens order",
+      "hrathen"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "convert",
+      "converts",
+      "converting",
+      "conversion",
+      "missionary",
+      "missionaries",
+      "conquest",
+      "conquer",
+      "conquering",
+      "take over"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "red armor",
+      "red armour",
+      "red armored",
+      "armor that is red",
+      "armored in red",
+      "blood red",
+      "bloodred",
+      "crimson armor",
+      "red plate",
+      "red suit of armor"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "priest",
+      "priests",
+      "priesthood",
+      "preacher",
+      "holy man",
+      "cleric",
+      "religion",
+      "religious",
+      "church",
+      "faith"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "empire",
+      "emperor",
+      "emperors soul",
+      "rose empire",
+      "imperial",
+      "palace",
+      "court",
+      "politics",
+      "shai",
+      "shy escaping"
+     ]
+    }
+   ]
+  }
+ }
+]

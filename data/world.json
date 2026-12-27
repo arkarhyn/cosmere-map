@@ -5382,6 +5382,19 @@
      "text": "Damnation"
     }
    ]
+  },
+  {
+   "id": "e0870",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w02": "85"
+     },
+     "text": "Gaps in foresight"
+    }
+   ]
   }
  ],
  "systems": [

@@ -1,0 +1,115 @@
+[
+ {
+  "id": "f0470",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "only": true,
+  "url": "https://www.goodreads.com/questions/6414-why-is-the-emperor-s-soul-considered-to-be",
+  "set": {
+   "hint": "As Shai makes her escape on Day Ninety-eight, she passes a man in red armor. Who dresses like that?"
+  }
+ },
+ {
+  "id": "f0379",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://preservationandruin.tumblr.com/post/137559230207/alloy-of-law-part-four/amp"
+ },
+ {
+  "id": "f0252",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.tor.com/2015/11/05/words-of-radiance-reread-chapter-59/",
+  "set": {
+   "title": "Perfect pitch from another world"
+  }
+ },
+ {
+  "id": "f0254",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://warrioreowynofrohan.tumblr.com/post/630731965495148545/stormlight-archive-epigraphs-6-the-diagram"
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "second": null,
+   "class": "book",
+   "approx": false,
+   "nudge": "Hear how Zahel grumbles about having to repeat things. Does anyone else around you talk that way?",
+   "answer": "Zahel says that repeating himself makes him eat the wrong flower, a saying that does not sound like anything from Roshar, the world of this story. Zahel appears to be Vasher, a swordsman from the world of the novel Warbreaker. The books do not say where the saying comes from. Still, an odd figure of speech is worth noticing: it can be the mark of a traveller from another world.",
+   "sources": [
+    {
+     "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_18",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "eat the wrong flower",
+      "wrong flower",
+      "flower"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "idiom",
+      "saying",
+      "expression",
+      "phrase",
+      "figure of speech"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "zahel",
+      "vasher",
+      "swordmaster"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "another world",
+      "foreign",
+      "outsider",
+      "traveller",
+      "worldhopper",
+      "not from roshar",
+      "off world"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "words",
+      "speak",
+      "speech",
+      "talks",
+      "language"
+     ]
+    }
+   ]
+  }
+ }
+]

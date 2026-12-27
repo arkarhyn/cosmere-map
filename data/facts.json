@@ -3547,47 +3547,6 @@
   "x": 464
  },
  {
-  "id": "f0239",
-  "gate": {
-   "w01": "19",
-   "w06": "end"
-  },
-  "at": {
-   "work": "w01",
-   "ch": "19"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e0148",
-  "kind": "magic",
-  "title": "A wonder that runs on a mind",
-  "hint": "In one storm vision, a Radiant tells Dalinar where someone of his skill should go. Remember that place, and watch it much later.",
-  "nudge": "The invitation points to Urithiru, the city of the knights. Compare what that city seems to be here with what Rhythm of War reveals about it.",
-  "answer": "A great magical structure can depend on a living being. Urithiru, the old tower city of the Knights Radiant, has a spren (living idea) of its own, called the Sibling. The tower's wonders work through the Sibling, which can bond a person. So magic on the scale of a city may need not only fuel but a partner with a will.",
-  "revisions": [],
-  "sources": [
-   {
-    "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "class": "book",
-  "y": -103,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/The_Sibling"
-  },
-  "x": -462
- },
- {
   "id": "f0240",
   "gate": {
    "w01": "45",
@@ -3765,7 +3724,7 @@
   "id": "f0247",
   "gate": {
    "w01": "end",
-   "w02": "18",
+   "w02": "end",
    "w03": "end",
    "w21": "end"
   },
@@ -3779,23 +3738,33 @@
   "kind": "person",
   "title": "Strange words on the practice grounds",
   "hint": "On the practice grounds, one of Zahel's expressions sounds out of place. Why would a swordmaster talk like that?",
-  "nudge": "Set Zahel's figures of speech beside those of everyone around. Then ask how a newcomer learns to talk at all.",
-  "answer": "Odd sayings can mark a visitor. Some readers take Zahel's strange idioms, such as one about eating a flower, as a sign that he is from elsewhere. The author has explained that many travellers between worlds pick up a new language through Connection, a spiritual tie to a place, and that words can then come out wrong. Zahel's sayings are not proven to be that slip, but they are worth noticing.",
+  "nudge": "Hear how Zahel grumbles about having to repeat things. Does anyone else around you talk that way?",
+  "answer": "Zahel grumbles that having to repeat himself makes him eat the wrong flower, a saying that sounds unlike anything from Roshar, the world of this story. Zahel appears to be Vasher, a swordsman from the world of the novel Warbreaker. So an odd figure of speech is worth noticing: it can be the mark of a traveller from another world.",
   "revisions": [],
   "sources": [
    {
-    "url": "https://faq.brandonsanderson.com/knowledge-base/how-are-worldhoppers-are-able-to-understand-languages-on-different-worlds/",
+    "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_18",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
     "via": "fetched",
     "names_chapter": false
    }
   ],
-  "class": "theory",
+  "class": "book",
   "y": 390,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/"
+   "url": "https://preservationandruin.tumblr.com/post/159753490902/words-of-radiance-part-2"
   },
   "x": 328
  },
@@ -3994,7 +3963,8 @@
   "gate": {
    "w01": "end",
    "w02": "59",
-   "w03": "end"
+   "w03": "end",
+   "w06": "epilogue"
   },
   "at": {
    "work": "w02",
@@ -4004,10 +3974,10 @@
   "place": "p01",
   "subject": "e11",
   "kind": "magic",
-  "title": "Measuring a stranger by ear",
+  "title": "Perfect pitch from another world",
   "hint": "While tuning up in the prison, Wit makes an offhand remark about his own playing. Why would Wit say that?",
   "nudge": "Listen to Wit before the story begins. Compare his skill now with the way he says it used to be.",
-  "answer": "Stored Breath, the life force traded in Warbreaker, comes in levels called Heightenings, and each adds a side gift. About two hundred Breaths gives perfect pitch. Many readers take Wit's effortless tuning as a sign of at least that many. If so, a small talent can reveal how much power a traveller quietly carries, even where nobody knows Breath.",
+  "answer": "Wit's remark while tuning shows that pitch now comes easily to him. Breath is a unit of life force from the world of Warbreaker, and holding about two hundred gives perfect pitch. Rhythm of War shows that Wit carries Breaths and, after losing some, loses that pitch. So a side gift of one world's magic travels with its holder, even to worlds that do not use Breath.",
   "revisions": [],
   "sources": [
    {
@@ -4016,23 +3986,28 @@
     "names_chapter": true
    },
    {
-    "url": "https://www.17thshard.com/forums/topic/7387-hoid-with-breath/",
-    "via": "search",
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+    "via": "fetched",
     "names_chapter": false
    },
    {
-    "url": "https://brandonsanderson.com/warbreaker-ars-arcanum",
-    "via": "search",
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-ars-arcanum",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "via": "fetched",
     "names_chapter": false
    }
   ],
-  "class": "theory",
+  "class": "book",
   "y": -202,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-ars-arcanum"
+   "url": "https://www.tor.com/2015/11/05/words-of-radiance-reread-chapter-59/"
   },
   "x": -491
  },
@@ -4048,32 +4023,37 @@
   },
   "approx": false,
   "place": "p01",
-  "subject": "e11",
-  "kind": "open",
-  "title": "Who the Diagram asks about",
-  "hint": "In the last part of Words of Radiance, read the headings taken from the Diagram. One asks about somebody.",
-  "nudge": "Find the heading that asks who a certain person is, and read the note saying where it was written.",
-  "answer": "Even a book of predictions may have blind spots. The Diagram, written by Taravangian, asks about a person that many readers take to be Hoid, the wanderer also called Wit, though others disagree. If they are right, its careful foresight did not fully account for him, so watch him closely.",
+  "subject": "e0870",
+  "kind": "magic",
+  "title": "A blind spot in the foresight",
+  "hint": "Near the end of Words of Radiance, the headings come from the Diagram. Find where its writer sounds lost.",
+  "nudge": "Read the heading above chapter 85. How sure of itself does this book of predictions sound there?",
+  "answer": "The Diagram is a great plan and book of predictions that Taravangian wrote on one day of extraordinary intelligence. One passage asks about a wanderer, a loose piece in events that its writer cannot make sense of. So seeing far ahead is not the same as seeing everything: even foresight this powerful can have gaps.",
   "revisions": [],
   "sources": [
    {
-    "url": "https://reactormag.com/words-of-radiance-reread-chapter-85/",
+    "url": "https://www.tor.com/2016/06/16/words-of-radiance-reread-chapter-85/",
     "via": "search",
     "names_chapter": true
    },
    {
-    "url": "https://www.17thshard.com/forums/topic/14122-ch-85-epigraph-refers-to-hoid/page/2/",
+    "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_85",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Words_of_Radiance",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
-  "class": "theory",
+  "class": "book",
   "y": -253,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_85"
+   "url": "https://warrioreowynofrohan.tumblr.com/post/630731965495148545/stormlight-archive-epigraphs-6-the-diagram"
   },
   "x": -408
  },
@@ -4444,10 +4424,10 @@
   },
   "subject": "e0372",
   "kind": "open",
-  "title": "A warning of gold and red",
-  "hint": "Miles spends his last words at the execution on a warning. Which colors should this world watch for?",
-  "nudge": "At the execution, listen to the colors Miles names and to what he says those people will carry.",
-  "answer": "Before dying, Miles warns that men of gold and red, bearers of the final metal, will come and rule. The book does not say who these people are. His warning hints that powers outside this society, holding a metal it does not know, are moving toward it.",
+  "title": "Last words for another god",
+  "hint": "At the execution, Miles preaches to the very end. Whose name, and which colors, should you remember?",
+  "nudge": "Listen for the divine name Miles uses, then for the colors of those Miles says will come.",
+  "answer": "Miles dies preaching about Trell, a god from one of the old religions that Sazed studied, and warns that men of gold and red, bearers of the final metal, will come and rule. The book does not say who they are. So a god besides Harmony, this world's known god, has a follower here, one who expects new rulers to arrive.",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Miles_Dagouter",
@@ -4458,6 +4438,26 @@
     "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.theoryland.com/intvmain.php?i=708",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -1604,
@@ -4497,7 +4497,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Men_of_gold_and_red"
+   "url": "https://preservationandruin.tumblr.com/post/137559230207/alloy-of-law-part-four/amp"
   },
   "x": 420
  },
@@ -6087,48 +6087,6 @@
    "url": "https://www.17thshard.com/forums/topic/52616-bands-spoilers-the-red-haze/"
   },
   "x": 422
- },
- {
-  "id": "f0420",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w21": "end"
-  },
-  "at": {
-   "work": "w21",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p20",
-  "subject": "e0301",
-  "kind": "magic",
-  "title": "Every power in one object",
-  "hint": "The thing everyone crossed mountains for was not where the story pointed. Where was it?",
-  "nudge": "Near the end, watch Marasi rethink the statue outside, and ask why Wax could not Push on part of it.",
-  "answer": "The Bands of Mourning are a spearhead: a metalmind (metal that stores traits) so full that it cannot be Pushed (shoved by metal magic), granting every metal power and huge stores of strength to whoever draws on it. Someone assembled a nearly godlike tool. Power packed into an object can be moved, stolen or fought over.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1186,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
-   "only": true
-  },
-  "x": 356
  },
  {
   "id": "f0421",
@@ -7888,16 +7846,21 @@
   "place": "p31",
   "subject": "e0460",
   "kind": "person",
-  "title": "Conversion as a weapon",
-  "hint": "While Shai hurries out of the palace, she passes a visitor in blood red armor. Who wears that?",
+  "title": "A church far from home",
+  "hint": "As Shai makes her escape on Day Ninety-eight, she passes a man in red armor. Who dresses like that?",
   "nudge": "Recall what the holy man in that armor in another book was sent to do there.",
-  "answer": "In Elantris, Fjorden sends a gyorn, a high priest of its religion Shu-Dereth, to convert a kingdom, with war as the other choice. Shai passes a man in red priest's armor at the Rose Empire's palace, which readers take as the mark of that faith. If so, it has reached this empire too, though the story does not say why he is there. Watch for faiths that serve as tools of empire.",
-  "class": "theory",
+  "answer": "In Elantris, gyorns are high priests of Shu-Dereth, the religion of the nation Fjorden. They wear blood red armor and are sent to convert other peoples. In The Emperor's Soul, Shai passes a man in red priest's armor at the Rose Empire's palace. That is a gyorn's dress, so this church has a presence in an empire far from the lands of Elantris. Faiths here can serve as tools of empire.",
+  "class": "book",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://www.goodreads.com/questions/6414-why-is-the-emperor-s-soul-considered-to-be",
+    "via": "fetched",
+    "names_chapter": false
    },
    {
     "url": "https://www.brandonsanderson.com/Elantris-glossary",
@@ -7908,6 +7871,11 @@
     "url": "https://en.wikipedia.org/wiki/Elantris",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-now-available",
+    "via": "search",
+    "names_chapter": false
    }
   ],
   "y": -1225,
@@ -7915,7 +7883,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.goodreads.com/questions/6414-why-is-the-emperor-s-soul-considered-to-be"
+   "url": "https://www.goodreads.com/questions/6414-why-is-the-emperor-s-soul-considered-to-be",
+   "only": true
   },
   "x": -1308
  },
@@ -9007,40 +8976,6 @@
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/122062408-devin"
   },
   "x": 1059
- },
- {
-  "id": "f0593",
-  "gate": {
-   "w30": "47"
-  },
-  "at": {
-   "work": "w30",
-   "ch": "47"
-  },
-  "approx": false,
-  "place": "p52",
-  "subject": "e0333",
-  "kind": "shard",
-  "title": "A god they still pray to",
-  "hint": "Contemplation gives thanks for a safe return, and the name in her prayer stops Nomad. Whom does she address?",
-  "nudge": "Listen to Contemplation explain her prayer, and how her faith views an ancient catastrophe.",
-  "answer": "People can go on praying to a god even far from the older stories. Contemplation prays to Adonalsium and gives thanks for a safe return. Her people hold that everything, even the catastrophe called the Shattering, belongs to a larger plan. So ordinary people can keep that memory alive in prayer, and give it a meaning of their own.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 72,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  },
-  "x": 1097
  },
  {
   "id": "f0600",

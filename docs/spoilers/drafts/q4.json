@@ -1,0 +1,282 @@
+{
+ "subjects": [
+  {
+   "id": "e0870",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w02": "85"
+     },
+     "text": "Gaps in foresight"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0470",
+   "class": "book",
+   "title": "A church far from home",
+   "answer": "In Elantris, gyorns are high priests of Shu-Dereth, the religion of the nation Fjorden. They wear blood red armor and are sent to convert other peoples. In The Emperor's Soul, Shai passes a man in red priest's armor at the Rose Empire's palace. That is a gyorn's dress, so this church has a presence in an empire far from the lands of Elantris. Faiths here can serve as tools of empire.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/questions/6414-why-is-the-emperor-s-soul-considered-to-be",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/Elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-now-available",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0379",
+   "title": "Last words for another god",
+   "hint": "At the execution, Miles preaches to the very end. Whose name, and which colors, should you remember?",
+   "nudge": "Listen for the divine name Miles uses, then for the colors of those Miles says will come.",
+   "answer": "Miles dies preaching about Trell, a god from one of the old religions that Sazed studied, and warns that men of gold and red, bearers of the final metal, will come and rule. The book does not say who they are. So a god besides Harmony, this world's known god, has a follower here, one who expects new rulers to arrive.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Miles_Dagouter",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.theoryland.com/intvmain.php?i=708",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0252",
+   "class": "book",
+   "gate": {
+    "w01": "end",
+    "w02": "59",
+    "w03": "end",
+    "w06": "epilogue"
+   },
+   "title": "Measuring a stranger by ear",
+   "answer": "Wit's remark while tuning shows that pitch now comes easily to him. Breath is a unit of life force from the world of Warbreaker, and holding about two hundred gives perfect pitch. Rhythm of War shows that Wit carries Breaths and, after losing some, loses that pitch. So a side gift of one world's magic travels with its holder, even to worlds that do not use Breath.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_59",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-ars-arcanum",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0254",
+   "class": "book",
+   "subject": "e0870",
+   "kind": "magic",
+   "title": "A blind spot in the foresight",
+   "hint": "Near the end of Words of Radiance, the headings come from the Diagram. Find where its writer sounds lost.",
+   "nudge": "Read the heading above chapter 85. How sure of itself does this book of predictions sound there?",
+   "answer": "The Diagram is a great plan and book of predictions that Taravangian wrote on one day of extraordinary intelligence. One passage asks about a wanderer, a loose piece in events that its writer cannot make sense of. So seeing far ahead is not the same as seeing everything: even foresight this powerful can have gaps.",
+   "sources": [
+    {
+     "url": "https://www.tor.com/2016/06/16/words-of-radiance-reread-chapter-85/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_85",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Words_of_Radiance",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0247",
+   "sources": [
+    {
+     "url": "https://faq.brandonsanderson.com/knowledge-base/how-are-worldhoppers-are-able-to-understand-languages-on-different-worlds/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w03": "end",
+    "w21": "end"
+   },
+   "approx": true
+  }
+ ],
+ "keys": {
+  "f0379": [
+   {
+    "w": 3,
+    "any": [
+     "gold and red",
+     "red and gold",
+     "red gold"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "final metal",
+     "last metal"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "warning",
+     "prophecy",
+     "last words",
+     "golden men",
+     "red men",
+     "gold people"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "miles",
+     "execution",
+     "final words",
+     "dying words",
+     "ominous",
+     "foretells",
+     "coming"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "rule you",
+     "invasion",
+     "before dying"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "trell",
+     "another god",
+     "miles god",
+     "miles prays"
+    ]
+   }
+  ],
+  "f0254": [
+   {
+    "w": 3,
+    "any": [
+     "diagram"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "wanderer",
+     "wild piece",
+     "wild card",
+     "wild one"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "blind spot",
+     "gap",
+     "gaps",
+     "cannot account",
+     "didnt predict",
+     "unaccounted",
+     "missed",
+     "cant see"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "prophecy",
+     "predictions",
+     "foresight",
+     "predict",
+     "see the future",
+     "book of predictions"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "epigraph",
+     "heading"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "taravangian"
+    ]
+   }
+  ]
+ }
+}

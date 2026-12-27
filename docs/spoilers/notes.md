@@ -466,3 +466,12 @@ The sample chapters there were not read. Four facts (f0202, f0739, f0763, f0767)
 - f0844: the common belief and the test rest on the parapith page; the second page supports the result only.
 - f0842: gate now also needs the end of w15 (term gate; no chapter-naming source). The plan itself rests on the writer's pages; the second page supports the pair of spikes.
 - t0407: "where gods have put down roots" cut as unsupported.
+
+## q4b: second check of f0470, f0379, f0252, f0254 and tour lines 40, 48, 72, 76
+- f0470: the Day Ninety-eight meeting has only the writer's pages; the chapter rests on the tour line. A search returned text from an unofficial copy of the book: not used.
+- f0247 is now a book fact with new text and needs its own second check: confirm the saying at chapter 18 (tor.com refused fetching, search excerpt only), and that "appears to be" is the right strength.
+- f0254: the wording of the chapter 85 heading was matched by a search excerpt, not read on an opened page.
+
+## q6: second check of f0247, keys for f0247 f0252 f0254 f0379 f0470
+- f0247: kept. Cut the sentence about what the books do not say on the saying's origin (no source supports the negative). Second source is a search excerpt of a fan reread (robots closes the page).
+- f0247: a search summary drew on an unofficial copy of the chapter: not used. Still to confirm on an authorised copy: whether the chapter itself explains the saying (the answer and the tour-map line 72 note may understate it).

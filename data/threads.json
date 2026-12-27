@@ -1628,38 +1628,6 @@
   }
  },
  {
-  "id": "t0466",
-  "a": "f0335",
-  "b": "f0593",
-  "gate": {
-   "w14": "end",
-   "w16": "39",
-   "w30": "47"
-  },
-  "title": "The one name, spoken in prayer",
-  "hint": "A lonely writer's single discovery and a far-off prayer belong together.",
-  "answer": "The writer of the headings in The Hero of Ages could offer only the name Adonalsium. The people of a woman named Contemplation pray to Adonalsium openly and count the breaking of that god as part of a plan. So a riddle on one world is living faith on another.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Adonalsium",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  }
- },
- {
   "id": "t0467",
   "a": "f0348",
   "b": "f0583",

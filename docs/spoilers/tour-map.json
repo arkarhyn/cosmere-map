@@ -125,15 +125,17 @@
   "line": 40,
   "work": "w18",
   "from": "4",
-  "note": "Someone is seen talking with an unlikely person, possibly a beggar who is Hoid. Unsure.",
-  "fact": "f0731"
+  "note": "The books do not say who the guest is; only the author does. https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+  "fact": "f0731",
+  "not_canon": true
  },
  {
   "line": 41,
   "work": "w18",
-  "from": "end",
+  "from": "1",
   "note": "The unfamiliar god named in connection with the antagonist: Trell.",
-  "fact": "f0730"
+  "fact": "f0379",
+  "to": "end"
  },
  {
   "line": 44,
@@ -153,8 +155,9 @@
   "line": 48,
   "work": "w21",
   "from": "12",
-  "note": "A dance partner or a dance observed at the gathering. Unsure who matters here.",
-  "fact": "f0412"
+  "note": "No book names the woman. The author has neither confirmed nor denied the reader identification on the page opened. https://www.theoryland.com/intvsresults.php?kwt=%27khriss%27",
+  "fact": "f0412",
+  "not_canon": true
  },
  {
   "line": 51,
@@ -266,7 +269,7 @@
   "line": 72,
   "work": "w02",
   "from": "18",
-  "note": "An unusual turn of phrase, possibly Zahel's colour-based exclamation. Unsure of speaker.",
+  "note": "The odd saying is on the page, and the speaker is apparently a traveller from another world; the books do not say where the saying comes from. https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/ (search excerpt)",
   "fact": "f0247"
  },
  {
@@ -294,8 +297,9 @@
   "line": 76,
   "work": "w02",
   "from": "44",
-  "note": "A game being played, possibly one tied to another world. Unsure which.",
-  "fact": "f0250"
+  "note": "The game in the other book is real, but no book names this one or ties the two, and no answer on the tag page does: a reader theory. https://www.theoryland.com/intvsresults.php?kwt=tarachin",
+  "fact": "f0250",
+  "not_canon": true
  },
  {
   "line": 77,
