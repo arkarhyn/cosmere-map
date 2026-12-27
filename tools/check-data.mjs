@@ -38,7 +38,7 @@ for (const o of [...world.places, ...world.sections, ...world.subjects, ...(worl
   if (!o.names?.length) err(o.id, 'names missing');
   for (const n of o.names || []) { gateOk(o.id, n.gate, 'name gate'); if (!n.text) err(o.id, 'name text missing'); }
 }
-for (const p of world.places) { [p.gate].flat().forEach(g => gateOk(p.id, g)); if (!Number.isFinite(p.x) || !Number.isFinite(p.y)) err(p.id, 'no position'); }
+for (const p of world.places) { [p.gate].flat().forEach(g => gateOk(p.id, g)); if (!Number.isFinite(p.x) || !Number.isFinite(p.y)) err(p.id, 'no position'); if (!facts.some(f => f.place === p.id)) err(p.id, 'no fact here, so the map never shows it'); }
 for (const s of world.subjects) if (!sections.has(s.section)) err(s.id, 'unknown section');
 // the Guided Tour list is a source that names chapters
 const toured = new Set(); try { for (const m of JSON.parse(readFileSync(new URL('../docs/spoilers/tour-map.json', import.meta.url), 'utf8'))) if (m.fact && !m.not_canon) toured.add(m.fact); } catch {}

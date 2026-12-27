@@ -114,7 +114,9 @@ test('c8: an entry changes status between books and keeps its history', () => {
 test('undo and joining', () => {
   const g = createGate(data), progress = Object.fromEntries(data.works.map(w => [w.id, { s: 'finished' }])); let ok = 0, no = 0;
   const st = { ...emptyState(), progress, found: everything.found };
-  for (const a of data.facts) for (const b of data.facts) if (a.id < b.id) { const real = data.threads.some(t => [t.a, t.b].sort().join() === a.id + ',' + b.id), r = g.join(st, b.id, a.id); assert.equal(!!r, real, `${a.id} ${b.id}`); real ? ok++ : no++; }
+  const outside = x => (x.class || 'book') !== 'book', byId = new Map(data.facts.map(f => [f.id, f])), pairs = new Map(data.threads.map(t => [[t.a, t.b].sort().join(), t]));
+  // off: nothing from outside the books joins, and the reply is the neutral one; on: every thread joins
+  for (const extras of [false, true]) for (const a of data.facts) for (const b of data.facts) if (a.id < b.id) { const t = pairs.get(a.id + ',' + b.id), real = !!t && (extras || ![t, byId.get(t.a), byId.get(t.b)].some(outside)), r = g.join({ ...st, extras }, b.id, a.id); assert.equal(!!r, real, `${a.id} ${b.id} ${extras}`); real ? ok++ : no++; }
   const t = data.threads[0], joined = g.join(st, t.a, t.b).state, back = g.unlight(joined, t.a); assert.ok(!back.found[t.a] && !back.threads[t.id] && joined.found[t.a]);
   assert.equal(g.light(emptyState(), data.facts[0].id, 'knew'), null); console.log(`  ${ok} joins, ${no} neutral`);
 });

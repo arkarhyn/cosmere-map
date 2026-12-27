@@ -2457,45 +2457,6 @@
    "hue": 175,
    "y": -2560,
    "x": 10
-  },
-  {
-   "id": "p57",
-   "kind": "world",
-   "gate": [
-    {
-     "w36": "3"
-    },
-    {
-     "w09": "end"
-    }
-   ],
-   "works": [
-    "w36",
-    "w09"
-   ],
-   "names": [
-    {
-     "gate": {
-      "w36": "3"
-     },
-     "text": "Tyvneri's home world"
-    },
-    {
-     "gate": {
-      "w36": "5"
-     },
-     "text": "Relam"
-    },
-    {
-     "gate": {
-      "w09": "end"
-     },
-     "text": "Relam"
-    }
-   ],
-   "hue": 310,
-   "y": 2440,
-   "x": -1030
   }
  ],
  "sections": [
