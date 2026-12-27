@@ -29,8 +29,7 @@
     "names_chapter": false
    }
   ],
-  "x": 57,
-  "y": -122,
+  "y": 111,
   "second": {
    "ok": true,
    "claim": true,
@@ -83,7 +82,8 @@
      "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_19"
     }
    }
-  ]
+  ],
+  "x": -58
  },
  {
   "id": "f0002",
@@ -110,14 +110,14 @@
     "names_chapter": true
    }
   ],
-  "x": 38,
-  "y": 129,
+  "y": -122,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/"
-  }
+  },
+  "x": 52
  },
  {
   "id": "f0003",
@@ -207,8 +207,7 @@
     }
    }
   ],
-  "x": -114,
-  "y": -72,
+  "y": -105,
   "second": {
    "ok": true,
    "claim": true,
@@ -218,7 +217,8 @@
   "third": {
    "ok": true,
    "url": "https://www.goodreads.com/notes/208033371-words-of-radiance/7943035-kent-latimer/eae1d271-8acf-414d-a48a-986729649f3c"
-  }
+  },
+  "x": -69
  },
  {
   "id": "f0004",
@@ -245,14 +245,14 @@
     "names_chapter": true
    }
   ],
-  "x": 133,
-  "y": -22,
+  "y": 88,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-interludes-1-2-3/"
-  }
+  },
+  "x": 108
  },
  {
   "id": "f0005",
@@ -284,15 +284,15 @@
     "names_chapter": true
    }
   ],
-  "x": -85,
-  "y": 105,
+  "y": -24,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
    "only": true
-  }
+  },
+  "x": 142
  },
  {
   "id": "f0006",
@@ -334,8 +334,7 @@
     "names_chapter": true
    }
   ],
-  "x": 114,
-  "y": 73,
+  "y": -24,
   "second": {
    "ok": true,
    "claim": true,
@@ -370,7 +369,8 @@
      "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
     }
    }
-  ]
+  ],
+  "x": -136
  },
  {
   "id": "f0007",
@@ -402,14 +402,14 @@
     "names_chapter": false
    }
   ],
-  "x": 500,
-  "y": 214,
+  "y": 1256,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-45/"
-  }
+  },
+  "x": -951
  },
  {
   "id": "f0008",
@@ -441,14 +441,14 @@
     "names_chapter": true
    }
   ],
-  "x": -134,
-  "y": 18,
+  "y": 150,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46"
-  }
+  },
+  "x": 31
  },
  {
   "id": "f0009",
@@ -480,8 +480,7 @@
     "names_chapter": true
    }
   ],
-  "x": 123,
-  "y": -189,
+  "y": 79,
   "second": {
    "ok": true,
    "claim": true,
@@ -539,7 +538,8 @@
      "url": "https://www.sparknotesai.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/2be66295-f042-46dc-a051-260967db1888"
     }
    }
-  ]
+  ],
+  "x": -154
  },
  {
   "id": "f0010",
@@ -566,15 +566,15 @@
     "names_chapter": true
    }
   ],
-  "x": -49,
-  "y": 220,
+  "y": -125,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-53-and-54/",
    "only": true
-  }
+  },
+  "x": 153
  },
  {
   "id": "f0011",
@@ -606,14 +606,14 @@
     "names_chapter": true
    }
   ],
-  "x": 187,
-  "y": -126,
+  "y": -196,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-66-and-67/"
-  }
+  },
+  "x": -14
  },
  {
   "id": "f0012",
@@ -681,8 +681,7 @@
     }
    }
   ],
-  "x": -106,
-  "y": -199,
+  "y": 70,
   "second": {
    "ok": true,
    "claim": true,
@@ -692,7 +691,8 @@
   "third": {
    "ok": true,
    "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_89"
-  }
+  },
+  "x": 215
  },
  {
   "id": "f0013",
@@ -725,8 +725,7 @@
     "names_chapter": true
    }
   ],
-  "x": 697,
-  "y": 163,
+  "y": 1475,
   "second": {
    "ok": true,
    "claim": true,
@@ -736,7 +735,8 @@
   "third": {
    "ok": true,
    "url": "https://reactormag.com/words-of-radiance-reread-prologue/"
-  }
+  },
+  "x": -969
  },
  {
   "id": "f0014",
@@ -769,8 +769,7 @@
     "names_chapter": true
    }
   ],
-  "x": -90,
-  "y": 302,
+  "y": -172,
   "second": {
    "ok": true,
    "claim": true,
@@ -803,7 +802,8 @@
      "only": true
     }
    }
-  ]
+  ],
+  "x": -135
  },
  {
   "id": "f0015",
@@ -837,8 +837,7 @@
     "names_chapter": true
    }
   ],
-  "x": -133,
-  "y": -286,
+  "y": 20,
   "second": {
    "ok": true,
    "claim": true,
@@ -848,7 +847,8 @@
   "third": {
    "ok": true,
    "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/"
-  }
+  },
+  "x": -474
  },
  {
   "id": "f0016",
@@ -876,14 +876,14 @@
     "names_chapter": false
    }
   ],
-  "x": 289,
-  "y": 126,
+  "y": 195,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Epigraphs"
-  }
+  },
+  "x": -70
  },
  {
   "id": "f0017",
@@ -916,14 +916,14 @@
     "names_chapter": false
    }
   ],
-  "x": -300,
-  "y": 97,
+  "y": -204,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://tor.com/2020/11/11/before-rhythm-of-war-a-quick-and-dirty-recap-of-brandon-sandersons-stormlight-archive"
-  }
+  },
+  "x": 96
  },
  {
   "id": "f0018",
@@ -951,14 +951,14 @@
     "names_chapter": true
    }
   ],
-  "x": 160,
-  "y": -271,
+  "y": -95,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_86"
-  }
+  },
+  "x": -199
  },
  {
   "id": "f0019",
@@ -986,14 +986,14 @@
     "names_chapter": true
    }
   ],
-  "x": 60,
-  "y": 309,
+  "y": -69,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_87"
-  }
+  },
+  "x": 228
  },
  {
   "id": "f0020",
@@ -1032,8 +1032,7 @@
     "names_chapter": true
    }
   ],
-  "x": 314,
-  "y": -22,
+  "y": 309,
   "second": {
    "ok": true,
    "claim": true,
@@ -1072,7 +1071,8 @@
      "only": true
     }
    }
-  ]
+  ],
+  "x": 382
  },
  {
   "id": "f0021",
@@ -1105,8 +1105,7 @@
     "names_chapter": true
    }
   ],
-  "x": -221,
-  "y": 225,
+  "y": 12,
   "second": {
    "ok": true,
    "claim": true,
@@ -1138,7 +1137,8 @@
      "url": "https://screenrant.com/stormlight-archive-wind-truth-book-tragic-story-tanavast-unexpected-op-ed/"
     }
    }
-  ]
+  ],
+  "x": -234
  },
  {
   "id": "f0022",
@@ -1171,8 +1171,7 @@
     "names_chapter": true
    }
   ],
-  "x": 17,
-  "y": -315,
+  "y": 254,
   "second": {
    "ok": true,
    "claim": true,
@@ -1183,7 +1182,8 @@
   "third": {
    "ok": true,
    "url": "https://www.tor.com/2016/08/04/words-of-radiance-reread-epilogue-and-what-comes-next/"
-  }
+  },
+  "x": 6
  },
  {
   "id": "f0023",
@@ -1210,8 +1210,7 @@
     "names_chapter": true
    }
   ],
-  "x": 1035,
-  "y": -262,
+  "y": -827,
   "second": {
    "ok": true,
    "claim": true,
@@ -1221,7 +1220,8 @@
   "third": {
    "ok": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
-  }
+  },
+  "x": 1365
  },
  {
   "id": "f0024",
@@ -1248,14 +1248,14 @@
     "names_chapter": true
    }
   ],
-  "x": 800,
-  "y": -169,
+  "y": -601,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
-  }
+  },
+  "x": 1238
  },
  {
   "id": "f0025",
@@ -1287,8 +1287,7 @@
     "names_chapter": false
    }
   ],
-  "x": 914,
-  "y": -394,
+  "y": -610,
   "second": {
    "ok": true,
    "claim": true,
@@ -1298,7 +1297,8 @@
   "third": {
    "ok": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
-  }
+  },
+  "x": 1360
  },
  {
   "id": "f0026",
@@ -1325,14 +1325,14 @@
     "names_chapter": true
    }
   ],
-  "x": 978,
-  "y": -150,
+  "y": -814,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://brandonsanderson.com/warbreaker-chapter-three"
-  }
+  },
+  "x": 1198
  },
  {
   "id": "f0027",
@@ -1365,14 +1365,14 @@
     "names_chapter": true
    }
   ],
-  "x": 1215,
-  "y": -244,
+  "y": -810,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two"
-  }
+  },
+  "x": 1092
  },
  {
   "id": "f0028",
@@ -1399,8 +1399,7 @@
     "names_chapter": true
    }
   ],
-  "x": 769,
-  "y": -293,
+  "y": -689,
   "second": {
    "ok": true,
    "claim": true,
@@ -1410,7 +1409,8 @@
   "third": {
    "ok": true,
    "url": "https://brandonsanderson.com/warbreaker-chapter-forty-six"
-  }
+  },
+  "x": 1421
  },
  {
   "id": "f0029",
@@ -1437,14 +1437,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1004,
-  "y": -347,
+  "y": -726,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Warbreaker"
-  }
+  },
+  "x": 1143
  },
  {
   "id": "f0030",
@@ -1471,14 +1471,14 @@
     "names_chapter": false
    }
   ],
-  "x": 818,
-  "y": -367,
+  "y": -883,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Warbreaker"
-  }
+  },
+  "x": 1289
  },
  {
   "id": "f0140",
@@ -1506,14 +1506,14 @@
     "names_chapter": true
    }
   ],
-  "x": -261,
-  "y": -176,
+  "y": -244,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Letters"
-  }
+  },
+  "x": -194
  },
  {
   "id": "f0141",
@@ -1542,8 +1542,7 @@
    }
   ],
   "status": "A strange being, found inside a box",
-  "x": 223,
-  "y": 223,
+  "y": 247,
   "second": {
    "ok": true,
    "claim": true,
@@ -1586,7 +1585,8 @@
      "url": "https://coppermind.net/wiki/Survivor_of_Hathsin"
     }
    }
-  ]
+  ],
+  "x": 208
  },
  {
   "id": "f0142",
@@ -1619,8 +1619,7 @@
     "names_chapter": false
    }
   ],
-  "x": -314,
-  "y": -20,
+  "y": 332,
   "second": {
    "ok": true,
    "claim": true,
@@ -1686,7 +1685,8 @@
      "url": "https://coppermind.net/wiki/Scadrian_research_facility"
     }
    }
-  ]
+  ],
+  "x": 49
  },
  {
   "id": "f0143",
@@ -1745,14 +1745,14 @@
     }
    }
   ],
-  "x": 248,
-  "y": -194,
+  "y": 316,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/126015427-emily/d724575e-9f20-4d92-9d27-a6572a7ea6d8"
-  }
+  },
+  "x": -62
  },
  {
   "id": "f0144",
@@ -1780,14 +1780,14 @@
     "names_chapter": true
    }
   ],
-  "x": -154,
-  "y": 164,
+  "y": 189,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
-  }
+  },
+  "x": -280
  },
  {
   "id": "f0145",
@@ -1815,15 +1815,15 @@
     "names_chapter": true
    }
   ],
-  "x": 6,
-  "y": -225,
+  "y": -285,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.tor.com/2022/02/17/rhythm-of-war-reread-chapter-sixty-nine/",
    "only": true
-  }
+  },
+  "x": 193
  },
  {
   "id": "f0146",
@@ -1851,14 +1851,14 @@
     "names_chapter": true
    }
   ],
-  "x": 144,
-  "y": 172,
+  "y": -340,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
-  }
+  },
+  "x": -54
  },
  {
   "id": "f0147",
@@ -1886,14 +1886,14 @@
     "names_chapter": true
    }
   ],
-  "x": 213,
-  "y": 72,
+  "y": 343,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Raboniel"
-  }
+  },
+  "x": 151
  },
  {
   "id": "f0149",
@@ -1922,14 +1922,14 @@
     "names_chapter": true
    }
   ],
-  "x": -299,
-  "y": -98,
+  "y": -164,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
-  }
+  },
+  "x": 499
  },
  {
   "id": "f0150",
@@ -1958,14 +1958,14 @@
     "names_chapter": true
    }
   ],
-  "x": 291,
-  "y": -120,
+  "y": -501,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
-  }
+  },
+  "x": -60
  },
  {
   "id": "f0151",
@@ -1993,14 +1993,14 @@
     "names_chapter": true
    }
   ],
-  "x": 54,
-  "y": 218,
+  "y": -83,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net:443/wiki/Cryptic"
-  }
+  },
+  "x": 361
  },
  {
   "id": "f0152",
@@ -2028,14 +2028,14 @@
     "names_chapter": true
    }
   ],
-  "x": 325,
-  "y": 627,
+  "y": 1415,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.supersummary.com/rhythm-of-war/part-4-summary"
-  }
+  },
+  "x": -1152
  },
  {
   "id": "f0153",
@@ -2063,14 +2063,14 @@
     "names_chapter": true
    }
   ],
-  "x": 361,
-  "y": -184,
+  "y": -222,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/"
-  }
+  },
+  "x": 318
  },
  {
   "id": "f0154",
@@ -2098,14 +2098,14 @@
     "names_chapter": true
    }
   ],
-  "x": -220,
-  "y": -46,
+  "y": 159,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/blogs/entry/926-chapter-112/"
-  }
+  },
+  "x": 345
  },
  {
   "id": "f0155",
@@ -2133,14 +2133,14 @@
     "names_chapter": true
    }
   ],
-  "x": -155,
-  "y": 374,
+  "y": -17,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/The_Sibling"
-  }
+  },
+  "x": -378
  },
  {
   "id": "f0156",
@@ -2168,14 +2168,14 @@
     "names_chapter": true
    }
   ],
-  "x": -44,
-  "y": -128,
+  "y": 23,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net:443/wiki/Chiri-Chiri"
-  }
+  },
+  "x": 407
  },
  {
   "id": "f0157",
@@ -2203,8 +2203,7 @@
     "names_chapter": true
    }
   ],
-  "x": -125,
-  "y": -385,
+  "y": -333,
   "second": {
    "ok": true,
    "claim": true,
@@ -2248,7 +2247,8 @@
      "url": "https://coppermind.net/wiki/Lord_of_Scars"
     }
    }
-  ]
+  ],
+  "x": -157
  },
  {
   "id": "f0165",
@@ -2281,14 +2281,14 @@
     "names_chapter": true
    }
   ],
-  "x": 403,
-  "y": 42,
+  "y": 297,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Larkin"
-  }
+  },
+  "x": -240
  },
  {
   "id": "f0166",
@@ -2316,14 +2316,14 @@
     "names_chapter": true
    }
   ],
-  "x": -330,
-  "y": 235,
+  "y": -368,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Special:MobileDiff/134952"
-  }
+  },
+  "x": 110
  },
  {
   "id": "f0167",
@@ -2356,14 +2356,14 @@
     "names_chapter": true
    }
   ],
-  "x": 91,
-  "y": -395,
+  "y": 247,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net:443/wiki/Nikli"
-  }
+  },
+  "x": 312
  },
  {
   "id": "f0168",
@@ -2397,14 +2397,14 @@
    }
   ],
   "status": "A power that was broken apart",
-  "x": -1461,
-  "y": -195,
+  "y": -1964,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net:443/wiki/Akinah_Dawnshard_mural"
-  }
+  },
+  "x": 1253
  },
  {
   "id": "f0169",
@@ -2437,14 +2437,14 @@
     "names_chapter": false
    }
   ],
-  "x": -2038,
-  "y": -75,
+  "y": -1726,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Shattering_of_Adonalsium"
-  }
+  },
+  "x": 1352
  },
  {
   "id": "f0170",
@@ -2477,14 +2477,14 @@
     "names_chapter": false
    }
   ],
-  "x": -1505,
-  "y": -77,
+  "y": -1800,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Nikliasorm"
-  }
+  },
+  "x": 1162
  },
  {
   "id": "f0171",
@@ -2517,14 +2517,14 @@
     "names_chapter": false
    }
   ],
-  "x": -2083,
-  "y": -192,
+  "y": -1903,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Larkin"
-  }
+  },
+  "x": 1408
  },
  {
   "id": "f0180",
@@ -2551,15 +2551,15 @@
     "names_chapter": true
    }
   ],
-  "x": 184,
-  "y": 361,
+  "y": -134,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-preface-and-prologue/",
    "only": true
-  }
+  },
+  "x": -365
  },
  {
   "id": "f0181",
@@ -2587,14 +2587,14 @@
     "names_chapter": true
    }
   ],
-  "x": -377,
-  "y": -148,
+  "y": 504,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://medium.com/@alifewellread/cosmere-connections-in-wind-and-truth-5349057a0b3a"
-  }
+  },
+  "x": -29
  },
  {
   "id": "f0182",
@@ -2633,14 +2633,14 @@
     "names_chapter": false
    }
   ],
-  "x": 341,
-  "y": 218,
+  "y": -121,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
-  }
+  },
+  "x": 586
  },
  {
   "id": "f0183",
@@ -2672,14 +2672,14 @@
     "names_chapter": true
    }
   ],
-  "x": -445,
-  "y": 1944,
+  "y": -2004,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://beyondhogwarts.com/cosmere/books/wind-and-truth-chapters-25-26-discussion-and-analysis/"
-  }
+  },
+  "x": -1372
  },
  {
   "id": "f0184",
@@ -2731,14 +2731,14 @@
     }
    }
   ],
-  "x": -401,
-  "y": 56,
+  "y": -249,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
-  }
+  },
+  "x": -308
  },
  {
   "id": "f0185",
@@ -2771,14 +2771,14 @@
     "names_chapter": false
    }
   ],
-  "x": 263,
-  "y": -308,
+  "y": 126,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Hemalurgy"
-  }
+  },
+  "x": -505
  },
  {
   "id": "f0186",
@@ -2805,14 +2805,14 @@
     "names_chapter": true
    }
   ],
-  "x": -984,
-  "y": -1350,
+  "y": 2049,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Cultivation"
-  }
+  },
+  "x": 1046
  },
  {
   "id": "f0187",
@@ -2841,14 +2841,14 @@
     "names_chapter": true
    }
   ],
-  "x": 391,
-  "y": -105,
+  "y": 335,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/918e5baf-8f30-46b6-9e4d-0de45c0d6443"
-  }
+  },
+  "x": -451
  },
  {
   "id": "f0188",
@@ -2875,14 +2875,14 @@
     "names_chapter": true
    }
   ],
-  "x": -7,
-  "y": 405,
+  "y": 382,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/7d1ddbca-708e-468b-af23-fca9f16bd82e"
-  }
+  },
+  "x": -126
  },
  {
   "id": "f0189",
@@ -2910,14 +2910,14 @@
     "names_chapter": true
    }
   ],
-  "x": -263,
-  "y": -308,
+  "y": 242,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
-  }
+  },
+  "x": -471
  },
  {
   "id": "f0190",
@@ -2949,14 +2949,14 @@
     "names_chapter": false
    }
   ],
-  "x": 150,
-  "y": 277,
+  "y": 94,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://es.coppermind.net/wiki/Resumen:Viento_y_verdad"
-  }
+  },
+  "x": -402
  },
  {
   "id": "f0191",
@@ -2984,14 +2984,14 @@
     "names_chapter": true
    }
   ],
-  "x": -2523,
-  "y": 1115,
+  "y": 2363,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
-  }
+  },
+  "x": 113
  },
  {
   "id": "f0192",
@@ -3018,14 +3018,14 @@
     "names_chapter": true
    }
   ],
-  "x": -606,
-  "y": 1969,
+  "y": -1798,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Shattering"
-  }
+  },
+  "x": -1226
  },
  {
   "id": "f0193",
@@ -3052,14 +3052,14 @@
     "names_chapter": true
    }
   ],
-  "x": -756,
-  "y": 1400,
+  "y": -1882,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://screenrant.com/stormlight-archive-wind-truth-book-tragic-story-tanavast-unexpected-op-ed/"
-  }
+  },
+  "x": -1141
  },
  {
   "id": "f0194",
@@ -3119,14 +3119,14 @@
     }
    }
   ],
-  "x": -376,
-  "y": 151,
+  "y": 139,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
-  }
+  },
+  "x": 532
  },
  {
   "id": "f0195",
@@ -3185,14 +3185,14 @@
     }
    }
   ],
-  "x": 182,
-  "y": -362,
+  "y": -414,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.dalinar.com/odium-and-retribution-explained/"
-  }
+  },
+  "x": 2
  },
  {
   "id": "f0196",
@@ -3220,14 +3220,14 @@
     "names_chapter": true
    }
   ],
-  "x": -248,
-  "y": 320,
+  "y": -467,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth"
-  }
+  },
+  "x": -194
  },
  {
   "id": "f0197",
@@ -3261,14 +3261,14 @@
     "names_chapter": true
    }
   ],
-  "x": -27,
-  "y": -404,
+  "y": -311,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever"
-  }
+  },
+  "x": -483
  },
  {
   "id": "f0198",
@@ -3301,14 +3301,14 @@
    }
   ],
   "approx": true,
-  "x": -333,
-  "y": -231,
+  "y": 328,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Venli"
-  }
+  },
+  "x": 254
  },
  {
   "id": "f0199",
@@ -3336,14 +3336,14 @@
    }
   ],
   "approx": true,
-  "x": 283,
-  "y": 290,
+  "y": -335,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
-  }
+  },
+  "x": 285
  },
  {
   "id": "f0200",
@@ -3359,10 +3359,10 @@
   "place": "p03",
   "subject": "e0192",
   "kind": "person",
-  "title": "A traveller from Rellam",
+  "title": "A traveller from Relam",
   "hint": "Just when the angry spren close in, Jasnah gets help from an unexpected person.",
   "nudge": "Jasnah and Ivory are on the run. Look at whose boat takes them in, and ask where its owner is from.",
-  "answer": "Jasnah is helped by Tyvneri, a very old historian who has come from another world, Rellam. Shadesmar, the realm Jasnah is crossing, is a road between worlds, and people from other planets can be met travelling it.",
+  "answer": "Jasnah is helped by Tyvneri, a very old historian who has come from another world, Relam. Shadesmar, the realm Jasnah is crossing, is a road between worlds, and people from other planets can be met travelling it.",
   "class": "book",
   "sources": [
    {
@@ -3376,16 +3376,15 @@
     "names_chapter": false
    }
   ],
-  "x": 606,
-  "y": 591,
+  "y": 1234,
   "approx": true,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
-   "only": true
-  }
+   "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography"
+  },
+  "x": -1057
  },
  {
   "id": "f0201",
@@ -3418,15 +3417,15 @@
     "names_chapter": false
    }
   ],
-  "x": 91,
-  "y": 395,
+  "y": -439,
   "approx": true,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/forums/topic/61819-ob-the-girl-who-looked-up/"
-  }
+  },
+  "x": 297
  },
  {
   "id": "f0202",
@@ -3459,15 +3458,15 @@
     "names_chapter": true
    }
   ],
-  "x": -1401,
-  "y": -1728,
+  "y": 1862,
   "approx": true,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Dragon_(cosmere)"
-  }
+  },
+  "x": 1170
  },
  {
   "id": "f0100",
@@ -3500,14 +3499,14 @@
     "names_chapter": true
    }
   ],
-  "x": 334,
-  "y": -365,
+  "y": 164,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
-  }
+  },
+  "x": -179
  },
  {
   "id": "f0101",
@@ -3540,14 +3539,14 @@
     "names_chapter": false
    }
   ],
-  "x": -9,
-  "y": 495,
+  "y": -7,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Letters"
-  }
+  },
+  "x": 300
  },
  {
   "id": "f0102",
@@ -3581,8 +3580,7 @@
     "names_chapter": false
    }
   ],
-  "x": -494,
-  "y": 26,
+  "y": 344,
   "second": {
    "ok": true,
    "claim": true,
@@ -3622,7 +3620,8 @@
      "only": true
     }
    }
-  ]
+  ],
+  "x": -347
  },
  {
   "id": "f0103",
@@ -3650,14 +3649,14 @@
     "names_chapter": true
    }
   ],
-  "x": -315,
-  "y": -382,
+  "y": -261,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/011987e9-85bb-4b79-bf19-c80ae3499cff"
-  }
+  },
+  "x": -88
  },
  {
   "id": "f0104",
@@ -3685,14 +3684,14 @@
     "names_chapter": true
    }
   ],
-  "x": 120,
-  "y": -480,
+  "y": -199,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/eda90fac-a9df-480a-b0f7-f71c2879a48d"
-  }
+  },
+  "x": 211
  },
  {
   "id": "f0105",
@@ -3720,15 +3719,15 @@
     "names_chapter": true
    }
   ],
-  "x": 487,
-  "y": 86,
+  "y": 260,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://tor.com/2018/07/05/oathbringer-reread-chapters-twenty-nine-and-thirty",
    "only": true
-  }
+  },
+  "x": 108
  },
  {
   "id": "f0106",
@@ -3756,14 +3755,14 @@
     "names_chapter": true
    }
   ],
-  "x": -400,
-  "y": -61,
+  "y": 163,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://preservationandruin.tumblr.com/post/168448636197/oathbringer-liveblog-part-five-chapters-119-120"
-  }
+  },
+  "x": 244
  },
  {
   "id": "f0107",
@@ -3796,14 +3795,14 @@
     "names_chapter": true
    }
   ],
-  "x": 738,
-  "y": 396,
+  "y": 1283,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.whathappened.fyi/books/oathbringer/ending-explained"
-  }
+  },
+  "x": -1138
  },
  {
   "id": "f0108",
@@ -3831,14 +3830,14 @@
     "names_chapter": true
    }
   ],
-  "x": -431,
-  "y": 243,
+  "y": 88,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.supersummary.com/oathbringer/part-5-epilogue-summary"
-  }
+  },
+  "x": -292
  },
  {
   "id": "f0109",
@@ -3866,14 +3865,14 @@
     "names_chapter": true
    }
   ],
-  "x": 153,
-  "y": 480,
+  "y": 1482,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Oathbringer"
-  }
+  },
+  "x": -1074
  },
  {
   "id": "f0110",
@@ -3907,14 +3906,14 @@
     "names_chapter": false
    }
   ],
-  "x": -445,
-  "y": -217,
+  "y": -463,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://preservationandruin.tumblr.com/post/168413674862/oathbringer-liveblog-part-four-chapters-108-111"
-  }
+  },
+  "x": 104
  },
  {
   "id": "f0111",
@@ -3942,14 +3941,14 @@
     "names_chapter": true
    }
   ],
-  "x": 734,
-  "y": 246,
+  "y": 1398,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-eight/"
-  }
+  },
+  "x": -901
  },
  {
   "id": "f0112",
@@ -3982,14 +3981,14 @@
     "names_chapter": true
    }
   ],
-  "x": -2774,
-  "y": 653,
+  "y": 2172,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Eila_Stele"
-  }
+  },
+  "x": 84
  },
  {
   "id": "f0114",
@@ -4022,14 +4021,14 @@
     "names_chapter": true
    }
   ],
-  "x": -284,
-  "y": 405,
+  "y": -284,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/The_Knife"
-  }
+  },
+  "x": 62
  },
  {
   "id": "f0115",
@@ -4058,14 +4057,14 @@
     "names_chapter": true
    }
   ],
-  "x": -56,
-  "y": -492,
+  "y": 469,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
-  }
+  },
+  "x": -156
  },
  {
   "id": "f0116",
@@ -4098,14 +4097,14 @@
     "names_chapter": false
    }
   ],
-  "x": 387,
-  "y": 120,
+  "y": 261,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/forums/topic/62936-ob-weve-seen-this-spren-before/"
-  }
+  },
+  "x": -146
  },
  {
   "id": "f0120",
@@ -4133,14 +4132,14 @@
     "names_chapter": true
    }
   ],
-  "x": 471,
-  "y": -153,
+  "y": -140,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/Lift"
-  }
+  },
+  "x": 287
  },
  {
   "id": "f0121",
@@ -4173,15 +4172,15 @@
     "names_chapter": false
    }
   ],
-  "x": -383,
-  "y": 314,
+  "y": -68,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/Lift",
    "only": true
-  }
+  },
+  "x": -298
  },
  {
   "id": "f0122",
@@ -4214,14 +4213,14 @@
     "names_chapter": false
    }
   ],
-  "x": 272,
-  "y": 413,
+  "y": 76,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Sleepless"
-  }
+  },
+  "x": 326
  },
  {
   "id": "f0123",
@@ -4249,14 +4248,14 @@
     "names_chapter": true
    }
   ],
-  "x": -478,
-  "y": -129,
+  "y": -172,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_19"
-  }
+  },
+  "x": -249
  },
  {
   "id": "f0230",
@@ -4290,14 +4289,14 @@
    }
   ],
   "class": "book",
-  "x": 495,
-  "y": -8,
+  "y": 414,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.coppermind.net/wiki/Kelek"
-  }
+  },
+  "x": -3
  },
  {
   "id": "f0231",
@@ -4331,14 +4330,14 @@
    }
   ],
   "class": "book",
-  "x": 418,
-  "y": -265,
+  "y": 179,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.coppermind.net/wiki/Ghostblood"
-  }
+  },
+  "x": -396
  },
  {
   "id": "f0232",
@@ -4372,14 +4371,14 @@
    }
   ],
   "class": "book",
-  "x": -138,
-  "y": 475,
+  "y": -164,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://tor.com/read-rhythm-of-war-by-brandon-sanderson-chapter-sixteen"
-  }
+  },
+  "x": 395
  },
  {
   "id": "f0233",
@@ -4413,14 +4412,14 @@
    }
   ],
   "class": "book",
-  "x": -212,
-  "y": -447,
+  "y": 105,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-four/"
-  }
+  },
+  "x": 430
  },
  {
   "id": "f0234",
@@ -4454,14 +4453,14 @@
    }
   ],
   "class": "book",
-  "x": 234,
-  "y": -436,
+  "y": 256,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Talenel"
-  }
+  },
+  "x": -348
  },
  {
   "id": "f0235",
@@ -4500,14 +4499,14 @@
    }
   ],
   "class": "book",
-  "x": 214,
-  "y": -544,
+  "y": 425,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net:443/wiki/Expulsion"
-  }
+  },
+  "x": 115
  },
  {
   "id": "f0236",
@@ -4546,14 +4545,14 @@
    }
   ],
   "class": "book",
-  "x": -530,
-  "y": 247,
+  "y": -378,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-72-and-73/"
-  }
+  },
+  "x": -244
  },
  {
   "id": "f0237",
@@ -4592,14 +4591,14 @@
    }
   ],
   "class": "book",
-  "x": -475,
-  "y": 139,
+  "y": -424,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/forums/topic/162-identity-of-baxis-mistress/page/2/"
-  }
+  },
+  "x": -101
  },
  {
   "id": "f0238",
@@ -4633,14 +4632,14 @@
    }
   ],
   "class": "book",
-  "x": -394,
-  "y": -299,
+  "y": -61,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://tor.com/2013/06/13/the-way-of-kings-reread-chapter-15"
-  }
+  },
+  "x": 464
  },
  {
   "id": "f0239",
@@ -4674,14 +4673,14 @@
    }
   ],
   "class": "book",
-  "x": 171,
-  "y": 559,
+  "y": -103,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/The_Sibling"
-  }
+  },
+  "x": -462
  },
  {
   "id": "f0240",
@@ -4720,14 +4719,14 @@
    }
   ],
   "class": "book",
-  "x": 431,
-  "y": -395,
+  "y": -425,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-45/"
-  }
+  },
+  "x": 194
  },
  {
   "id": "f0241",
@@ -4761,14 +4760,14 @@
    }
   ],
   "class": "book",
-  "x": -585,
-  "y": -10,
+  "y": 384,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-58/"
-  }
+  },
+  "x": -234
  },
  {
   "id": "f0242",
@@ -4807,14 +4806,14 @@
    }
   ],
   "class": "book",
-  "x": -71,
-  "y": 581,
+  "y": -283,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-56/"
-  }
+  },
+  "x": 390
  },
  {
   "id": "f0243",
@@ -4848,14 +4847,14 @@
    }
   ],
   "class": "book",
-  "x": -331,
-  "y": -482,
+  "y": 198,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/everything-we-know-about-the-unmade/"
-  }
+  },
+  "x": 445
  },
  {
   "id": "f0244",
@@ -4894,14 +4893,14 @@
    }
   ],
   "class": "book",
-  "x": 568,
-  "y": 142,
+  "y": 414,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46"
-  }
+  },
+  "x": 219
  },
  {
   "id": "f0245",
@@ -4935,14 +4934,14 @@
    }
   ],
   "class": "book",
-  "x": -293,
-  "y": 506,
+  "y": -333,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_65"
-  }
+  },
+  "x": -341
  },
  {
   "id": "f0246",
@@ -4975,14 +4974,14 @@
    }
   ],
   "class": "book",
-  "x": -116,
-  "y": -573,
+  "y": 168,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Special:MobileDiff/166093"
-  }
+  },
+  "x": 139
  },
  {
   "id": "f0247",
@@ -5022,14 +5021,14 @@
    }
   ],
   "class": "book",
-  "x": 583,
-  "y": 47,
+  "y": 390,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.tor.com/2014/11/13/words-of-radiance-reread-chapter-18/"
-  }
+  },
+  "x": 328
  },
  {
   "id": "f0248",
@@ -5069,14 +5068,14 @@
    }
   ],
   "class": "book",
-  "x": -516,
-  "y": -275,
+  "y": 502,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Haunted_Man"
-  }
+  },
+  "x": 73
  },
  {
   "id": "f0249",
@@ -5096,7 +5095,7 @@
   "title": "A mask from far away",
   "hint": "A secretive group keeps a display of curiosities, and one member never shows a face.",
   "nudge": "At the meeting Shallan attends as Veil, study the collection and what the small woman wears.",
-  "answer": "Iyatil wears a mask like those of the masked people of southern Scadrial, the world of the Mistborn books. Someone from that planet is at work on Roshar, inside a secret society that collects rare curiosities. The Ghostbloods' reach crosses worlds.",
+  "answer": "Iyatil wears a mask like those of a masked people in the far south of the Mistborn world. A custom of that world is at work on Roshar, inside a secret society that collects rare curiosities. The Ghostbloods' reach crosses worlds.",
   "revisions": [],
   "sources": [
    {
@@ -5111,14 +5110,14 @@
    }
   ],
   "class": "book",
-  "x": -578,
-  "y": -92,
+  "y": -31,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.17thshard.com/topic/52551-worldhopping-character-from-scadrial-bands-spoilers/"
-  }
+   "url": "https://coppermind.net/wiki/Southern_Scadrian"
+  },
+  "x": 563
  },
  {
   "id": "f0250",
@@ -5153,14 +5152,14 @@
    }
   ],
   "class": "book",
-  "x": 573,
-  "y": -117,
+  "y": -250,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/20343865-words-of-radiance/168867354-kai-chevannes/598ca9a7-253c-42bd-86eb-d4ec81daf95e"
-  }
+  },
+  "x": 484
  },
  {
   "id": "f0251",
@@ -5195,14 +5194,14 @@
    }
   ],
   "class": "book",
-  "x": 274,
-  "y": 517,
+  "y": 497,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/208033371-words-of-radiance/101890379-cj/e6e022e5-d6d6-47e5-9d6a-050b90505b91"
-  }
+  },
+  "x": 231
  },
  {
   "id": "f0252",
@@ -5237,14 +5236,14 @@
    }
   ],
   "class": "theory",
-  "x": 543,
-  "y": -218,
+  "y": -202,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/File:WoR_Ch59.jpg"
-  }
+  },
+  "x": -491
  },
  {
   "id": "f0253",
@@ -5279,15 +5278,15 @@
    }
   ],
   "class": "book",
-  "x": -368,
-  "y": 455,
+  "y": 277,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_81",
    "only": true
-  }
+  },
+  "x": 482
  },
  {
   "id": "f0254",
@@ -5321,14 +5320,14 @@
    }
   ],
   "class": "theory",
-  "x": -576,
-  "y": 100,
+  "y": -253,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_85"
-  }
+  },
+  "x": -408
  },
  {
   "id": "f0255",
@@ -5363,14 +5362,14 @@
    }
   ],
   "class": "book",
-  "x": -15,
-  "y": -585,
+  "y": -366,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Nazrilof"
-  }
+  },
+  "x": 409
  },
  {
   "id": "f0370",
@@ -5404,14 +5403,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2108,
-  "y": 818,
+  "y": -1165,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.hachette.co.uk/extract/2011/11/07/the-alloy-of-law-chapter-one/"
-  }
+  },
+  "x": 149
  },
  {
   "id": "f0371",
@@ -5476,14 +5475,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2512,
-  "y": 389,
+  "y": -1503,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/"
-  }
+  },
+  "x": 405
  },
  {
   "id": "f0372",
@@ -5512,15 +5511,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2493,
-  "y": 978,
+  "y": -1269,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
    "only": true
-  }
+  },
+  "x": -294
  },
  {
   "id": "f0373",
@@ -5554,14 +5553,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2117,
-  "y": 525,
+  "y": -1399,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
-  }
+  },
+  "x": -385
  },
  {
   "id": "f0374",
@@ -5590,15 +5589,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2699,
-  "y": 615,
+  "y": -1367,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-ten",
    "only": true
-  }
+  },
+  "x": 384
  },
  {
   "id": "f0375",
@@ -5632,14 +5631,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2203,
-  "y": 933,
+  "y": -1721,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
-  }
+  },
+  "x": 358
  },
  {
   "id": "f0376",
@@ -5668,14 +5667,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2364,
-  "y": 366,
+  "y": -1268,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
-  }
+  },
+  "x": 320
  },
  {
   "id": "f0377",
@@ -5709,14 +5708,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2619,
-  "y": 897,
+  "y": -1120,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
-  }
+  },
+  "x": 53
  },
  {
   "id": "f0378",
@@ -5750,8 +5749,7 @@
     "names_chapter": false
    }
   ],
-  "x": 2076,
-  "y": 669,
+  "y": -1923,
   "status": "Still alive centuries later",
   "revisions": [
    {
@@ -5790,7 +5788,8 @@
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
-  }
+  },
+  "x": 22
  },
  {
   "id": "f0379",
@@ -5824,8 +5823,7 @@
     "names_chapter": true
    }
   ],
-  "x": 2634,
-  "y": 480,
+  "y": -1604,
   "status": "A threat not yet seen",
   "revisions": [
    {
@@ -5863,7 +5861,8 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Men_of_gold_and_red"
-  }
+  },
+  "x": 420
  },
  {
   "id": "f0380",
@@ -5897,8 +5896,7 @@
     "names_chapter": false
    }
   ],
-  "x": 2336,
-  "y": 990,
+  "y": -1877,
   "status": "A forgotten god, followed again",
   "revisions": [
    {
@@ -5936,7 +5934,8 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Miles_Dagouter"
-  }
+  },
+  "x": 202
  },
  {
   "id": "f0381",
@@ -5971,14 +5970,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2227,
-  "y": 411,
+  "y": -1215,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.hachette.co.uk/extract/2011/11/10/the-alloy-of-law-chapter-four/"
-  }
+  },
+  "x": 489
  },
  {
   "id": "f0382",
@@ -6007,15 +6006,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2692,
-  "y": 772,
+  "y": -1587,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
    "only": true
-  }
+  },
+  "x": -411
  },
  {
   "id": "f0383",
@@ -6049,14 +6048,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2576,
-  "y": 553,
+  "y": -1790,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://brandon-sanderson.fandom.com/wiki/Allomancer_Jak_and_the_Pits_of_Eltania_(2014)"
-  }
+  },
+  "x": -324
  },
  {
   "id": "f0384",
@@ -6090,14 +6089,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2337,
-  "y": 898,
+  "y": -1142,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Wax's_earring"
-  }
+  },
+  "x": -172
  },
  {
   "id": "f0385",
@@ -6131,14 +6130,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2169,
-  "y": 641,
+  "y": -1908,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
-  }
+  },
+  "x": -206
  },
  {
   "id": "f0386",
@@ -6168,14 +6167,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2291,
-  "y": 479,
+  "y": -1145,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self"
-  }
+  },
+  "x": -402
  },
  {
   "id": "f0387",
@@ -6209,14 +6208,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2180,
-  "y": 759,
+  "y": -1093,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
-  }
+  },
+  "x": -90
  },
  {
   "id": "f0388",
@@ -6250,14 +6249,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2497,
-  "y": 481,
+  "y": -1317,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
-  }
+  },
+  "x": -414
  },
  {
   "id": "f0389",
@@ -6291,15 +6290,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2443,
-  "y": 899,
+  "y": -1135,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
    "only": true
-  }
+  },
+  "x": 248
  },
  {
   "id": "f0390",
@@ -6333,14 +6332,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2243,
-  "y": 850,
+  "y": -1815,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/"
-  }
+  },
+  "x": 328
  },
  {
   "id": "f0391",
@@ -6375,8 +6374,7 @@
     "names_chapter": false
    }
   ],
-  "x": 2615,
-  "y": 658,
+  "y": -2055,
   "status": "A metal nobody can name",
   "revisions": [
    {
@@ -6416,7 +6414,8 @@
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
-  }
+  },
+  "x": -72
  },
  {
   "id": "f0392",
@@ -6450,14 +6449,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2214,
-  "y": 541,
+  "y": -1963,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
-  }
+  },
+  "x": -70
  },
  {
   "id": "f0393",
@@ -6491,14 +6490,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2397,
-  "y": 455,
+  "y": -1955,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/"
-  }
+  },
+  "x": 120
  },
  {
   "id": "f0330",
@@ -6527,14 +6526,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2586,
-  "y": 793,
+  "y": -1227,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=4"
-  }
+  },
+  "x": 220
  },
  {
   "id": "f0331",
@@ -6598,14 +6597,14 @@
    }
   ],
   "status": "Seen only in passing",
-  "x": 2259,
-  "y": 707,
+  "y": -1554,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
-  }
+  },
+  "x": 319
  },
  {
   "id": "f0332",
@@ -6633,14 +6632,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2529,
-  "y": 857,
+  "y": -1457,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2"
-  }
+  },
+  "x": 314
  },
  {
   "id": "f0333",
@@ -6668,14 +6667,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2474,
-  "y": 574,
+  "y": -1831,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-five/"
-  }
+  },
+  "x": -19
  },
  {
   "id": "f0334",
@@ -6703,14 +6702,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2399,
-  "y": 815,
+  "y": -1209,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages"
-  }
+  },
+  "x": 26
  },
  {
   "id": "f0335",
@@ -6743,14 +6742,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2706,
-  "y": 694,
+  "y": -1353,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2"
-  }
+  },
+  "x": 282
  },
  {
   "id": "f0336",
@@ -6778,14 +6777,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2297,
-  "y": 583,
+  "y": -1357,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
-  }
+  },
+  "x": -273
  },
  {
   "id": "f0337",
@@ -6813,14 +6812,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2526,
-  "y": 691,
+  "y": -1453,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
-  }
+  },
+  "x": -301
  },
  {
   "id": "f0338",
@@ -6853,14 +6852,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2303,
-  "y": 782,
+  "y": -1620,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
-  }
+  },
+  "x": -316
  },
  {
   "id": "f0339",
@@ -6893,14 +6892,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2706,
-  "y": 935,
+  "y": -1185,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
-  }
+  },
+  "x": -82
  },
  {
   "id": "f0340",
@@ -6933,14 +6932,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2488,
-  "y": 774,
+  "y": -1790,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=4"
-  }
+  },
+  "x": 232
  },
  {
   "id": "f0341",
@@ -6973,14 +6972,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2581,
-  "y": 1038,
+  "y": -1792,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Ruin"
-  }
+  },
+  "x": -198
  },
  {
   "id": "f0342",
@@ -7013,14 +7012,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2012,
-  "y": 538,
+  "y": -1640,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.coppermind.net/wiki/Scadrial?oldid=7447"
-  }
+  },
+  "x": 321
  },
  {
   "id": "f0343",
@@ -7053,14 +7052,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2769,
-  "y": 535,
+  "y": -1707,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History"
-  }
+  },
+  "x": -314
  },
  {
   "id": "f0344",
@@ -7095,14 +7094,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2204,
-  "y": 1039,
+  "y": -1631,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://brandon-sanderson.fandom.com/wiki/Mistborn:_Secret_History_(2016)"
-  }
+  },
+  "x": 536
  },
  {
   "id": "f0345",
@@ -7137,14 +7136,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2293,
-  "y": 287,
+  "y": -1859,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History"
-  }
+  },
+  "x": -404
  },
  {
   "id": "f0346",
@@ -7152,7 +7151,8 @@
    "w14": "end",
    "w22": "end",
    "w15": "end",
-   "w16": "end"
+   "w16": "end",
+   "w35": "end"
   },
   "at": {
    "work": "w22",
@@ -7179,14 +7179,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1990,
-  "y": 736,
+  "y": -1999,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Nazrilof"
-  }
+   "url": "https://coppermind.net/wiki/Threnody"
+  },
+  "x": 210
  },
  {
   "id": "f0347",
@@ -7249,14 +7249,14 @@
     }
    }
   ],
-  "x": 2654,
-  "y": 372,
+  "y": -1391,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History"
-  }
+  },
+  "x": -520
  },
  {
   "id": "f0348",
@@ -7291,15 +7291,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2398,
-  "y": 1085,
+  "y": -1892,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
    "only": true
-  }
+  },
+  "x": 383
  },
  {
   "id": "f0349",
@@ -7334,14 +7334,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2118,
-  "y": 381,
+  "y": -1473,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/"
-  }
+  },
+  "x": 559
  },
  {
   "id": "f0350",
@@ -7376,15 +7376,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2061,
-  "y": 915,
+  "y": -1103,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
    "only": true
-  }
+  },
+  "x": 347
  },
  {
   "id": "f0351",
@@ -7418,15 +7418,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2792,
-  "y": 736,
+  "y": -1872,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
    "only": true
-  }
+  },
+  "x": -107
  },
  {
   "id": "f0352",
@@ -7460,14 +7460,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2489,
-  "y": 287,
+  "y": -1867,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb"
-  }
+  },
+  "x": 97
  },
  {
   "id": "f0353",
@@ -7501,14 +7501,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1990,
-  "y": 626,
+  "y": -1504,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-seventy-one/"
-  }
+  },
+  "x": -381
  },
  {
   "id": "f0410",
@@ -7543,14 +7543,14 @@
    }
   ],
   "status": "Distracted by something coming",
-  "x": 2753,
-  "y": 862,
+  "y": -1184,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/"
-  }
+  },
+  "x": -307
  },
  {
   "id": "f0411",
@@ -7620,14 +7620,14 @@
     }
    }
   ],
-  "x": 2795,
-  "y": 646,
+  "y": -1422,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/forums/topic/112679-hoid-in-the-bands-of-mourning/"
-  }
+  },
+  "x": 466
  },
  {
   "id": "f0412",
@@ -7694,14 +7694,14 @@
     }
    }
   ],
-  "x": 1967,
-  "y": 425,
+  "y": -1468,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/Khriss"
-  }
+  },
+  "x": -474
  },
  {
   "id": "f0413",
@@ -7740,15 +7740,15 @@
     "names_chapter": false
    }
   ],
-  "x": 940,
-  "y": -2172,
+  "y": -1202,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
    "only": true
-  }
+  },
+  "x": 1343
  },
  {
   "id": "f0414",
@@ -7782,15 +7782,15 @@
     "names_chapter": false
    }
   ],
-  "x": 1518,
-  "y": -2057,
+  "y": -1426,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
    "only": true
-  }
+  },
+  "x": 1214
  },
  {
   "id": "f0415",
@@ -7829,15 +7829,15 @@
     "names_chapter": false
    }
   ],
-  "x": 1009,
-  "y": -1760,
+  "y": -1220,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
    "only": true
-  }
+  },
+  "x": 1205
  },
  {
   "id": "f0416",
@@ -7871,15 +7871,15 @@
     "names_chapter": false
    }
   ],
-  "x": 1193,
-  "y": -2320,
+  "y": -1434,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
    "only": true
-  }
+  },
+  "x": 1352
  },
  {
   "id": "f0417",
@@ -7945,14 +7945,14 @@
     }
    }
   ],
-  "x": 1426,
-  "y": -1778,
+  "y": -1345,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/mistborn-era-2-everything-you-need-to-know-before-reading-the-last-metal/"
-  }
+  },
+  "x": 1157
  },
  {
   "id": "f0418",
@@ -7986,15 +7986,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2120,
-  "y": 981,
+  "y": -1747,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
    "only": true
-  }
+  },
+  "x": -414
  },
  {
   "id": "f0419",
@@ -8033,14 +8033,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2009,
-  "y": 814,
+  "y": -1286,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/forums/topic/52616-bands-spoilers-the-red-haze/"
-  }
+  },
+  "x": 422
  },
  {
   "id": "f0420",
@@ -8074,15 +8074,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2144,
-  "y": 251,
+  "y": -1186,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
    "only": true
-  }
+  },
+  "x": 356
  },
  {
   "id": "f0421",
@@ -8121,14 +8121,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1054,
-  "y": -2281,
+  "y": -1269,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning"
-  }
+  },
+  "x": 1414
  },
  {
   "id": "f0422",
@@ -8167,15 +8167,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2201,
-  "y": 322,
+  "y": -1066,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
    "only": true
-  }
+  },
+  "x": 138
  },
  {
   "id": "f0430",
@@ -8209,15 +8209,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2400,
-  "y": 185,
+  "y": -1688,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
    "only": true
-  }
+  },
+  "x": 456
  },
  {
   "id": "f0431",
@@ -8251,15 +8251,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2712,
-  "y": 1056,
+  "y": -1543,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
    "only": true
-  }
+  },
+  "x": 500
  },
  {
   "id": "f0432",
@@ -8293,14 +8293,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2300,
-  "y": 1075,
+  "y": -1875,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapters-twelve-and-thirteen/"
-  }
+  },
+  "x": -301
  },
  {
   "id": "f0433",
@@ -8366,14 +8366,14 @@
     }
    }
   ],
-  "x": 2729,
-  "y": 457,
+  "y": -1786,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Harmonium"
-  }
+  },
+  "x": 429
  },
  {
   "id": "f0434",
@@ -8412,14 +8412,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2263,
-  "y": 1158,
+  "y": -1234,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
-  }
+  },
+  "x": -388
  },
  {
   "id": "f0435",
@@ -8453,15 +8453,15 @@
     "names_chapter": true
    }
   ],
-  "x": 1905,
-  "y": 585,
+  "y": -1923,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
    "only": true
-  }
+  },
+  "x": 286
  },
  {
   "id": "f0436",
@@ -8495,15 +8495,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2616,
-  "y": 239,
+  "y": -1658,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
    "only": true
-  }
+  },
+  "x": -467
  },
  {
   "id": "f0437",
@@ -8538,15 +8538,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2514,
-  "y": 1159,
+  "y": -1008,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
    "only": true
-  }
+  },
+  "x": -71
  },
  {
   "id": "f0438",
@@ -8581,15 +8581,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2826,
-  "y": 444,
+  "y": -1461,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
    "only": true
-  }
+  },
+  "x": -582
  },
  {
   "id": "f0439",
@@ -8623,14 +8623,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2072,
-  "y": 1059,
+  "y": -1038,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/forums/topic/112842-lost-metal-full-book-reactions-cosmere-edition/"
-  }
+  },
+  "x": 27
  },
  {
   "id": "f0440",
@@ -8664,14 +8664,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2870,
-  "y": 805,
+  "y": -2014,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
-  }
+  },
+  "x": 25
  },
  {
   "id": "f0441",
@@ -8706,14 +8706,14 @@
     "names_chapter": true
    }
   ],
-  "x": 1950,
-  "y": 904,
+  "y": -1969,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Wan_ShaiLu"
-  }
+  },
+  "x": -287
  },
  {
   "id": "f0442",
@@ -8749,14 +8749,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2867,
-  "y": 545,
+  "y": -2049,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Wan_ShaiLu"
-  }
+  },
+  "x": 120
  },
  {
   "id": "f0443",
@@ -8790,14 +8790,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2726,
-  "y": 316,
+  "y": -1103,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
-  }
+  },
+  "x": -273
  },
  {
   "id": "f0444",
@@ -8831,14 +8831,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2018,
-  "y": 355,
+  "y": -1030,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
-  }
+  },
+  "x": -168
  },
  {
   "id": "f0445",
@@ -8872,15 +8872,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2390,
-  "y": 275,
+  "y": -1559,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
    "only": true
-  }
+  },
+  "x": -511
  },
  {
   "id": "f0300",
@@ -8907,14 +8907,14 @@
     "names_chapter": true
    }
   ],
-  "x": 1896,
-  "y": 684,
+  "y": -1603,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Scadrial"
-  }
+  },
+  "x": 109
  },
  {
   "id": "f0301",
@@ -8941,14 +8941,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2524,
-  "y": 203,
+  "y": -1590,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
-  }
+  },
+  "x": -107
  },
  {
   "id": "f0302",
@@ -9010,14 +9010,14 @@
     }
    }
   ],
-  "x": 2607,
-  "y": 1125,
+  "y": -1473,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Mistborn:_The_Final_Empire"
-  }
+  },
+  "x": 132
  },
  {
   "id": "f0303",
@@ -9044,14 +9044,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2161,
-  "y": 1119,
+  "y": -1648,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Atium"
-  }
+  },
+  "x": 18
  },
  {
   "id": "f0304",
@@ -9078,14 +9078,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2272,
-  "y": 199,
+  "y": -1392,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Mist"
-  }
+  },
+  "x": 21
  },
  {
   "id": "f0305",
@@ -9118,14 +9118,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2415,
-  "y": 1174,
+  "y": -1302,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
-  }
+  },
+  "x": 38
  },
  {
   "id": "f0306",
@@ -9152,14 +9152,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2885,
-  "y": 707,
+  "y": -1447,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Mist"
-  }
+  },
+  "x": -105
  },
  {
   "id": "f0307",
@@ -9186,14 +9186,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2003,
-  "y": 987,
+  "y": -1509,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
-  }
+  },
+  "x": -177
  },
  {
   "id": "f0308",
@@ -9225,14 +9225,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2727,
-  "y": 201,
+  "y": -1363,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
-  }
+  },
+  "x": -99
  },
  {
   "id": "f0309",
@@ -9259,14 +9259,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2778,
-  "y": 989,
+  "y": -1678,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn"
-  }
+  },
+  "x": -96
  },
  {
   "id": "f0310",
@@ -9298,14 +9298,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2827,
-  "y": 914,
+  "y": -1385,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
-  }
+  },
+  "x": 122
  },
  {
   "id": "f0311",
@@ -9332,14 +9332,14 @@
     "names_chapter": true
    }
   ],
-  "x": 1909,
-  "y": 794,
+  "y": -1532,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Mistborn:_The_Final_Empire"
-  }
+  },
+  "x": 213
  },
  {
   "id": "f0312",
@@ -9371,14 +9371,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2578,
-  "y": 321,
+  "y": -1686,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/OreSeur"
-  }
+  },
+  "x": 118
  },
  {
   "id": "f0313",
@@ -9407,14 +9407,14 @@
    }
   ],
   "status": "Unexplained",
-  "x": 2205,
-  "y": 1235,
+  "y": -1618,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Well_of_Ascension"
-  }
+  },
+  "x": 213
  },
  {
   "id": "f0314",
@@ -9443,14 +9443,14 @@
    }
   ],
   "status": "Cause unknown",
-  "x": 2163,
-  "y": 141,
+  "y": -1425,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  }
+  },
+  "x": -203
  },
  {
   "id": "f0315",
@@ -9478,14 +9478,14 @@
     "names_chapter": true
    }
   ],
-  "x": 1831,
-  "y": 851,
+  "y": -1740,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Well_of_Ascension"
-  }
+  },
+  "x": 8
  },
  {
   "id": "f0316",
@@ -9513,14 +9513,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2502,
-  "y": 1254,
+  "y": -1422,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  }
+  },
+  "x": 213
  },
  {
   "id": "f0317",
@@ -9548,15 +9548,15 @@
     "names_chapter": true
    }
   ],
-  "x": 1927,
-  "y": 323,
+  "y": -1605,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
    "only": true
-  }
+  },
+  "x": -207
  },
  {
   "id": "f0318",
@@ -9584,14 +9584,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2925,
-  "y": 442,
+  "y": -1279,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Well_of_Ascension"
-  }
+  },
+  "x": -79
  },
  {
   "id": "f0319",
@@ -9619,14 +9619,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2900,
-  "y": 968,
+  "y": -1706,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  }
+  },
+  "x": -193
  },
  {
   "id": "f0320",
@@ -9655,14 +9655,14 @@
    }
   ],
   "status": "Zane calls it God",
-  "x": 2976,
-  "y": 670,
+  "y": -1319,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Zane_Venture"
-  }
+  },
+  "x": 189
  },
  {
   "id": "f0321",
@@ -9695,14 +9695,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1960,
-  "y": 1075,
+  "y": -1770,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  }
+  },
+  "x": -89
  },
  {
   "id": "f0322",
@@ -9719,7 +9719,7 @@
   "subject": "e0316",
   "kind": "open",
   "title": "Something shouts that it is free",
-  "hint": "Doing the selfless thing draws a very unwelcome thank-you.",
+  "hint": "Doing the selfless thing draws a very unwelcome reaction.",
   "nudge": "At the Well, listen to what is said just after the power is let go.",
   "answer": "When Vin releases the power, something held there escapes, crying that it is free. The Well was tied to a prison, and the old prophecies led people to open it. There are beings here far larger than any ruler.",
   "class": "book",
@@ -9736,14 +9736,14 @@
    }
   ],
   "status": "Freed, and unnamed",
-  "x": 2452,
-  "y": 98,
+  "y": -1537,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  }
+   "url": "https://booksofbrilliance.com/2026/11/24/the-well-of-ascension-recap/"
+  },
+  "x": -272
  },
  {
   "id": "f0323",
@@ -9807,14 +9807,14 @@
     }
    }
   ],
-  "x": 2731,
-  "y": 1156,
+  "y": -1307,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  }
+  },
+  "x": -180
  },
  {
   "id": "f0324",
@@ -9847,14 +9847,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2968,
-  "y": 584,
+  "y": -1252,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  }
+  },
+  "x": 120
  },
  {
   "id": "f0325",
@@ -9887,14 +9887,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1823,
-  "y": 538,
+  "y": -1782,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Conventical_of_Seran"
-  }
+  },
+  "x": 101
  },
  {
   "id": "f0326",
@@ -9922,14 +9922,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2804,
-  "y": 1095,
+  "y": -1705,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Mistborn"
-  }
+  },
+  "x": 238
  },
  {
   "id": "f0450",
@@ -9966,14 +9966,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1012,
-  "y": 2155,
+  "y": -79,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
-  }
+  },
+  "x": -1376
  },
  {
   "id": "f0451",
@@ -10011,14 +10011,14 @@
     "names_chapter": true
    }
   ],
-  "x": 1175,
-  "y": 2078,
+  "y": -12,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/everything-we-know-about-worldhoppers-on-roshar/"
-  }
+  },
+  "x": -1441
  },
  {
   "id": "f0452",
@@ -10085,14 +10085,14 @@
     }
    }
   ],
-  "x": 840,
-  "y": 2341,
+  "y": -127,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
-  }
+  },
+  "x": -1247
  },
  {
   "id": "f0453",
@@ -10124,14 +10124,14 @@
     "names_chapter": false
    }
   ],
-  "x": 848,
-  "y": 2088,
+  "y": 129,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://jayangeline.com/elantris-reod-magic-loss/"
-  }
+  },
+  "x": -1266
  },
  {
   "id": "f0454",
@@ -10163,14 +10163,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1009,
-  "y": 2283,
+  "y": -40,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
-  }
+  },
+  "x": -1142
  },
  {
   "id": "f0455",
@@ -10239,14 +10239,14 @@
     }
    }
   ],
-  "x": 760,
-  "y": 2244,
+  "y": 63,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
-  }
+  },
+  "x": -1388
  },
  {
   "id": "f0456",
@@ -10278,14 +10278,14 @@
     "names_chapter": false
    }
   ],
-  "x": 947,
-  "y": 2093,
+  "y": 89,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://jayangeline.com/elantris-reod-magic-loss/"
-  }
+  },
+  "x": -1173
  },
  {
   "id": "f0457",
@@ -10323,14 +10323,14 @@
     "names_chapter": true
    }
   ],
-  "x": 747,
-  "y": 2495,
+  "y": 147,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
-  }
+  },
+  "x": -1389
  },
  {
   "id": "f0458",
@@ -10362,15 +10362,15 @@
     "names_chapter": true
    }
   ],
-  "x": 776,
-  "y": 2146,
+  "y": -166,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
    "only": true
-  }
+  },
+  "x": -1357
  },
  {
   "id": "f0459",
@@ -10407,14 +10407,14 @@
     "names_chapter": false
    }
   ],
-  "x": 781,
-  "y": 2412,
+  "y": -124,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/ChayShan"
-  }
+  },
+  "x": -1141
  },
  {
   "id": "f0460",
@@ -10447,14 +10447,14 @@
     "names_chapter": false
    }
   ],
-  "x": 1206,
-  "y": 2238,
+  "y": 45,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
-  }
+  },
+  "x": -1081
  },
  {
   "id": "f0461",
@@ -10492,14 +10492,14 @@
     "names_chapter": false
    }
   ],
-  "x": 642,
-  "y": 2408,
+  "y": 179,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Hoid"
-  }
+  },
+  "x": -1183
  },
  {
   "id": "f0462",
@@ -10537,14 +10537,14 @@
     "names_chapter": true
    }
   ],
-  "x": 952,
-  "y": 1907,
+  "y": 72,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/forums/topic/56841-au-spoilers-dissection-of-the-new-conetent/"
-  }
+  },
+  "x": -1488
  },
  {
   "id": "f0463",
@@ -10577,15 +10577,15 @@
     "names_chapter": false
    }
   ],
-  "x": 1052,
-  "y": 2487,
+  "y": -117,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
    "only": true
-  }
+  },
+  "x": -1466
  },
  {
   "id": "f0464",
@@ -10618,15 +10618,15 @@
     "names_chapter": true
    }
   ],
-  "x": 592,
-  "y": 2119,
+  "y": -219,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
    "only": true
-  }
+  },
+  "x": -1248
  },
  {
   "id": "f0465",
@@ -10653,14 +10653,14 @@
     "names_chapter": true
    }
   ],
-  "x": -2564,
-  "y": -1196,
+  "y": -1484,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://summarybook.net/the-emperors-soul-by-brandon-sanderson/"
-  }
+  },
+  "x": -1307
  },
  {
   "id": "f0466",
@@ -10687,14 +10687,14 @@
     "names_chapter": true
    }
   ],
-  "x": -2811,
-  "y": -1144,
+  "y": -1246,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
-  }
+  },
+  "x": -1208
  },
  {
   "id": "f0467",
@@ -10757,14 +10757,14 @@
     }
    }
   ],
-  "x": -2660,
-  "y": -1347,
+  "y": -1449,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Ralkalest"
-  }
+  },
+  "x": -1173
  },
  {
   "id": "f0468",
@@ -10802,15 +10802,15 @@
     "names_chapter": false
    }
   ],
-  "x": -2389,
-  "y": -1152,
+  "y": -1398,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
    "only": true
-  }
+  },
+  "x": -1399
  },
  {
   "id": "f0469",
@@ -10873,14 +10873,14 @@
     }
    }
   ],
-  "x": -2641,
-  "y": -1094,
+  "y": -1320,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
-  }
+  },
+  "x": -1142
  },
  {
   "id": "f0470",
@@ -10913,15 +10913,15 @@
     "names_chapter": false
    }
   ],
-  "x": -2439,
-  "y": -1036,
+  "y": -1225,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Emperor%27s_Soul",
    "only": true
-  }
+  },
+  "x": -1308
  },
  {
   "id": "f0472",
@@ -10953,14 +10953,14 @@
     "names_chapter": false
    }
   ],
-  "x": -2789,
-  "y": -1316,
+  "y": -1290,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.tor.com/2016/10/24/the-emperors-soul-brandon-sanderson-excerpt/"
-  }
+  },
+  "x": -1383
  },
  {
   "id": "f0471",
@@ -10993,14 +10993,14 @@
     "names_chapter": true
    }
   ],
-  "x": -3010,
-  "y": -1181,
+  "y": -1528,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
-  }
+  },
+  "x": -1220
  },
  {
   "id": "f0540",
@@ -11037,14 +11037,14 @@
     "names_chapter": false
    }
   ],
-  "x": 3035,
-  "y": -548,
+  "y": -839,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/tress-chapter-one"
-  }
+  },
+  "x": -1321
  },
  {
   "id": "f0541",
@@ -11076,14 +11076,14 @@
     "names_chapter": false
    }
   ],
-  "x": 3276,
-  "y": -625,
+  "y": -613,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/tress-chapter-four"
-  }
+  },
+  "x": -1196
  },
  {
   "id": "f0542",
@@ -11145,14 +11145,14 @@
     }
    }
   ],
-  "x": 3147,
-  "y": -408,
+  "y": -818,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
-  }
+  },
+  "x": -1183
  },
  {
   "id": "f0543",
@@ -11184,15 +11184,15 @@
     "names_chapter": false
    }
   ],
-  "x": 3100,
-  "y": -656,
+  "y": -607,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
    "only": true
-  }
+  },
+  "x": -1334
  },
  {
   "id": "f0544",
@@ -11219,15 +11219,15 @@
     "names_chapter": true
    }
   ],
-  "x": 3299,
-  "y": -501,
+  "y": -693,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
    "only": true
-  }
+  },
+  "x": -1138
  },
  {
   "id": "f0545",
@@ -11254,14 +11254,14 @@
     "names_chapter": true
    }
   ],
-  "x": 3062,
-  "y": -460,
+  "y": -765,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Aether_spores"
-  }
+  },
+  "x": -1396
  },
  {
   "id": "f0546",
@@ -11290,14 +11290,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2859,
-  "y": -590,
+  "y": -717,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
-  }
+  },
+  "x": -1489
  },
  {
   "id": "f0547",
@@ -11332,14 +11332,14 @@
     "names_chapter": false
    }
   ],
-  "x": 3436,
-  "y": -710,
+  "y": -623,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
-  }
+  },
+  "x": -1076
  },
  {
   "id": "f0548",
@@ -11366,15 +11366,15 @@
     "names_chapter": true
    }
   ],
-  "x": 3108,
-  "y": -325,
+  "y": -659,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
    "only": true
-  }
+  },
+  "x": -1415
  },
  {
   "id": "f0549",
@@ -11406,14 +11406,14 @@
     "names_chapter": false
    }
   ],
-  "x": 3073,
-  "y": -744,
+  "y": -536,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea"
-  }
+  },
+  "x": -1243
  },
  {
   "id": "f0550",
@@ -11444,14 +11444,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2909,
-  "y": -717,
+  "y": -864,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Hoid/Quotes"
-  }
+  },
+  "x": -1096
  },
  {
   "id": "f0551",
@@ -11479,14 +11479,14 @@
     "names_chapter": true
    }
   ],
-  "x": 3482,
-  "y": -582,
+  "y": -899,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Sorceress's_island"
-  }
+  },
+  "x": -1219
  },
  {
   "id": "f0552",
@@ -11514,15 +11514,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2963,
-  "y": -303,
+  "y": -882,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
    "only": true
-  }
+  },
+  "x": -1407
  },
  {
   "id": "f0553",
@@ -11555,14 +11555,14 @@
     "names_chapter": false
    }
   ],
-  "x": 3167,
-  "y": -856,
+  "y": -570,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
-  }
+  },
+  "x": -1439
  },
  {
   "id": "f0554",
@@ -11594,14 +11594,14 @@
     "names_chapter": false
    }
   ],
-  "x": 3246,
-  "y": -429,
+  "y": -766,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
-  }
+  },
+  "x": -1081
  },
  {
   "id": "f0560",
@@ -11628,14 +11628,14 @@
     "names_chapter": true
    }
   ],
-  "x": -503,
-  "y": -2811,
+  "y": 2509,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-three"
-  }
+  },
+  "x": 1016
  },
  {
   "id": "f0561",
@@ -11667,14 +11667,14 @@
     "names_chapter": false
    }
   ],
-  "x": -1993,
-  "y": 2019,
+  "y": 764,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four"
-  }
+  },
+  "x": 1392
  },
  {
   "id": "f0562",
@@ -11725,14 +11725,14 @@
     }
    }
   ],
-  "x": -1815,
-  "y": 2198,
+  "y": 617,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-six"
-  }
+  },
+  "x": 1173
  },
  {
   "id": "f0563",
@@ -11759,14 +11759,14 @@
     "names_chapter": true
    }
   ],
-  "x": -2067,
-  "y": 2181,
+  "y": 805,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/Yumi_and_the_Nightmare_Painter"
-  }
+  },
+  "x": 1260
  },
  {
   "id": "f0564",
@@ -11795,14 +11795,14 @@
     "names_chapter": true
    }
   ],
-  "x": -2051,
-  "y": 1848,
+  "y": 658,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Design"
-  }
+  },
+  "x": 1084
  },
  {
   "id": "f0565",
@@ -11829,15 +11829,15 @@
     "names_chapter": true
    }
   ],
-  "x": -1865,
-  "y": 2028,
+  "y": 713,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
    "only": true
-  }
+  },
+  "x": 1160
  },
  {
   "id": "f0566",
@@ -11865,14 +11865,14 @@
     "names_chapter": true
    }
   ],
-  "x": -1661,
-  "y": 2292,
+  "y": 850,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Aura_fabrial"
-  }
+  },
+  "x": 1369
  },
  {
   "id": "f0567",
@@ -11899,14 +11899,14 @@
     "names_chapter": true
    }
   ],
-  "x": -1919,
-  "y": 2276,
+  "y": 553,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Aura_fabrial"
-  }
+  },
+  "x": 1312
  },
  {
   "id": "f0568",
@@ -11935,14 +11935,14 @@
     "names_chapter": true
    }
   ],
-  "x": -2246,
-  "y": 2207,
+  "y": 521,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Masaka"
-  }
+  },
+  "x": 1432
  },
  {
   "id": "f0569",
@@ -11969,14 +11969,14 @@
     "names_chapter": true
    }
   ],
-  "x": -331,
-  "y": -2618,
+  "y": 2318,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.supersummary.com/yumi-and-the-nightmare-painter/part-3-chapters-25-30-summary/"
-  }
+  },
+  "x": 1174
  },
  {
   "id": "f0570",
@@ -12003,15 +12003,15 @@
     "names_chapter": true
    }
   ],
-  "x": -1806,
-  "y": 2115,
+  "y": 604,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
    "only": true
-  }
+  },
+  "x": 1399
  },
  {
   "id": "f0571",
@@ -12039,15 +12039,15 @@
     "names_chapter": true
    }
   ],
-  "x": -1900,
-  "y": 1829,
+  "y": 818,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
    "only": true
-  }
+  },
+  "x": 1159
  },
  {
   "id": "f0572",
@@ -12074,15 +12074,15 @@
     "names_chapter": true
    }
   ],
-  "x": -2064,
-  "y": 2094,
+  "y": 696,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
    "only": true
-  }
+  },
+  "x": 1460
  },
  {
   "id": "f0573",
@@ -12109,14 +12109,14 @@
     "names_chapter": true
    }
   ],
-  "x": -2014,
-  "y": 2253,
+  "y": 520,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Space_bus"
-  }
+  },
+  "x": 1217
  },
  {
   "id": "f0580",
@@ -12143,15 +12143,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2789,
-  "y": -2201,
+  "y": 96,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
    "only": true
-  }
+  },
+  "x": 1200
  },
  {
   "id": "f0581",
@@ -12183,14 +12183,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2719,
-  "y": -1958,
+  "y": -111,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://booksthatslay.com/the-sunlit-man-summary-characters-and-themes/"
-  }
+  },
+  "x": 1359
  },
  {
   "id": "f0582",
@@ -12217,14 +12217,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2611,
-  "y": -2187,
+  "y": -31,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  }
+  },
+  "x": 1159
  },
  {
   "id": "f0583",
@@ -12256,14 +12256,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2843,
-  "y": -2087,
+  "y": 105,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1"
-  }
+  },
+  "x": 1367
  },
  {
   "id": "f0594",
@@ -12295,14 +12295,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2574,
-  "y": -2074,
+  "y": -107,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Nomad"
-  }
+  },
+  "x": 1464
  },
  {
   "id": "f0584",
@@ -12334,14 +12334,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2624,
-  "y": -1988,
+  "y": -125,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1"
-  }
+  },
+  "x": 1257
  },
  {
   "id": "f0585",
@@ -12369,15 +12369,15 @@
     "names_chapter": true
    }
   ],
-  "x": 2919,
-  "y": -2327,
+  "y": -199,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
    "only": true
-  }
+  },
+  "x": 1354
  },
  {
   "id": "f0586",
@@ -12410,14 +12410,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2705,
-  "y": -1778,
+  "y": 196,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  }
+  },
+  "x": 1395
  },
  {
   "id": "f0587",
@@ -12449,14 +12449,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2864,
-  "y": -2255,
+  "y": -25,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1"
-  }
+  },
+  "x": 1423
  },
  {
   "id": "f0588",
@@ -12483,14 +12483,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2698,
-  "y": -1868,
+  "y": 151,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Cinder_King"
-  }
+  },
+  "x": 1283
  },
  {
   "id": "f0589",
@@ -12517,14 +12517,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2566,
-  "y": -2268,
+  "y": 55,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  }
+  },
+  "x": 1464
  },
  {
   "id": "f0590",
@@ -12552,14 +12552,14 @@
     "names_chapter": true
    }
   ],
-  "x": 3000,
-  "y": -2211,
+  "y": 184,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  }
+  },
+  "x": 1187
  },
  {
   "id": "f0591",
@@ -12592,14 +12592,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2567,
-  "y": -1811,
+  "y": -6,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/122062408-devin"
-  }
+  },
+  "x": 1059
  },
  {
   "id": "f0592",
@@ -12627,14 +12627,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2627,
-  "y": -2397,
+  "y": -210,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Scadrian_research_facility"
-  }
+  },
+  "x": 1221
  },
  {
   "id": "f0593",
@@ -12661,14 +12661,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2810,
-  "y": -2004,
+  "y": 72,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  }
+  },
+  "x": 1097
  },
  {
   "id": "f0595",
@@ -12695,14 +12695,14 @@
     "names_chapter": true
    }
   ],
-  "x": 2923,
-  "y": -2159,
+  "y": -121,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  }
+  },
+  "x": 1142
  },
  {
   "id": "f0600",
@@ -12734,14 +12734,14 @@
     "names_chapter": false
    }
   ],
-  "x": -2509,
-  "y": -2522,
+  "y": 1792,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha"
-  }
+  },
+  "x": 1062
  },
  {
   "id": "f0609",
@@ -12773,14 +12773,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2836,
-  "y": 1701,
+  "y": 689,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Cakoban"
-  }
+  },
+  "x": -1401
  },
  {
   "id": "f0607",
@@ -12812,14 +12812,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2764,
-  "y": 1940,
+  "y": 816,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Vathi"
-  }
+  },
+  "x": -1360
  },
  {
   "id": "f0610",
@@ -12851,14 +12851,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2696,
-  "y": 1683,
+  "y": 602,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Dakwara"
-  }
+  },
+  "x": -1216
  },
  {
   "id": "f0611",
@@ -12890,14 +12890,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2874,
-  "y": 1862,
+  "y": 609,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Patji's_Eye"
-  }
+  },
+  "x": -1338
  },
  {
   "id": "f0612",
@@ -12929,14 +12929,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2622,
-  "y": 1845,
+  "y": 816,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Patji's_Eye"
-  }
+  },
+  "x": -1180
  },
  {
   "id": "f0605",
@@ -12968,14 +12968,14 @@
     "names_chapter": false
    }
   ],
-  "x": -107,
-  "y": 2937,
+  "y": 1701,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson"
-  }
+  },
+  "x": -110
  },
  {
   "id": "f0606",
@@ -13002,15 +13002,15 @@
     "names_chapter": false
    }
   ],
-  "x": -169,
-  "y": 3182,
+  "y": 1886,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
    "only": true
-  }
+  },
+  "x": -16
  },
  {
   "id": "f0613",
@@ -13042,15 +13042,15 @@
     "names_chapter": false
    }
   ],
-  "x": 2628,
-  "y": 1751,
+  "y": 680,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
    "only": true
-  }
+  },
+  "x": -1142
  },
  {
   "id": "f0602",
@@ -13082,14 +13082,14 @@
     "names_chapter": false
    }
   ],
-  "x": -292,
-  "y": 2967,
+  "y": 1710,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Nazrilof"
-  }
+  },
+  "x": 134
  },
  {
   "id": "f0603",
@@ -13121,14 +13121,14 @@
     "names_chapter": false
    }
   ],
-  "x": -49,
-  "y": 3037,
+  "y": 1833,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Chrysalis"
-  }
+  },
+  "x": -101
  },
  {
   "id": "f0604",
@@ -13160,14 +13160,14 @@
     "names_chapter": false
    }
   ],
-  "x": -278,
-  "y": 3145,
+  "y": 1841,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson"
-  }
+  },
+  "x": 115
  },
  {
   "id": "f0614",
@@ -13194,14 +13194,14 @@
     "names_chapter": false
    }
   ],
-  "x": -213,
-  "y": 2916,
+  "y": 1633,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Illistandrista"
-  }
+  },
+  "x": 33
  },
  {
   "id": "f0617",
@@ -13233,14 +13233,14 @@
     "names_chapter": false
    }
   ],
-  "x": 2882,
-  "y": 1773,
+  "y": 871,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Patji's_Eye"
-  }
+  },
+  "x": -1258
  },
  {
   "id": "f0500",
@@ -13344,14 +13344,14 @@
     }
    }
   ],
-  "x": 4157,
-  "y": 546,
+  "y": 1200,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://arshgoyal.substack.com/p/fires-of-december-standalone-sanderson"
-  }
+  },
+  "x": -96
  },
  {
   "id": "f0501",
@@ -13430,14 +13430,14 @@
     }
    }
   ],
-  "x": 3958,
-  "y": 389,
+  "y": 1194,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis"
-  }
+  },
+  "x": 121
  },
  {
   "id": "f0502",
@@ -13498,14 +13498,14 @@
     }
    }
   ],
-  "x": 4210,
-  "y": 375,
+  "y": 1069,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://se7en.ws/brandon-sanderson-reveals-excerpt-from-new-cosmere-book-the-fires-of-december/?lang=en"
-  }
+  },
+  "x": -114
  },
  {
   "id": "f0503",
@@ -13532,14 +13532,14 @@
     "names_chapter": true
    }
   ],
-  "x": 4031,
-  "y": 553,
+  "y": 1248,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis"
-  }
+  },
+  "x": -6
  },
  {
   "id": "f0504",
@@ -13571,15 +13571,15 @@
     "names_chapter": false
    }
   ],
-  "x": 4048,
-  "y": 301,
+  "y": 992,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
    "only": true
-  }
+  },
+  "x": -1
  },
  {
   "id": "f0505",
@@ -13643,14 +13643,14 @@
     }
    }
   ],
-  "x": 4215,
-  "y": 474,
+  "y": 1096,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december"
-  }
+  },
+  "x": 143
  },
  {
   "id": "f0506",
@@ -13708,15 +13708,15 @@
     }
    }
   ],
-  "x": 3962,
-  "y": 481,
+  "y": 1013,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Megalith",
    "only": true
-  }
+  },
+  "x": 123
  },
  {
   "id": "f0507",
@@ -13748,15 +13748,15 @@
     "names_chapter": false
    }
   ],
-  "x": 4147,
-  "y": 309,
+  "y": 1133,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
    "only": true
-  }
+  },
+  "x": -185
  },
  {
   "id": "f0508",
@@ -13818,14 +13818,14 @@
     }
    }
   ],
-  "x": 4175,
-  "y": 637,
+  "y": 1294,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
-  }
+  },
+  "x": 78
  },
  {
   "id": "f0509",
@@ -13886,14 +13886,14 @@
     }
    }
   ],
-  "x": 3884,
-  "y": 333,
+  "y": 953,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis"
-  }
+  },
+  "x": -99
  },
  {
   "id": "f0510",
@@ -13925,14 +13925,14 @@
     "names_chapter": false
    }
   ],
-  "x": 3935,
-  "y": 264,
+  "y": 1155,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
-  }
+  },
+  "x": 214
  },
  {
   "id": "f0511",
@@ -13964,14 +13964,14 @@
     "names_chapter": false
    }
   ],
-  "x": 4311,
-  "y": 454,
+  "y": 913,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
-  }
+  },
+  "x": 33
  },
  {
   "id": "f0512",
@@ -14004,14 +14004,14 @@
     "names_chapter": false
    }
   ],
-  "x": 4076,
-  "y": 745,
+  "y": 1292,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://arshgoyal.substack.com/p/fires-of-december-standalone-sanderson"
-  }
+  },
+  "x": -114
  },
  {
   "id": "f0513",
@@ -14073,14 +14073,14 @@
     }
    }
   ],
-  "x": -3474,
-  "y": 2008,
+  "y": 1272,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Khrissalla"
-  }
+  },
+  "x": 1175
  },
  {
   "id": "f0514",
@@ -14112,14 +14112,14 @@
     "names_chapter": false
    }
   ],
-  "x": -3551,
-  "y": 1767,
+  "y": 1391,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://en.wikipedia.org/wiki/White_Sand_(graphic_novel)"
-  }
+  },
+  "x": 937
  },
  {
   "id": "f0515",
@@ -14151,14 +14151,14 @@
     "names_chapter": false
    }
   ],
-  "x": -3334,
-  "y": 1896,
+  "y": 1403,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Praxton"
-  }
+  },
+  "x": 1153
  },
  {
   "id": "f0516",
@@ -14190,15 +14190,15 @@
     "names_chapter": false
    }
   ],
-  "x": -3582,
-  "y": 1943,
+  "y": 1259,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Los'seen",
    "only": true
-  }
+  },
+  "x": 931
  },
  {
   "id": "f0517",
@@ -14230,14 +14230,14 @@
     "names_chapter": false
    }
   ],
-  "x": -3427,
-  "y": 1744,
+  "y": 1446,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://storytellingdb.com/taldain/"
-  }
+  },
+  "x": 1022
  },
  {
   "id": "f0518",
@@ -14269,14 +14269,14 @@
     "names_chapter": false
    }
   ],
-  "x": -3600,
-  "y": 1848,
+  "y": 1191,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Baon"
-  }
+  },
+  "x": 1051
  },
  {
   "id": "f0519",
@@ -14309,14 +14309,14 @@
     "names_chapter": false
    }
   ],
-  "x": -3516,
-  "y": 2184,
+  "y": 1175,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.17thshard.com/forums/topic/86243-hoid-in-white-sand/"
-  }
+  },
+  "x": 949
  },
  {
   "id": "f0520",
@@ -14349,14 +14349,14 @@
     "names_chapter": false
    }
   ],
-  "x": -3629,
-  "y": 2143,
+  "y": 1324,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Autonomy"
-  }
+  },
+  "x": 867
  },
  {
   "id": "f0521",
@@ -14389,14 +14389,14 @@
     "names_chapter": false
    }
   ],
-  "x": -3524,
-  "y": 1563,
+  "y": 1342,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Taldain"
-  }
+  },
+  "x": 1232
  },
  {
   "id": "f0522",
@@ -14428,14 +14428,14 @@
     "names_chapter": false
    }
   ],
-  "x": -3347,
-  "y": 1812,
+  "y": 1484,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://storytellingdb.com/taldain/"
-  }
+  },
+  "x": 1111
  },
  {
   "id": "f0523",
@@ -14496,14 +14496,14 @@
     }
    }
   ],
-  "x": 774,
-  "y": -73,
+  "y": -644,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/warbreaker-reread-chapter-1/"
-  }
+  },
+  "x": 1125
  },
  {
   "id": "f0524",
@@ -14540,14 +14540,14 @@
     "names_chapter": true
    }
   ],
-  "x": 871,
-  "y": -483,
+  "y": -769,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-twenty-two"
-  }
+  },
+  "x": 1453
  },
  {
   "id": "f0525",
@@ -14579,13 +14579,1729 @@
     "names_chapter": false
    }
   ],
-  "x": 1070,
-  "y": -112,
+  "y": -527,
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/Nightblood"
+  },
+  "x": 1331
+ },
+ {
+  "id": "f0670",
+  "class": "author",
+  "gate": {
+   "w01": "I-1",
+   "w14": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "I-1"
+  },
+  "place": "p01",
+  "subject": "e11",
+  "kind": "person",
+  "title": "One searcher once served in Mistborn",
+  "hint": "One of three out-of-place foreigners thinks harder than his friends. You may have met him before, under his own name.",
+  "nudge": "By the shallow lake, listen to the one the fisherman nicknames Thinker.",
+  "answer": "The author has said that Thinker is Demoux, the soldier from the Mistborn trilogy. So a man from that world is on Roshar with others, hunting a man named Hoid. The group belongs to the Seventeenth Shard, people who travel between worlds. The books do not name Demoux here.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Demoux",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": -440,
+  "x": -320,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Thinker"
+  }
+ },
+ {
+  "id": "f0671",
+  "class": "author",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w03": "end"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p02",
+  "subject": "e05",
+  "kind": "magic",
+  "title": "The black sword copies another blade",
+  "hint": "Someone tried to build a certain kind of weapon without knowing how it was really made.",
+  "nudge": "Think about where the maker of the talking black sword had travelled, and what swords are famous there.",
+  "answer": "The author has said Vasher visited Roshar, saw Shardblades (soul-cutting swords made from spren), then came home and tried to make one using Awakening, the Breath magic of Warbreaker. Nightblood is the result. One world's magic was used to imitate another's, with a very different and dangerous outcome.",
+  "sources": [
+   {
+    "url": "https://wob.coppermind.net/adv_search/?query=nightblood+shardblade",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": -511,
+  "x": 1219,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://theoryland.com/intvsresults.php?kwt=%27nightblood%27"
+  }
+ },
+ {
+  "id": "f0672",
+  "class": "author",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w03": "end"
+  },
+  "at": {
+   "work": "w02",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p01",
+  "subject": "e12",
+  "kind": "person",
+  "title": "Why the swordmaster moved to Roshar",
+  "hint": "Of all the places an old swordmaster could retire to, this one offers something he badly needs.",
+  "nudge": "Ask what a man who must feed on Breath could use instead, on a world where magic falls with the storms.",
+  "answer": "The author has said Vasher, known here as Zahel, went to Roshar because Stormlight (storm power held in gems) is easy to get there. He can live on it instead of taking Breaths, the life force people give up on his home world. Investiture, the power behind magic, can be swapped in some uses between worlds.",
+  "sources": [
+   {
+    "url": "https://wob.coppermind.net/adv_search/?query=zahel",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": -548,
+  "x": 75,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/forums/topic/48918-zahel/"
+  }
+ },
+ {
+  "id": "f0673",
+  "class": "author",
+  "gate": {
+   "w03": "end"
+  },
+  "at": {
+   "work": "w03",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p02",
+  "subject": "e08",
+  "kind": "magic",
+  "title": "The Returned are Cognitive Shadows",
+  "hint": "What exactly comes back when one of these gods comes back? Fragments of an old life offer a clue.",
+  "nudge": "Think about the god who keeps glimpsing things that happened before he died.",
+  "answer": "The author has confirmed that the Returned are Cognitive Shadows: the mind of a dead person, given a body again and kept going by Investiture, the power behind magic. That is why they need a steady supply of it to stay. It is a general pattern of the cosmere (the shared universe), not a quirk of one religion.",
+  "sources": [
+   {
+    "url": "https://wob.coppermind.net/adv_search/?tags=cognitive+shadows",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": -614,
+  "x": 1465,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://wob.coppermind.net/adv_search/?tags=returned"
+  }
+ },
+ {
+  "id": "f0674",
+  "class": "author",
+  "gate": {
+   "w01": "end",
+   "w24": "end"
+  },
+  "at": {
+   "work": "w24",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p30",
+  "subject": "e0451",
+  "kind": "magic",
+  "title": "Seons and spren are cousins",
+  "hint": "A talking companion bound to one person is not as unique to its homeland as it seems.",
+  "nudge": "Compare the floating lights of Arelon with the partners that Radiants carry.",
+  "answer": "The author has said seons (floating, thinking lights of Elantris's world) and spren (living ideas on Roshar) are much the same sort of thing arising from different magics, and that their bonds work in a similar way. So a partnership like a Radiant's is a cosmere-wide pattern, not a Roshar speciality.",
+  "sources": [
+   {
+    "url": "https://wob.coppermind.net/adv_search/?tags=seons",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": -85,
+  "x": -1044,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://theoryland.com/intvsresults.php?kwt=%27seons%27"
+  }
+ },
+ {
+  "id": "f0675",
+  "class": "author",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w22": "end",
+   "w33": "end"
+  },
+  "at": {
+   "work": "w22",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0332",
+  "kind": "magic",
+  "title": "Lingering souls and shades are one kind",
+  "hint": "A man who refuses to move on has relatives in a far darker forest.",
+  "nudge": "Set the one who lingers after death beside the restless dead of another world.",
+  "answer": "Asked whether Kelsier's lingering spirit would be a shade in the Forests of Hell, the author answered that it is the same thing. Both are Cognitive Shadows: minds of the dead kept going by Investiture, the power behind magic. Shades behave differently because of their world's own Investiture and its lack of a Shard.",
+  "sources": [
+   {
+    "url": "https://wob.coppermind.net/adv_search/?tags=shades",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": -1053,
+  "x": 266,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://theoryland.com/intvsresults.php?kwt=%27Cognitive+Shadows%27"
+  }
+ },
+ {
+  "id": "f0676",
+  "class": "author",
+  "gate": {
+   "w01": "end",
+   "w08": "end",
+   "w33": "end",
+   "w35": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p03",
+  "subject": "e0339",
+  "kind": "shard",
+  "title": "A dying god warped a world",
+  "hint": "The settlers of a dark forest once ran from something. What makes it so wrong may have begun very far from them.",
+  "nudge": "Recall which power Odium destroyed far from Roshar, and ask where the damage ended up.",
+  "answer": "The author has said that negative Investiture, a warped form of magical power, comes almost entirely from the death of Ambition, a Shard (a piece of the original god) destroyed by Odium. Threnody, world of the shades and of the Evil its people fled, was marked by that fight. A god's death can poison a world for ages.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Ambition",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://wob.coppermind.net/adv_search/?tags=ambition",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": 1367,
+  "x": -1237,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/forum/topic/80870-threnody-hint/"
+  }
+ },
+ {
+  "id": "f0677",
+  "class": "author",
+  "gate": {
+   "w14": "end",
+   "w15": "end",
+   "w16": "27"
+  },
+  "at": {
+   "work": "w15",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e11",
+  "kind": "person",
+  "title": "A disguised visitor near the Well",
+  "hint": "A wanderer you have brushed past before is in this volume too, though the name never appears.",
+  "nudge": "Think about strangers on the edges of the story while the second book heads toward the Well.",
+  "answer": "The author has confirmed that Hoid, the wanderer who turns up on many worlds, appears in The Well of Ascension, deeply disguised and mostly away from the main characters. His name is left out because he would not have used it. Missing him is no failure: he does not always announce himself.",
+  "sources": [
+   {
+    "url": "https://wob.coppermind.net/adv_search/?query=hoid",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": -1224,
+  "x": -204,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://faq.brandonsanderson.com/knowledge-base/is-_____-hoid/"
+  }
+ },
+ {
+  "id": "f0678",
+  "class": "author",
+  "gate": {
+   "w01": "end",
+   "w07": "end",
+   "w30": "end"
+  },
+  "at": {
+   "work": "w07",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p01",
+  "subject": "e11",
+  "kind": "person",
+  "title": "Why Hoid cannot do harm",
+  "hint": "The wandering fool has a squeamishness that is more than good manners.",
+  "nudge": "Someone else who once carried a primal Command is stopped from hurting people. Compare.",
+  "answer": "The author has said Hoid once held a Dawnshard, one of the primal Commands used to break the original god, and that the change it made to his spirit is why he still cannot physically harm people or eat meat. A power long given up can leave a lasting mark on a soul.",
+  "sources": [
+   {
+    "url": "https://www.17thshard.com/forums/topic/92869-dawnshard-spoiler-about-hoid-and-everything-else/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://wob.coppermind.net/adv_search/?query=Hoid+dawnshard",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": -509,
+  "x": 231,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Hoid"
+  }
+ },
+ {
+  "id": "f0679",
+  "class": "theory",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w31": "end"
+  },
+  "at": {
+   "work": "w01",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p18",
+  "subject": "e0184",
+  "kind": "open",
+  "title": "Was the first letter for a dragon?",
+  "hint": "The plea in the chapter headings calls its reader by an odd, scaly sort of nickname.",
+  "nudge": "Read the headings of the middle part of the first book, then think about a dragon you met much later.",
+  "answer": "Theory: the letter in The Way of Kings headings was written to Frost, the old dragon of the world Yolen. In its favour: the writer calls the reader an old reptile, the reader is very long-lived and refuses to interfere, and Frost is a dragon who counsels exactly that restraint. The letter gives no name.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/The_Recipient",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.17thshard.com/forum/topic/98159-how-do-we-know-about-frost/",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": 1840,
+  "x": 944,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-epigraphs-to-part-two/"
+  }
+ },
+ {
+  "id": "f0680",
+  "class": "theory",
+  "gate": {
+   "w01": "end",
+   "w05": "end",
+   "w27": "end",
+   "w35": "end"
+  },
+  "at": {
+   "work": "w05",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p01",
+  "subject": "e09",
+  "kind": "open",
+  "title": "Who sent the second reply?",
+  "hint": "One of the answers in the headings is curt, and wants everyone to keep to their own territory.",
+  "nudge": "Compare the tone of the second reply with the Shard that shuts visitors out of the world of white sand.",
+  "answer": "Theory: the second reply in Oathbringer's headings comes from Autonomy, the Shard (piece of the original god) behind the world of White Sand, or one of its faces. It fits because the writer prizes being left alone and objects to meddling, which is that Shard's nature. The text itself is unsigned.",
+  "sources": [
+   {
+    "url": "https://reactormag.com/oathbringer-reread-chapter-thirty-three/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/The_Letter",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": 384,
+  "x": 441,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
+  }
+ },
+ {
+  "id": "f0681",
+  "class": "theory",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "end",
+   "w31": "end"
+  },
+  "at": {
+   "work": "w31",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p51",
+  "subject": "e0509",
+  "kind": "open",
+  "title": "Is the island god a mask?",
+  "hint": "An island that behaves like a stern god, testing everyone, may be wearing a borrowed face.",
+  "nudge": "Think about a Shard that acts through many avatars, and which demands that people prove themselves.",
+  "answer": "Theory, widely held: Patji, the island revered on First of the Sun, is tied to Autonomy, as an avatar (a partly independent face of that Shard). In its favour: Patji makes people survive on their own merit, matching Autonomy's nature, and Autonomy is known from Mistborn to work through avatars elsewhere.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Patji_(being)",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Autonomy",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": 707,
+  "x": -1039,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/forums/topic/200567-what-happened-to/"
+  }
+ },
+ {
+  "id": "f0682",
+  "class": "theory",
+  "gate": {
+   "w14": "end",
+   "w16": "end",
+   "w23": "end"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e100",
+  "kind": "open",
+  "title": "Is Harmony turning into something else?",
+  "hint": "The protector of this world has a shadow, and some who serve him have noticed.",
+  "nudge": "Weigh what is said about the two halves of his power pulling apart, and who is gaining.",
+  "answer": "Theory: Sazed, holding the Shards Ruin and Preservation (two pieces of the original god) as Harmony, is slipping toward a harsher form, called Discord. In its favour: talk in The Lost Metal of that name, hints of a dark double, the god's inaction, and the strain of holding opposed powers. Nothing settles whether or when it happens.",
+  "sources": [
+   {
+    "url": "https://www.17thshard.com/forums/topic/193570-harmony-vs-discord/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": -1996,
+  "x": -174,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/59797676-the-lost-metal/173382942-katherine-x1faf6-x1f3fc/0cd91e76-27f2-42c8-a39c-6c9b621944d0"
+  }
+ },
+ {
+  "id": "f0683",
+  "class": "theory",
+  "gate": {
+   "w01": "end",
+   "w06": "end",
+   "w14": "end",
+   "w16": "end",
+   "w23": "end"
+  },
+  "at": {
+   "work": "w23",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p20",
+  "subject": "e0412",
+  "kind": "open",
+  "title": "Is the blast a meeting of opposites?",
+  "hint": "Two substances that should not touch give a reaction you may have seen described on another world.",
+  "nudge": "Compare the lab accident in the last Mistborn book with what a scholar on Roshar discovered about Light.",
+  "answer": "Theory: the violent blast from forcing trellium into harmonium (two god metals, solid god power) works like anti-Light meeting Light on Roshar, where opposed power destroys itself. In its favour: repulsion and sudden release of energy. Against: the metals also split into parts, so it may be closer to splitting an atom.",
+  "sources": [
+   {
+    "url": "https://www.17thshard.com/forums/topic/112913-ettemetal-trelliumm-explosion-questions/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Trellium",
+    "via": "search",
+    "names_chapter": false
+   }
+  ],
+  "y": -1296,
+  "x": -523,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Harmonium"
+  }
+ },
+ {
+  "id": "f0684",
+  "class": "theory",
+  "gate": {
+   "w01": "end",
+   "w05": "111",
+   "w08": "104",
+   "w30": "end",
+   "w35": "end"
+  },
+  "at": {
+   "work": "w30",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p52",
+  "subject": "e0339",
+  "kind": "open",
+  "title": "Why do some dead linger there?",
+  "hint": "A people carry a haunting with them that began long before any of them were born.",
+  "nudge": "Think of which broken Shard is known to have fought near their old home.",
+  "answer": "Theory: the shades (restless spirits) of Threnody exist because Ambition, a Shard (piece of the original god), was attacked and wounded in that star system, leaving magical power that catches dying minds. In its favour: the clash happened there, and shades need such power. Against: Ambition was finished off elsewhere, and the link is not plainly confirmed.",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Shade",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Threnody",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": -12,
+  "x": 1533,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/forums/topic/106849-what-we-learn-about-the-people-the-protagonists-meet-in-sp4/"
+  }
+ },
+ {
+  "id": "f0620",
+  "gate": {
+   "w33": "end"
+  },
+  "at": {
+   "work": "w33",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p55",
+  "subject": "e0620",
+  "kind": "magic",
+  "title": "Three rules that keep you alive",
+  "hint": "Everyone at the roadside inn lives by a short list of things never to do after dark. Ask what the list protects against.",
+  "nudge": "Fire, violence and haste each get a ban. Watch what gathers when one is broken.",
+  "answer": "Shades, the lingering spirits of the dead, are roused by kindled flame, spilled blood and running at night. So daily life is built around not provoking them. Here the dead stay in the world, and their limits shape how the living cook, fight and flee.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://newbookrecommendation.com/summary-of-shadows-for-silence-in-the-forests-of-hell-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "y": 1997,
+  "x": -922,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Shade"
+  }
+ },
+ {
+  "id": "f0621",
+  "gate": {
+   "w33": "end"
+  },
+  "at": {
+   "work": "w33",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p55",
+  "subject": "e0621",
+  "kind": "magic",
+  "title": "A metal the dead cannot ignore",
+  "hint": "Count the household goods that matter most in a fight, and notice what one of them costs.",
+  "nudge": "Look at what coats blades and bolts, and what is rubbed on a wounded person afterwards.",
+  "answer": "Silver is the only thing that works against shades, and it can stop the withering their touch causes. Contact spoils it, so it must be kept up and replaced. One ordinary metal acting on spirits is worth watching for across worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Silver",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 1865,
+  "x": -1152,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Threnody"
+  }
+ },
+ {
+  "id": "f0622",
+  "gate": {
+   "w33": "end"
+  },
+  "at": {
+   "work": "w33",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p55",
+  "subject": "e0620",
+  "kind": "magic",
+  "title": "A touch that withers flesh",
+  "hint": "A wound in the dark forest does not bleed like other wounds. Watch what happens to the skin.",
+  "nudge": "Look at what a brush from one of the pale figures does, and what can follow if it is bad.",
+  "answer": "A shade is what remains of a dead person: a pale, barely thinking figure. Its touch blackens and withers living flesh, and a bad enough contact kills, sometimes leaving a new shade. So death here can continue, and can spread.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Shade",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Threnody",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 2047,
+  "x": -1051,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Shade",
+   "only": true
+  }
+ },
+ {
+  "id": "f0623",
+  "gate": {
+   "w33": "end"
+  },
+  "at": {
+   "work": "w33",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p55",
+  "subject": "e0622",
+  "kind": "place",
+  "title": "Refugees from across the ocean",
+  "hint": "Listen to how people in the forest talk about where their families lived before.",
+  "nudge": "There was an older land over the water. Ask why nobody lives there now.",
+  "answer": "The settlers descend from survivors who fled a larger continent across the ocean after something called the Evil overran it. They traded one danger for another: the haunted forests were the refuge. A whole people here is defined by what it ran from.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Threnody",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "y": 1792,
+  "x": -1036,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Homeland"
+  }
+ },
+ {
+  "id": "f0624",
+  "gate": {
+   "w33": "end"
+  },
+  "at": {
+   "work": "w33",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p55",
+  "subject": "e0370",
+  "kind": "shard",
+  "title": "A god spoken of from beyond",
+  "hint": "An old believer in this family had a reason for everything, even the disaster. Whose plan did she name?",
+  "nudge": "Recall what the grandmother held about why the old land was lost.",
+  "answer": "Silence's grandmother held that the coming of the Evil, the disaster that emptied the old homeland, was part of the plan of the God Beyond, a greater god behind events. People here reach past any god they can name. Keep that phrase in mind.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Threnody",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 1962,
+  "x": -1158,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Silence_Montane"
+  }
+ },
+ {
+  "id": "f0625",
+  "gate": {
+   "w34": "end"
+  },
+  "at": {
+   "work": "w34",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p51",
+  "subject": "e0592",
+  "kind": "magic",
+  "title": "Gifts that come from something swallowed",
+  "hint": "The trappers guard one secret about their birds. It concerns what the young ones take in, not their parents.",
+  "nudge": "Watch where the young birds gather by the pool on the deadly island, and what they eat there.",
+  "answer": "Aviar, the island birds with mind powers, are not born with their gifts. They gain them by eating fruit that carries tiny parasites, found by a pool on the island. A living creature can take in another and receive an ability, so the source of this magic can be found, and fought over.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Patji's_Eye",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 785,
+  "x": -1453,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Sixth_of_the_Dusk"
+  }
+ },
+ {
+  "id": "f0626",
+  "gate": {
+   "w34": "end"
+  },
+  "at": {
+   "work": "w34",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p51",
+  "subject": "e0592",
+  "kind": "magic",
+  "title": "A hidden mind survives the hunt",
+  "hint": "One companion on the trapper's shoulder seems to do nothing at all. Ask why he would never leave without it.",
+  "nudge": "Think about how the island's hunters find their prey, and who is not being found.",
+  "answer": "Predators here hunt by sensing thoughts. One kind of Aviar, a bird with a mind power, hides the minds around it, so its keeper goes unnoticed. On this island, thought is something that can be heard, and therefore something that can be muffled.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://dragonmount.com/news/fantasyreview/fantasy-review-sixth-of-the-dusk-r833/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "y": 785,
+  "x": -1087,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Kokerlii"
+  }
+ },
+ {
+  "id": "f0627",
+  "gate": {
+   "w34": "end"
+  },
+  "at": {
+   "work": "w34",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p51",
+  "subject": "e0592",
+  "kind": "magic",
+  "title": "A bird that shows your death",
+  "hint": "The trapper sometimes sees something no living person should, and then steps elsewhere.",
+  "nudge": "Look at what the second bird puts before his eyes, and what he does with the warning.",
+  "answer": "Sak, one of Dusk's birds, shows him visions of his own imminent death, so he can avoid it. That is a glimpse of a possible future, not a fixed one. Sight of what may come is a rare power, and here it rides on a bird.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sak",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 523,
+  "x": -1255,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "http://www.dbbooksandreviews.com/2015/11/review-sixth-of-dusk.html"
+  }
+ },
+ {
+  "id": "f0628",
+  "gate": {
+   "w34": "end"
+  },
+  "at": {
+   "work": "w34",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p51",
+  "subject": "e0623",
+  "kind": "open",
+  "title": "Visitors whose gift is bait",
+  "hint": "People from far overhead have been generous. Watch what the trapper concludes about a present they left.",
+  "nudge": "Look at the machine carried to the island and what it is built to find.",
+  "answer": "Beings called the Ones Above, visitors from the stars, let a company have a device that would map every Aviar on the island. Dusk judges it a trap. Other worlds already watch this one and want something here; who they are stays open in this story.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://madscientistbooks.wordpress.com/2015/02/03/sixth-of-the-dusk-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "y": 909,
+  "x": -1363,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Sixth_of_the_Dusk"
+  }
+ },
+ {
+  "id": "f0629",
+  "gate": {
+   "w34": "end"
+  },
+  "at": {
+   "work": "w34",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p51",
+  "subject": "e0592",
+  "kind": "place",
+  "title": "One island where the talents begin",
+  "hint": "Trappers risk their lives on one kind of shore for something they could not breed on the mainland.",
+  "nudge": "Ask why the young birds have to come from the dangerous islands, and why outsiders care.",
+  "answer": "The islands, deadly Patji above all, are where Aviar come by their powers, so trappers must go there for birds. A company wants to tame and settle the place. A source of magic tied to one spot makes that spot a prize, and fragile.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://dragonmount.com/news/fantasyreview/fantasy-review-sixth-of-the-dusk-r833/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "y": 603,
+  "x": -1103,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Sixth_of_the_Dusk"
+  }
+ },
+ {
+  "id": "f0630",
+  "gate": {
+   "w35": "3",
+   "w27": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "3"
+  },
+  "approx": false,
+  "place": "p41",
+  "subject": "e0505",
+  "kind": "person",
+  "title": "Who is writing these essays",
+  "hint": "One of these system introductions lets slip where its writer grew up.",
+  "nudge": "Look for a personal remark about childhood, then think of a scholar you have met who comes from that place.",
+  "answer": "The essays on each star system are written by Khriss, the scholar from White Sand, who now studies Investiture (magical power) across many worlds. So one character has visited or researched all of them, and what these pages say is one observer's view.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Arcanum_Unbounded:_The_Cosmere_Collection",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "y": 1156,
+  "x": 1142,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+  }
+ },
+ {
+  "id": "f0631",
+  "gate": {
+   "w35": "1",
+   "w24": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "1"
+  },
+  "approx": false,
+  "place": "p30",
+  "subject": "e0453",
+  "kind": "place",
+  "title": "The hardest realm to cross",
+  "hint": "The essay on the first system warns travelers. Note what it says about going through the other side.",
+  "nudge": "Think about where the mass of broken power sits, and who has to pass near it.",
+  "answer": "On Sel, travelling through the Cognitive Realm, the realm of minds, is extremely dangerous, because the Dor, the trapped power of two dead gods, rages there uncontrolled. Worlds are not equally easy to reach, and here a god's death blocks the road.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Sel",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 219,
+  "x": -1287,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Cognitive_Realm"
+  }
+ },
+ {
+  "id": "f0632",
+  "gate": {
+   "w35": "2",
+   "w14": "end",
+   "w16": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "2"
+  },
+  "approx": false,
+  "place": "p20",
+  "subject": "e0624",
+  "kind": "shard",
+  "title": "Two gods built this from nothing",
+  "hint": "The second system's essay sets this world apart from others by how it began.",
+  "nudge": "Ask how many Shards it took to make the planet and its people, and whether that is usual.",
+  "answer": "The essay counts Scadrial as one of only two places in the cosmere where humans did not exist before Shards (pieces of a shattered god) arrived. Two of them, Preservation and Ruin, made the planet and its people together. Elsewhere, Shards mostly arrived where people already lived.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": -1342,
+  "x": 516,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+  }
+ },
+ {
+  "id": "f0633",
+  "gate": {
+   "w35": "3",
+   "w27": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "3"
+  },
+  "approx": false,
+  "place": "p41",
+  "subject": "e0509",
+  "kind": "shard",
+  "title": "A god who locks only one door",
+  "hint": "The writer is openly annoyed about their own home system. Read the complaint for what is being allowed elsewhere.",
+  "nudge": "Contrast who may visit this system with what its god does in other places.",
+  "answer": "Autonomy, the Shard of this system, blocks outsiders from coming in, yet interferes in other worlds. Khriss objects to exactly that. A god that values standing alone is still reaching out, so watch for its hand far from Taldain.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://storytellingdb.com/taldain/",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "y": 1518,
+  "x": 949,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Autonomy"
+  }
+ },
+ {
+  "id": "f0634",
+  "gate": {
+   "w35": "4",
+   "w05": "111"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "4"
+  },
+  "approx": false,
+  "place": "p55",
+  "subject": "e0185",
+  "kind": "shard",
+  "title": "A battlefield between two gods",
+  "hint": "The fourth essay explains why this system is so strange. Look for who met here long ago.",
+  "nudge": "Two Shards fought nearby. Ask what was torn loose and where it ended up.",
+  "answer": "Just after the old god broke apart, Odium caught Ambition, another Shard (piece of that god), in this system and mortally wounded it. Power torn from Ambition twisted the planets, including Threnody and its people. The final splintering happened elsewhere.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Threnodite_system",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Threnody",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 1832,
+  "x": -931,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+  }
+ },
+ {
+  "id": "f0635",
+  "gate": {
+   "w35": "5",
+   "w34": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "5"
+  },
+  "approx": false,
+  "place": "p51",
+  "subject": "e0625",
+  "kind": "open",
+  "title": "A gateway where no god lives",
+  "hint": "The fifth essay states that something is absent from this system, then mentions a feature that usually depends on it.",
+  "nudge": "Put together what the writer says about Shards here and the pool on the first planet.",
+  "answer": "No Shard (piece of the old god) lives in the Drominad system, yet its first planet has a perpendicularity, a pool where the physical world joins Shadesmar, the realm of minds. Such doors usually come with concentrated divine power, so something here is unexplained.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/First_of_the_Sun",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "y": 614,
+  "x": -1459,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded"
+  }
+ },
+ {
+  "id": "f0636",
+  "gate": {
+   "w35": "5",
+   "w34": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "5"
+  },
+  "approx": false,
+  "place": "p51",
+  "subject": "e0587",
+  "kind": "open",
+  "title": "Expeditions that did not come back",
+  "hint": "The essay mentions people who set out to study this system firsthand. Note how that went.",
+  "nudge": "Ask who sent people toward the island world, from where, and what became of them.",
+  "answer": "The essay says the region around this world's doorway from Shadesmar, the realm of minds, is very dangerous, and that the few expeditions sent there from a place called Silverlight have not returned. Even well informed travelers have blind spots.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Drominad_system",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 899,
+  "x": -1158,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+  }
+ },
+ {
+  "id": "f0637",
+  "gate": {
+   "w35": "6",
+   "w05": "end",
+   "w01": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "6"
+  },
+  "approx": false,
+  "place": "p56",
+  "subject": "e0626",
+  "kind": "place",
+  "title": "A neighbor where only Splinters think",
+  "hint": "The last essay counts the worlds near Roshar that can be lived on. One has no people at all.",
+  "nudge": "Read about the coldest of the three, and who is said to be awake there.",
+  "answer": "Roshar's system has three habitable planets. The third, Braize, is too cold for humans and is inhabited by self-aware Splinters, fragments of a god's power that think for themselves, spren among them. Roshar has a neighbor that no human could easily settle.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": -2469,
+  "x": -85,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+  }
+ },
+ {
+  "id": "f0638",
+  "gate": {
+   "w35": "6",
+   "w05": "end",
+   "w01": "end"
+  },
+  "at": {
+   "work": "w35",
+   "ch": "6"
+  },
+  "approx": false,
+  "place": "p10",
+  "subject": "e107",
+  "kind": "place",
+  "title": "The old world is not empty",
+  "hint": "The last essay revisits a world people once left. Check whether everyone did.",
+  "nudge": "Think of the burned planet in this system and what the writer says floats there.",
+  "answer": "Ashyn, the world humans ruined and fled before settling Roshar, still has people on it, said to live in floating cities. The disaster did not finish that world. There is a whole branch of humanity next door that the Roshar books barely touch.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 2311,
+  "x": -121,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+  }
+ },
+ {
+  "id": "f0639",
+  "gate": {
+   "w32": "end",
+   "w36": "1"
+  },
+  "at": {
+   "work": "w36",
+   "ch": "1"
+  },
+  "approx": false,
+  "place": "p40",
+  "subject": "e0501",
+  "kind": "magic",
+  "title": "Many demons, one sleeping body",
+  "hint": "A visiting researcher begins by assuming these creatures cannot think. Read why that seemed reasonable.",
+  "nudge": "Look at what the researcher says they are parts of, and why they copy what is around them.",
+  "answer": "Before changing their mind, the researcher took the demons to be limbs of one dormant being, the Megalith, not individuals: Investiture (magical power) as living liquid, shaping itself on what it sees. So their faces and voices are borrowed from the world around them.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "y": 1337,
+  "x": -29,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+   "only": true
+  }
+ },
+ {
+  "id": "f0640",
+  "gate": {
+   "w32": "end",
+   "w36": "6"
+  },
+  "at": {
+   "work": "w36",
+   "ch": "5"
+  },
+  "approx": false,
+  "place": "p40",
+  "subject": "e0501",
+  "kind": "magic",
+  "title": "Being asked makes a self",
+  "hint": "One demon changes a little each time the conversation turns personal. Watch its outline.",
+  "nudge": "Notice what happens around the question of having a name.",
+  "answer": "Talking with people makes a demon grow: it discovers that it has desires, gains a name and becomes visibly more defined. Investiture, magical power that can think, becomes a person through contact. Other demons kill those who grow this way.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "y": 1005,
+  "x": -187,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+   "only": true
+  }
+ },
+ {
+  "id": "f0641",
+  "gate": {
+   "w32": "end",
+   "w36": "6"
+  },
+  "at": {
+   "work": "w36",
+   "ch": "6"
+  },
+  "approx": false,
+  "place": "p40",
+  "subject": "e0628",
+  "kind": "magic",
+  "title": "Sand patterns that open a way",
+  "hint": "The researcher keeps one object hidden at all times. See what is inside when it opens.",
+  "nudge": "Watch the stylus and the flat surface at the very end.",
+  "answer": "Tyvneri travels between worlds with a palm-sized device: a disc holding sand, on which patterns are drawn with a stylus. It can carry at least two and needs no doorway pool. So worlds can be crossed by tool as well as by perpendicularity.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+    "via": "fetched",
+    "names_chapter": true
+   }
+  ],
+  "y": 1262,
+  "x": 187,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+   "only": true
+  }
+ },
+ {
+  "id": "f0642",
+  "gate": {
+   "w32": "end",
+   "w36": "3"
+  },
+  "at": {
+   "work": "w36",
+   "ch": "3"
+  },
+  "approx": false,
+  "place": "p57",
+  "subject": "e0627",
+  "kind": "person",
+  "title": "A green traveler who met gods",
+  "hint": "The locals stare at more than the researcher's questions. Listen when the researcher explains where they are from.",
+  "nudge": "Skin, blood and a homeland: collect what is said about all three.",
+  "answer": "Hwynn Tyvneri has green skin, pointed ears and pale white blood, comes from the world Relam, and mentions having met several gods. They study and catalogue cultures on many worlds. Humans vary from world to world far more than the familiar books show.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Hwynn_Tyvneri",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 2356,
+  "x": -1132,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+   "only": true
+  }
+ },
+ {
+  "id": "f0643",
+  "gate": {
+   "w01": "end",
+   "w02": "end",
+   "w09": "end"
+  },
+  "at": {
+   "work": "w09",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p03",
+  "subject": "e0629",
+  "kind": "magic",
+  "title": "A girl who sees what may happen",
+  "hint": "The smaller of the two strangers on the road says things too early.",
+  "nudge": "Weigh what the child blurts out to Jasnah about a friend.",
+  "answer": "Lorieta, a girl travelling with the old historian, perceives pieces of possible futures, and tells Jasnah some of what they see. Seeing ahead usually belongs to gods and their gifts in these books, so a child from elsewhere doing it widens what Investiture, magical power, can do.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Lorieta",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 1317,
+  "x": -865,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Lorieta",
+   "only": true
+  }
+ },
+ {
+  "id": "f0644",
+  "gate": {
+   "w11": "end",
+   "w05": "end",
+   "w01": "end"
+  },
+  "at": {
+   "work": "w11",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p01",
+  "subject": "e11",
+  "kind": "open",
+  "title": "The voyage sought the wrong birthplace",
+  "hint": "A captain sails to find where an ancient enemy began. Later history changes who should have been searching whom.",
+  "nudge": "Set the captain's goal beside what an old stone record says about the first invaders.",
+  "answer": "Derethil sails to find where the Voidbringers, the legendary destroyers, came from. Oathbringer shows the first Voidbringers were humans, arriving from another world. The tale keeps a real question alive while its sailors are descendants of the answer. Stories can preserve what history turned around.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Derethil",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": -52,
+  "x": -543,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Wandersail"
+  }
+ },
+ {
+  "id": "f0645",
+  "gate": {
+   "w11": "end",
+   "w01": "57"
+  },
+  "at": {
+   "work": "w11",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p01",
+  "subject": "e11",
+  "kind": "open",
+  "title": "A flute with an untold past",
+  "hint": "The voyage story is not only spoken. Attend to what accompanies it.",
+  "nudge": "Think about the instrument the teller plays, and whether anyone says where it came from.",
+  "answer": "Wit tells this tale to the music of a Trailman's flute, an old instrument meant for a storyteller to play. The books so far do not say where it came from or who the Trailmen are, one of the open threads that travels with him.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Trailman's_flute",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 55,
+  "x": 513,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.timsteemson.com/blog/2019/7/28/derethil-and-the-wandersail"
+  }
+ },
+ {
+  "id": "f0646",
+  "gate": {
+   "w12": "end",
+   "w05": "end",
+   "w01": "end"
+  },
+  "at": {
+   "work": "w12",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p01",
+  "subject": "e0630",
+  "kind": "open",
+  "title": "One wall, two different endings",
+  "hint": "You may have heard this story told twice. Compare how each telling leaves things.",
+  "nudge": "Set Shallan's version beside Wit's, and ask what the barrier was for.",
+  "answer": "The tale of a girl who looks past her people's wall is told with different endings. In Shallan's, the wall kept them in rather than guarding them, and her looking brings the storms. Wit's ends otherwise. On Roshar a story's meaning depends on who tells it.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/the-girl-who-looked-up-hoids-storybook-collection",
+    "via": "fetched",
+    "names_chapter": false
+   }
+  ],
+  "y": 455,
+  "x": -296,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/forums/topic/74291-two-accounts-of-the-girl-who-looked-up/"
+  }
+ },
+ {
+  "id": "f0647",
+  "gate": {
+   "w13": "end",
+   "w31": "end"
+  },
+  "at": {
+   "work": "w13",
+   "ch": "end"
+  },
+  "approx": true,
+  "place": "p18",
+  "subject": "e0184",
+  "kind": "person",
+  "title": "The storyteller knows real dragons",
+  "hint": "The fable's great creature has a few particular traits. Check them against anything you later meet in the flesh.",
+  "nudge": "List what the dog tries to copy, then think of the person on the trading ship.",
+  "answer": "The dog tries to copy the dragon's scales, flight and speech. Real dragons, met in Isles of the Emberdark, are winged, scaled and able to talk. Wit is not inventing a monster: the storyteller describes a kind of people he knows from other worlds.",
+  "class": "book",
+  "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Dragon_(cosmere)",
+    "via": "search",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.17thshard.com/blogs/entry/886-chapter-80",
+    "via": "search",
+    "names_chapter": true
+   }
+  ],
+  "y": 1955,
+  "x": 1180,
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/"
   }
  }
 ]

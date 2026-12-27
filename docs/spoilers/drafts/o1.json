@@ -1,0 +1,2634 @@
+{
+ "works": [
+  {
+   "id": "w33",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w34",
+   "chapters": [
+    "1"
+   ]
+  },
+  {
+   "id": "w35",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "w36",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "y49",
+   "names": [
+    {
+     "gate": {
+      "w35": "4"
+     },
+     "text": "The Threnodite system"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "p55",
+   "kind": "world",
+   "system": "y49",
+   "gate": [
+    {
+     "w33": "1"
+    },
+    {
+     "w35": "4"
+    }
+   ],
+   "works": [
+    "w33",
+    "w35"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w33": "1"
+     },
+     "text": "The world of the haunted forests"
+    },
+    {
+     "gate": {
+      "w33": "end",
+      "w35": "end"
+     },
+     "text": "Threnody"
+    },
+    {
+     "gate": {
+      "w35": "4"
+     },
+     "text": "Threnody"
+    },
+    {
+     "gate": {
+      "w33": "end",
+      "w30": "7"
+     },
+     "text": "Threnody"
+    }
+   ]
+  },
+  {
+   "id": "p56",
+   "kind": "world",
+   "system": "y01",
+   "gate": {
+    "w35": "6"
+   },
+   "works": [
+    "w35"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w35": "6"
+     },
+     "text": "The cold third planet"
+    },
+    {
+     "gate": {
+      "w35": "6",
+      "w05": "end"
+     },
+     "text": "Braize"
+    }
+   ]
+  },
+  {
+   "id": "p57",
+   "kind": "world",
+   "gate": [
+    {
+     "w36": "3"
+    },
+    {
+     "w09": "end"
+    }
+   ],
+   "works": [
+    "w36",
+    "w09"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w36": "3"
+     },
+     "text": "Tyvneri's home world"
+    },
+    {
+     "gate": {
+      "w36": "5"
+     },
+     "text": "Relam"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "e0620",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w33": "end"
+     },
+     "text": "Shades"
+    }
+   ]
+  },
+  {
+   "id": "e0621",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w33": "end"
+     },
+     "text": "Silver against the dead"
+    }
+   ]
+  },
+  {
+   "id": "e0622",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w33": "end"
+     },
+     "text": "A homeland left behind"
+    }
+   ]
+  },
+  {
+   "id": "e0623",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w34": "end"
+     },
+     "text": "The Ones Above"
+    }
+   ]
+  },
+  {
+   "id": "e0624",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w35": "2",
+      "w14": "end",
+      "w16": "end"
+     },
+     "text": "A world made by two gods"
+    }
+   ]
+  },
+  {
+   "id": "e0625",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w35": "5",
+      "w34": "end"
+     },
+     "text": "A doorway with no god"
+    }
+   ]
+  },
+  {
+   "id": "e0626",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w35": "6",
+      "w05": "end"
+     },
+     "text": "The third planet"
+    }
+   ]
+  },
+  {
+   "id": "e0627",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w32": "end",
+      "w36": "1"
+     },
+     "text": "The historian Tyvneri"
+    }
+   ]
+  },
+  {
+   "id": "e0628",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w32": "end",
+      "w36": "6"
+     },
+     "text": "A device for crossing worlds"
+    }
+   ]
+  },
+  {
+   "id": "e0629",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w02": "end",
+      "w09": "end"
+     },
+     "text": "A child who glimpses futures"
+    }
+   ]
+  },
+  {
+   "id": "e0630",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w12": "end",
+      "w05": "end"
+     },
+     "text": "A tale of a walled people"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f0620",
+   "gate": {
+    "w33": "end"
+   },
+   "at": {
+    "work": "w33",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p55",
+   "subject": "e0620",
+   "kind": "magic",
+   "title": "Three rules that keep you alive",
+   "hint": "Everyone at the roadside inn lives by a short list of things never to do after dark. Ask what the list protects against.",
+   "nudge": "Fire, violence and haste each get a ban. Watch what gathers when one is broken.",
+   "answer": "Shades, the lingering spirits of the dead, are roused by kindled flame, spilled blood and running at night. So daily life is built around not provoking them. Here the dead stay in the world, and their limits shape how the living cook, fight and flee.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://newbookrecommendation.com/summary-of-shadows-for-silence-in-the-forests-of-hell-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0621",
+   "gate": {
+    "w33": "end"
+   },
+   "at": {
+    "work": "w33",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p55",
+   "subject": "e0621",
+   "kind": "magic",
+   "title": "A metal the dead cannot ignore",
+   "hint": "Count the household goods that matter most in a fight, and notice what one of them costs.",
+   "nudge": "Look at what coats blades and bolts, and what is rubbed on a wounded person afterwards.",
+   "answer": "Silver is the only thing that works against shades, and it can stop the withering their touch causes. Contact spoils it, so it must be kept up and replaced. One ordinary metal acting on spirits is worth watching for across worlds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Silver",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0622",
+   "gate": {
+    "w33": "end"
+   },
+   "at": {
+    "work": "w33",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p55",
+   "subject": "e0620",
+   "kind": "magic",
+   "title": "A touch that withers flesh",
+   "hint": "A wound in the dark forest does not bleed like other wounds. Watch what happens to the skin.",
+   "nudge": "Look at what a brush from one of the pale figures does, and what can follow if it is bad.",
+   "answer": "A shade is what remains of a dead person: a pale, barely thinking figure. Its touch blackens and withers living flesh, and a bad enough contact kills, sometimes leaving a new shade. So death here can continue, and can spread.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Shade",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0623",
+   "gate": {
+    "w33": "end"
+   },
+   "at": {
+    "work": "w33",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p55",
+   "subject": "e0622",
+   "kind": "place",
+   "title": "Refugees from across the ocean",
+   "hint": "Listen to how people in the forest talk about where their families lived before.",
+   "nudge": "There was an older land over the water. Ask why nobody lives there now.",
+   "answer": "The settlers descend from survivors who fled a larger continent across the ocean after something called the Evil overran it. They traded one danger for another: the haunted forests were the refuge. A whole people here is defined by what it ran from.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0624",
+   "gate": {
+    "w33": "end"
+   },
+   "at": {
+    "work": "w33",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p55",
+   "subject": "e0370",
+   "kind": "shard",
+   "title": "A god spoken of from beyond",
+   "hint": "An old believer in this family had a reason for everything, even the disaster. Whose plan did she name?",
+   "nudge": "Recall what the grandmother held about why the old land was lost.",
+   "answer": "Silence's grandmother held that the coming of the Evil, the disaster that emptied the old homeland, was part of the plan of the God Beyond, a greater god behind events. People here reach past any god they can name. Keep that phrase in mind.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0625",
+   "gate": {
+    "w34": "end"
+   },
+   "at": {
+    "work": "w34",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p51",
+   "subject": "e0592",
+   "kind": "magic",
+   "title": "Gifts that come from something swallowed",
+   "hint": "The trappers guard one secret about their birds. It concerns what the young ones take in, not their parents.",
+   "nudge": "Follow the flight to the pool on the deadly island and look at what lives there.",
+   "answer": "Aviar, the island birds with mind powers, are not born with their gifts. They gain them from small parasites found in the island's pool. A living creature can take in another and receive an ability, so the source of this magic can be found, and fought over.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Patji's_Eye",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0626",
+   "gate": {
+    "w34": "end"
+   },
+   "at": {
+    "work": "w34",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p51",
+   "subject": "e0592",
+   "kind": "magic",
+   "title": "A hidden mind survives the hunt",
+   "hint": "One companion on the trapper's shoulder seems to do nothing at all. Ask why he would never leave without it.",
+   "nudge": "Think about how the island's hunters find their prey, and who is not being found.",
+   "answer": "Predators here hunt by sensing thoughts. One kind of Aviar, a bird with a mind power, hides the minds around it, so its keeper goes unnoticed. On this island, thought is something that can be heard, and therefore something that can be muffled.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://dragonmount.com/news/fantasyreview/fantasy-review-sixth-of-the-dusk-r833/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0627",
+   "gate": {
+    "w34": "end"
+   },
+   "at": {
+    "work": "w34",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p51",
+   "subject": "e0592",
+   "kind": "magic",
+   "title": "A bird that shows your death",
+   "hint": "The trapper sometimes sees something no living person should, and then steps elsewhere.",
+   "nudge": "Look at what the second bird puts before his eyes, and what he does with the warning.",
+   "answer": "Sak, one of Dusk's birds, shows him visions of his own imminent death, so he can avoid it. That is a glimpse of a possible future, not a fixed one. Sight of what may come is a rare power, and here it rides on a bird.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sak",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0628",
+   "gate": {
+    "w34": "end"
+   },
+   "at": {
+    "work": "w34",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p51",
+   "subject": "e0623",
+   "kind": "open",
+   "title": "Visitors whose gift is bait",
+   "hint": "People from far overhead have been generous. Watch what the trapper concludes about a present they left.",
+   "nudge": "Look at the machine carried to the island and what it is built to find.",
+   "answer": "Beings called the Ones Above, visitors from the stars, let a company have a device that would map every Aviar on the island. Dusk judges it a trap. Other worlds already watch this one and want something here; who they are stays open in this story.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://madscientistbooks.wordpress.com/2015/02/03/sixth-of-the-dusk-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0629",
+   "gate": {
+    "w34": "end"
+   },
+   "at": {
+    "work": "w34",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p51",
+   "subject": "e0592",
+   "kind": "place",
+   "title": "One island where the talents begin",
+   "hint": "Trappers risk their lives on one kind of shore for something they could not breed on the mainland.",
+   "nudge": "Ask why the young birds have to come from the dangerous islands, and why outsiders care.",
+   "answer": "The islands, deadly Patji above all, are where Aviar come by their powers, so trappers must go there for birds. A company wants to tame and settle the place. A source of magic tied to one spot makes that spot a prize, and fragile.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://dragonmount.com/news/fantasyreview/fantasy-review-sixth-of-the-dusk-r833/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0630",
+   "gate": {
+    "w35": "1",
+    "w27": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0505",
+   "kind": "person",
+   "title": "Who is writing these essays",
+   "hint": "Before the first story, someone introduces the whole system. Ask who could possibly know all this.",
+   "nudge": "The notes read like a traveling researcher's. Think of a scholar you have met who treats magic as a subject.",
+   "answer": "The essays on each star system are written by Khriss, the scholar from White Sand, who now studies Investiture (magical power) across many worlds. So one character has visited or researched all of them, and what these pages say is one observer's view.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Arcanum_Unbounded:_The_Cosmere_Collection",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0631",
+   "gate": {
+    "w35": "1",
+    "w24": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p30",
+   "subject": "e0453",
+   "kind": "place",
+   "title": "The hardest realm to cross",
+   "hint": "The essay on the first system warns travelers. Note what it says about going through the other side.",
+   "nudge": "Think about where the mass of broken power sits, and who has to pass near it.",
+   "answer": "On Sel, travelling through Shadesmar, the realm of minds, is extremely dangerous, because the Dor, the trapped power of two dead gods, rages there uncontrolled. Worlds are not equally easy to reach, and here a god's death blocks the road.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sel",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0632",
+   "gate": {
+    "w35": "2",
+    "w14": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "2"
+   },
+   "approx": false,
+   "place": "p20",
+   "subject": "e0624",
+   "kind": "shard",
+   "title": "Two gods built this from nothing",
+   "hint": "The second system's essay sets this world apart from others by how it began.",
+   "nudge": "Ask how many Shards it took to make the planet and its people, and whether that is usual.",
+   "answer": "The essay presents Scadrial as unusual, perhaps unique: the planet and its people were made by two Shards (pieces of a shattered god), Preservation and Ruin, working together. Most Shards settled worlds that already had life. That helps explain how much power its people carry.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0633",
+   "gate": {
+    "w35": "3",
+    "w27": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "3"
+   },
+   "approx": false,
+   "place": "p41",
+   "subject": "e0509",
+   "kind": "shard",
+   "title": "A god who locks only one door",
+   "hint": "The writer is openly annoyed about their own home system. Read the complaint for what is being allowed elsewhere.",
+   "nudge": "Contrast who may visit this system with what its god does in other places.",
+   "answer": "Autonomy, the Shard of this system, blocks outsiders from coming in, yet interferes in other worlds. Khriss objects to exactly that. A god that values standing alone is still reaching out, so watch for its hand far from Taldain.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0634",
+   "gate": {
+    "w35": "4",
+    "w05": "111"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "4"
+   },
+   "approx": false,
+   "place": "p55",
+   "subject": "e0185",
+   "kind": "shard",
+   "title": "A battlefield between two gods",
+   "hint": "The fourth essay explains why this system is so strange. Look for who met here long ago.",
+   "nudge": "Two Shards fought nearby. Ask what was torn loose and where it ended up.",
+   "answer": "Just after the old god broke apart, Odium caught Ambition, another Shard (piece of that god), in this system and mortally wounded it. Power torn from Ambition twisted the planets, including Threnody and its people. The final splintering happened elsewhere.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Threnodite_system",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0635",
+   "gate": {
+    "w35": "5",
+    "w34": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "5"
+   },
+   "approx": false,
+   "place": "p51",
+   "subject": "e0625",
+   "kind": "open",
+   "title": "A gateway where no god lives",
+   "hint": "The fifth essay states that something is absent from this system, then mentions a feature that usually depends on it.",
+   "nudge": "Put together what the writer says about Shards here and the pool on the first planet.",
+   "answer": "No Shard (piece of the old god) lives in the Drominad system, yet its first planet has a perpendicularity, a pool where the physical world joins Shadesmar, the realm of minds. Such doors usually come with concentrated divine power, so something here is unexplained.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/First_of_the_Sun",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0636",
+   "gate": {
+    "w35": "5",
+    "w34": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "5"
+   },
+   "approx": false,
+   "place": "p51",
+   "subject": "e0587",
+   "kind": "open",
+   "title": "Expeditions that did not come back",
+   "hint": "The writer's colleagues tried to study this system firsthand. Note how that went.",
+   "nudge": "Ask who sent people toward the island world, from where, and what became of them.",
+   "answer": "Khriss writes that the region around this world's doorway from Shadesmar, the realm of minds, is very dangerous, and that expeditions sent from Silverlight have not returned. Silverlight is a city of scholars in that realm. Even well informed travelers have blind spots.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Drominad_system",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0637",
+   "gate": {
+    "w35": "6",
+    "w05": "end",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "6"
+   },
+   "approx": false,
+   "place": "p56",
+   "subject": "e0626",
+   "kind": "place",
+   "title": "A neighbor where only Splinters think",
+   "hint": "The last essay counts the worlds near Roshar that can be lived on. One has no people at all.",
+   "nudge": "Read about the coldest of the three, and who is said to be awake there.",
+   "answer": "Roshar's system has three habitable planets. The third, Braize, is too cold for humans and is inhabited by self-aware Splinters, fragments of a god's power that think for themselves, spren among them. The prison of legend is a real planet next door.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0638",
+   "gate": {
+    "w35": "6",
+    "w05": "end",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "6"
+   },
+   "approx": false,
+   "place": "p10",
+   "subject": "e107",
+   "kind": "place",
+   "title": "The old world is not empty",
+   "hint": "The last essay revisits a world people once left. Check whether everyone did.",
+   "nudge": "Think of the burned planet in this system and what the writer says floats there.",
+   "answer": "Ashyn, the world humans ruined and fled before settling Roshar, still has people on it, said to live in floating cities. The disaster did not finish that world. There is a whole branch of humanity next door that the Roshar books barely touch.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0639",
+   "gate": {
+    "w32": "end",
+    "w36": "1"
+   },
+   "at": {
+    "work": "w36",
+    "ch": "1"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "Many demons, one sleeping body",
+   "hint": "A visiting researcher begins by assuming these creatures cannot think. Read why that seemed reasonable.",
+   "nudge": "Look at what the researcher says they are parts of, and why they copy what is around them.",
+   "answer": "Before changing their mind, the researcher took the demons to be limbs of one dormant being, the Megalith, not individuals: Investiture (magical power) as living liquid, shaping itself on what it sees. So their faces and voices are borrowed from the world around them.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0640",
+   "gate": {
+    "w32": "end",
+    "w36": "5"
+   },
+   "at": {
+    "work": "w36",
+    "ch": "5"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "Being asked makes a self",
+   "hint": "One demon changes a little each time the conversation turns personal. Watch its outline.",
+   "nudge": "Notice what happens around the question of having a name.",
+   "answer": "Talking with people makes a demon grow: it discovers that it has desires, gains a name and becomes visibly more defined. Investiture, magical power that can think, becomes a person through contact. Other demons kill those who grow this way.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0641",
+   "gate": {
+    "w32": "end",
+    "w36": "6"
+   },
+   "at": {
+    "work": "w36",
+    "ch": "6"
+   },
+   "approx": false,
+   "place": "p40",
+   "subject": "e0628",
+   "kind": "magic",
+   "title": "Sand patterns that open a way",
+   "hint": "The researcher keeps one object hidden at all times. See what is inside when it opens.",
+   "nudge": "Watch the stylus and the flat surface at the very end.",
+   "answer": "Tyvneri travels between worlds with a palm-sized device: a disc holding sand, on which patterns are drawn with a stylus. It can carry at least two and needs no doorway pool. So worlds can be crossed by tool as well as by perpendicularity.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0642",
+   "gate": {
+    "w32": "end",
+    "w36": "3"
+   },
+   "at": {
+    "work": "w36",
+    "ch": "3"
+   },
+   "approx": false,
+   "place": "p57",
+   "subject": "e0627",
+   "kind": "person",
+   "title": "A green traveler who met gods",
+   "hint": "The locals stare at more than the researcher's questions. Listen when the researcher explains where they are from.",
+   "nudge": "Skin, blood and a homeland: collect what is said about all three.",
+   "answer": "Hwynn Tyvneri has green skin, pointed ears and pale white blood, comes from the world Relam, and mentions having met several gods. They catalogue cultures before travel between worlds blurs them. Humans vary from world to world far more than the familiar books show.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hwynn_Tyvneri",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0643",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w09": "end"
+   },
+   "at": {
+    "work": "w09",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p03",
+   "subject": "e0629",
+   "kind": "magic",
+   "title": "A girl who sees what may happen",
+   "hint": "The smaller of the two strangers on the road says things too early.",
+   "nudge": "Weigh one warning the child gives Jasnah about a friend.",
+   "answer": "Lorieta, a girl travelling with the old historian, perceives pieces of possible futures, and warns Jasnah of one. Seeing ahead usually belongs to gods and their gifts in these books, so a child from elsewhere doing it widens what Investiture, magical power, can do.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Lorieta",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0644",
+   "gate": {
+    "w11": "end",
+    "w05": "end",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w11",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "open",
+   "title": "The voyage sought the wrong birthplace",
+   "hint": "A captain sails to find where an ancient enemy began. Later history changes who should have been searching whom.",
+   "nudge": "Set the captain's goal beside what an old stone record says about the first invaders.",
+   "answer": "Derethil sails to find where the Voidbringers, the legendary destroyers, came from. Oathbringer shows the first Voidbringers were humans, arriving from another world. The tale keeps a real question alive while its sailors are descendants of the answer. Stories can preserve what history turned around.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Derethil",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0645",
+   "gate": {
+    "w11": "end",
+    "w01": "57"
+   },
+   "at": {
+    "work": "w11",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "open",
+   "title": "A flute with an untold past",
+   "hint": "The voyage story is not only spoken. Attend to what accompanies it.",
+   "nudge": "Think about the instrument the teller plays, and whether anyone says where it came from.",
+   "answer": "Wit tells this tale to the music of a Trailman's flute, an old and special instrument. The books so far do not say where it came from or who the Trailmen are. An object a worldhopping storyteller carries may have a history far from Roshar.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/wandersail-hoids-storybook-collection",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Trailman's_flute",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0646",
+   "gate": {
+    "w12": "end",
+    "w05": "end",
+    "w01": "end"
+   },
+   "at": {
+    "work": "w12",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e0630",
+   "kind": "open",
+   "title": "One wall, two different endings",
+   "hint": "You may have heard this story told twice. Compare how each telling leaves things.",
+   "nudge": "Set Shallan's version beside Wit's, and ask what the barrier was for.",
+   "answer": "The tale of a girl who looks past her people's wall is told with different endings. In Shallan's, the wall kept them in rather than guarding them, and her looking brings the storms. Wit's ends otherwise. On Roshar a story's meaning depends on who tells it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/the-girl-who-looked-up-hoids-storybook-collection",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0647",
+   "gate": {
+    "w13": "end",
+    "w31": "end"
+   },
+   "at": {
+    "work": "w13",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p18",
+   "subject": "e0184",
+   "kind": "person",
+   "title": "The storyteller knows real dragons",
+   "hint": "The fable's great creature has a few particular traits. Check them against anything you later meet in the flesh.",
+   "nudge": "List what the dog tries to copy, then think of the person on the trading ship.",
+   "answer": "The dog tries to copy the dragon's scales, flight and speech. Real dragons, met in Isles of the Emberdark, are winged, scaled and able to talk. Wit is not inventing a monster: the storyteller describes a kind of people he knows from other worlds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Dragon_(cosmere)",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/blogs/entry/886-chapter-80",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0620": [
+   {
+    "w": 3,
+    "any": [
+     "shade",
+     "shades"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "simple rules",
+     "three rules",
+     "the rules"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "fire",
+     "flame",
+     "kindle"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "blood",
+     "bloodshed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "running",
+     "run at night"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ghost",
+     "ghosts",
+     "spirits",
+     "dead"
+    ]
+   }
+  ],
+  "f0621": [
+   {
+    "w": 3,
+    "any": [
+     "silver"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shade",
+     "shades",
+     "spirits"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "withering",
+     "wither"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "weapon",
+     "ward",
+     "protection"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "tarnish",
+     "spoils",
+     "ruined",
+     "expensive"
+    ]
+   }
+  ],
+  "f0622": [
+   {
+    "w": 3,
+    "any": [
+     "wither",
+     "withering",
+     "withers"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "touch",
+     "contact"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shade",
+     "shades"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "become a shade",
+     "new shade",
+     "turns into"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "black",
+     "blackened",
+     "skin",
+     "flesh"
+    ]
+   }
+  ],
+  "f0623": [
+   {
+    "w": 3,
+    "any": [
+     "the evil",
+     "evil"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "homeland",
+     "fallen world"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ocean",
+     "across the sea",
+     "continent"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "fled",
+     "refugees",
+     "escaped"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "settlers",
+     "ancestors",
+     "forescout",
+     "forescouts"
+    ]
+   }
+  ],
+  "f0624": [
+   {
+    "w": 3,
+    "any": [
+     "god beyond"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "grandmother"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "plan",
+     "purpose"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "evil"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "religion",
+     "faith",
+     "believes"
+    ]
+   }
+  ],
+  "f0625": [
+   {
+    "w": 3,
+    "any": [
+     "worm",
+     "worms",
+     "parasite",
+     "parasites"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "aviar",
+     "birds"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "pool",
+     "patjis eye",
+     "patji s eye"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "talent",
+     "talents",
+     "powers",
+     "gift"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "eat",
+     "swallow",
+     "fruit"
+    ]
+   }
+  ],
+  "f0626": [
+   {
+    "w": 3,
+    "any": [
+     "kokerlii"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hide minds",
+     "hides minds",
+     "cloak",
+     "shield thoughts",
+     "mask"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "predators",
+     "hunters"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sense minds",
+     "thoughts",
+     "mind"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aviar",
+     "bird",
+     "birds"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "nightmaw",
+     "nightmaws",
+     "deepwalker"
+    ]
+   }
+  ],
+  "f0627": [
+   {
+    "w": 3,
+    "any": [
+     "sak"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "own death",
+     "death visions",
+     "corpse",
+     "his body"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "future",
+     "foresight",
+     "predict"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "warning",
+     "warns",
+     "danger"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "bird",
+     "aviar",
+     "vision",
+     "visions"
+    ]
+   }
+  ],
+  "f0628": [
+   {
+    "w": 3,
+    "any": [
+     "ones above"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "trap",
+     "bait"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "machine",
+     "device",
+     "technology"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "company",
+     "vathi"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aliens",
+     "offworlders",
+     "visitors",
+     "stars"
+    ]
+   }
+  ],
+  "f0629": [
+   {
+    "w": 3,
+    "any": [
+     "patji"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "island",
+     "islands",
+     "pantheon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "trapper",
+     "trappers"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "mainland",
+     "company",
+     "settle"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "aviar",
+     "birds"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "source",
+     "only place"
+    ]
+   }
+  ],
+  "f0630": [
+   {
+    "w": 3,
+    "any": [
+     "khriss",
+     "khrissalla"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "essays",
+     "essay"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "author",
+     "writer",
+     "wrote",
+     "narrator"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "scholar",
+     "researcher"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "white sand",
+     "taldain"
+    ]
+   }
+  ],
+  "f0631": [
+   {
+    "w": 3,
+    "any": [
+     "dangerous",
+     "deadly",
+     "hazardous"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "travel",
+     "worldhopping",
+     "leave",
+     "crossing"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dor"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar",
+     "cognitive realm"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sel",
+     "devotion",
+     "dominion"
+    ]
+   }
+  ],
+  "f0632": [
+   {
+    "w": 3,
+    "any": [
+     "created",
+     "made",
+     "built",
+     "creation"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "two shards",
+     "two gods",
+     "preservation and ruin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "unique",
+     "unusual",
+     "rare"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "humans",
+     "people",
+     "planet"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "scadrial"
+    ]
+   }
+  ],
+  "f0633": [
+   {
+    "w": 3,
+    "any": [
+     "autonomy"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "interfering",
+     "interferes",
+     "meddling",
+     "meddles"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "blocks",
+     "locked",
+     "closed",
+     "keeps out"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "other worlds",
+     "elsewhere"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hypocrisy",
+     "taldain",
+     "khriss"
+    ]
+   }
+  ],
+  "f0634": [
+   {
+    "w": 3,
+    "any": [
+     "ambition"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "odium"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "fight",
+     "battle",
+     "clash",
+     "war"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "twisted",
+     "warped",
+     "changed"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shards",
+     "gods"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shades",
+     "threnody"
+    ]
+   }
+  ],
+  "f0635": [
+   {
+    "w": 3,
+    "any": [
+     "perpendicularity",
+     "doorway",
+     "gateway",
+     "portal"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "no shard",
+     "no god"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "pool",
+     "patji"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "shadesmar",
+     "cognitive realm"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "drominad",
+     "first of the sun",
+     "unexplained"
+    ]
+   }
+  ],
+  "f0636": [
+   {
+    "w": 3,
+    "any": [
+     "silverlight"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "expedition",
+     "expeditions"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "never returned",
+     "did not return",
+     "lost",
+     "vanished"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dangerous",
+     "danger"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "khriss",
+     "scholars",
+     "perpendicularity"
+    ]
+   }
+  ],
+  "f0637": [
+   {
+    "w": 3,
+    "any": [
+     "braize"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "splinters",
+     "splinter"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cold",
+     "third planet"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "spren"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "damnation",
+     "prison",
+     "heralds"
+    ]
+   }
+  ],
+  "f0638": [
+   {
+    "w": 3,
+    "any": [
+     "ashyn"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "floating cities",
+     "floating"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "still inhabited",
+     "survivors",
+     "people remain",
+     "humans there"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ruined",
+     "burned",
+     "destroyed"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "refugees",
+     "left behind"
+    ]
+   }
+  ],
+  "f0639": [
+   {
+    "w": 3,
+    "any": [
+     "megalith"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "demons",
+     "demon"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "one being",
+     "parts",
+     "appendages",
+     "pieces"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "investiture",
+     "blood",
+     "river"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "copy",
+     "imitate",
+     "reflect",
+     "shape"
+    ]
+   }
+  ],
+  "f0640": [
+   {
+    "w": 3,
+    "any": [
+     "name",
+     "named",
+     "aredwynn"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "self",
+     "personality",
+     "individual",
+     "identity"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "talking",
+     "conversation",
+     "contact"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "demon",
+     "demons",
+     "pigeon"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "murder",
+     "killed",
+     "grows",
+     "detailed"
+    ]
+   }
+  ],
+  "f0641": [
+   {
+    "w": 3,
+    "any": [
+     "device",
+     "disc",
+     "travel device"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "sand"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "patterns",
+     "draw",
+     "sketch",
+     "stylus"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "travel between worlds",
+     "leave the world",
+     "worldhop"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "two",
+     "passenger"
+    ]
+   }
+  ],
+  "f0642": [
+   {
+    "w": 3,
+    "any": [
+     "tyvneri",
+     "hwynn"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "green",
+     "green skin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "relam",
+     "rellam"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "white blood",
+     "pointed ears"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "gods",
+     "anthropologist",
+     "historian"
+    ]
+   }
+  ],
+  "f0643": [
+   {
+    "w": 3,
+    "any": [
+     "lorieta"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "future",
+     "futures",
+     "foresight"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "child",
+     "girl"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "prediction",
+     "vision",
+     "warning"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "jasnah",
+     "tyvneri"
+    ]
+   }
+  ],
+  "f0644": [
+   {
+    "w": 3,
+    "any": [
+     "derethil",
+     "wandersail"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "voidbringers",
+     "voidbringer"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "origin",
+     "came from",
+     "birthplace"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "humans",
+     "we were",
+     "ourselves"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "sailor",
+     "voyage",
+     "story"
+    ]
+   }
+  ],
+  "f0645": [
+   {
+    "w": 3,
+    "any": [
+     "flute"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "trailman",
+     "trailmans"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "origin",
+     "where it came from",
+     "history"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "music",
+     "plays"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "hoid",
+     "wit",
+     "instrument"
+    ]
+   }
+  ],
+  "f0646": [
+   {
+    "w": 3,
+    "any": [
+     "wall"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "two endings",
+     "different endings",
+     "two versions"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "storms",
+     "storm"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "contain",
+     "keep in",
+     "prison",
+     "protect"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "shallan",
+     "hoid",
+     "girl"
+    ]
+   }
+  ],
+  "f0647": [
+   {
+    "w": 3,
+    "any": [
+     "dragon",
+     "dragons"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "scales",
+     "fly",
+     "flight",
+     "speak",
+     "talk"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "real",
+     "accurate",
+     "true"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hoid",
+     "wit",
+     "storyteller"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "starling",
+     "xisis",
+     "frost",
+     "dog"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0480",
+   "a": "f0642",
+   "b": "f0200",
+   "gate": {
+    "w32": "end",
+    "w36": "3",
+    "w01": "end",
+    "w02": "end",
+    "w09": "end"
+   },
+   "title": "The same scholar, two roads",
+   "hint": "A researcher interviews someone unusual, in one story by a city stream and in another on a strange road.",
+   "answer": "Tyvneri, who studies demons on one world, is the old historian who helped Jasnah in Shadesmar, the realm of minds. One traveler links a distant kingdom with Roshar.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Elsecaller_(short_story)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0481",
+   "a": "f0624",
+   "b": "f0374",
+   "gate": {
+    "w33": "end",
+    "w14": "end",
+    "w16": "end",
+    "w18": "10"
+   },
+   "title": "One name for what lies above",
+   "hint": "A believer in a haunted forest and a lawman's friend in a city reach for the same words.",
+   "answer": "People on two different planets speak of a God Beyond, a god above the powers they know. Either the idea travels between worlds, or both are reaching for something real.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-ten",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0482",
+   "a": "f0634",
+   "b": "f0191",
+   "gate": {
+    "w35": "4",
+    "w05": "111",
+    "w01": "end",
+    "w08": "104"
+   },
+   "title": "Where the old wound was dealt",
+   "hint": "A boast made to one god, and an essay about a strange system, describe one victory.",
+   "answer": "Odium tells Honor that Ambition has been eliminated. The essay shows where that fight left its mark: a star system whose planets are still twisted by it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0483",
+   "a": "f0634",
+   "b": "f0511",
+   "gate": {
+    "w35": "4",
+    "w05": "111",
+    "w32": "end"
+   },
+   "title": "Pieces of a god, far apart",
+   "hint": "Something haunted and something demonic may share an ancestor.",
+   "answer": "Ambition, a broken Shard, left power that warped one system and became the demons of another kingdom. One god's defeat is felt on more than one world.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0484",
+   "a": "f0620",
+   "b": "f0589",
+   "gate": {
+    "w33": "end",
+    "w30": "22"
+   },
+   "title": "The dead who came along",
+   "hint": "Spirits you were told to avoid turn up somewhere else, put to work.",
+   "answer": "The shades of the haunted forests also follow Threnodites to another planet, where some keep them sealed and use them. What one group survives by fearing, another has learned to harness.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0485",
+   "a": "f0647",
+   "b": "f0600",
+   "gate": {
+    "w13": "end",
+    "w31": "end"
+   },
+   "title": "A fable with a living model",
+   "hint": "A story told to a despairing soldier has a creature you can later meet on board a ship.",
+   "answer": "Wit's tale dragon matches real dragons, who spend their youth in human form. The storyteller has been among them, so his fables can carry facts about other peoples.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Dragon_(cosmere)",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0486",
+   "a": "f0628",
+   "b": "f0613",
+   "gate": {
+    "w34": "end",
+    "w31": "end"
+   },
+   "title": "The visitors get a name",
+   "hint": "A suspicious present on an island is explained much later.",
+   "answer": "The Ones Above who left technology as bait are people from Scadrial. A planet from another series is now a power looking to claim smaller worlds.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0487",
+   "a": "f0639",
+   "b": "f0452",
+   "gate": {
+    "w32": "end",
+    "w36": "1",
+    "w24": "16"
+   },
+   "title": "Living power on two worlds",
+   "hint": "A researcher lists other thinking kinds they have catalogued. One of them floats and glows.",
+   "answer": "Tyvneri compares demons with seons: both are Investiture, magical power, that can think. Minds made of power arise on more than one world, and grow through ties with people.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-16",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "addNames": {
+  "p20": [
+   {
+    "gate": {
+     "w14": "prologue",
+     "w35": "2"
+    },
+    "text": "Scadrial"
+   }
+  ],
+  "p30": [
+   {
+    "gate": {
+     "w35": "1"
+    },
+    "text": "Sel"
+   }
+  ],
+  "y46": [
+   {
+    "gate": {
+     "w35": "5"
+    },
+    "text": "The Drominad system"
+   }
+  ],
+  "e0370": [
+   {
+    "gate": {
+     "w33": "end"
+    },
+    "text": "The God Beyond"
+   }
+  ],
+  "e0592": [
+   {
+    "gate": {
+     "w34": "end"
+    },
+    "text": "Aviar"
+   }
+  ],
+  "e0587": [
+   {
+    "gate": {
+     "w35": "5",
+     "w34": "end"
+    },
+    "text": "Silverlight"
+   }
+  ],
+  "e0509": [
+   {
+    "gate": {
+     "w27": "end",
+     "w35": "3"
+    },
+    "text": "Autonomy"
+   }
+  ],
+  "e0185": [
+   {
+    "gate": {
+     "w05": "111",
+     "w35": "4"
+    },
+    "text": "Shard against Shard"
+   }
+  ],
+  "e107": [
+   {
+    "gate": {
+     "w05": "end",
+     "w35": "6"
+    },
+    "text": "Where humans came from"
+   }
+  ],
+  "p10": [
+   {
+    "gate": {
+     "w01": "end",
+     "w05": "111",
+     "w35": "6"
+    },
+    "text": "Ashyn"
+   }
+  ]
+ }
+}

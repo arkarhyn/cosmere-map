@@ -1,0 +1,1469 @@
+{
+ "facts": [
+  {
+   "id": "f0670",
+   "class": "author",
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "I-1"
+   },
+   "place": "p01",
+   "subject": "e11",
+   "kind": "person",
+   "title": "One searcher once served in Mistborn",
+   "hint": "One of three out-of-place foreigners thinks harder than his friends. You may have met him before, under his own name.",
+   "nudge": "By the shallow lake, listen to the one the fisherman nicknames Thinker.",
+   "answer": "The author has said that Thinker is Demoux, the soldier from the Mistborn trilogy. So a man from that world is on Roshar with others, hunting Hoid, the wandering storyteller. The group belongs to the Seventeenth Shard, people who travel between worlds. The books do not name Demoux here.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Demoux",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "f0671",
+   "class": "author",
+   "gate": {
+    "w01": "end",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w03",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p02",
+   "subject": "e05",
+   "kind": "magic",
+   "title": "The black sword copies another blade",
+   "hint": "Someone tried to build a certain kind of weapon without knowing how it was really made.",
+   "nudge": "Think about where the maker of the talking black sword had travelled, and what swords are famous there.",
+   "answer": "The author has said Vasher visited Roshar, saw Shardblades (soul-cutting swords made from spren), then came home and tried to make one using Awakening, the Breath magic of Warbreaker. Nightblood is the result. One world's magic was used to imitate another's, with a very different and dangerous outcome.",
+   "sources": [
+    {
+     "url": "https://wob.coppermind.net/adv_search/?query=nightblood+shardblade",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0672",
+   "class": "author",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e12",
+   "kind": "person",
+   "title": "Why the swordmaster moved to Roshar",
+   "hint": "Of all the places an old swordmaster could retire to, this one offers something he badly needs.",
+   "nudge": "Ask what a man who must feed on Breath could use instead, on a world where magic falls with the storms.",
+   "answer": "The author has said Vasher, known here as Zahel, went to Roshar because Stormlight (storm power held in gems) is easy to get there. He can live on it instead of taking Breaths, the life force people give up on his home world. Investiture, the power behind magic, can be swapped in some uses between worlds.",
+   "sources": [
+    {
+     "url": "https://wob.coppermind.net/adv_search/?query=zahel",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0673",
+   "class": "author",
+   "gate": {
+    "w03": "end"
+   },
+   "at": {
+    "work": "w03",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p02",
+   "subject": "e08",
+   "kind": "magic",
+   "title": "The Returned are Cognitive Shadows",
+   "hint": "What exactly comes back when one of these gods comes back? Fragments of an old life offer a clue.",
+   "nudge": "Think about the god who keeps glimpsing things that happened before he died.",
+   "answer": "The author has confirmed that the Returned are Cognitive Shadows: the mind of a dead person, held together and kept going by Investiture, the power behind magic. That is why old memories can surface. It is a general rule of the cosmere (the shared universe), not a quirk of one religion.",
+   "sources": [
+    {
+     "url": "https://wob.coppermind.net/adv_search/?tags=cognitive+shadows",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0674",
+   "class": "author",
+   "gate": {
+    "w01": "end",
+    "w24": "end"
+   },
+   "at": {
+    "work": "w24",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p30",
+   "subject": "e0451",
+   "kind": "magic",
+   "title": "Seons and spren are cousins",
+   "hint": "A talking companion bound to one person is not as unique to its homeland as it seems.",
+   "nudge": "Compare the floating lights of Arelon with the partners that Radiants carry.",
+   "answer": "The author has said seons (floating, thinking lights of Elantris's world) and spren (living ideas on Roshar) are the same sort of thing arising from different magics, and that bonding works much the same way on any world. So a partnership like a Radiant's is a cosmere-wide pattern, not a Roshar speciality.",
+   "sources": [
+    {
+     "url": "https://wob.coppermind.net/adv_search/?tags=seons",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0675",
+   "class": "author",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w22": "end",
+    "w33": "end"
+   },
+   "at": {
+    "work": "w22",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0332",
+   "kind": "magic",
+   "title": "Lingering souls and shades are one kind",
+   "hint": "A man who refuses to move on has relatives in a far darker forest.",
+   "nudge": "Set the one who lingers after death beside the restless dead of another world.",
+   "answer": "Asked whether Kelsier's lingering spirit would be a shade in the Forests of Hell, the author answered that it is the same thing. Both are Cognitive Shadows: minds of the dead kept going by Investiture, the power behind magic. What differs is how much of the person survives.",
+   "sources": [
+    {
+     "url": "https://wob.coppermind.net/adv_search/?tags=shades",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0676",
+   "class": "author",
+   "gate": {
+    "w01": "end",
+    "w08": "end",
+    "w33": "end",
+    "w35": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p03",
+   "subject": "e0339",
+   "kind": "shard",
+   "title": "A dying god warped a world",
+   "hint": "The worst thing lurking on the shadowed world is older than its settlers, and was not born there.",
+   "nudge": "Recall which power Odium destroyed far from Roshar, and ask where the damage ended up.",
+   "answer": "The author has said that what fans call negative Investiture, a warped form of magical power seen in the Evil of the world Threnody, comes almost entirely from the death of Ambition. Ambition was a Shard (a piece of the original god) destroyed by Odium. A god's death can poison a world for ages.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Ambition",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wob.coppermind.net/adv_search/?tags=ambition",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0677",
+   "class": "author",
+   "gate": {
+    "w14": "end",
+    "w15": "end"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e11",
+   "kind": "person",
+   "title": "A disguised visitor near the Well",
+   "hint": "A wanderer you have brushed past before is in this volume too, though the name never appears.",
+   "nudge": "Think about strangers on the edges of the story while the second book heads toward the Well.",
+   "answer": "The author has confirmed that Hoid, the wanderer who turns up on many worlds, appears in The Well of Ascension, deeply disguised and mostly away from the main characters. His name is left out because he would not have used it. Missing him is no failure: he does not always announce himself.",
+   "sources": [
+    {
+     "url": "https://wob.coppermind.net/adv_search/?query=hoid",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0678",
+   "class": "author",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w30": "end"
+   },
+   "at": {
+    "work": "w07",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e11",
+   "kind": "person",
+   "title": "Why Hoid cannot do harm",
+   "hint": "The wandering fool has a squeamishness that is more than good manners.",
+   "nudge": "Someone else who once carried a primal Command is stopped from hurting people. Compare.",
+   "answer": "The author has said Hoid once held a Dawnshard, one of the primal Commands used to break the original god, and that the change it made to his spirit is why he still cannot physically harm people or eat meat. A power long given up can leave a lasting mark on a soul.",
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/92869-dawnshard-spoiler-about-hoid-and-everything-else/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wob.coppermind.net/adv_search/?query=Hoid+dawnshard",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0679",
+   "class": "theory",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w31": "end"
+   },
+   "at": {
+    "work": "w01",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p18",
+   "subject": "e0184",
+   "kind": "open",
+   "title": "Was the first letter for a dragon?",
+   "hint": "The plea in the chapter headings calls its reader by an odd, scaly sort of nickname.",
+   "nudge": "Read the headings of the middle part of the first book, then think about a dragon you met much later.",
+   "answer": "Theory: the letter in The Way of Kings headings was written to Frost, the old dragon of the world Yolen. In its favour: the writer calls the reader an old reptile, the reader is very long-lived and refuses to interfere, and Frost is a dragon who counsels exactly that restraint. The letter gives no name.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Recipient",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forum/topic/98159-how-do-we-know-about-frost/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0680",
+   "class": "theory",
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w27": "end",
+    "w35": "end"
+   },
+   "at": {
+    "work": "w05",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p01",
+   "subject": "e09",
+   "kind": "open",
+   "title": "Who sent the second reply?",
+   "hint": "One of the answers in the headings is curt, and wants everyone to keep to their own territory.",
+   "nudge": "Compare the tone of the second reply with the Shard that shuts visitors out of the world of white sand.",
+   "answer": "Theory: the second reply in Oathbringer's headings comes from Autonomy, the Shard (piece of the original god) behind the world of White Sand, or one of its faces. It fits because the writer prizes being left alone and objects to meddling, which is that Shard's nature. The text itself is unsigned.",
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-thirty-three/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/The_Letter",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0681",
+   "class": "theory",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "end",
+    "w31": "end"
+   },
+   "at": {
+    "work": "w31",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p51",
+   "subject": "e0509",
+   "kind": "open",
+   "title": "Is the island god a mask?",
+   "hint": "An island that behaves like a stern god, testing everyone, may be wearing a borrowed face.",
+   "nudge": "Think about a Shard that acts through many avatars, and which demands that people prove themselves.",
+   "answer": "Theory, widely held: Patji, the island revered on First of the Sun, is tied to Autonomy, as an avatar (a partly independent face of that Shard). In its favour: Patji makes people survive on their own merit, matching Autonomy's nature, and Autonomy is known from Mistborn to work through avatars elsewhere.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Patji_(being)",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Autonomy",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0682",
+   "class": "theory",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e100",
+   "kind": "open",
+   "title": "Is Harmony turning into something else?",
+   "hint": "The protector of this world has a shadow, and some who serve him have noticed.",
+   "nudge": "Weigh what is said about the two halves of his power pulling apart, and who is gaining.",
+   "answer": "Theory: Sazed, holding the Shards Ruin and Preservation (two pieces of the original god) as Harmony, is slipping toward a harsher form that fans call Discord. In its favour: the hints of a dark side, the god's inaction, and the strain of holding opposed powers. Nothing settles whether or when it happens.",
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/193570-harmony-vs-discord/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0683",
+   "class": "theory",
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w14": "end",
+    "w16": "end",
+    "w23": "end"
+   },
+   "at": {
+    "work": "w23",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0412",
+   "kind": "open",
+   "title": "Is the blast a meeting of opposites?",
+   "hint": "Two substances that should not touch give a reaction you may have seen described on another world.",
+   "nudge": "Compare the lab accident in the last Mistborn book with what a scholar on Roshar discovered about Light.",
+   "answer": "Theory: the violent blast from forcing trellium into harmonium (two god metals, solid god power) works like anti-Light meeting Light on Roshar, where opposed power destroys itself. In its favour: repulsion and sudden release of energy. Against: the metals also split into parts, so it may be closer to splitting an atom.",
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/112913-ettemetal-trelliumm-explosion-questions/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Trellium",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0684",
+   "class": "theory",
+   "gate": {
+    "w01": "end",
+    "w05": "111",
+    "w08": "104",
+    "w30": "end"
+   },
+   "at": {
+    "work": "w30",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p52",
+   "subject": "e0339",
+   "kind": "open",
+   "title": "Why do some dead linger there?",
+   "hint": "A people carry a haunting with them that began long before any of them were born.",
+   "nudge": "Think of which broken Shard was said to have died near their old home.",
+   "answer": "Theory: the shades (restless spirits) of the Threnodites exist because Ambition, a Shard (piece of the original god), was torn apart near their home world, leaving it soaked in magical power that catches dying minds. In its favour: a Shard did die there, and shades need such power. The author has not plainly confirmed it.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Shade",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0670": [
+   {
+    "w": 3,
+    "any": [
+     "demoux"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "thinker"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "purelake",
+     "fisherman",
+     "interlude"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "seventeenth shard",
+     "17th shard"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "mistborn",
+     "soldier"
+    ]
+   }
+  ],
+  "f0671": [
+   {
+    "w": 3,
+    "any": [
+     "nightblood",
+     "black sword"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "shardblade",
+     "shardblades"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "copy",
+     "imitation",
+     "replicate",
+     "inspired"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "vasher"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "roshar"
+    ]
+   }
+  ],
+  "f0672": [
+   {
+    "w": 3,
+    "any": [
+     "zahel",
+     "vasher"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "stormlight"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "breath",
+     "breaths"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "survive",
+     "stay alive",
+     "feed",
+     "fuel"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "why roshar",
+     "moved",
+     "retire"
+    ]
+   }
+  ],
+  "f0673": [
+   {
+    "w": 3,
+    "any": [
+     "cognitive shadow",
+     "cognitive shadows"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "returned"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ghost",
+     "soul",
+     "dead mind"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "lightsong",
+     "memories"
+    ]
+   }
+  ],
+  "f0674": [
+   {
+    "w": 3,
+    "any": [
+     "seon",
+     "seons"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "spren"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bond",
+     "nahel",
+     "partner"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "same thing",
+     "related",
+     "cousins"
+    ]
+   }
+  ],
+  "f0675": [
+   {
+    "w": 3,
+    "any": [
+     "shade",
+     "shades"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "kelsier"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "cognitive shadow",
+     "ghost"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "forests of hell",
+     "threnody"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "same thing"
+    ]
+   }
+  ],
+  "f0676": [
+   {
+    "w": 3,
+    "any": [
+     "ambition"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "the evil",
+     "negative investiture"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "threnody"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "odium"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "corrupted",
+     "warped",
+     "poisoned"
+    ]
+   }
+  ],
+  "f0677": [
+   {
+    "w": 3,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "disguise",
+     "disguised",
+     "cameo",
+     "hidden"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "well of ascension"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "terris",
+     "stranger"
+    ]
+   }
+  ],
+  "f0678": [
+   {
+    "w": 3,
+    "any": [
+     "dawnshard"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "hoid",
+     "wit"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "meat",
+     "vegetarian"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harm",
+     "hurt",
+     "violence"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "torment"
+    ]
+   }
+  ],
+  "f0679": [
+   {
+    "w": 3,
+    "any": [
+     "frost"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "letter",
+     "epigraphs"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "dragon",
+     "old reptile"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "hoid"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "recipient"
+    ]
+   }
+  ],
+  "f0680": [
+   {
+    "w": 3,
+    "any": [
+     "autonomy",
+     "bavadin"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "letter",
+     "reply",
+     "epigraphs"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "second",
+     "who wrote"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "white sand",
+     "taldain"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "isolation",
+     "left alone"
+    ]
+   }
+  ],
+  "f0681": [
+   {
+    "w": 3,
+    "any": [
+     "patji"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "autonomy"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "avatar"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "island",
+     "first of the sun"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "god"
+    ]
+   }
+  ],
+  "f0682": [
+   {
+    "w": 3,
+    "any": [
+     "discord"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "harmony",
+     "sazed"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "ruin"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "unbalanced",
+     "turning",
+     "corrupted",
+     "shadow"
+    ]
+   }
+  ],
+  "f0683": [
+   {
+    "w": 3,
+    "any": [
+     "trellium",
+     "harmonium"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "anti light",
+     "anti investiture",
+     "antivoidlight"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "explosion",
+     "blast",
+     "bomb"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "opposite",
+     "annihilate"
+    ]
+   }
+  ],
+  "f0684": [
+   {
+    "w": 3,
+    "any": [
+     "shade",
+     "shades"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "ambition"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "threnody",
+     "threnodites"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "ghosts",
+     "linger",
+     "haunting"
+    ]
+   }
+  ]
+ },
+ "threads": [
+  {
+   "id": "t0500",
+   "a": "f0467",
+   "b": "f0166",
+   "gate": {
+    "w26": "2",
+    "w01": "end",
+    "w07": "5",
+    "w06": "end"
+   },
+   "title": "One metal, a second name",
+   "hint": "A jailer of forgers and a scholar of trapped spren are worried by the same thing.",
+   "answer": "The metal Forging cannot change is called ralkalest, a name also used on Roshar for aluminum. The same plain metal resists Forging in one world and disturbs fabrials (spren-powered devices) in another. It is a cosmere-wide counter to magic.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Aluminum",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0501",
+   "a": "f0151",
+   "b": "f0564",
+   "gate": {
+    "w01": "end",
+    "w06": "80",
+    "w29": "17"
+   },
+   "title": "A change of career",
+   "hint": "A companion who helps with illusions turns up much later, wearing an apron.",
+   "answer": "Design, the Cryptic (pattern spren) bonded to Hoid on Roshar, later runs a noodle shop on the world of the hion lines. A spren can cross worlds with its partner, keep its own mind and take a job far from the Shards that shaped it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0502",
+   "a": "f0157",
+   "b": "f0440",
+   "gate": {
+    "w01": "end",
+    "w06": "115",
+    "w14": "end",
+    "w16": "end",
+    "w23": "40"
+   },
+   "title": "The message finds its man",
+   "hint": "A message passed along on Roshar was meant for someone you already knew.",
+   "answer": "The Thaidakar who Wit sends a message to is Kelsier, who leads the Ghostbloods. The same secret society works on Roshar and on the Mistborn world, so a man who died in one series gives orders in another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-fifteen/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0503",
+   "a": "f0142",
+   "b": "f0592",
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w30": "44",
+    "w24": "end"
+   },
+   "title": "The problem gets solved",
+   "hint": "What one secret society dreams of carrying, a later research crew keeps in a jar.",
+   "answer": "The Ghostbloods want to move magical power off Roshar, but its Connection (spiritual tie) to its home gets in the way. Far in the future, Scadrians carry purified Dor, the power of the world of Elantris, in a jar. Shipping power between worlds goes from scheme to supply.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Ghostbloods",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0504",
+   "a": "f0168",
+   "b": "f0345",
+   "gate": {
+    "w01": "end",
+    "w07": "19",
+    "w14": "end",
+    "w22": "3-2",
+    "w15": "end",
+    "w16": "end"
+   },
+   "title": "The picture and the lesson",
+   "hint": "An old wall painting shows what a visiting scholar later explains in words.",
+   "answer": "The mural in Akinah shows the Shattering of Adonalsium, and Khriss explains it: sixteen people killed that god and each took a Shard, a piece of its power. Art kept on Roshar and a lesson given far away describe one event.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0505",
+   "a": "f0194",
+   "b": "f0586",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w08": "146",
+    "w30": "10"
+   },
+   "title": "The other end of a gift",
+   "hint": "A man running for his life in one book was handed his burden in another.",
+   "answer": "Hoid passes his Dawnshard, a primal Command, to Sigzil near the end of Wind and Truth. In The Sunlit Man, Sigzil, now called Nomad, has given it up but still suffers its after effects and is still hunted for it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-144-146/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0506",
+   "a": "f0251",
+   "b": "f0301",
+   "gate": {
+    "w01": "end",
+    "w02": "45",
+    "w14": "end"
+   },
+   "title": "What the powder was for",
+   "hint": "A fool on one world takes something that thieves on another would recognise.",
+   "answer": "The powder Wit swallows is almost surely metal for Allomancy, the Mistborn art of burning swallowed metals for powers. He can use a power from another world while standing on Roshar.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_45",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-seven-part-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0507",
+   "a": "f0181",
+   "b": "f0551",
+   "gate": {
+    "w01": "end",
+    "w03": "end",
+    "w08": "I-1",
+    "w28": "59"
+   },
+   "title": "Orders for cloth and metal",
+   "hint": "Household furnishings on one world and soldiers on another obey in the same way.",
+   "answer": "Both are Awakened: given Breath (life force) and a command, the magic of Warbreaker. Attacking curtains on Roshar and metal soldiers on the spore seas show the art in use far from the world it comes from.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-read-along-discussion-chapters-14-and-15-2/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0508",
+   "a": "f0195",
+   "b": "f0508",
+   "gate": {
+    "w01": "end",
+    "w08": "147",
+    "w32": "end"
+   },
+   "title": "Why the storyteller needs help",
+   "hint": "A new power rising over Roshar may explain a later journey to a distant kingdom.",
+   "answer": "Once Honor and Odium are joined as Retribution, Hoid needs allies. The Fires of December falls after that, and he goes looking for Valor, one of the sixteen Shards (pieces of the original god).",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0509",
+   "a": "f0140",
+   "b": "f0341",
+   "gate": {
+    "w01": "end",
+    "w06": "43",
+    "w14": "end",
+    "w16": "82"
+   },
+   "title": "The writer behind the reply",
+   "hint": "A correspondent on far-off matters describes a burden you once watched someone accept.",
+   "answer": "The writer who answers about Odium holds a power made from Ruin and Preservation. That is what Sazed took up at the end of the first trilogy. The hero of one series is following events in another.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net:443/wiki/Rhythm_of_War/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-eighty-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0510",
+   "a": "f0193",
+   "b": "f0350",
+   "gate": {
+    "w01": "end",
+    "w08": "125",
+    "w14": "end",
+    "w22": "6-4",
+    "w15": "end",
+    "w16": "end"
+   },
+   "title": "The power has a say",
+   "hint": "One holder finds a power will not stay, another finds it will not obey.",
+   "answer": "Honor's power rejects Tanavast, and Preservation will not let Kelsier destroy. In both cases the Shard (a piece of the original god) has its own nature, which limits or refuses whoever holds it. Holding a god's power is not the same as commanding it.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-124-125-interludes-17-and-18/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0511",
+   "a": "f0191",
+   "b": "f0583",
+   "gate": {
+    "w01": "end",
+    "w05": "111",
+    "w08": "104",
+    "w30": "7",
+    "w35": "end"
+   },
+   "title": "The battlefield they came from",
+   "hint": "A war mentioned in passing on Roshar touches the ancestors of a people you meet far away.",
+   "answer": "Rayse says he has eliminated Ambition, another Shard (piece of the original god). Ambition fell near Threnody, the home culture of the settlers in The Sunlit Man, where a Shard is said to have died. One god's attack marked a whole people.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Threnody",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0512",
+   "a": "f0343",
+   "b": "f0583",
+   "gate": {
+    "w14": "end",
+    "w22": "1-2",
+    "w30": "7"
+   },
+   "title": "Those who stay behind",
+   "hint": "A stubborn man and a people's restless ancestors have something uncomfortable in common.",
+   "answer": "Kelsier lingers after death in the in-between realm, and the Threnodites' dead can rise as shades. Both are cases of a mind outlasting its body, held by magical power. Kelsier keeps himself; shades lose their memories.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/secret-history/recap",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0513",
+   "a": "f0439",
+   "b": "f0545",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "42",
+    "w28": "31"
+   },
+   "title": "The seas and the passenger",
+   "hint": "A crystal-growing partner in a city has wild relatives that fill an ocean.",
+   "answer": "TwinSoul carries a bud of an aether, a living thing older than the Shattering (the breaking of the original god). The spore seas are rogue aethers. Both are the same ancient kind of living magic, one as a partner, one run wild.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0514",
+   "a": "f0461",
+   "b": "f0511",
+   "gate": {
+    "w24": "end",
+    "w35": "end",
+    "w32": "end"
+   },
+   "title": "What broken gods leave",
+   "hint": "A power that fuels city magic and the demons of a distant kingdom have a similar sad origin.",
+   "answer": "The Dor is the crammed remains of Devotion and Dominion, two destroyed Shards (pieces of the original god). The demons of December's world come from Ambition, another destroyed Shard. A god's death leaves power behind that keeps shaping life, as raw force or as living things.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "t0515",
+   "a": "f0185",
+   "b": "f0325",
+   "gate": {
+    "w01": "end",
+    "w16": "end",
+    "w08": "I-7",
+    "w14": "end",
+    "w15": "12"
+   },
+   "title": "A familiar operation",
+   "hint": "A new way of seeing on Roshar is performed with tools a workshop on another world knew well.",
+   "answer": "Crystal spikes in Moash's eyes let him see magic. The Inquisitors of Mistborn are made by driving metal spikes through the body, eyes included. It looks like the same art, Hemalurgy (moving power with spikes), adapted with a different material.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-54-and-interludes-7-and-8/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-twelve/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  },
+  {
+   "id": "t0516",
+   "a": "f0101",
+   "b": "f0436",
+   "gate": {
+    "w01": "end",
+    "w05": "55",
+    "w14": "end",
+    "w16": "end",
+    "w23": "26"
+   },
+   "title": "The strain shows",
+   "hint": "A letter writer's excuse for doing little sounds different once you hear from his own world.",
+   "answer": "The third reply comes from someone whose two powers pull against each other. On the Mistborn world, VenDell suggests Harmony, who holds Ruin and Preservation, may be weakening. The trouble admitted in a letter is visible at home.",
+   "class": "book",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ ],
+ "addNames": {
+  "e0509": [
+   {
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w23": "19"
+    },
+    "text": "Autonomy"
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "subjects": [
+  {
+   "id": "e0552",
+   "names": [
+    {
+     "gate": {
+      "w29": "6"
+     },
+     "text": "The storyteller"
+    }
+   ]
+  }
+ ],
+ "addNames": {
+  "e0302": [
+   {
+    "gate": {
+     "w14": "end",
+     "w16": "33"
+    },
+    "text": "Hemalurgy"
+   }
+  ],
+  "e0305": [
+   {
+    "gate": {
+     "w14": "end",
+     "w16": "53"
+    },
+    "text": "Preservation"
+   }
+  ]
+ }
+}

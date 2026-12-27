@@ -25,6 +25,7 @@ if (mode === 'draft') {
     const o = all(c.id); if (!o) { odd.push(c.id); continue; }
     if (c.drop) { for (const l of [facts, threads]) { const i = l.indexOf(o); if (i >= 0) l.splice(i, 1); } for (const f of facts) f.revisions = f.revisions?.filter(r => r !== o); delete keys[c.id]; for (let i = threads.length - 1; i >= 0; i--) if ([threads[i].a, threads[i].b].includes(c.id)) threads.splice(i, 1); dropped++; continue; }
     const { keys: k, ...set } = c.set || {}; Object.assign(o, set); if (k) keys[c.id] = k;
+    if (c.keep) { changed++; continue; } // an edit by a later reviewer: the second-agent record stands
     o.second = { ok: c.ok === true, claim: c.claim === true, gate: c.gate === true, url: c.url, ...(c.only ? { only: true } : {}) }; changed++;
   }
 } else { console.log('draft or check?'); process.exit(1); }

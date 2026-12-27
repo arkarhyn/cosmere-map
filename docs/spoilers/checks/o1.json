@@ -1,0 +1,431 @@
+[
+ {
+  "id": "f0200",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+  "set": {
+   "title": "A traveller from Relam",
+   "answer": "Jasnah is helped by Tyvneri, a very old historian who has come from another world, Relam. Shadesmar, the realm Jasnah is crossing, is a road between worlds, and people from other planets can be met travelling it.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "tyvneri"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "relam"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "worldhopper",
+      "another world",
+      "traveller",
+      "traveler"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "historian",
+      "shadesmar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0620",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Shade"
+ },
+ {
+  "id": "f0621",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Threnody"
+ },
+ {
+  "id": "f0622",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Shade",
+  "only": true
+ },
+ {
+  "id": "f0623",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Homeland"
+ },
+ {
+  "id": "f0624",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Silence_Montane"
+ },
+ {
+  "id": "f0625",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Sixth_of_the_Dusk",
+  "set": {
+   "nudge": "Watch where the young birds gather by the pool on the deadly island, and what they eat there.",
+   "answer": "Aviar, the island birds with mind powers, are not born with their gifts. They gain them by eating fruit that carries tiny parasites, found by a pool on the island. A living creature can take in another and receive an ability, so the source of this magic can be found, and fought over."
+  }
+ },
+ {
+  "id": "f0626",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Kokerlii"
+ },
+ {
+  "id": "f0627",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "http://www.dbbooksandreviews.com/2015/11/review-sixth-of-dusk.html"
+ },
+ {
+  "id": "f0628",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Sixth_of_the_Dusk"
+ },
+ {
+  "id": "f0629",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Sixth_of_the_Dusk"
+ },
+ {
+  "id": "f0630",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+  "set": {
+   "gate": {
+    "w35": "3",
+    "w27": "end"
+   },
+   "at": {
+    "work": "w35",
+    "ch": "3"
+   },
+   "hint": "One of these system introductions lets slip where its writer grew up.",
+   "nudge": "Look for a personal remark about childhood, then think of a scholar you have met who comes from that place."
+  }
+ },
+ {
+  "id": "f0631",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Cognitive_Realm",
+  "set": {
+   "answer": "On Sel, travelling through the Cognitive Realm, the realm of minds, is extremely dangerous, because the Dor, the trapped power of two dead gods, rages there uncontrolled. Worlds are not equally easy to reach, and here a god's death blocks the road."
+  }
+ },
+ {
+  "id": "f0632",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+  "set": {
+   "answer": "The essay counts Scadrial as one of only two places in the cosmere where humans did not exist before Shards (pieces of a shattered god) arrived. Two of them, Preservation and Ruin, made the planet and its people together. Elsewhere, Shards mostly arrived where people already lived."
+  }
+ },
+ {
+  "id": "f0633",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Autonomy"
+ },
+ {
+  "id": "f0634",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+ },
+ {
+  "id": "f0635",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded"
+ },
+ {
+  "id": "f0636",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+  "set": {
+   "hint": "The essay mentions people who set out to study this system firsthand. Note how that went.",
+   "answer": "The essay says the region around this world's doorway from Shadesmar, the realm of minds, is very dangerous, and that the few expeditions sent there from a place called Silverlight have not returned. Even well informed travelers have blind spots."
+  }
+ },
+ {
+  "id": "f0637",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+  "set": {
+   "answer": "Roshar's system has three habitable planets. The third, Braize, is too cold for humans and is inhabited by self-aware Splinters, fragments of a god's power that think for themselves, spren among them. Roshar has a neighbor that no human could easily settle.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "braize"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "splinters",
+      "splinter"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "cold",
+      "third planet"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "spren"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "habitable",
+      "three planets"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0638",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+ },
+ {
+  "id": "f0639",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+  "only": true
+ },
+ {
+  "id": "f0640",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+  "only": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w36": "6"
+   }
+  }
+ },
+ {
+  "id": "f0641",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+  "only": true
+ },
+ {
+  "id": "f0642",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+  "only": true,
+  "set": {
+   "answer": "Hwynn Tyvneri has green skin, pointed ears and pale white blood, comes from the world Relam, and mentions having met several gods. They study and catalogue cultures on many worlds. Humans vary from world to world far more than the familiar books show.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "tyvneri",
+      "hwynn"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "green",
+      "green skin"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "relam"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "white blood",
+      "pointed ears"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "gods",
+      "anthropologist",
+      "historian"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0643",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Lorieta",
+  "only": true,
+  "set": {
+   "nudge": "Weigh what the child blurts out to Jasnah about a friend.",
+   "answer": "Lorieta, a girl travelling with the old historian, perceives pieces of possible futures, and tells Jasnah some of what they see. Seeing ahead usually belongs to gods and their gifts in these books, so a child from elsewhere doing it widens what Investiture, magical power, can do."
+  }
+ },
+ {
+  "id": "f0644",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Wandersail"
+ },
+ {
+  "id": "f0645",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.timsteemson.com/blog/2019/7/28/derethil-and-the-wandersail",
+  "set": {
+   "answer": "Wit tells this tale to the music of a Trailman's flute, an old instrument meant for a storyteller to play. The books so far do not say where it came from or who the Trailmen are, one of the open threads that travels with him."
+  }
+ },
+ {
+  "id": "f0646",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/74291-two-accounts-of-the-girl-who-looked-up/"
+ },
+ {
+  "id": "f0647",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/"
+ },
+ {
+  "id": "t0480",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Hwynn_Tyvneri"
+ },
+ {
+  "id": "t0481",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/God_Beyond"
+ },
+ {
+  "id": "t0482",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+  "set": {
+   "hint": "A boast made to one god and an essay on a troubled system are worth reading side by side."
+  }
+ },
+ {
+  "id": "t0483",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Evil",
+  "set": {
+   "hint": "Set the essay on a haunted system beside what another kingdom says about its demons."
+  }
+ },
+ {
+  "id": "t0484",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Chorus"
+ },
+ {
+  "id": "t0485",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Illistandrista",
+  "set": {
+   "hint": "Set a story told to a despairing soldier beside someone you meet on a ship."
+  }
+ },
+ {
+  "id": "t0486",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Ones_Above"
+ },
+ {
+  "id": "t0487",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+  "only": true,
+  "set": {
+   "answer": "Tyvneri compares demons with seons: both are Investiture, magical power, that can think. Minds made of power arise on more than one world."
+  }
+ }
+]

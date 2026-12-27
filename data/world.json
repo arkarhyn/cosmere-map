@@ -1744,28 +1744,46 @@
    "title": "Shadows for Silence in the Forests of Hell",
    "series": "Other short works",
    "kind": "novella",
-   "chapters": []
+   "chapters": [
+    "1"
+   ]
   },
   {
    "id": "w34",
    "title": "Sixth of the Dusk",
    "series": "Other short works",
    "kind": "novella",
-   "chapters": []
+   "chapters": [
+    "1"
+   ]
   },
   {
    "id": "w35",
    "title": "Arcanum Unbounded essays",
    "series": "Other short works",
    "kind": "essays",
-   "chapters": []
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
   },
   {
    "id": "w36",
    "title": "A Demon Ethnography",
    "series": "Other short works",
    "kind": "short",
-   "chapters": []
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
   }
  ],
  "places": [
@@ -1775,7 +1793,6 @@
    "gate": {
     "w01": "prelude"
    },
-   "x": 0,
    "y": 0,
    "works": [
     "w01",
@@ -1790,7 +1807,8 @@
     }
    ],
    "hue": 205,
-   "system": "y01"
+   "system": "y01",
+   "x": 9
   },
   {
    "id": "p02",
@@ -1798,8 +1816,7 @@
    "gate": {
     "w03": "prologue"
    },
-   "x": 900,
-   "y": -260,
+   "y": -720,
    "works": [
     "w03"
    ],
@@ -1811,7 +1828,8 @@
      "text": "Hallandren's world"
     }
    ],
-   "hue": 38
+   "hue": 38,
+   "x": 1290
   },
   {
    "id": "p03",
@@ -1819,8 +1837,7 @@
    "gate": {
     "w01": "45"
    },
-   "x": 430,
-   "y": 330,
+   "y": 1360,
    "works": [
     "w01",
     "w02"
@@ -1833,7 +1850,8 @@
      "text": "Shadesmar"
     }
    ],
-   "hue": 280
+   "hue": 280,
+   "x": -1030
   },
   {
    "id": "p14",
@@ -1853,8 +1871,8 @@
     }
    ],
    "hue": 150,
-   "x": -1772,
-   "y": -244
+   "y": -1840,
+   "x": 1290
   },
   {
    "id": "p17",
@@ -1876,8 +1894,8 @@
     }
    ],
    "hue": 340,
-   "x": -573,
-   "y": 1656
+   "y": -1920,
+   "x": -1270
   },
   {
    "id": "p18",
@@ -1913,8 +1931,8 @@
     }
    ],
    "hue": 95,
-   "x": -1097,
-   "y": -1644
+   "y": 1920,
+   "x": 1050
   },
   {
    "id": "p10",
@@ -1950,11 +1968,19 @@
       "w35": "end"
      },
      "text": "Ashyn"
+    },
+    {
+     "gate": {
+      "w01": "end",
+      "w05": "111",
+      "w35": "6"
+     },
+     "text": "Ashyn"
     }
    ],
-   "hue": 38,
-   "x": -2496,
-   "y": 801
+   "hue": 18,
+   "y": 2280,
+   "x": 10
   },
   {
    "id": "p20",
@@ -1995,11 +2021,18 @@
       "w35": "end"
      },
      "text": "Scadrial"
+    },
+    {
+     "gate": {
+      "w14": "prologue",
+      "w35": "2"
+     },
+     "text": "Scadrial"
     }
    ],
-   "hue": 38,
-   "x": 2391,
-   "y": 680
+   "hue": 245,
+   "y": -1520,
+   "x": 6
   },
   {
    "id": "p27",
@@ -2024,9 +2057,9 @@
      "text": "Lands to the south"
     }
    ],
-   "hue": 280,
-   "x": 1207,
-   "y": -2005
+   "hue": 175,
+   "y": -1320,
+   "x": 1290
   },
   {
    "id": "p30",
@@ -2058,11 +2091,17 @@
       "w35": "end"
      },
      "text": "Sel"
+    },
+    {
+     "gate": {
+      "w35": "1"
+     },
+     "text": "Sel"
     }
    ],
-   "hue": 150,
-   "x": 892,
-   "y": 2216
+   "hue": 310,
+   "y": 0,
+   "x": -1270
   },
   {
    "id": "p31",
@@ -2089,9 +2128,9 @@
      "text": "The Rose Empire, on Sel"
     }
    ],
-   "hue": 340,
-   "x": -2697,
-   "y": -1217
+   "hue": 60,
+   "y": -1360,
+   "x": -1270
   },
   {
    "id": "p45",
@@ -2117,9 +2156,9 @@
      "text": "Lumar"
     }
    ],
-   "hue": 95,
-   "x": 3170,
-   "y": -541
+   "hue": 225,
+   "y": -720,
+   "x": -1270
   },
   {
    "id": "p46",
@@ -2146,8 +2185,8 @@
     }
    ],
    "hue": 205,
-   "x": -1938,
-   "y": 2142
+   "y": 680,
+   "x": 1290
   },
   {
    "id": "p47",
@@ -2174,8 +2213,8 @@
     }
    ],
    "hue": 38,
-   "x": -446,
-   "y": -2689
+   "y": 2440,
+   "x": 1130
   },
   {
    "id": "p51",
@@ -2227,9 +2266,9 @@
     }
    ],
    "system": "y46",
-   "hue": 150,
-   "x": -3708,
-   "y": 117
+   "hue": 280,
+   "y": 720,
+   "x": -1270
   },
   {
    "id": "p52",
@@ -2255,9 +2294,9 @@
     }
    ],
    "system": "y47",
-   "hue": 340,
-   "x": 2708,
-   "y": -2093
+   "hue": 150,
+   "y": 0,
+   "x": 1290
   },
   {
    "id": "p53",
@@ -2276,9 +2315,9 @@
      "text": "The emberdark"
     }
    ],
-   "hue": 95,
-   "x": -184,
-   "y": 3048
+   "hue": 340,
+   "y": 1760,
+   "x": 10
   },
   {
    "id": "p40",
@@ -2303,9 +2342,9 @@
      "text": "Miral"
     }
    ],
-   "hue": 38,
-   "x": 4087,
-   "y": 430
+   "hue": 95,
+   "y": 1120,
+   "x": 10
   },
   {
    "id": "p41",
@@ -2337,9 +2376,125 @@
      "text": "Taldain"
     }
    ],
-   "hue": 280,
-   "x": -3467,
-   "y": 1873
+   "hue": 18,
+   "y": 1320,
+   "x": 1050
+  },
+  {
+   "id": "p55",
+   "kind": "world",
+   "system": "y49",
+   "gate": [
+    {
+     "w33": "1"
+    },
+    {
+     "w35": "4"
+    }
+   ],
+   "works": [
+    "w33",
+    "w35"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w33": "1"
+     },
+     "text": "The world of the haunted forests"
+    },
+    {
+     "gate": {
+      "w33": "end",
+      "w35": "end"
+     },
+     "text": "Threnody"
+    },
+    {
+     "gate": {
+      "w35": "4"
+     },
+     "text": "Threnody"
+    },
+    {
+     "gate": {
+      "w33": "end",
+      "w30": "7"
+     },
+     "text": "Threnody"
+    }
+   ],
+   "hue": 245,
+   "y": 1920,
+   "x": -1030
+  },
+  {
+   "id": "p56",
+   "kind": "world",
+   "system": "y01",
+   "gate": {
+    "w35": "6"
+   },
+   "works": [
+    "w35"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w35": "6"
+     },
+     "text": "The cold third planet"
+    },
+    {
+     "gate": {
+      "w35": "6",
+      "w05": "end"
+     },
+     "text": "Braize"
+    }
+   ],
+   "hue": 175,
+   "y": -2560,
+   "x": 10
+  },
+  {
+   "id": "p57",
+   "kind": "world",
+   "gate": [
+    {
+     "w36": "3"
+    },
+    {
+     "w09": "end"
+    }
+   ],
+   "works": [
+    "w36",
+    "w09"
+   ],
+   "names": [
+    {
+     "gate": {
+      "w36": "3"
+     },
+     "text": "Tyvneri's home world"
+    },
+    {
+     "gate": {
+      "w36": "5"
+     },
+     "text": "Relam"
+    },
+    {
+     "gate": {
+      "w09": "end"
+     },
+     "text": "Relam"
+    }
+   ],
+   "hue": 310,
+   "y": 2440,
+   "x": -1030
   }
  ],
  "sections": [
@@ -3131,6 +3286,13 @@
       "w08": "104"
      },
      "text": "Shard against Shard"
+    },
+    {
+     "gate": {
+      "w05": "111",
+      "w35": "4"
+     },
+     "text": "Shard against Shard"
     }
    ]
   },
@@ -3392,6 +3554,13 @@
       "w05": "111"
      },
      "text": "Where humans came from"
+    },
+    {
+     "gate": {
+      "w05": "end",
+      "w35": "6"
+     },
+     "text": "Where humans came from"
     }
    ]
   },
@@ -3444,18 +3613,6 @@
    ]
   },
   {
-   "id": "e0232",
-   "section": "s04",
-   "names": [
-    {
-     "gate": {
-      "w01": "19"
-     },
-     "text": "Urithiru"
-    }
-   ]
-  },
-  {
    "id": "e0233",
    "section": "s01",
    "names": [
@@ -3476,18 +3633,6 @@
       "w01": "I-4"
      },
      "text": "An older history"
-    }
-   ]
-  },
-  {
-   "id": "e0235",
-   "section": "s02",
-   "names": [
-    {
-     "gate": {
-      "w05": "end"
-     },
-     "text": "The Unmade"
     }
    ]
   },
@@ -3518,18 +3663,6 @@
       "w01": "prologue"
      },
      "text": "Parshmen and Parshendi"
-    }
-   ]
-  },
-  {
-   "id": "e0238",
-   "section": "s02",
-   "names": [
-    {
-     "gate": {
-      "w05": "end"
-     },
-     "text": "Cultivation"
     }
    ]
   },
@@ -3573,6 +3706,13 @@
       "w16": "end"
      },
      "text": "Hemalurgy"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "33"
+     },
+     "text": "Hemalurgy"
     }
    ]
   },
@@ -3608,6 +3748,13 @@
      "gate": {
       "w14": "end",
       "w16": "end"
+     },
+     "text": "Preservation"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "53"
      },
      "text": "Preservation"
     }
@@ -3669,6 +3816,12 @@
     {
      "gate": {
       "w18": "10"
+     },
+     "text": "The God Beyond"
+    },
+    {
+     "gate": {
+      "w33": "end"
      },
      "text": "The God Beyond"
     }
@@ -4435,12 +4588,6 @@
       "w29": "6"
      },
      "text": "The storyteller"
-    },
-    {
-     "gate": {
-      "w29": "17"
-     },
-     "text": "Hoid"
     }
    ]
   },
@@ -4622,6 +4769,13 @@
       "w30": "16"
      },
      "text": "Silverlight"
+    },
+    {
+     "gate": {
+      "w35": "5",
+      "w34": "end"
+     },
+     "text": "Silverlight"
     }
    ]
   },
@@ -4680,6 +4834,12 @@
     {
      "gate": {
       "w31": "end"
+     },
+     "text": "Aviar"
+    },
+    {
+     "gate": {
+      "w34": "end"
      },
      "text": "Aviar"
     }
@@ -4851,6 +5011,162 @@
       "w35": "end"
      },
      "text": "Autonomy"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "19"
+     },
+     "text": "Autonomy"
+    },
+    {
+     "gate": {
+      "w27": "end",
+      "w35": "3"
+     },
+     "text": "Autonomy"
+    }
+   ]
+  },
+  {
+   "id": "e0620",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w33": "end"
+     },
+     "text": "Shades"
+    }
+   ]
+  },
+  {
+   "id": "e0621",
+   "section": "s01",
+   "names": [
+    {
+     "gate": {
+      "w33": "end"
+     },
+     "text": "Silver against the dead"
+    }
+   ]
+  },
+  {
+   "id": "e0622",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w33": "end"
+     },
+     "text": "A homeland left behind"
+    }
+   ]
+  },
+  {
+   "id": "e0623",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w34": "end"
+     },
+     "text": "The Ones Above"
+    }
+   ]
+  },
+  {
+   "id": "e0624",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w35": "2",
+      "w14": "end",
+      "w16": "end"
+     },
+     "text": "A world made by two gods"
+    }
+   ]
+  },
+  {
+   "id": "e0625",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w35": "5",
+      "w34": "end"
+     },
+     "text": "A doorway with no god"
+    }
+   ]
+  },
+  {
+   "id": "e0626",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w35": "6",
+      "w05": "end"
+     },
+     "text": "The third planet"
+    }
+   ]
+  },
+  {
+   "id": "e0627",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w32": "end",
+      "w36": "1"
+     },
+     "text": "The scholar Tyvneri"
+    }
+   ]
+  },
+  {
+   "id": "e0628",
+   "section": "s04",
+   "names": [
+    {
+     "gate": {
+      "w32": "end",
+      "w36": "6"
+     },
+     "text": "A device for crossing worlds"
+    }
+   ]
+  },
+  {
+   "id": "e0629",
+   "section": "s03",
+   "names": [
+    {
+     "gate": {
+      "w01": "end",
+      "w02": "end",
+      "w09": "end"
+     },
+     "text": "A child who glimpses futures"
+    }
+   ]
+  },
+  {
+   "id": "e0630",
+   "section": "s19",
+   "names": [
+    {
+     "gate": {
+      "w12": "end",
+      "w05": "end"
+     },
+     "text": "A tale of a walled people"
     }
    ]
   }
@@ -4927,6 +5243,12 @@
       "w35": "end"
      },
      "text": "The Drominad system"
+    },
+    {
+     "gate": {
+      "w35": "5"
+     },
+     "text": "The Drominad system"
     }
    ]
   },
@@ -4949,6 +5271,17 @@
       "w35": "end"
      },
      "text": "The Taldain system"
+    }
+   ]
+  },
+  {
+   "id": "y49",
+   "names": [
+    {
+     "gate": {
+      "w35": "4"
+     },
+     "text": "The Threnodite system"
     }
    ]
   }

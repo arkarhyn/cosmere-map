@@ -1,0 +1,26 @@
+{
+ "subjects": [
+  {
+   "id": "e0627",
+   "names": [
+    {
+     "gate": {
+      "w32": "end",
+      "w36": "1"
+     },
+     "text": "The scholar Tyvneri"
+    }
+   ]
+  }
+ ],
+ "addNames": {
+  "p57": [
+   {
+    "gate": {
+     "w09": "end"
+    },
+    "text": "Relam"
+   }
+  ]
+ }
+}

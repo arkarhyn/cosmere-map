@@ -1,109 +1,190 @@
-// Headless browser checks at laptop and phone size. Prints ids, counts and times only.
-// Screenshots in shots/ use The Way of Kings, Words of Radiance and Warbreaker as finished, nothing else.
+// Browser checks, one function per criterion. Prints ids, counts and times only, never text from the data.
+// node tools/uibot.mjs [1 3 5 ...] [--url https://...]     Screenshots go to shots/ and use The Way of Kings, Words of Radiance and Warbreaker only.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { serve } from './serve.mjs';
 import { launch, sleep } from './browser.mjs';
-import { match } from '../matcher.js';
+import { stamped } from './stamp.mjs';
 import { createGate, emptyState } from '../gate.js';
 const root = new URL('..', import.meta.url), j = n => JSON.parse(readFileSync(new URL(n, root), 'utf8'));
-const shots = new URL('shots/', root); mkdirSync(shots, { recursive: true }); mkdirSync(new URL('tmp/', root), { recursive: true });
+for (const d of ['shots/', 'tmp/', 'tmp/profiles/']) mkdirSync(new URL(d, root), { recursive: true });
 const data = { ...j('data/world.json'), facts: j('data/facts.json'), threads: j('data/threads.json'), keys: j('data/keys.json') }, gate = createGate(data);
-const file = n => new URL(n, shots).pathname.replace(/^\/(\w:)/, '$1');
-let bad = 0; const say = (ok, what) => { if (!ok) bad++; console.log(`${ok ? 'PASS' : 'FAIL'} ${what}`); };
-const server = await serve(8191), base = 'http://localhost:8191/', br = await launch();
-const done = ids => Object.fromEntries(ids.map(i => [i, { s: 'finished' }])), ALL = done(data.works.map(w => w.id));
-const seed = async (p, s) => { await p.js(v => localStorage.setItem('cosmere-map', v), JSON.stringify({ ...emptyState(), ...s })); await p.reload(); };
-const still = async p => { await sleep(750); };
-const saved = p => p.js(() => JSON.parse(localStorage.getItem('cosmere-map')));
-const small = p => p.js(() => [...document.querySelectorAll('button,input')].filter(e => e.getClientRects().length && (e.offsetWidth < 44 || e.offsetHeight < 44)).length); // layout size, so a press animation does not count
-const overlaps = p => p.js(() => { const r = [...document.querySelectorAll('#map text:not(.off)')].map(t => t.getBoundingClientRect()); let n = 0; for (let i = 0; i < r.length; i++) for (let k = 0; k < i; k++) if (r[i].left < r[k].right - 1 && r[k].left < r[i].right - 1 && r[i].top < r[k].bottom - 1 && r[k].top < r[i].bottom - 1) n++; return { n, shown: r.length }; });
+const file = n => new URL('shots/' + n, root).pathname.replace(/^\/(\w:)/, '$1');
+const LAPTOP = { w: 1366, h: 768 }, DESK = { w: 1920, h: 1080 }, PHONE = { w: 390, h: 844, touch: true }, SIZES = [['laptop', LAPTOP], ['desktop', DESK], ['phone', PHONE]];
+const done = ids => Object.fromEntries(ids.map(i => [i, { s: 'finished' }])), ALL = done(data.works.map(w => w.id)), THREE = done(['w01', 'w02', 'w03']);
+const rec = { how: 'knew', t: 1, seen: 99 }, allFound = Object.fromEntries(data.facts.map(f => [f.id, rec])), allThreads = Object.fromEntries(data.threads.map(x => [x.id, { t: 1 }]));
+// worked out here, not with gate.js: has this progress reached that gate?
+const chapters = new Map(data.works.map(w => [w.id, w.chapters]));
+const met = (progress, g) => Object.entries(g).every(([w, ch]) => { const p = progress[w]; if (!p) return false; if (p.s === 'finished') return true; return ch !== 'end' && chapters.get(w).indexOf(p.ch) >= chapters.get(w).indexOf(ch) && chapters.get(w).includes(ch); });
+const rd = (w, f) => ({ [w]: { s: 'reading', ch: typeof f === 'string' ? f : chapters.get(w)[Math.floor(chapters.get(w).length * f)] } });
 
-try {
-  for (const [name, size] of [['laptop', { w: 1366, h: 768 }], ['phone', { w: 390, h: 844, touch: true }]]) {
-    try {
-      const p = await br.page(base, size); await p.open();
-      say(await p.js(() => !document.querySelector('#books').hidden && !document.querySelector('.node')), `${name}: empty profile opens on the book tiles over a dark map`);
-      let tiny = await small(p); await p.shot(file(`${name}-1-books.png`));
-      await p.tap('[data-work="w03"] .book'); p.taps = 0;
-      await p.tap('#open-map'); await still(p); await p.shot(file(`${name}-2-first-glow.png`));
-      say(await p.js(() => !document.querySelector('#line').hidden && !!document.querySelector('.glow.picked')), `${name}: one glow picked out with a one-line instruction`);
-      await p.tap('.glow.picked'); await still(p); tiny += await small(p); await p.shot(file(`${name}-3-hint.png`));
-      const id = await p.js(() => document.querySelector('.glow.picked').dataset.id);
-      await p.js(() => { window.t = { down: 0, burst: 0 }; addEventListener('click', () => { t.down ||= performance.now(); }, true); new MutationObserver(() => { if (document.querySelector('.burst') && !t.burst) requestAnimationFrame(() => { t.burst = performance.now(); const b = document.querySelector('.burst').getBoundingClientRect(), s = document.querySelector('.fact').getBoundingClientRect(); t.off = Math.hypot(b.x + b.width / 2 - s.x - s.width / 2, b.y + b.height / 2 - s.y - s.height / 2); }); }).observe(document.querySelector('#map'), { childList: true, subtree: true }); });
-      await p.tap('[data-act="knew"]'); const taps = p.taps; await sleep(330); await p.shot(file(`${name}-4-flash.png`)); await still(p);
-      const t = await p.js(() => ({ ms: Math.round(window.t.burst - window.t.down), off: Math.round(window.t.off) }));
-      say(taps <= 3 && t.ms < 1000, `${name}: first fact lit in ${taps} taps, flash after ${t.ms} ms`);
-      tiny += await small(p); await p.shot(file(`${name}-5-lit.png`));
-      await p.tap('#toast button'); await sleep(100); say(!(await saved(p)).found[id], `${name}: undo puts it out again`);
-      // hint, nudge, answer
-      await p.tap('#btn-show'); await still(p); await p.tap('[data-act="nudge"]'); await still(p); await p.shot(file(`${name}-6-nudge.png`)); say(await p.js(() => !!document.querySelector('.nudge')), `${name}: nudge shows`); await p.tap('[data-act="answer"]'); await still(p);
-      say(Object.values((await saved(p)).found)[0]?.how === 'shown', `${name}: hint, nudge, answer lights a fact`);
-      // typing
-      await seed(p, { progress: ALL }); await still(p);
-      const cards = gate.matchable({ ...emptyState(), progress: ALL }); let typed = null;
-      for (const f of data.facts) { const text = data.keys[f.id].slice(0, 3).map(k => k.any[0]).join(' and '), m = match(cards, text); if (m[0]?.id === f.id && m.length > 1) { typed = { id: f.id, text }; break; } }
-      await p.type(typed.text); await still(p); await p.shot(file(`${name}-7-typed.png`)); tiny += await small(p);
-      const leak = await p.js(ts => { const s = document.body.innerText; return ts.filter(x => s.includes(x)).length; }, data.facts.map(f => f.answer));
-      await p.tap(`.offer[data-id="${typed.id}"]`); await still(p); const s1 = await saved(p);
-      say(s1.found[typed.id]?.how === 'words' && leak === 0, `${name}: typed idea offered by hint, tapped, lit ${typed.id}`);
-      // nothing matches
-      const junk = 'purple tractors run the moon bank'; await p.type(junk); await still(p); await p.shot(file(`${name}-8-theory.png`)); await p.reload();
-      say((await saved(p)).theories[0]?.text === junk && await p.js(() => document.querySelectorAll('.node.theory').length === 1), `${name}: unmatched idea kept as a theory pin, still there after reload`);
-      // joining
-      const th = data.threads[0], stranger = data.facts.find(f => f.id !== th.a && f.id !== th.b && !data.threads.some(x => [x.a, x.b].includes(f.id) && [x.a, x.b].includes(th.a)));
-      const rec = { how: 'knew', t: 1, seen: 1 };
-      for (const [other, want] of [[stranger.id, false], [th.b, true]]) {
-        await seed(p, { progress: ALL, found: { [th.a]: rec, [other]: rec } }); if (await p.js(() => !document.querySelector('#chron').hidden)) await p.tap('#chron .x'); await p.tap('#z-fit'); await still(p);
-        await p.tap(`.node[data-id="${th.a}"]`); await still(p); await p.tap('[data-act="join"]'); await still(p); if (want) await p.shot(file(`${name}-9-joining.png`)); await p.tap(`.node[data-id="${other}"]`); await sleep(500); if (want) await p.shot(file(`${name}-10-thread.png`)); await still(p);
-        const got = Object.keys((await saved(p)).threads).length, text = await p.js(() => document.querySelector('#toast').hidden ? '' : document.querySelector('#toast span').textContent);
-        say(want ? got === 1 : got === 0 && text === 'No link between those two.', `${name}: joining a ${want ? 'real' : 'unrelated'} pair`);
+let br, base, port = 8300;
+const seed = async (p, s) => { await p.js(v => localStorage.setItem('cosmere-map', v), JSON.stringify({ ...emptyState(), ...s })); await p.reload(); await sleep(120); };
+const saved = p => p.js(() => JSON.parse(localStorage.getItem('cosmere-map')));
+const still = () => sleep(700), page = async (size, url = base) => { const p = await br.page(url, size); await p.open(); return p; };
+const shut = async p => { if (await p.js(() => !document.querySelector('#chron').hidden)) await p.tap('#chron .x'); };
+const panel = async (p, tab) => { if (await p.js(() => document.querySelector('#chron').hidden)) await p.tap('#btn-chron'); await p.tap(`[data-tab="${tab}"]`); await sleep(80); };
+const zoomTo = async (p, id) => { const f = data.facts.find(x => x.id === id); await p.js((x, y) => document.querySelector('#map').look(x, y, 1), f.x, f.y); await sleep(80); };
+const small = p => p.js(() => [...document.querySelectorAll('button,input,textarea,label.button')].filter(e => e.type !== 'file' && e.getClientRects().length && (e.offsetWidth < 44 || e.offsetHeight < 44)).length);
+const everything = p => p.js(() => { const a = []; for (const e of document.querySelectorAll('*')) { for (const x of e.attributes) if (!['d', 'style', 'transform', 'class'].includes(x.name)) a.push(x.value); if ('value' in e && typeof e.value === 'string') a.push(e.value); } return [document.title, location.href, document.body.innerText, [...document.querySelectorAll('svg text')].map(t => t.textContent).join('\n'), a.join('\n')].join('\n'); });
+const enter = (p, id) => p.js(i => { const n = document.querySelector(`.node[data-id="${i}"]`); n.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter' })); }, id);
+
+const CHECK = {
+  async 1(say) {
+    for (const [name, size] of [['laptop', LAPTOP], ['phone', PHONE]]) {
+      const p = await page(size);
+      const s = await p.js(() => ({ books: !document.querySelector('#books').hidden, dark: !document.querySelector('.node, #map text'), series: document.querySelectorAll('#books section .tiles').length, all: document.querySelectorAll('[data-all]').length, tiles: document.querySelectorAll('.tile').length }));
+      say(s.books && s.dark && s.tiles === data.works.length && s.all === s.series, `${name}: opens on ${s.tiles} book tiles over a dark map; ${s.all} of ${s.series} series have "All finished"`);
+      await p.tap('[data-all="Mistborn"]'); await sleep(50); const n = Object.values((await saved(p)).progress).filter(x => x.s === 'finished').length; say(n === data.works.filter(w => w.series === 'Mistborn').length, `${name}: one tap finishes a series`);
+      await seed(p, {}); await p.tap('[data-work="w01"] .quiet'); await p.tap('[data-work="w01"] [aria-label="Forward 10 chapters"]'); await p.tap('[data-work="w01"] [aria-label="Back one chapter"]'); await sleep(50); const ch = (await saved(p)).progress.w01; say(ch.s === 'reading' && ch.ch === chapters.get('w01')[9], `${name}: chapter stepper`); await p.shot(file(`${name}-books.png`));
+      await seed(p, {}); await p.tap('[data-work="w01"] .book'); p.taps = 0; await p.tap('#open-map'); await still();
+      const c = await p.js(() => { const g = document.querySelector('.glow.picked .hit')?.getBoundingClientRect(); return g && { x: (g.x + g.width / 2) / innerWidth, y: (g.y + g.height / 2) / innerHeight, line: document.querySelector('#line').textContent.length, show: !!document.querySelector('#btn-show').getClientRects().length }; });
+      say(c && Math.abs(c.x - 0.5) < 0.15 && Math.abs(c.y - 0.5) < 0.15 && c.line > 0 && c.line < 80 && c.show, `${name}: one glow centred with a one-line instruction, "Show me one" visible`); await p.shot(file(`${name}-first-glow.png`));
+      await p.tap('.glow.picked'); await still(); const id = await p.js(() => document.querySelector('.glow.picked').dataset.id); await p.shot(file(`${name}-hint.png`));
+      await p.js(() => { window.t = { down: 0, burst: 0 }; addEventListener('click', () => { t.down ||= performance.now(); }, true); new MutationObserver(() => { const b = document.querySelector('.burst'); if (b && !t.burst) requestAnimationFrame(() => { t.burst = performance.now(); const r = b.getBoundingClientRect(), s = document.querySelector('.fact').getBoundingClientRect(); t.off = Math.hypot(r.x + r.width / 2 - s.x - s.width / 2, r.y + r.height / 2 - s.y - s.height / 2); }); }).observe(document.querySelector('#map'), { childList: true, subtree: true }); });
+      await p.tap('[data-act="knew"]'); const taps = p.taps; await sleep(330); await p.shot(file(`${name}-flash.png`)); await still(); const t = await p.js(() => window.t), ms = Math.round(t.burst - t.down);
+      say(taps <= 3 && t.burst && ms < 1000 && t.off < 60, `${name}: first fact lit in ${taps} taps, flash after ${ms} ms, at its star (shots/${name}-flash.png)`);
+      await p.tap('#toast button'); await sleep(100); say(!(await saved(p)).found[id], `${name}: undo puts it out`);
+      for (const act of [null, 'card', 'panel']) { if (act === 'card') await p.tap('#btn-show'); if (act === 'panel') await p.tap('#btn-chron'); await sleep(100); if (!await p.js(() => ['#btn-books', '#btn-show'].every(s => { const r = document.querySelector(s).getBoundingClientRect(); return document.querySelector(s).contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); }))) say(false, `${name}: Books or Show me one is covered`); }
+      say(p.errors.length === 0, `${name}: ${p.errors.length} page errors`); await p.close();
+    }
+    let alone = 0; for (const w of data.works) if (gate.view({ ...emptyState(), progress: done([w.id]) }).glows.length) alone++; console.log(`     ${alone} of ${data.works.length} works light something when ticked alone; the others say to add more books`);
+  },
+  async 3(say) {
+    const terms = j('docs/spoilers/terms.json'), excused = new Set(j('docs/spoilers/excused.json').map(x => x.id + ':' + (x.profile ?? '*')));
+    const sl = data.works.filter(w => w.series === 'The Stormlight Archive').map(w => w.id), mb = data.works.filter(w => w.series === 'Mistborn').map(w => w.id), main = ['w01', 'w02', 'w04', 'w05', 'w06', 'w07', 'w08'];
+    const profiles = [{}, done(['w01']), rd('w01', 0.3), done(['w14']), done(['w24']), done(['w03']), THREE, { ...done(main), ...rd('w32', 0.35) }, { ...done(main), ...rd('w32', 0.8) }, done(mb.slice(0, 3)), done(mb), done(sl), { ...done(['w14', 'w15']), ...rd('w16', 0.5) }, { ...done(['w01', 'w02', 'w04']), ...rd('w05', 0.5) }, done(['w28', 'w29', 'w30']), done(['w24', 'w25', 'w26', 'w03', 'w27'])];
+    const p = await page(LAPTOP), hits = new Map(), counts = []; let used = 0;
+    for (const [n, progress] of profiles.entries()) {
+      const st = { ...emptyState(), progress }, v = gate.view(st); let text = ''; p.logs.length = 0;
+      await seed(p, st); if (!Object.keys(progress).length) text += await everything(p);
+      for (const g of v.glows) { await p.js(id => { const n = document.querySelector(`.node[data-id="${id}"]`); n.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter' })); document.querySelector('[data-act="nudge"]').click(); }, g.id); text += `\n[${g.id} hint and nudge]\n` + await p.js(() => document.querySelector('#card').innerText); }
+      const found = Object.fromEntries(v.glows.map(g => [g.id, { how: 'knew', t: 1 }])); await seed(p, { progress, found }); text += '\n[lit, not joined]\n' + await everything(p);
+      const loose = gate.view({ ...st, found }).loose, threads = Object.fromEntries(loose.map(l => [l.id, { t: 1 }])); await seed(p, { progress, found, threads });
+      for (const g of v.glows) { await enter(p, g.id); text += '\n' + await p.js(() => document.querySelector('#card').innerText); }
+      for (const tab of ['chronicle', 'find', 'save']) { await panel(p, tab); if (tab === 'find') for (const q of ['a', 'the', 'who']) { await p.js(q => { const i = document.querySelector('#find-text'); i.value = q; i.dispatchEvent(new Event('input')); }, q); text += '\n[find]\n' + await p.js(() => document.querySelector('#find-out').innerText); } else text += `\n[${tab}]\n` + await everything(p); }
+      for (const w of Object.keys(progress)) { await panel(p, 'reread'); const back = await p.js(() => { const b = [...document.querySelectorAll('#chron .row .quiet')][0]; b?.click(); }); await p.tap(`[data-reread="${w}"]`); await sleep(40); text += '\n[reread]\n' + await p.js(() => document.querySelector('#chron').innerText); }
+      // typing the locked titles must not bring anything out either
+      for (const f of data.facts.filter(f => !met(progress, f.gate)).slice(0, 3)) { await p.js(t => { document.querySelector('#say-text').value = t; document.querySelector('#say').requestSubmit(); }, f.title); await sleep(30); const shown = await p.js(() => document.querySelector('#card').innerText); text += '\n[probe]\n' + shown.split(f.title).join(''); }
+      await p.js(() => document.querySelector('#btn-books').click()); text += '\n[books]\n' + (await p.js(() => document.querySelector('#books').innerText)) + '\n[console]\n' + p.logs.join('\n');
+      writeFileSync(new URL(`tmp/profiles/${n}.txt`, root), JSON.stringify(progress) + '\n' + text);
+      let c = 0; for (const t of terms) { if (t.gates.some(g => met(progress, g))) continue; used++; const re = new RegExp(`(?<![\\p{L}])${t.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}])`, t.case ? 'u' : 'iu'); if (re.test(text) && !excused.has(t.id + ':*') && !excused.has(t.id + ':' + n)) { c++; hits.set(t.id, [...(hits.get(t.id) || []), n]); } }
+      counts.push(c);
+    }
+    writeFileSync(new URL('tmp/term-hits.json', root), JSON.stringify([...hits].map(([id, p]) => ({ id, profiles: p })), null, 1));
+    say(hits.size === 0 && profiles.length >= 12 && terms.length > 300, `${profiles.length} profiles, hits per profile ${counts.join(' ')}; ${terms.length} terms, ${used} locked-term checks, ${excused.size} excused${hits.size ? '; ids ' + [...hits.keys()].slice(0, 40).join(' ') : ''}`);
+    say(p.errors.length === 0, `${p.errors.length} page errors`); await p.close();
+  },
+  async 5(say) {
+    const cases = [done(['w01']), THREE, { ...done(['w01', 'w02', 'w04', 'w05', 'w06', 'w07', 'w08']), ...rd('w32', 0.5) }, done(['w14', 'w15', 'w16']), rd('w24', 0.4)]; let same = 0, n = 0;
+    for (const progress of cases) {
+      const okF = new Set(data.facts.filter(f => f.class === 'book' && met(progress, f.gate)).map(f => f.id)), cut = data.facts.filter(f => okF.has(f.id)).map(f => ({ ...f, revisions: (f.revisions || []).filter(r => met(progress, r.gate)) }));
+      const names = l => l.map(o => ({ ...o, names: o.names.filter(x => met(progress, x.gate)) })), used = new Set(cut.map(f => f.place));
+      const swap = { 'data/facts.json': JSON.stringify(cut), 'data/threads.json': JSON.stringify(data.threads.filter(t => okF.has(t.a) && okF.has(t.b) && t.class === 'book' && met(progress, t.gate))), 'data/keys.json': JSON.stringify(Object.fromEntries(Object.entries(data.keys).filter(([k]) => okF.has(k)))),
+        'data/world.json': JSON.stringify({ works: data.works, places: names(data.places.filter(p => used.has(p.id))), systems: names(data.systems), sections: names(data.sections), subjects: names(data.subjects.filter(s => cut.some(f => f.subject === s.id))) }) };
+      const other = await serve(++port, swap), out = [];
+      for (const url of [base, `http://localhost:${port}/`]) for (const size of [LAPTOP, PHONE]) {
+        const p = await page(size, url), views = []; const ids = [...okF], half = Object.fromEntries(ids.filter((_, i) => i % 2).map(i => [i, rec]));
+        for (const st of [{ progress }, { progress, found: half }, { progress, found: allFound, threads: allThreads }]) {
+          await seed(p, st); await p.tap('#z-fit'); await sleep(600); views.push(await p.js(() => document.querySelector('#map').innerHTML));
+          for (const tab of ['chronicle', 'find', 'save', 'reread']) { await panel(p, tab); if (tab === 'find') await p.js(() => { const i = document.querySelector('#find-text'); i.value = 'the'; i.dispatchEvent(new Event('input')); }); if (tab === 'reread') { const w = Object.keys(progress)[0]; await p.js(w => document.querySelector(`[data-reread="${w}"]`)?.click(), w); }
+            views.push(await p.js(() => document.querySelector('#chron').outerHTML + document.querySelector('#chron').scrollHeight + [...document.querySelectorAll('#chron textarea')].map(t => t.value).join())); }
+          await p.js(() => document.querySelector('#btn-books').click()); views.push(await p.js(() => document.querySelector('#books').innerHTML));
+        }
+        out.push(views); await p.close();
       }
-      // status changes when a book is added, through the real book screen
-      const rv = data.facts.find(f => f.revisions?.length && !('w02' in f.gate) && f.revisions.some(r => 'w02' in r.gate)), first = Object.keys(rv.gate);
-      await seed(p, { progress: done(first), found: { [rv.id]: rec }, theories: [{ id: 'n1', text: 'a theory', x: 0, y: 0, t: 1 }] });
-      const hist = () => p.js(() => ({ was: document.querySelectorAll('#chron .was').length, upd: document.querySelectorAll('#chron .upd').length })); const h0 = await hist();
-      await p.tap('#btn-books'); await sleep(100); await p.tap('[data-work="w02"] .book'); await p.tap('#open-map'); await sleep(200); const h1 = await hist(), inv = await p.js(() => document.querySelector('#toast span')?.textContent.startsWith('Your reading has moved on'));
-      if (await p.js(() => document.querySelector('#chron').hidden)) await p.tap('#btn-chron'); await still(p); await p.shot(file(`${name}-11-status.png`));
-      say(h0.was === 0 && h1.was >= 1 && h1.upd === 1 && inv, `${name}: ${rv.id} status goes from ${h0.was} to ${h1.was} earlier states when a book is added; theories invited`);
-      // stepper
-      await p.tap('#btn-books'); await sleep(100); await p.tap('[data-work="w03"] .quiet'); await p.tap('[aria-label="Forward 10 chapters"]'); await sleep(100); tiny += await small(p); await p.shot(file(`${name}-12-stepper.png`)); say((await saved(p)).progress.w03?.s === 'reading', `${name}: chapter stepper`);
-      // everything found
-      const found = Object.fromEntries(data.facts.map(f => [f.id, { ...rec, seen: 9 }])), threads = Object.fromEntries(data.threads.map(x => [x.id, { t: 1 }]));
-      await seed(p, { progress: ALL, found, threads }); if (await p.js(() => !document.querySelector('#chron').hidden)) { await p.shot(file(`${name}-13-chronicle.png`)); await p.tap('#chron .x'); } else { await p.tap('#btn-chron'); await still(p); await p.shot(file(`${name}-13-chronicle.png`)); await p.tap('#btn-chron'); }
-      tiny += await small(p); await p.tap('#z-fit'); await still(p); await p.shot(file(`${name}-14-all.png`)); const o = [await overlaps(p)];
-      const places = await p.js(() => document.querySelectorAll('.world:not(.off)').length);
-      for (let i = 0; i < 2; i++) { await p.tap('#z-in'); await sleep(450); o.push(await overlaps(p)); }
-      say(o.every(x => x.n === 0) && places === data.places.length, `${name}: 0 overlapping labels at 3 zooms (labels shown ${o.map(x => x.shown).join(', ')}), ${places} of ${data.places.length} places labelled`);
-      const cam = () => p.js(() => document.querySelector('#map > g').getAttribute('transform')), c0 = await cam();
-      await p.js(() => { window.fr = []; let l = performance.now(); const f = n => { fr.push(n - l); l = n; if (window.fr) requestAnimationFrame(f); }; requestAnimationFrame(f); });
-      await p.drag(size.w / 2, size.h / 2, 130, 90, 120, 3000); const fr = (await p.js(() => window.fr.slice(2))).sort((a, b) => a - b); const q = f => fr[Math.floor(fr.length * f)].toFixed(0);
-      say(q(0.5) < 32 && q(0.95) < 50, `${name}: 3 s pan, median frame ${q(0.5)} ms, 95th ${q(0.95)} ms`);
-      if (size.touch) await p.pinch(195, 420, 40, 130); else await p.wheel(600, 400, -400); await sleep(200); say(await cam() !== c0, `${name}: ${size.touch ? 'pinch' : 'wheel'} zoom`);
-      say(tiny === 0, `${name}: ${tiny} controls under 44 px`); say(p.errors.length === 0, `${name}: ${p.errors.length} page errors`); await p.close();
-    } catch (e) { say(false, `${name}: stopped, ${e.message}`); }
-  }
-  // criterion 3: scan 12 profiles for terms the reader has not met
-  const terms = j('docs/spoilers/terms.json'), excused = (() => { try { return new Set(j('docs/spoilers/excused.json').map(x => x.id)); } catch { return new Set(); } })();
-  const rd = (w, ch) => ({ [w]: { s: 'reading', ch } }), mid = (w, f) => { const c = data.works.find(x => x.id === w).chapters; return c[Math.floor(c.length * f)]; };
-  const profiles = [{}, done(['w01']), done(['w02']), done(['w03']), done(['w01', 'w02']), done(['w01', 'w03']), done(['w02', 'w03']), ALL, rd('w01', mid('w01', .3)), rd('w03', mid('w03', .5)), { ...done(['w01']), ...rd('w02', mid('w02', .5)) }, { ...done(['w03']), ...rd('w01', mid('w01', .75)) }];
-  const p = await br.page(base, { w: 1366, h: 768 }); await p.open(); const hits = new Map(), counts = []; let used = 0;
-  for (const [n, progress] of profiles.entries()) {
-    const reach = w => { const x = progress[w], c = data.works.find(y => y.id === w)?.chapters; return !x || !c ? -1 : x.s === 'finished' ? 1e9 : c.indexOf(x.ch); };
-    const okGate = g => Object.entries(g).every(([w, ch]) => { const c = data.works.find(y => y.id === w)?.chapters; return c && reach(w) >= (ch === 'end' ? 1e8 : c.indexOf(String(ch)) < 0 ? 1e8 : c.indexOf(String(ch))); });
-    const st = { ...emptyState(), progress }, v = gate.view(st); let text = '';
-    const grab = () => p.js(() => { const a = []; for (const e of document.querySelectorAll('*')) for (const x of e.attributes) if (!['d', 'style', 'transform', 'class'].includes(x.name)) a.push(x.value); return [document.title, location.href, document.body.innerText, [...document.querySelectorAll('svg text')].map(t => t.textContent).join('\n'), a.join('\n')].join('\n'); });
-    await seed(p, st); if (await p.js(() => !document.querySelector('#books').hidden)) text += await grab();
-    // every hint and nudge, then everything lit and joined, then the books screen and a locked probe
-    for (const g of v.glows) { await p.js(id => { const n = document.querySelector(`.node[data-id="${id}"]`); n.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter' })); document.querySelector('[data-act="nudge"]').click(); }, g.id); text += '\n[' + g.id + ' hint and nudge]\n' + await p.js(() => document.querySelector('#card').innerText); }
-    const found = Object.fromEntries(v.glows.map(g => [g.id, { how: 'knew', t: 1 }])); await seed(p, { progress, found }); text += '\n[lit, not joined]\n' + await grab();
-    const loose = gate.view({ ...st, found }).loose; await seed(p, { progress, found, threads: Object.fromEntries(loose.map(l => [l.id, { t: 1 }])) });
-    for (const f of v.glows) { await p.js(id => document.querySelector(`.node[data-id="${id}"]`).dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter' })), f.id); }
-    text += '\n[everything]\n' + await grab(); await p.js(() => document.querySelector('#btn-books').click()); text += '\n' + await grab() + '\n' + p.logs.join('\n');
-    writeFileSync(new URL(`tmp/profile-${n}.txt`, root), JSON.stringify(progress) + '\n' + text);
-    let c = 0; for (const t of terms) { if ((t.gates || [t.gate]).some(okGate)) continue; used++; const re = new RegExp(`(?<![\\p{L}])${t.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}])`, t.case ? 'u' : 'iu'); if (re.test(text) && !excused.has(t.id)) { c++; if (!hits.has(t.id)) hits.set(t.id, []); hits.get(t.id).push(n); } }
-    counts.push(c);
-  }
-  writeFileSync(new URL('tmp/term-hits.json', root), JSON.stringify([...hits].map(([id, p]) => ({ id, profiles: p })), null, 1));
-  say(hits.size === 0, `scan: ${profiles.length} profiles, hits ${counts.join(' ')}, ${used} locked-term checks, ${excused.size} excused${hits.size ? ', ids ' + [...hits.keys()].join(' ') : ''}`);
-} finally { await br.close(); server.close(); }
-console.log(bad ? `${bad} FAILED` : 'ALL PASS'); process.exit(bad ? 1 : 0);
+      other.close(); for (const k of [0, 1]) out[k].forEach((v, i) => { n++; if (v === out[k + 2][i]) same++; });
+    }
+    say(same === n && n > 0, `${same} of ${n} screens identical with locked facts, threads, names and places deleted (map, chronicle, find, save, reread, books)`);
+    const p = await page(LAPTOP); await seed(p, { progress: THREE, found: Object.fromEntries(data.facts.slice(0, 5).map(f => [f.id, rec])) }); let bad = 0; for (const tab of ['chronicle', 'find', 'save', 'reread']) { await panel(p, tab); if (await p.js(() => /\d+\s*(%|left|of\s+\d+|remaining|hidden|locked)/i.test(document.querySelector('#chron').innerText.replace(/\{[\s\S]*?\}/g, '')))) bad++; } say(bad === 0, `${bad} panels with totals or "left" counts`);
+    const own = await p.js(() => { document.querySelector('#btn-books').click(); return document.querySelector('#books').innerText; }); const outsideNames = data.places.flatMap(x => x.names.map(n => n.text)).filter(t => t.length > 3 && !data.works.some(w => w.title.includes(t)) && new RegExp(`(?<!\\p{L})${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!\\p{L})`, 'u').test(own)); say(outsideNames.length === 0, `${outsideNames.length} world names on the book list`); await p.close();
+  },
+  async 7(say) {
+    const early = data.threads.filter(t => t.class === 'book'), real = early.find(t => met(THREE, t.gate)) || early[0], F = new Map(data.facts.map(f => [f.id, f]));
+    // both ends findable, but the thread itself needs more reading
+    let held = null; for (const t of early) { const u = {}; for (const g of [F.get(t.a).gate, F.get(t.b).gate]) Object.assign(u, done(Object.keys(g))); if (!met(u, t.gate)) { held = { t, progress: u }; break; } }
+    const stranger = data.facts.find(f => f.class === 'book' && met(THREE, f.gate) && f.id !== real.a && f.id !== real.b && !data.threads.some(x => [x.a, x.b].includes(f.id) && [x.a, x.b].includes(real.a)));
+    for (const [name, size] of [['mouse', LAPTOP], ['touch', PHONE]]) {
+      const p = await page(size), replies = [];
+      for (const [kind, a, b, progress] of [['valid', real.a, real.b, THREE], ['unrelated', real.a, stranger.id, THREE], ...(held ? [['locked', held.t.a, held.t.b, held.progress]] : [])]) {
+        await seed(p, { progress, found: { [a]: rec, [b]: rec } }); await shut(p); await zoomTo(p, a); await p.tap(`.node[data-id="${a}"]`); await still(); await p.tap('[data-act="join"]'); await still(); await zoomTo(p, b); await p.tap(`.node[data-id="${b}"]`); await sleep(500); if (kind === 'valid') await p.shot(file(`${name}-thread.png`)); await still();
+        const n = Object.keys((await saved(p)).threads).length, drawn = await p.js(() => document.querySelectorAll('#map .thread').length), said = await p.js(() => document.querySelector('#toast').hidden ? '' : document.querySelector('#toast').textContent), card = await p.js(() => document.querySelector('#card').hidden ? '' : document.querySelector('#card').innerText);
+        if (kind === 'valid') say(n === 1 && drawn === 1 && card.includes(real.answer), `${name}: ${real.id} draws and explains itself (shots/${name}-thread.png)`); else { say(n === 0 && drawn === 0 && !card, `${name}: ${kind} pair makes no thread`); replies.push(said); }
+      }
+      await seed(p, { progress: THREE }); await p.tap('#z-fit'); await still(); const k = () => p.js(() => +document.querySelector('#map > g').getAttribute('transform').match(/scale\((.+)\)/)[1]), k0 = await k(); await p.tap('.node.pack'); await still(); say(await k() > k0 * 1.5, `${name}: tapping a cluster zooms into it`);
+      say(replies.length === 2 && replies[0] && replies[0] === replies[1], `${name}: ${replies.length} neutral replies, all the same`); say(p.errors.length === 0, `${name}: ${p.errors.length} page errors`); await p.close();
+    }
+  },
+  async 8(say) {
+    const f = data.facts.find(f => f.class === 'book' && met(THREE, f.gate)), text = 'my idea about a hidden thing', quiet = JSON.stringify({ ...data.keys, [f.id]: [] }), loud = JSON.stringify({ ...data.keys, [f.id]: [{ w: 3, any: ['my idea about a hidden thing'] }, { w: 3, any: ['hidden thing'] }] }), out = [];
+    for (const keys of [quiet, loud]) { const s = await serve(++port, { 'data/keys.json': keys }), p = await page(LAPTOP, `http://localhost:${port}/`); const theories = [{ id: 'n1', text, x: 0, y: -900, t: 1 }, { id: 'n2', text: 'another thought', x: 90, y: -900, t: 2 }, { id: 'n3', text: 'a third', x: 180, y: -900, t: 3 }];
+      await seed(p, { progress: done(['w01', 'w03']), theories }); await p.tap('#btn-books'); await sleep(80); await p.tap('[data-work="w02"] .book'); await p.tap('#open-map'); await still(); const card = await p.js(() => document.querySelector('#card').innerHTML), listed = await p.js(() => document.querySelectorAll('#card .theory').length); await panel(p, 'chronicle'); out.push(card + (await p.js(() => document.querySelector('#theories').outerHTML)) + await p.js(() => [...document.querySelectorAll('.node.theory')].map(n => n.outerHTML).join(''))); if (keys === quiet) say(listed === 3, `invitation lists ${listed} of 3 open theories`); await p.close(); s.close(); }
+    say(out[0] === out[1], 'theory screen identical whether or not a theory now matches a fact');
+  },
+  async 9(say) {
+    for (const [name, size] of SIZES) {
+      const p = await page(size); await seed(p, { progress: ALL, found: allFound, threads: allThreads, extras: true }); const items = data.facts.length; await shut(p); let tiny = await small(p); await p.tap('#z-fit'); await still();
+      const look = () => p.js(() => {
+        const vis = [...document.querySelectorAll('#map text:not(.off):not(.n)')].filter(t => t.getClientRects().length && getComputedStyle(t.parentNode).display !== 'none').map(t => t.getBoundingClientRect()).filter(r => r.right > 0 && r.left < innerWidth && r.bottom > 0 && r.top < innerHeight); let over = 0; for (let i = 0; i < vis.length; i++) for (let k = 0; k < i; k++) if (vis[i].left < vis[k].right - 1 && vis[k].left < vis[i].right - 1 && vis[i].top < vis[k].bottom - 1 && vis[k].top < vis[i].bottom - 1) over++;
+        const t = [...document.querySelectorAll('.node:not(.packed) .hit')].map(e => e.getBoundingClientRect()).filter(r => r.right > 0 && r.left < innerWidth && r.bottom > 0 && r.top < innerHeight).map(r => ({ x: r.x + r.width / 2, y: r.y + r.height / 2, w: r.width })); let near = 0; for (let i = 0; i < t.length; i++) for (let k = 0; k < i; k++) if (Math.hypot(t[i].x - t[k].x, t[i].y - t[k].y) < 44) near++;
+        const bare = [], full = []; for (const g of document.querySelectorAll('.node.fact:not(.packed)')) { const r = g.querySelector('.hit').getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2; if (x < 110 || x > innerWidth - 110 || y < 60 || y > innerHeight - 70) continue; const l = g.querySelector('text'); (l && !l.classList.contains('off') ? full : bare).push(g.dataset.id); }
+        return { over, near, tiny: t.filter(x => x.w < 44).length, bare, full, packed: [...document.querySelectorAll('.node.packed')].length, worlds: new Set([...document.querySelectorAll('.plabel')].filter(g => g.querySelector('text:not(.off)')).map(g => g.getAttribute('transform').split(' scale')[0])).size, shown: vis.length };
+      });
+      const f = await look(); say(f.over === 0 && f.worlds === data.places.length && f.near === 0 && f.tiny === 0, `${name} fit-all: ${f.over} overlaps in ${f.shown} labels, ${f.worlds} of ${data.places.length} worlds named, ${f.near + f.tiny} targets too small or too close`);
+      const xs = data.facts.map(f => f.x), ys = data.facts.map(f => f.y), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+      for (const k of [1, 2]) { let over = 0, near = 0, t = 0; const named = new Set(), bare = new Set(), w = (size.w - 240) / k, h = (size.h - 150) / k; let packed = 0; for (let y = y0; y <= y1 + h; y += h) for (let x = x0; x <= x1 + w; x += w) { if (!data.facts.some(f => Math.abs(f.x - x) < w && Math.abs(f.y - y) < h)) continue; await p.js((x, y, k) => document.querySelector('#map').look(x, y, k), x, y, k); const r = await look(); over += r.over; near += r.near + r.tiny; packed = Math.max(packed, r.packed); r.full.forEach(i => named.add(i)); r.bare.forEach(i => bare.add(i)); t++; }
+        for (const i of named) bare.delete(i); const lost = items - named.size - packed; say(over === 0 && near === 0 && (k === 1 || (lost <= 0 && bare.size === 0)), `${name} ${k}x: ${over} overlaps over ${t} views, ${near} targets too small or too close, ${named.size} of ${items} facts labelled, ${packed} in clusters`); }
+      await p.js(() => document.querySelector('#map').look(0, 0, 1)); const cam = () => p.js(() => document.querySelector('#map > g').getAttribute('transform'));
+      for (const [k, x, y] of [['fit-all'], ['1x', 0, 0, 1], ['2x', 0, 0, 2]].map(a => [a[0], a[1], a[3]])) { if (k === 'fit-all') { await p.tap('#z-fit'); await still(); } else await p.js(z => document.querySelector('#map').look(0, 0, z), y); await sleep(200);
+        await p.js(() => { window.fr = []; let l = performance.now(); const f = n => { fr.push(n - l); l = n; if (window.fr) requestAnimationFrame(f); }; requestAnimationFrame(f); }); await p.drag(size.w / 2 + 40, size.h / 2 + 90, 130, 90, 120, 3000); const fr = (await p.js(() => { const x = window.fr.slice(2); window.fr = null; return x; })).sort((a, b) => a - b), q = v => fr[Math.floor(fr.length * v)]; say(q(0.5) < 32 && q(0.95) < 50, `${name} 3 s pan at ${k}: median ${q(0.5).toFixed(0)} ms, 95th ${q(0.95).toFixed(0)} ms`); }
+      const c0 = await cam(); if (size.touch) await p.pinch(195, 420, 40, 130); else await p.wheel(600, 400, -400); await sleep(200); const c1 = await cam(); await p.tap('#z-fit'); await still(); say(c1 !== c0 && await cam() !== c1, `${name}: ${size.touch ? 'pinch' : 'wheel'} zoom and reset view`);
+      for (const tab of ['chronicle', 'reread', 'find', 'save']) { await panel(p, tab); tiny += await small(p); }
+      const target = data.facts.find(f => f.class === 'book' && met(ALL, f.gate)); await panel(p, 'find'); await p.js(t => { const i = document.querySelector('#find-text'); i.value = t; i.dispatchEvent(new Event('input')); }, target.title); await sleep(50); say(await p.js(id => document.querySelector('#find-out [data-id]')?.dataset.id === id, target.id), `${name}: find brings up ${target.id}`);
+      await p.tap('#find-out [data-id]'); await still(); tiny += await small(p); await p.tap('#btn-books'); await sleep(80); tiny += await small(p); await seed(p, { progress: rd('w01', 0.2) }); await p.tap('#btn-show'); await still(); tiny += await small(p); await p.tap('#btn-books'); await sleep(80); tiny += await small(p); say(tiny === 0, `${name}: ${tiny} controls under 44 px`);
+      await seed(p, { progress: THREE, found: allFound, threads: allThreads }); await shut(p); await p.tap('#z-fit'); await still(); await p.shot(file(`${name}-map.png`)); say(p.errors.length === 0, `${name}: ${p.errors.length} page errors (shots/${name}-map.png)`); await p.close();
+    }
+  },
+  async 12(say) {
+    const extra = data.facts.filter(f => f.class !== 'book'), LABEL = { author: 'author said, outside the books', theory: 'fan theory' }, p = await page(LAPTOP), has = (t, l) => t.toLowerCase().includes(l);
+    await seed(p, { progress: ALL, found: allFound, threads: allThreads }); let leak = await p.js(ids => ids.filter(i => document.querySelector(`[data-id="${i}"]`)).length, extra.map(f => f.id)); await seed(p, { progress: ALL }); leak += await p.js(ids => ids.filter(i => document.querySelector(`[data-id="${i}"]`)).length, extra.map(f => f.id));
+    say(leak === 0 && extra.length > 0, `off by default: ${leak} of ${extra.length} author-said and fan-theory items shown`);
+    await p.tap('#btn-books'); await sleep(80); const warn = await p.js(() => { const s = document.querySelector('#extras'); return s.innerText.length > 80 && document.querySelector('[data-act="extras"]').getAttribute('aria-pressed') === 'false'; }); await p.tap('[data-act="extras"]'); await sleep(80); say(warn && (await saved(p)).extras === true, 'a plain warning stands by the switch, which starts off');
+    let bare = 0, seen = 0; await seed(p, { progress: ALL, extras: true }); for (const f of extra) { await enter(p, f.id); const t = await p.js(id => document.querySelector('#card').innerText + '|' + document.querySelector(`.node[data-id="${id}"]`).getAttribute('aria-label'), f.id); seen++; if (t.split('|').some(x => !has(x, LABEL[f.class]))) bare++; }
+    await seed(p, { progress: ALL, extras: true, found: allFound, threads: allThreads }); await panel(p, 'chronicle'); for (const f of extra) { const t = await p.js(id => [document.querySelector(`.note[data-id="${id}"]`).innerText, document.querySelector(`.node[data-id="${id}"]`).getAttribute('aria-label'), document.querySelector(`.node[data-id="${id}"] text`).textContent], f.id); await enter(p, f.id); t.push(await p.js(() => document.querySelector('#card').innerText)); await p.js(t => { document.querySelector('[data-tab="find"]').click(); const i = document.querySelector('#find-text'); i.value = t; i.dispatchEvent(new Event('input')); }, f.title); t.push(await p.js(id => document.querySelector(`#find-out [data-id="${id}"]`)?.innerText || '', f.id)); await p.js(() => document.querySelector('[data-tab="chronicle"]').click()); seen += t.length; bare += t.filter(x => !has(x, LABEL[f.class])).length; }
+    for (const w of new Set(extra.map(f => f.at.work))) { await panel(p, 'reread'); await p.js(() => document.querySelector('#chron .row .quiet')?.click()); await p.tap(`[data-reread="${w}"]`); await sleep(40); for (const f of extra.filter(f => f.at.work === w)) { seen++; if (!has(await p.js(id => document.querySelector(`.stop[data-id="${id}"]`)?.innerText || '', f.id), LABEL[f.class])) bare++; } }
+    say(bare === 0, `on: ${seen} appearances checked, ${bare} without a label`); let early = 0; for (const f of extra) for (const w of Object.keys(f.gate)) { const progress = { ...ALL }; delete progress[w]; if (gate.view({ ...emptyState(), extras: true, progress }).glows.some(g => g.id === f.id)) early++; } say(early === 0, `${early} shown before their gate`); await p.close();
+  },
+  async 13(say) {
+    const own = data.facts.filter(f => f.class === 'book' && 'w32' in f.gate && f.at.work === 'w32'), main = done(['w01', 'w02', 'w04', 'w05', 'w06', 'w07', 'w08']), at = new Set(own.map(f => f.gate.w32)); say(own.length >= 5 && at.size >= 5, `${own.length} facts for The Fires of December, gated at ${at.size} different positions`);
+    const p = await page(PHONE), got = []; let wrong = 0; const entry = own.filter(f => (f.revisions || []).length).sort((a, b) => b.revisions.length - a.revisions.length)[0], steps = [];
+    for (const part of [0.1, 0.45, 0.9]) { const progress = { ...main, ...rd('w32', part) }, want = own.filter(f => met(progress, f.gate)).map(f => f.id).sort(); await seed(p, { progress }); const shown = await p.js(ids => ids.filter(i => document.querySelector(`.node[data-id="${i}"]`)), own.map(f => f.id)); if (shown.sort().join() !== want.join()) wrong++; got.push(want.length);
+      await seed(p, { progress, found: { [entry.id]: rec } }); const s = await p.js(() => { document.querySelector('#btn-chron').click(); return document.querySelectorAll('#chron .now').length + document.querySelectorAll('#chron .was').length; }), need = met(progress, entry.gate) ? 1 + entry.revisions.filter(r => met(progress, r.gate)).length : 0; if (s !== need) wrong++; steps.push(s); }
+    say(wrong === 0 && got[0] < got[1] && got[1] < got[2], `at 3 chapter positions: ${got.join(', ')} facts findable, ${entry.id} shows ${steps.join(', ')} stages, ${wrong} mismatches`); await p.close();
+  },
+  async 14(say) {
+    const p = await page(LAPTOP), main = done(['w01', 'w02', 'w04', 'w05', 'w06', 'w07', 'w08']), out = [];
+    for (const progress of [main, done(['w01'])]) { await seed(p, { progress }); await p.tap('#btn-books'); await sleep(60); await p.tap('[data-work="w01"] [data-act="reread"]'); await sleep(80); const l = await p.js(() => [...document.querySelectorAll('.stop')].map(e => ({ id: e.dataset.id, later: !!e.querySelector('.later'), lit: e.classList.contains('lit') }))); const pos = l.map(x => { const f = data.facts.find(f => f.id === x.id); return f.at.ch === 'end' ? 1e9 : chapters.get('w01').indexOf(f.at.ch); }); out.push({ n: l.length, later: l.filter(x => x.later).length, order: pos.every((v, i) => !i || v >= pos[i - 1]), lit: l.filter(x => x.lit).length, ids: l.map(x => x.id) }); }
+    say(out[0].later >= 12 && out[0].order && out[0].lit === 0, `finished through Wind and Truth, nothing found: ${out[0].n} listed in chapter order, ${out[0].later} "now you can see it"`); say(out[1].later === 0 && out[1].n > 0 && out[1].n < out[0].n && out[1].order, `only The Way of Kings finished: ${out[1].n} listed, ${out[1].later} "now you can see it"`);
+    const id = out[0].ids[0]; await seed(p, { progress: main, found: { [id]: rec } }); await p.tap('#btn-books'); await sleep(60); await p.tap('[data-work="w01"] [data-act="reread"]'); await sleep(60); say(await p.js(i => document.querySelectorAll('.stop.lit').length === 1 && document.querySelector('.stop.lit').dataset.id === i, id), 'a found fact is marked'); await p.shot(file('laptop-reread.png')); await p.close();
+  },
+  async 15(say) {
+    const old = readFileSync(new URL('tests/fixtures/save-v1.json', root), 'utf8'), want = JSON.parse(old), keep = s => JSON.stringify([s.progress, Object.keys(s.found), Object.values(s.found).map(f => [f.how, f.t, f.words]), s.threads, s.theories]), p = await page(LAPTOP);
+    await p.js(v => localStorage.setItem('cosmere-map', v), old); await p.reload(); say(keep(await saved(p)) === keep(want) && JSON.stringify((await saved(p)).view) === JSON.stringify(want.view), "reload keeps the sample's save: progress, found, threads, theories, view");
+    await panel(p, 'save'); const code = await p.js(() => document.querySelector('#save-code').value), q = await page(PHONE); await q.js(() => document.querySelector('#open-map').click()); const load = async (x, text) => { await panel(x, 'save'); await x.js(t => { document.querySelector('#load-text').value = t; document.querySelector('#load-go').click(); }, text); await sleep(150); };
+    await load(q, code); say(keep(await saved(q)) === keep(want) && JSON.stringify((await saved(q)).view) === JSON.stringify(want.view), 'export code loads on another device with everything');
+    await q.js(() => document.querySelector('#toast button').click()); await sleep(80); say(!Object.keys((await saved(q)).found).length, 'loading a save can be undone'); await load(q, code);
+    await panel(q, 'save'); const s0 = JSON.stringify(await saved(q)); await q.js(async t => { const i = document.querySelector('#load-file'), d = new DataTransfer(); d.items.add(new File([t], 'x.json')); i.files = d.files; i.dispatchEvent(new Event('change')); }, code); await sleep(200); say(keep(await saved(q)) === keep(want), 'a save file loads');
+    let held = 0; const broken = ['', 'hello', code.slice(0, code.length / 2), '{}', '[]', 'null', code.replace('"v":1', '"v":7'), code.replace('"progress":{', '"progress":{"x":1,'), JSON.stringify({ ...want, theories: [{ text: 1 }] }), JSON.stringify({ ...want, found: { f0004: 'yes' } })]; const before = JSON.stringify(await saved(q)); for (const b of broken) { await load(q, b); if (JSON.stringify(await saved(q)) === before && await q.js(() => document.querySelector('#save-say').textContent.includes('Nothing was changed'))) held++; } say(held === broken.length, `${held} of ${broken.length} damaged saves refused, nothing changed, and said so`); await q.close();
+    const first = Object.keys(want.found)[0]; await seed(p, { progress: THREE, found: { [first]: { how: 'words', t: 1, words: 'mine' } } }); await p.tap('#btn-books'); await sleep(60); for (const w of Object.keys(data.facts.find(f => f.id === first).gate)) await p.tap(`[data-work="${w}"] .book`); await p.tap('#open-map'); await sleep(200); const gone = await p.js(i => !document.querySelector(`[data-id="${i}"]`), first), kept = !!(await saved(p)).found[first]; await p.tap('#btn-books'); await sleep(60); for (const w of Object.keys(data.facts.find(f => f.id === first).gate)) await p.tap(`[data-work="${w}"] .book`); await p.tap('#open-map'); await sleep(200); say(gone && kept && await p.js(i => !!document.querySelector(`.fact[data-id="${i}"]`), first), 'a book set back to "not started" hides its facts, and they return with it');
+    await p.tap('#btn-books'); await sleep(60); await p.tap('.foot .quiet'); await sleep(60); const asked = !!(await saved(p)).found[first]; await p.tap('.foot .quiet'); await sleep(900); say(asked && await p.js(() => !localStorage.getItem('cosmere-map') || !Object.keys(JSON.parse(localStorage.getItem('cosmere-map')).found).length), 'reset asks first, then clears'); await p.close();
+    // offline and update, on servers of their own
+    const st = stamped(); say(st.old === st.next, 'offline file list and version are current'); const pt = ++port, one = await serve(pt), x = await page(LAPTOP, `http://localhost:${pt}/`); await x.until(() => !!navigator.serviceWorker.controller); await seed(x, { progress: THREE, found: { [first]: rec } }); one.closeAllConnections?.(); await new Promise(r => one.close(r)); const dead = await fetch(`http://localhost:${pt}/`).then(() => false, () => true); await x.reload(); await sleep(200); await x.tap('#btn-show'); await sleep(200); say(dead && await x.js(i => !!document.querySelector(`.fact[data-id="${i}"]`) && document.querySelectorAll('.glow').length > 0, first), 'works after a reload with the server stopped');
+    const two = await serve(pt, { 'sw.js': st.next.replace(/VERSION = '\w+'/, "VERSION = 'newer'") }); await x.js(() => navigator.serviceWorker.getRegistration().then(r => r.update())); await x.until(() => !document.querySelector('#update').hidden); const said = await x.js(() => document.querySelector('#update').innerText.toLowerCase().replace(/\s+/g, ' ')); await x.js(() => { window.mark = 1; }); await x.tap('#update button'); await x.until(() => window.mark !== 1 && document.documentElement.dataset.ready === '1'); say(said.includes('update ready') && said.includes('reload') && !!(await saved(x)).found[first] && (await x.js(() => caches.keys())).join() === 'cosmere-map-newer', 'shows "Update ready, Reload"; progress survives the update'); await x.close(); two.close();
+    const m = j('manifest.webmanifest'), png = (f, n) => { const b = readFileSync(new URL(f, root)); return b.readUInt32BE(16) === n && b.readUInt32BE(20) === n; }; say(m.name && m.start_url && m.display === 'standalone' && [192, 512].every(n => m.icons.some(i => i.sizes === `${n}x${n}` && png(i.src, n))) && m.icons.some(i => i.purpose === 'maskable'), 'manifest valid, icons at 192 and 512 and maskable');
+  },
+};
+export async function run(which = Object.keys(CHECK).map(Number), url = null) {
+  const out = {}; let server = null; if (url) base = url; else { server = await serve(++port); base = `http://localhost:${port}/`; } br = await launch();
+  try { for (const n of which) { if (!CHECK[n]) continue; const l = out[n] = []; const say = (ok, what) => { l.push({ ok: !!ok, what }); console.log(`  ${ok ? 'ok  ' : 'FAIL'} c${n} ${what}`); }; try { await CHECK[n](say); } catch (e) { say(false, 'stopped: ' + String(e.message).slice(0, 160)); } } } finally { await br.close(); server?.close(); }
+  return out;
+}
+if (process.argv[1]?.endsWith('uibot.mjs')) { const a = process.argv.slice(2), i = a.indexOf('--url'), url = i >= 0 ? a[i + 1] : null, w = a.filter((x, k) => /^\d+$/.test(x) && (i < 0 || k !== i + 1)).map(Number); const r = await run(w.length ? w : undefined, url); const bad = Object.values(r).flat().filter(x => !x.ok).length; console.log(bad ? `${bad} FAILED` : 'ALL PASS'); process.exit(bad ? 1 : 0); }

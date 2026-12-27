@@ -1,0 +1,436 @@
+[
+ {
+  "id": "f0670",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Thinker",
+  "set": {
+   "answer": "The author has said that Thinker is Demoux, the soldier from the Mistborn trilogy. So a man from that world is on Roshar with others, hunting a man named Hoid. The group belongs to the Seventeenth Shard, people who travel between worlds. The books do not name Demoux here."
+  }
+ },
+ {
+  "id": "f0671",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=%27nightblood%27",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w03": "end"
+   }
+  }
+ },
+ {
+  "id": "f0672",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/48918-zahel/"
+ },
+ {
+  "id": "f0673",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://wob.coppermind.net/adv_search/?tags=returned",
+  "set": {
+   "answer": "The author has confirmed that the Returned are Cognitive Shadows: the mind of a dead person, given a body again and kept going by Investiture, the power behind magic. That is why they need a steady supply of it to stay. It is a general pattern of the cosmere (the shared universe), not a quirk of one religion."
+  }
+ },
+ {
+  "id": "f0674",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=%27seons%27",
+  "set": {
+   "answer": "The author has said seons (floating, thinking lights of Elantris's world) and spren (living ideas on Roshar) are much the same sort of thing arising from different magics, and that their bonds work in a similar way. So a partnership like a Radiant's is a cosmere-wide pattern, not a Roshar speciality."
+  }
+ },
+ {
+  "id": "f0675",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://theoryland.com/intvsresults.php?kwt=%27Cognitive+Shadows%27",
+  "set": {
+   "answer": "Asked whether Kelsier's lingering spirit would be a shade in the Forests of Hell, the author answered that it is the same thing. Both are Cognitive Shadows: minds of the dead kept going by Investiture, the power behind magic. Shades behave differently because of their world's own Investiture and its lack of a Shard."
+  }
+ },
+ {
+  "id": "f0676",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forum/topic/80870-threnody-hint/",
+  "set": {
+   "hint": "The settlers of a dark forest once ran from something. What makes it so wrong may have begun very far from them.",
+   "answer": "The author has said that negative Investiture, a warped form of magical power, comes almost entirely from the death of Ambition, a Shard (a piece of the original god) destroyed by Odium. Threnody, world of the shades and of the Evil its people fled, was marked by that fight. A god's death can poison a world for ages."
+  }
+ },
+ {
+  "id": "f0677",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://faq.brandonsanderson.com/knowledge-base/is-_____-hoid/",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "27"
+   },
+   "sources": [
+    {
+     "url": "https://wob.coppermind.net/adv_search/?query=hoid",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0678",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Hoid"
+ },
+ {
+  "id": "f0679",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/the-way-of-kings-reread-epigraphs-to-part-two/"
+ },
+ {
+  "id": "f0680",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
+ },
+ {
+  "id": "f0681",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/200567-what-happened-to/"
+ },
+ {
+  "id": "f0682",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/59797676-the-lost-metal/173382942-katherine-x1faf6-x1f3fc/0cd91e76-27f2-42c8-a39c-6c9b621944d0",
+  "set": {
+   "answer": "Theory: Sazed, holding the Shards Ruin and Preservation (two pieces of the original god) as Harmony, is slipping toward a harsher form, called Discord. In its favour: talk in The Lost Metal of that name, hints of a dark double, the god's inaction, and the strain of holding opposed powers. Nothing settles whether or when it happens."
+  }
+ },
+ {
+  "id": "f0683",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Harmonium"
+ },
+ {
+  "id": "f0684",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/106849-what-we-learn-about-the-people-the-protagonists-meet-in-sp4/",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "111",
+    "w08": "104",
+    "w30": "end",
+    "w35": "end"
+   },
+   "nudge": "Think of which broken Shard is known to have fought near their old home.",
+   "answer": "Theory: the shades (restless spirits) of Threnody exist because Ambition, a Shard (piece of the original god), was attacked and wounded in that star system, leaving magical power that catches dying minds. In its favour: the clash happened there, and shades need such power. Against: Ambition was finished off elsewhere, and the link is not plainly confirmed."
+  }
+ },
+ {
+  "id": "f0249",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Southern_Scadrian",
+  "set": {
+   "answer": "Iyatil wears a mask like those of a masked people in the far south of the Mistborn world. A custom of that world is at work on Roshar, inside a secret society that collects rare curiosities. The Ghostbloods' reach crosses worlds.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "iyatil"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "mistborn world",
+      "masked southerners",
+      "mistborn"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "mask"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "collection",
+      "trophies",
+      "artifacts"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "ghostbloods",
+      "mraize"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0322",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://booksofbrilliance.com/2026/11/24/the-well-of-ascension-recap/",
+  "set": {
+   "hint": "Doing the selfless thing draws a very unwelcome reaction."
+  }
+ },
+ {
+  "id": "f0346",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Threnody",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "t0313",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Threnody",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "t0467",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nazrilof",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end",
+    "w30": "7",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "t0468",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Threnody",
+  "only": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end",
+    "w31": "end",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "t0500",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/93474-the-fuseds-name-for-aluminum/",
+  "set": {
+   "hint": "A jailer of forgers and a scholar of trapped spren have reason to care about the same plain thing."
+  }
+ },
+ {
+  "id": "t0501",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/",
+  "only": true
+ },
+ {
+  "id": "t0502",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Ghostbloods"
+ },
+ {
+  "id": "t0503",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Ghostbloods",
+  "only": true
+ },
+ {
+  "id": "t0504",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Dawnshard",
+  "only": true
+ },
+ {
+  "id": "t0505",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/wind-and-truth-reread-chapters-144-146/",
+  "only": true
+ },
+ {
+  "id": "t0506",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/words-of-radiance-reread-chapter-45/",
+  "set": {
+   "answer": "The powder Wit swallows is almost surely metal for Allomancy, the Mistborn art of burning swallowed metals for powers. That suggests he uses a power from another world while standing on Roshar."
+  }
+ },
+ {
+  "id": "t0507",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Sorceress's_island"
+ },
+ {
+  "id": "t0508",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://krenzcreative.org/cosmere/hoid",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "epilogue",
+    "w32": "end"
+   },
+   "answer": "Once Honor and Odium are joined as Retribution, Hoid needs allies, and by the close of Wind and Truth he means to find Valor, one of the sixteen Shards (pieces of the original god). In The Fires of December he has gone looking."
+  }
+ },
+ {
+  "id": "t0509",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net:443/wiki/Rhythm_of_War/Epigraphs",
+  "only": true
+ },
+ {
+  "id": "t0510",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/wind-and-truth-reread-chapters-124-125-interludes-17-and-18/",
+  "only": true
+ },
+ {
+  "id": "t0511",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Special:MyLanguage/Ambition",
+  "set": {
+   "answer": "Rayse says he has eliminated Ambition, another Shard (piece of the original god). Odium and Ambition fought in the star system of Threnody, the home culture of the settlers in The Sunlit Man. One god's attack marked a whole people."
+  }
+ },
+ {
+  "id": "t0512",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://meta.audiosilo.app/works/secret-history/recap",
+  "only": true
+ },
+ {
+  "id": "t0513",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Aether_spores"
+ },
+ {
+  "id": "t0514",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+  "only": true
+ },
+ {
+  "id": "t0515",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Special:MobileDiff/212938",
+  "set": {
+   "answer": "Crystal spikes in Moash's eyes let him see magic. The Inquisitors of Mistborn are made by driving metal spikes through the body, eyes included. The two look closely related, though the books do not say this is Hemalurgy (moving power with spikes)."
+  }
+ },
+ {
+  "id": "t0516",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/The_Letter"
+ }
+]

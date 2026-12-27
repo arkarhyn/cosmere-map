@@ -6,6 +6,9 @@
 <meta name="theme-color" content="#060913">
 <title>Cosmere map</title>
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="description" content="An unofficial, spoiler-safe map that lights up with what you have read.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,12 +22,13 @@
 <div id="zoom" role="group" aria-label="Zoom">
   <button id="z-in" aria-label="Zoom in">+</button><button id="z-out" aria-label="Zoom out">&minus;</button><button id="z-fit" aria-label="Reset view">&#x26F6;</button>
 </div>
-<aside id="chron" aria-label="Chronicle" hidden></aside>
+<aside id="chron" aria-label="Side panel" hidden></aside>
 <section id="card" aria-live="polite" hidden></section>
 <form id="say" autocomplete="off">
   <input id="say-text" type="text" enterkeyhint="go" maxlength="300" aria-label="Type something you know or suspect" placeholder="What do you know?">
   <button>Light it</button>
 </form>
+<div id="update" role="status" hidden><span>Update ready.</span><button>Reload</button></div>
 <div id="toast" role="status" hidden></div>
 <section id="books" aria-label="Books" hidden></section>
 <script type="module" src="app.js"></script>

@@ -274,3 +274,39 @@ Points for the second-agent check, by id.
 - p50 merged into p51 and p54 into p18 (scripted). drafts/n3.json still holds the old places: do not re-merge it.
 - p18's older name entry needs four works at once, so a reader with only w08 (or only w30) sees no name. Not changed (not from n3); needs a look.
 - f0611: summaries disagree on where on the island the parasites come from (pool or tree fruit), so the answer now says only "on their sacred island".
+
+## Batch o2 (notes for the second checker)
+- f0670 to f0678 (author): the sources are search excerpts of Q&A tag or query pages, not single entry URLs. Find entry URLs if possible. f0678 rests on forum and compilation quotes of one Q&A.
+- f0681, f0680 (theory): wiki or reread pages state these more firmly than "theory". Decide whether the class or wording should change.
+- f0679, f0682, f0683, f0684 (theory): support is mostly wiki and forum excerpts.
+- Left out: a theory about the unnamed off-world scholar in w08 prologue (speculation only in comments).
+- w33 to w36 have empty chapter lists (checker FAIL "work incomplete"), not from this batch. o2 gates use "end" on w33 and w35.
+
+## Batch o1 (writer, 2026-12-27): w33, w34, w35, w36, w09 to w13, points for the second-agent check
+- w36 source is the official full story (dragonsteelnexus.com/pages/a-demon-ethnography, fetched; six numbered parts, so chapters 1 to 6). w36 facts also require w32 end.
+- f0200 (batch s3, not edited) spells Tyvneri's home world "Rellam" (coppermind spelling); the official w36 text spells it "Relam". p57 and f0642 use "Relam". f0200 says nothing about Tyvneri's pronoun; neither do the o1 facts.
+- w35 list is six essays in book order (Sel, Scadrial, Taldain, Threnody, Drominad, Roshar). The essay text itself was not read: f0630 to f0638 rest on reviews and wiki excerpts. f0632, f0633, f0636 need the most care.
+- f0634 gate adds w05 ch 111 (Odium's kill of Ambition); essay facts also require the book of their world.
+- f0620 to f0629: w33 and w34 have one position, so all are end of work. f0624: the grandmother's "God Beyond" belief rests on a wiki excerpt.
+- f0644 is a mirror reading of the in-world tale (class book; the checker may prefer theory). f0645 (the flute) is the weakest fact of the batch.
+- f0646: rests on the publisher's blog post only. f0647: the match of traits rests on a wiki excerpt and a liveblog excerpt.
+- w10 has no fact (no wider-Cosmere material found). w12 has one book fact plus the theory f0201. The reported author remark about the tale's teller could not be sourced.
+- New places p55, p56, p57; added later names on p10, p20, p30, e0185, e0370, e0509, e0587, e0592, e107, y46.
+
+## Batch o1 (second check, 2026-12-27)
+- f0200: spelling settled as "Relam" (official w36 text); fan wiki has "Rellam" from w09, the w09 text itself was not read. p57 also named "Relam" at w09 end.
+- Sel essay wording about travel danger was not seen; f0631 rests on wiki excerpts. f0633 and f0635 rest on wiki/review excerpts too.
+- f0643 gate not tightened for the term Investiture (defined in the answer).
+- w10: no wider-Cosmere material found; w12: no second book fact found. Nothing added.
+
+## Check o2 and loose-end audit
+- f0671, f0677, f0684, f0346 (with t0313, t0467, t0468) and t0508 gated later; reasons: Blade origin, the name, the location of the clash, Nazh's homeland not confirmed as stated in the novella, the Valor plan being in the epilogue.
+- f0676 still sits on p03 (Shadesmar); p55 would fit better. Not moved (p55 is another batch's place).
+- f0673, f0675, f0676, f0678: support is Q&A transcripts and excerpts.
+- only (no separate source searched out for the link itself): t0501, t0503, t0504, t0505, t0509, t0510, t0512, t0514, t0468.
+- e0552 second name entry removed (duplicate of e11 for a reader of both). drafts/n2.json still holds it.
+- e0238 and e0235 (no facts) removed from world.json by script. drafts/s4.json still holds them: do not re-merge it.
+- p18's older name needs four works: kept, no single-book source found for the name before w31. Too late, never too early.
+- e105 / e103 are now the only entries of their subject. f0561 stays at w29 32 (the chapter summary has the narrator's companion settle the question there).
+- f0001, f0006, f0009, f0014, f0020, f0021 first status: each says nothing beyond its fact's own answer; safe.
+- e0149 name at w01 74: a reread of ch 74 shows the group named there; safe.

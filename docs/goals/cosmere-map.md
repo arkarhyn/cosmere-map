@@ -118,6 +118,13 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - The Guided Tour list counts as a source naming a chapter; the claim itself still needs its own source link.
 - `tools/fetch.mjs` enforces the source rules in code: blocked sites, robots.txt (ours and AI crawler rules), no disguise.
 
+- Fewer facts: King Lopen the First of Alethkar (0). Two agents looked separately and found nothing sourced that teaches about the wider Cosmere.
+- Fewer facts: The Girl Who Looked Up (1). Two agents looked separately; a second one would be padding.
+- Map: "1x" is one map unit per pixel, "2x" is two. Stars closer than a fingertip are gathered into a numbered cluster of what is
+  already visible to the reader. With more than 12 threads drawn, only the picked star's threads stay bright.
+- Places may have "either book" gates (names stay gated one by one), so one world shared by two books is one place.
+- Whole map laid out again once before release, tall rather than wide, so every world can be named on a phone.
+
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
 - Checks: `node --test tests/*.test.mjs` 14 of 14, `node tools/uibot.mjs` all pass at 1366x768 and 390x844.
