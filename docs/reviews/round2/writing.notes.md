@@ -1,0 +1,3 @@
+- f0332 (writing): Borderline. Hint says "the heading above Elend's ball": it compresses "the heading of the chapter where Elend attends a ball" and reads as if something hangs over a ball. The sample words this kind of pointer clearly.
+- f0456 (gives-away): Hint asks which feature of the countryside explains the failing drawings. That states the core of the answer (the magic depends on the shape of the land and the land changed); only the name of the feature is left.
+- f0690 (writing): Borderline. Answer opens with a garbled paraphrase ("wishes he had chosen what let him sleep at night, and the book does not explain") that joins two unrelated clauses, then stacks nested appositions around Shashara and Nightblood. Hard to follow next to the sample.

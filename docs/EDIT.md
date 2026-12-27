@@ -41,3 +41,17 @@ Never move a gate earlier. Keep at least 100 facts with a named chapter in the w
 Way of Kings facts gated on later Stormlight books. Names of places and subjects (`data/world.json`) need the same check: a name must be known at its own gate.
 5. `node tools/check-data.mjs --names` lists facts whose subject or chronicle section has no name yet at the fact's gate. Fix each in your range: add a neutral,
    safe name entry with a gate that this fact's gate covers (it must give nothing away), or move the subject to a fitting section. Names later in the list win.
+
+## Pass 4: replace what the critics reject (batches `p1` to `p3`)
+`tmp/fix<n>.json` lists facts with what two whole-set critics said. First read every title and answer in `data/facts.json`.
+- `do: replace`: drop it and write a NEW fact, or rework it completely, so that it teaches something about worlds, magic, Shards, travellers between worlds,
+  the history of the Cosmere, or how one book bears on another, that no other fact teaches. The same work is the first choice; if that work stays at or above its
+  minimum (8 per novel, 2 per short work) and nothing distinct and sourced is left in it, use another work that has more to give. New facts: ids from the
+  range you were given, with sources, keys (3 to 6 groups, casual synonyms, names as weight 3), honest gate, hint, nudge, answer of 25 to 80 words, terms explained.
+  A fact whose id is in `docs/spoilers/tour-map.json` may only go if another fact truly covers that line at that chapter (move the mapping); else rework it.
+  Threads of a dropped fact: move them if still true and gated right, else drop them (at least 80 book threads, 60 across series, must remain: write new ones
+  where the new facts invite them).
+- `do: sharpen`: keep the fact, and make its wider meaning the point: title and first sentence say what it shows about the Cosmere beyond this plot; still
+  sourced, still within its gate, still clear. If two facts overlap, give each its own distinct half.
+- At least 252 book facts in total must remain. No padding: if nothing honest is left to say, report the work title.
+- A changed claim needs its old `second` replaced: leave `second` out of new and re-claimed facts and list their ids, so that another agent checks them.
