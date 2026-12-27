@@ -1,0 +1,385 @@
+{
+ "facts": [
+  {
+   "id": "f0690",
+   "class": "book",
+   "gate": {
+    "w01": "end",
+    "w02": "81",
+    "w03": "end"
+   },
+   "at": {
+    "work": "w02",
+    "ch": "81"
+   },
+   "approx": false,
+   "place": "p01",
+   "subject": "e12",
+   "kind": "person",
+   "title": "Advice carried from another war",
+   "hint": "Zahel gives Kaladin advice, then adds a few words about himself. What might be behind them?",
+   "nudge": "Read past the advice on choosing. Set the swordmaster's last remark beside what you know of his earlier life.",
+   "answer": "Zahel says he wishes he had chosen what let him sleep at night. The book does not say what he means. In Warbreaker, as Vasher, he killed Shashara to stop the secret of making swords like Nightblood from spreading. An old choice from another world may weigh on this scene.",
+   "sources": [
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_81",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Vasher",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0691",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w19": "end"
+   },
+   "at": {
+    "work": "w19",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0309",
+   "kind": "place",
+   "title": "Koloss who choose their own leader",
+   "hint": "Jak keeps mentioning a title he holds out in the Roughs. Who gave it to him, and how must he keep it?",
+   "nudge": "Look at the contest Jak remembers when he wakes, and the note Handerwym adds about how long Jak has held his position.",
+   "answer": "The koloss, huge blue people once used as a mindless army, now live in clans and settle leadership by challenge. Jak, a human, has even been their king by beating challengers. A people made as weapons now run their own society and guard their own secrets.",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0692",
+   "class": "book",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "end"
+   },
+   "at": {
+    "work": "w20",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p20",
+   "subject": "e0308",
+   "kind": "person",
+   "title": "Shapeshifters became holy figures",
+   "hint": "A grand religious title is used for the one Wax is hunting. Which old people does it really describe?",
+   "nudge": "Listen to what Harmony calls the killer, and ask which people from the first trilogy could wear a stranger's face.",
+   "answer": "People now call the kandra Faceless Immortals. Kandra are shapeshifters who once served humans under contract, and some now act for Harmony, the god of this world. A servant people from the first trilogy has passed into religion, so holy legends here may describe neighbours who are still around.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Faceless_Immortal",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0693",
+   "class": "book",
+   "gate": {
+    "w27": "end"
+   },
+   "at": {
+    "work": "w27",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p41",
+   "subject": "e0504",
+   "kind": "magic",
+   "title": "Talent you can count",
+   "hint": "Sand masters are sized up at a glance while they work. What are people counting?",
+   "nudge": "Compare what Kenton raises from the ground with what the other sand masters raise around him.",
+   "answer": "A sand master's strength is measured by how many ribbons of sand, streams moved by the mind, they can control at once. Kenton manages one, while the strongest reach about two dozen. On this world magical talent is visible and countable, which shapes who gets rank and respect.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Kenton",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:White_Sand",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  },
+  {
+   "id": "f0694",
+   "class": "book",
+   "gate": {
+    "w32": "end"
+   },
+   "at": {
+    "work": "w32",
+    "ch": "end"
+   },
+   "approx": true,
+   "place": "p40",
+   "subject": "e0501",
+   "kind": "magic",
+   "title": "A demon bond moves heat",
+   "hint": "A witch gets something from a demon besides obedience. What can the pair of them now put into objects?",
+   "nudge": "Watch what witches can do to things, what they can touch without pain, and what it costs when control slips.",
+   "answer": "A bond with a demon, called a Zuhel bond, lets a witch push heat into objects, and witches can handle white hot metal without pain. If control slips, the demon may burn the witch's soul as fuel. Here a partnership with living magic grants power and carries real danger.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Megalith",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Witchcraft",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ ],
+ "keys": {
+  "f0690": [
+   {
+    "w": 3,
+    "any": [
+     "shashara",
+     "shasara"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "zahel",
+     "vasher",
+     "swordmaster"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "regret",
+     "wishes",
+     "wish he had",
+     "guilt",
+     "remorse",
+     "old choice"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sleep at night",
+     "sleep",
+     "conscience",
+     "advice"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "warbreaker",
+     "nalthis",
+     "past life",
+     "nightblood"
+    ]
+   }
+  ],
+  "f0691": [
+   {
+    "w": 3,
+    "any": [
+     "koloss",
+     "blue brutes",
+     "kolos"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "king",
+     "leader",
+     "chief",
+     "rule",
+     "ruler"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "challenge",
+     "duel",
+     "fight",
+     "contest",
+     "combat"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "clan",
+     "clans",
+     "tribe",
+     "society",
+     "govern themselves"
+    ]
+   },
+   {
+    "w": 1,
+    "any": [
+     "jak",
+     "allomancer jak"
+    ]
+   }
+  ],
+  "f0692": [
+   {
+    "w": 3,
+    "any": [
+     "faceless immortals",
+     "faceless immortal"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "kandra",
+     "shapeshifters",
+     "shape shifters",
+     "shapeshifter"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "religion",
+     "holy",
+     "legend",
+     "worship",
+     "faith",
+     "myth"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "harmony",
+     "sazed",
+     "serve god",
+     "servants of god"
+    ]
+   }
+  ],
+  "f0693": [
+   {
+    "w": 3,
+    "any": [
+     "ribbons",
+     "ribbon",
+     "streams of sand",
+     "lines of sand"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "strength",
+     "power level",
+     "how strong",
+     "talent",
+     "rank",
+     "ranking",
+     "measure"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "sand mastery",
+     "sand master",
+     "sand magic"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "count",
+     "number",
+     "how many",
+     "one",
+     "two dozen"
+    ]
+   }
+  ],
+  "f0694": [
+   {
+    "w": 3,
+    "any": [
+     "heat",
+     "fire",
+     "warmth",
+     "burning",
+     "hot"
+    ]
+   },
+   {
+    "w": 3,
+    "any": [
+     "zuhel",
+     "zuhel bond"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "demon",
+     "demons",
+     "devil",
+     "megalith"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "bond",
+     "partnership",
+     "witch",
+     "witchcraft",
+     "link"
+    ]
+   },
+   {
+    "w": 2,
+    "any": [
+     "soul",
+     "consume",
+     "eats",
+     "danger",
+     "lose control"
+    ]
+   }
+  ]
+ },
+ "tour": {
+  "80": "f0690"
+ }
+}

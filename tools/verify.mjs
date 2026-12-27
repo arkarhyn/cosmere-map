@@ -4,7 +4,7 @@ import { spawnSync } from 'node:child_process';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { run } from './uibot.mjs';
-import { print } from './sample.mjs';
+import { print, whole } from './sample.mjs';
 const root = new URL('..', import.meta.url), cwd = fileURLToPath(root), j = n => JSON.parse(readFileSync(new URL(n, root), 'utf8')); mkdirSync(new URL('tmp/', root), { recursive: true });
 const node = (...a) => { const r = spawnSync(process.execPath, a, { cwd, encoding: 'utf8', maxBuffer: 1e8 }); return { ok: r.status === 0, out: r.stdout + r.stderr }; };
 const R = Object.fromEntries(Array.from({ length: 16 }, (_, i) => [i + 1, []])), add = (n, ok, what) => R[n].push({ ok: !!ok, what }); let log = '';
@@ -28,7 +28,7 @@ const say = x => x.gone ? 'no tally' : `${x.n} sampled${x.missing ? `, ${x.missi
 { const x = tally('coverage', 40), bad = x.items.filter(i => !i.ok).length; add(10, x.ok && bad <= 2, `reviewer: ${say(x)}, ${bad} rejected (max 2)`); }
 { const x = tally('claims', 30), wrong = x.items.filter(i => i.claim === false).length, early = x.items.filter(i => i.too_early).length; add(11, x.ok && wrong <= 1 && early === 0, `re-check: ${say(x)}, ${wrong} wrong claims (max 1), ${early} gates too early (max 0)`); }
 { const x = tally('writing', 40), bad = x.items.filter(i => !i.ok).length; add(16, x.ok && bad <= 3, `reviewer: ${say(x)}, ${bad} failed (max 3)`); }
-try { const x = j('docs/reviews/leaks.json'); const now = facts.map(print).join(), { createHash } = await import('node:crypto'), h = createHash('sha256').update(now).digest('hex').slice(0, 12); add(3, x.profiles.length >= 3 && x.profiles.every(p => p.leaks === 0) && x.data === h, `paraphrase reader: ${x.profiles.length} profiles, ${x.profiles.reduce((a, p) => a + p.leaks, 0)} leaks${x.data === h ? '' : ', but the text has changed since'}`); const e = j('docs/spoilers/excused.json'); add(3, e.every(i => i.reason && i.by === 'checker'), `${e.length} excused terms, each confirmed by the checking agent`); } catch { add(3, false, 'no paraphrase tally'); }
+try { const x = j('docs/reviews/leaks.json'); const h = whole(facts); add(3, x.profiles.length >= 3 && x.profiles.every(p => p.leaks === 0) && x.data === h, `paraphrase reader: ${x.profiles.length} profiles, ${x.profiles.reduce((a, p) => a + p.leaks, 0)} leaks${x.data === h ? '' : ', but the text has changed since'}`); const e = j('docs/spoilers/excused.json'); add(3, e.every(i => i.reason && i.by === 'checker'), `${e.length} excused terms, each confirmed by the checking agent`); } catch { add(3, false, 'no paraphrase tally'); }
 
 // typing (6)
 for (const set of ['practice', 'heldout']) { const r = node('tools/phrases.mjs', set); log += r.out; const m = r.out.match(/in top 3 (\d+)\/(\d+).*off-topic matched (\d+)\/(\d+)/); add(6, m && (set === 'practice' || (+m[1] >= 80 && +m[2] >= 100 && +m[3] === 0 && +m[4] >= 30)), m ? `${set}: ${m[1]}/${m[2]} in top 3, ${m[3]}/${m[4]} off-topic matched` : `${set}: no score`); }

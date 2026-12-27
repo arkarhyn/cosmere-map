@@ -1,0 +1,98 @@
+[
+ {
+  "id": "f0690",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-fifty-three",
+  "set": {
+   "answer": "Zahel says he wishes he had chosen what let him sleep at night, and the book does not explain. He appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, so that the way to make swords like Nightblood, his talking black blade, would not spread. That old choice may weigh on this scene. Travellers between worlds carry their pasts with them."
+  }
+ },
+ {
+  "id": "f0691",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Jak",
+  "set": {
+   "hint": "Jak boasts of a contest he won shortly before being captured. What was he defending, and among whom?",
+   "nudge": "Read what Jak recalls on waking, then the note his steward Handerwym adds about how long Jak had held that position.",
+   "answer": "The koloss, huge blue people once used as a brutal army, now live in clans and settle leadership by challenge. Jak, a human, was even their king for a while by beating challengers. A people made as weapons now run their own society and keep their own secrets."
+  }
+ },
+ {
+  "id": "f0692",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+  "set": {
+   "hint": "A grand religious title is used for the one Wax is hunting. Which people from long ago does it really describe?",
+   "nudge": "Listen closely when Harmony says what kind of being the killer is, and compare that with the peoples you met in the first trilogy."
+  }
+ },
+ {
+  "id": "f0693",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://thequilltolive.com/2022/04/21/white-sand-welcome-to-sandyland/",
+  "set": {
+   "answer": "A sand master, someone who moves white sand with the mind, is judged by how many ribbons (moving streams of sand) they can control at once. When the story opens, Kenton manages only one, while many others handle ten or more. On this world magical talent is visible and countable, which shapes who gets respect.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "ribbons",
+      "ribbon",
+      "streams of sand",
+      "lines of sand"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "strength",
+      "power level",
+      "how strong",
+      "talent",
+      "rank",
+      "ranking",
+      "measure"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "sand mastery",
+      "sand master",
+      "sand magic"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "count",
+      "number",
+      "how many",
+      "one",
+      "many"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0694",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/203104-zuhel-bond/",
+  "set": {
+   "hint": "A witch gets more than a companion from a demon. What can the pair of them now put into objects?",
+   "nudge": "Watch what witches can do to the things around them, and what they risk by doing it.",
+   "answer": "A witch here is someone bonded to a demon. This tie, called a Zuhel bond, gives the witch power over fire and lets them push heat into objects. It is dangerous to body and soul, since a poorly controlled demon can feed on the witch's soul. A partnership with a demon grants power at real risk."
+  }
+ }
+]

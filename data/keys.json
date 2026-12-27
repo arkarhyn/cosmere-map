@@ -4881,52 +4881,6 @@
    ]
   }
  ],
- "f0253": [
-  {
-   "w": 3,
-   "any": [
-    "purelake",
-    "pure lake"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "zahel",
-    "za hel",
-    "zay hell",
-    "zah el"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "home",
-    "homesick",
-    "misses",
-    "reminds him",
-    "home sick",
-    "like home",
-    "his homeland"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "lake",
-    "water",
-    "shallow lake"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "far from home",
-    "been gone",
-    "left behind"
-   ]
-  }
- ],
  "f0254": [
   {
    "w": 3,
@@ -5482,56 +5436,6 @@
    ]
   }
  ],
- "f0382": [
-  {
-   "w": 3,
-   "any": [
-    "koloss",
-    "colas",
-    "kolos"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "terris",
-    "terry people"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "vow",
-    "promise",
-    "oath",
-    "will not harm",
-    "promised",
-    "swore",
-    "never hurt",
-    "dont harm",
-    "keep their word"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "clan",
-    "tribe",
-    "society",
-    "roughs",
-    "village",
-    "wild ones",
-    "live in tribes"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "handerwym",
-    "steward"
-   ]
-  }
- ],
  "f0383": [
   {
    "w": 3,
@@ -5743,57 +5647,6 @@
     "talking to god",
     "chats with god",
     "speaks with god"
-   ]
-  }
- ],
- "f0387": [
-  {
-   "w": 3,
-   "any": [
-    "terris",
-    "village",
-    "terrismen",
-    "terris folk",
-    "the village"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "synod",
-    "elders",
-    "village elders",
-    "council of elders"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "keepers",
-    "feruchemists",
-    "keeper descendants",
-    "feruchemy",
-    "lost knowledge"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "enclave",
-    "own rules",
-    "separate",
-    "isolated",
-    "keep to themselves",
-    "keeps to itself",
-    "self governing",
-    "own government",
-    "closed community"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "grandmother"
    ]
   }
  ],
@@ -12953,72 +12806,6 @@
    ]
   }
  ],
- "f0515": [
-  {
-   "w": 3,
-   "any": [
-    "overburn",
-    "overburning",
-    "over burn",
-    "pushes too far",
-    "past limit",
-    "past safe limit",
-    "too much power"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "praxton",
-    "lord mastrell",
-    "prax ton",
-    "old mastrell"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "dies",
-    "killed him",
-    "burst",
-    "surge",
-    "died",
-    "killed himself",
-    "sacrifice",
-    "sacrifices himself",
-    "doesnt survive",
-    "last stand"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "all his water",
-    "last water",
-    "everything at once",
-    "one last",
-    "final attack",
-    "huge blast",
-    "sand blast"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "sand magic",
-    "sand mastery"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "burns through",
-    "uses up",
-    "drains himself",
-    "spends himself"
-   ]
-  }
- ],
  "f0516": [
   {
    "w": 3,
@@ -15544,31 +15331,194 @@
    ]
   }
  ],
- "f0504": [
+ "f0690": [
   {
    "w": 3,
    "any": [
-    "compliment",
-    "flattery",
-    "praise",
-    "compliments",
-    "complimenting",
-    "praising"
+    "shashara",
+    "shasara"
    ]
   },
   {
    "w": 2,
    "any": [
-    "feed",
-    "food",
-    "eat",
-    "feeds them",
-    "feeding",
-    "nourish",
-    "nourishes",
-    "makes stronger",
-    "gets stronger",
-    "grows"
+    "zahel",
+    "vasher",
+    "swordmaster"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "regret",
+    "wishes",
+    "wish he had",
+    "guilt",
+    "remorse",
+    "old choice"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "sleep at night",
+    "sleep",
+    "conscience",
+    "advice"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "warbreaker",
+    "nalthis",
+    "past life",
+    "nightblood"
+   ]
+  }
+ ],
+ "f0691": [
+  {
+   "w": 3,
+   "any": [
+    "koloss",
+    "blue brutes",
+    "kolos"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "king",
+    "leader",
+    "chief",
+    "rule",
+    "ruler"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "challenge",
+    "duel",
+    "fight",
+    "contest",
+    "combat"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "clan",
+    "clans",
+    "tribe",
+    "society",
+    "govern themselves"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "jak",
+    "allomancer jak"
+   ]
+  }
+ ],
+ "f0692": [
+  {
+   "w": 3,
+   "any": [
+    "faceless immortals",
+    "faceless immortal"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "kandra",
+    "shapeshifters",
+    "shape shifters",
+    "shapeshifter"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "religion",
+    "holy",
+    "legend",
+    "worship",
+    "faith",
+    "myth"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "harmony",
+    "sazed",
+    "serve god",
+    "servants of god"
+   ]
+  }
+ ],
+ "f0693": [
+  {
+   "w": 3,
+   "any": [
+    "ribbons",
+    "ribbon",
+    "streams of sand",
+    "lines of sand"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "strength",
+    "power level",
+    "how strong",
+    "talent",
+    "rank",
+    "ranking",
+    "measure"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "sand mastery",
+    "sand master",
+    "sand magic"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "count",
+    "number",
+    "how many",
+    "one",
+    "many"
+   ]
+  }
+ ],
+ "f0694": [
+  {
+   "w": 3,
+   "any": [
+    "heat",
+    "fire",
+    "warmth",
+    "burning",
+    "hot"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "zuhel",
+    "zuhel bond"
    ]
   },
   {
@@ -15576,17 +15526,28 @@
    "any": [
     "demon",
     "demons",
-    "demon feeding",
-    "monsters"
+    "devil",
+    "megalith"
    ]
   },
   {
    "w": 2,
    "any": [
-    "warns",
-    "warning",
-    "dont flatter",
-    "careful what say"
+    "bond",
+    "partnership",
+    "witch",
+    "witchcraft",
+    "link"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "soul",
+    "consume",
+    "eats",
+    "danger",
+    "lose control"
    ]
   }
  ]

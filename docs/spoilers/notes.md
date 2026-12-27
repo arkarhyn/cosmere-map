@@ -365,3 +365,14 @@ Pages below were read as WebSearch excerpts unless marked "local" (saved in tmp/
 - f0638: kept (ch 6, the last essay). https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/ (local, "the final section").
 - f0345, t0504: kept (w22 3-2). https://coppermind.net/wiki/Summary:Mistborn:_Secret_History ; for the w07 side https://coppermind.net/wiki/Summary:Dawnshard (ch 16, before the gate at 19).
 - e0303: added a neutral name at the gate of f0303, which failed check-data before this pass.
+
+## Batch n9 (f0690 to f0694), points for the second checker
+- f0690: the answer links the chapter remark to an event in Warbreaker as a possibility ("may"); the book does not make that link. Chapter page read only as search excerpts.
+- f0693: the ribbon numbers come from search excerpts of wiki pages that may mix the prose draft with the graphic novel. Confirm against the graphic novel.
+- f0694: rests on search excerpts of two wiki pages for one book; no independent source found by the writer.
+
+## Batch n9b (second check of f0690 to f0694)
+- f0690: motive is in the book itself (Warbreaker ch. 53, official chapter page); ch. 29 has the killing. Identity now hedged.
+- f0693: dropped the upper ribbon number (wiki only, may be from the prose draft); "ten or more" rests on an independent review.
+- f0694: cut the white-hot metal detail from nudge and answer. "Heat into objects" rests on the wiki only; the forum thread supports bond, heat and soul cost, and some posters dispute how the soul cost works.
+- f0691: the story text was read only on the author's Goodreads post; independent support is a wiki search excerpt.
