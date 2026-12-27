@@ -1,0 +1,114 @@
+[
+ {
+  "id": "f0027",
+  "keep": true,
+  "set": {
+   "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. That name turning up in two unconnected worlds, here on a teller of stories who knows history, is a curious thread."
+  }
+ },
+ {
+  "id": "f0116",
+  "keep": true,
+  "set": {
+   "title": "Wit gets a spren"
+  }
+ },
+ {
+  "id": "f0236",
+  "keep": true,
+  "set": {
+   "nudge": "Note whom Jasnah names as the ancient enemy, then set that beside what comes out in Oathbringer."
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "nudge": "Read the heading above chapter 85. What is the writer asking about there?"
+  }
+ },
+ {
+  "id": "f0255",
+  "keep": true,
+  "set": {
+   "nudge": "Check the margins of the pictures, and ask who wrote what you find there."
+  }
+ },
+ {
+  "id": "f0307",
+  "keep": true,
+  "set": {
+   "answer": "Vin draws the mists into herself and burns them as fuel for Allomancy, a magic that normally runs on swallowed metals. The mists give her far more strength than metals do. So metals are not the only thing that can fuel this magic."
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "hint": "Early in The Well of Ascension, Vin takes a careful risk by swallowing something, and the outcome startles everyone watching."
+  }
+ },
+ {
+  "id": "f0374",
+  "keep": true,
+  "set": {
+   "title": "A God Beyond Harmony"
+  }
+ },
+ {
+  "id": "f0377",
+  "keep": true,
+  "set": {
+   "answer": "Aluminum cannot be Pushed or Pulled by Allomancy, the magic fueled by swallowing metals. Guns and bullets made of aluminum are therefore deadly against people who use that power, and the metal is precious. So a metal can shrug off this magic."
+  }
+ },
+ {
+  "id": "f0379",
+  "keep": true,
+  "set": {
+   "answer": "Miles dies preaching about Trell, a god from one of the old religions that Sazed studied, and warns that men of gold and red, bearers of the final metal, will come and rule. Miles does not say who they are. So Miles followed a god other than Harmony, this world's known god, and expected new rulers to arrive."
+  }
+ },
+ {
+  "id": "f0417",
+  "keep": true,
+  "set": {
+   "answer": "Allik's ship runs on a strange metal that explodes when it touches water and can be built into bombs. It is not one of the familiar metals used for powers. A material holding this much energy can drive machines, and can also be destructive."
+  }
+ },
+ {
+  "id": "f0457",
+  "keep": true,
+  "set": {
+   "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers are hunting in The Way of Kings. If it is the same person, this wanderer does more than watch: Hoid takes sides and helps arm a resistance."
+  }
+ },
+ {
+  "id": "f0730",
+  "keep": true,
+  "set": {
+   "hint": "Consider what this world's own god might do about Miles, and why that does not happen."
+  }
+ },
+ {
+  "id": "f0809",
+  "keep": true,
+  "set": {
+   "answer": "The Oathgate that Shallan tries to use in the final battle, part of an old network of magical gates, is run by two spren (living ideas). They could move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, ordered them not to. So these gates reach further than city to city, and old divine orders still bind."
+  }
+ },
+ {
+  "id": "f0831",
+  "keep": true,
+  "set": {
+   "answer": "The hooded musician on the ship to Darkside, the other half of this planet, is widely taken to be Hoid, the storyteller who also appears on Roshar. If so, this desert world is on Hoid's travels. The figure can be spotted in the background earlier too."
+  }
+ },
+ {
+  "id": "f0842",
+  "keep": true,
+  "set": {
+   "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. The killer, a kandra, uses only one spike at a time, so pulling that one would turn the killer back into a mistwraith, a mindless creature. So Hemalurgy, the craft of moving power with spikes, can supply selfhood itself. On this world metal can create a thinking being, and taking it away can end one."
+  }
+ }
+]

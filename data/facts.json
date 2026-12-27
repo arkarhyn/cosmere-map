@@ -1382,7 +1382,7 @@
   "title": "A storyteller with a familiar name",
   "hint": "A queen with questions about the past is introduced to an old man whose pockets are full of odds and ends.",
   "nudge": "Watch the history lesson in the arena. What is the teller's name, and where else have you heard it?",
-  "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. A name that turns up in two unconnected worlds, with a teller of stories who knows history, is a curious thread.",
+  "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. That name turning up in two unconnected worlds, here on a teller of stories who knows history, is a curious thread.",
   "class": "book",
   "sources": [
    {
@@ -3189,7 +3189,7 @@
   "place": "p01",
   "subject": "e11",
   "kind": "person",
-  "title": "The traveler gets a spren",
+  "title": "Wit gets a spren",
   "hint": "In the last pages of Oathbringer, Wit searches a damaged palace in Kholinar. What is he looking for?",
   "nudge": "Follow Wit in the closing pages. Recall who fell in that palace, and notice what Wit finds there.",
   "answer": "Wit bonds a Cryptic that had been about to bond King Elhokar. A Cryptic is a spren (living idea) made of patterns. The bond makes Wit a Lightweaver, a kind of Radiant (magical knight) who creates illusions. So the jester, who seems to be far more than that, now holds Roshar's magic.",
@@ -3429,7 +3429,7 @@
   "kind": "place",
   "title": "Who the invaders really were",
   "hint": "In a quiet lesson, Jasnah tells Shallan who the Voidbringers were. Keep her account in mind.",
-  "nudge": "Note whom Jasnah names as the ancient enemy, then carry that answer with you as you read on into Oathbringer.",
+  "nudge": "Note whom Jasnah names as the ancient enemy, then set that beside what comes out in Oathbringer.",
   "answer": "The first Voidbringers, the feared invaders of legend, were humans. They came to Roshar after ruining their old world, while the ancestors of the parshmen, a servant people, already lived there. Humans were first allowed to settle in Shinovar, where soft soil still grows unusual grass. History can be turned exactly backwards.",
   "revisions": [],
   "sources": [
@@ -4027,7 +4027,7 @@
   "kind": "magic",
   "title": "A blind spot in the foresight",
   "hint": "Near the end of Words of Radiance, the headings quote the Diagram. Notice how its writer sounds from one passage to the next.",
-  "nudge": "Read the heading above chapter 85. What is the writer asking about there, and of whom?",
+  "nudge": "Read the heading above chapter 85. What is the writer asking about there?",
   "answer": "The Diagram is a great plan and book of predictions that Taravangian wrote on one day of extraordinary intelligence. One passage asks about a wanderer, a loose piece in events that its writer cannot make sense of. So seeing far ahead is not the same as seeing everything: even foresight this powerful can have gaps.",
   "revisions": [],
   "sources": [
@@ -4074,7 +4074,7 @@
   "kind": "person",
   "title": "The art is field notes",
   "hint": "In Words of Radiance, do not skip the art pages. Look beyond the drawings themselves.",
-  "nudge": "Check the margins of the pictures, and ask who might have put anything there.",
+  "nudge": "Check the margins of the pictures, and ask who wrote what you find there.",
   "answer": "Handwritten notes on some of the art are signed by Nazh, who gathers material for a scholar studying many worlds. So the pictures are a collection with an outsider's comments, not mere decoration. Read them as evidence of what a visitor finds strange about Roshar.",
   "revisions": [],
   "sources": [
@@ -4197,7 +4197,7 @@
   },
   "subject": "e0370",
   "kind": "open",
-  "title": "A God Beyond the god",
+  "title": "A God Beyond Harmony",
   "hint": "Around the time Wayne's old guilt comes out, listen to how Wayne talks about matters of faith.",
   "nudge": "Wayne knows the local religions. Notice whom he thinks of when none of them seems big enough.",
   "answer": "Wayne speaks of a God Beyond, a greater god of everything, above Harmony, the god of his world. The idea leaves open whether anything stands above even the known gods, and what lies past death.",
@@ -4310,7 +4310,7 @@
   "title": "A metal Allomancy cannot touch",
   "hint": "The Vanishers want one kind of cargo far more than its ordinary uses would explain. What is it good for?",
   "nudge": "Look at what the Vanishers are stockpiling, and at what happens when someone tries to Push on it with Allomancy.",
-  "answer": "Aluminum cannot be Pushed or Pulled by Allomancy, the magic fueled by swallowing metals. Guns and bullets made of aluminum are therefore deadly against people who use that power, and the metal is precious. So an ordinary-looking material can shrug off a magic.",
+  "answer": "Aluminum cannot be Pushed or Pulled by Allomancy, the magic fueled by swallowing metals. Guns and bullets made of aluminum are therefore deadly against people who use that power, and the metal is precious. So a metal can shrug off this magic.",
   "sources": [
    {
     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
@@ -4427,7 +4427,7 @@
   "title": "Last words for another god",
   "hint": "At the execution, Miles preaches to the very end. Whose name, and which colors, come up?",
   "nudge": "Listen for the divine name Miles uses, then for the colors of those Miles says will come.",
-  "answer": "Miles dies preaching about Trell, a god from one of the old religions that Sazed studied, and warns that men of gold and red, bearers of the final metal, will come and rule. Miles does not say who they are. So someone here follows a god other than Harmony, this world's known god, and expects new rulers to arrive.",
+  "answer": "Miles dies preaching about Trell, a god from one of the old religions that Sazed studied, and warns that men of gold and red, bearers of the final metal, will come and rule. Miles does not say who they are. So Miles followed a god other than Harmony, this world's known god, and expected new rulers to arrive.",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Miles_Dagouter",
@@ -5908,7 +5908,7 @@
   "title": "A metal that hates water",
   "hint": "Allik's ship carries something at its core that must never get wet. What is it?",
   "nudge": "Watch what Allik shows Marasi inside the vessel, and what else Allik's people have built from the same material.",
-  "answer": "Allik's ship runs on a strange metal that explodes when it touches water and can be built into bombs. It is not one of the familiar metals used for powers. A material holding this much energy can drive machines, and can also destroy.",
+  "answer": "Allik's ship runs on a strange metal that explodes when it touches water and can be built into bombs. It is not one of the familiar metals used for powers. A material holding this much energy can drive machines, and can also be destructive.",
   "class": "book",
   "sources": [
    {
@@ -6731,7 +6731,7 @@
   "title": "Drinking in the mist",
   "hint": "At the climax of The Final Empire, Vin's metals run out. Watch where she turns next.",
   "nudge": "Nothing is left in Vin's stomach to burn. Ask where her sudden extra strength comes from.",
-  "answer": "Vin draws the mists into herself and burns them as fuel for Allomancy, a magic that normally runs on swallowed metals. The mists give her far more strength than metals do. So metals may not be the only thing that can fuel this magic.",
+  "answer": "Vin draws the mists into herself and burns them as fuel for Allomancy, a magic that normally runs on swallowed metals. The mists give her far more strength than metals do. So metals are not the only thing that can fuel this magic.",
   "class": "book",
   "sources": [
    {
@@ -6879,7 +6879,7 @@
   "subject": "e0300",
   "kind": "magic",
   "title": "The list of metals has gaps",
-  "hint": "Early in The Well of Ascension, Vin takes a careful risk with something swallowed, and the outcome startles everyone watching.",
+  "hint": "Early in The Well of Ascension, Vin takes a careful risk by swallowing something, and the outcome startles everyone watching.",
   "nudge": "Follow what is in the vial, and compare it with what Vin was taught.",
   "answer": "A magic system can hold more than its users know. Duralumin is a metal for Allomancy, the magic of swallowed metals, that Vin's crew had not heard of. It makes whatever else Vin is burning go off in one huge burst.",
   "class": "book",
@@ -7454,7 +7454,7 @@
   "title": "The beggar who carries shipments",
   "hint": "Someone moves Sarene's crates over the wall at night. What name does this beggar go by?",
   "nudge": "Look closely at the ragged people Sarene employs for deliveries, and at the one who seems to lead them.",
-  "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers are hunting in The Way of Kings. If they are one person, this wanderer does more than watch: Hoid takes sides and helps arm a resistance.",
+  "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers are hunting in The Way of Kings. If it is the same person, this wanderer does more than watch: Hoid takes sides and helps arm a resistance.",
   "class": "book",
   "sources": [
    {
@@ -11176,7 +11176,7 @@
   "subject": "e100",
   "kind": "shard",
   "title": "A god who waits for consent",
-  "hint": "Miles calls on an unfamiliar power. Consider what this world's own god might do about Miles, and why that does not happen.",
+  "hint": "Consider what this world's own god might do about Miles, and why that does not happen.",
   "nudge": "Miles carries pierced metal. Think about what Sazed would have to be willing to do to someone, and what Sazed believes.",
   "answer": "The author says Harmony, this world's god, will not take direct control of people unless they have given themselves to Harmony, as most kandra (a shapeshifting people) have by now. Even then Harmony usually only nudges. So a god's own beliefs can limit it.",
   "sources": [
@@ -11909,7 +11909,7 @@
   "title": "Gatekeepers still following old orders",
   "hint": "In the final battle, escape depends on persuading two beings whose answer has nothing to do with whether there is enough fuel.",
   "nudge": "Watch Shallan at the platform on the Shadesmar side. Who runs the gate, why do they refuse, and whose order are they obeying?",
-  "answer": "The Oathgate used in that escape, part of an old network of magical gates, is run by two spren (living ideas). They could move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, ordered them not to. So these gates reach further than city to city, and old divine orders still bind.",
+  "answer": "The Oathgate that Shallan tries to use in the final battle, part of an old network of magical gates, is run by two spren (living ideas). They could move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, ordered them not to. So these gates reach further than city to city, and old divine orders still bind.",
   "class": "book",
   "sources": [
    {
@@ -11990,7 +11990,7 @@
   "title": "A familiar traveller plays on deck",
   "hint": "Not every figure in the art is just scenery. Watch who supplies the music, especially near the end.",
   "nudge": "On the ship bound for Darkside, study the hooded player with the stringed instrument, then search earlier pictures for the same figure.",
-  "answer": "The hooded musician on the ship to Darkside, the other half of this planet, is widely taken to be Hoid, the storyteller who also appears on Roshar. The figure can be spotted in the background earlier too. If so, this desert world is on Hoid's travels.",
+  "answer": "The hooded musician on the ship to Darkside, the other half of this planet, is widely taken to be Hoid, the storyteller who also appears on Roshar. If so, this desert world is on Hoid's travels. The figure can be spotted in the background earlier too.",
   "sources": [
    {
     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
@@ -12243,7 +12243,7 @@
   "title": "A mind held in by metal",
   "hint": "MeLaan has a plan for stopping the killer. Why would taking out one small thing be enough?",
   "nudge": "Think about what kandra were before they could think, and what was done to change that.",
-  "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. The killer uses only one at a time, so pulling that one would turn the killer back into a mistwraith, a mindless creature. So Hemalurgy, the craft of moving power with spikes, can supply selfhood itself. On this world metal can create a thinking being, and taking it away can end one.",
+  "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. The killer, a kandra, uses only one spike at a time, so pulling that one would turn the killer back into a mistwraith, a mindless creature. So Hemalurgy, the craft of moving power with spikes, can supply selfhood itself. On this world metal can create a thinking being, and taking it away can end one.",
   "class": "book",
   "sources": [
    {
