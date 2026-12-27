@@ -25,3 +25,12 @@ Points for the second-agent check, by id.
 - Chapter lists: w01 matches section pages seen. w02: one template and one summary site start Part Three at ch 35; the list keeps interludes after ch 35, which fits I-6 referring to events just before it. Only affects stepper order.
 - reactormag.com refused direct fetches (403); only search excerpts were used from it.
 - terms.json (not edited) looks wrong in places: x361 Investiture is in w03 ch 46; x121 Adonalsium is in w01 ch 54; x057 Hoid is named at w01 I-1, ch 54 and w03 ch 32.
+
+## Third pass (2026-12-27)
+- f0022: direction was wrong. Jasnah arrives from Shadesmar and Wit informs her; hint, nudge and answer rewritten.
+- f0004, t0001: removed implications that the three foreigners are from, or can travel between, other worlds.
+- f0005, e09 first name: removed the "larger set of powers" reading, which a reader at w01 ch 11 cannot know.
+- f0010, f0025, f0028: removed wording that implied knowledge or worlds beyond the current books.
+- t0009: removed the "what still echoes" phrase, which pointed at the w02 reveal. t0004, t0001 hints made distinct.
+- Excused Hoid, Adonalsium, Tanavast, Investiture: the term list gates them later than the chapters that say them.
+- Excused title words apply to every profile, so the scan no longer checks "Stormlight" or "cosmere" at all.

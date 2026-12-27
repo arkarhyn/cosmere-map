@@ -126,6 +126,10 @@
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://www.goodreads.com/notes/208033371-words-of-radiance/7943035-kent-latimer/eae1d271-8acf-414d-a48a-986729649f3c"
   }
  },
  {
@@ -144,7 +148,7 @@
   "title": "Strangers hunting a white-haired man",
   "hint": "A cheerful fisherman wades home after a day of asking around for some customers who seem very out of place.",
   "nudge": "Look at the first break between parts. Who hired the fisherman, how odd are they, and whom do they want found?",
-  "answer": "Three foreigners pay a lake fisherman to search for a sharp-tongued, white-haired man called Hoid. Their odd manners and talk hint, without ever saying so, that they come from somewhere much farther than another kingdom. Someone is worth chasing a very long way.",
+  "answer": "Three foreigners pay a lake fisherman to search for a sharp-tongued, white-haired man called Hoid. Their manners and talk seem strange, even for foreigners. Someone is worth chasing a very long way.",
   "class": "book",
   "sources": [
    {
@@ -178,7 +182,7 @@
   "title": "A count of sixteen",
   "hint": "The few lines above one chapter near the end of Part One were spoken by someone with little time left.",
   "nudge": "Check the dying words at the head of the chapter where Part One closes. Pay attention to the numbers.",
-  "answer": "A dying person speaks of a few who once ruled, out of sixteen, until a broken one took over. It is only a hint here, but it suggests the powers behind this world are only part of a larger set, bigger than anything people here talk about.",
+  "answer": "A dying person speaks of a few who once ruled, out of sixteen, until a broken one took over. Nothing nearby explains the numbers. They are an oddly exact detail, worth remembering as you read on.",
   "class": "book",
   "sources": [
    {
@@ -247,6 +251,10 @@
    "ok": true,
    "claim": true,
    "gate": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-epigraphs-to-part-two/"
+  },
+  "third": {
+   "ok": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-epigraphs-to-part-two/"
   }
  },
@@ -383,7 +391,7 @@
   "title": "The jester who knows old words",
   "hint": "At an island feast, the sharpest tongue in camp asks a highprince about a word he has never heard.",
   "nudge": "Listen to Wit and Dalinar talking at the king's feast. Note the odd word, and what Wit says about his own name.",
-  "answer": "The King's Wit, a court jester, says he also goes by Hoid and asks Dalinar about something called Adonalsium. Dalinar has no idea what it means. The clown is carrying knowledge older and wider than anything the scholars around him have.",
+  "answer": "The King's Wit, a court jester, says he also goes by Hoid and asks Dalinar about something called Adonalsium. Dalinar has no idea what it means. The clown seems to know about things that the people around him do not.",
   "class": "book",
   "sources": [
    {
@@ -494,6 +502,10 @@
    "claim": true,
    "gate": true,
    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-74-and-75/"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_89"
   }
  },
  {
@@ -534,6 +546,10 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Prologue"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://reactormag.com/words-of-radiance-reread-prologue/"
   }
  },
  {
@@ -615,6 +631,10 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Interlude_I-6"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/"
   }
  },
  {
@@ -863,9 +883,9 @@
   "subject": "e11",
   "kind": "person",
   "title": "The fool already has the news",
-  "hint": "At the very end, a traveller arrives with important news for someone who does not seem surprised.",
-  "nudge": "Read the final conversation closely. Who already knows what, and how could they?",
-  "answer": "Wit greets Jasnah and already knows what she came to say, including events that have only just happened. The jester is following things closely by means of his own, and is now choosing to share. He is a player, not a bystander.",
+  "hint": "At the very end, someone worn from a hard road arrives and is brought up to date by a man who was waiting.",
+  "nudge": "Read the final conversation closely. Who tells whom about recent events, and how could he already know them?",
+  "answer": "Jasnah returns from Shadesmar to find Wit waiting. He already knows about events that have only just happened, and tells her. The jester follows things closely by means of his own, and chooses when to share. He is a player, not a bystander.",
   "class": "book",
   "sources": [
    {
@@ -886,6 +906,10 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Epilogue"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://www.tor.com/2016/08/04/words-of-radiance-reread-epilogue-and-what-comes-next/"
   }
  },
  {
@@ -919,6 +943,10 @@
    "ok": true,
    "claim": true,
    "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  },
+  "third": {
+   "ok": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
   }
  },
@@ -972,7 +1000,7 @@
   "title": "A weapon with opinions",
   "hint": "A guard goes through a prisoner's bag and finds something he really should leave alone.",
   "nudge": "Look at what is taken from Vasher when he is locked up, and who talks to him silently afterward.",
-  "answer": "Nightblood is a sword with a mind of its own. It speaks silently to people and is cheerfully proud of the guards it has just killed. It shows that on this world an object can be a someone, and may not grasp right and wrong as people do.",
+  "answer": "Nightblood is a sword with a mind of its own. It speaks silently to people and is cheerfully proud of the guards it has just killed. It shows that here an object can be a someone, and may not grasp right and wrong as people do.",
   "class": "book",
   "sources": [
    {
@@ -992,6 +1020,10 @@
    "ok": true,
    "claim": true,
    "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  },
+  "third": {
+   "ok": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
   }
  },
@@ -1085,7 +1117,7 @@
   "title": "Scholars have a formal word",
   "hint": "A rough man in a small rented room starts lecturing like a professor.",
   "nudge": "Vasher sorts what Breath can make or raise into types for Vivenna. Note the learned term he uses for what Breath provides.",
-  "answer": "Vasher uses the word Investiture for the magical charge that living beings hold, and sorts the things Breath can make or raise into types. It reads like science: there are rules and categories underneath, which might apply to more than Breath.",
+  "answer": "Vasher uses the word Investiture for the magical charge that living beings hold, and sorts the things Breath can make or raise into types. It reads like science: there are rules and categories underneath beneath the wonder.",
   "class": "book",
   "sources": [
    {
@@ -1100,6 +1132,10 @@
    "ok": true,
    "claim": true,
    "gate": true,
+   "url": "https://brandonsanderson.com/warbreaker-chapter-forty-six"
+  },
+  "third": {
+   "ok": true,
    "url": "https://brandonsanderson.com/warbreaker-chapter-forty-six"
   }
  },

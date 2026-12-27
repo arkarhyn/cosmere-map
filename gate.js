@@ -75,7 +75,7 @@ export function createGate(data) {
     nudge(state, id) { return openFact(state, id)?.nudge ?? null; },
     // What the typing matcher may see: findable and found facts only.
     matchable(state) {
-      return data.facts.filter(f => allowed(state, f)).map(f => ({ id: f.id, keys: data.keys[f.id] || [], found: isFound(state, f.id) }));
+      return data.facts.filter(f => allowed(state, f)).map(f => ({ id: f.id, keys: data.keys[f.id] || [], about: [f.title, f.hint, f.nudge, f.answer], found: isFound(state, f.id) }));
     },
     // Each of these returns a new state, or null when there is nothing there the reader may know about.
     light(state, id, how, words, t = Date.now()) {

@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "progress": {
+  "w01": {
+   "s": "finished"
+  },
+  "w02": {
+   "s": "reading",
+   "ch": "20"
+  },
+  "w03": {
+   "s": "finished"
+  }
+ },
+ "found": {
+  "f0004": {
+   "how": "knew",
+   "t": 1,
+   "seen": 1
+  },
+  "f0027": {
+   "how": "words",
+   "t": 2,
+   "words": "my own words",
+   "seen": 0
+  }
+ },
+ "threads": {
+  "t0001": {
+   "t": 3
+  }
+ },
+ "theories": [
+  {
+   "id": "n1",
+   "text": "a theory",
+   "x": 300,
+   "y": 200,
+   "t": 4
+  }
+ ],
+ "extras": false,
+ "view": {
+  "x": 100,
+  "y": 80,
+  "k": 0.8
+ }
+}

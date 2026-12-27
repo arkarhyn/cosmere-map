@@ -7,9 +7,9 @@
    "w01": "I-1",
    "w03": "32"
   },
-  "title": "Worth chasing across worlds",
-  "hint": "Two books, two curious encounters. Look again at who is in them.",
-  "answer": "The man the foreigners were hunting around a lake shares his name with a storyteller in Hallandren. If it is one man, he can get from world to world, and others know it and can follow.",
+  "title": "One name in two places",
+  "hint": "A search in one book, a history lesson in another.",
+  "answer": "The man the foreigners were seeking around a lake shares his name with a storyteller in Hallandren. If it is one man, he can somehow get from one world to another.",
   "class": "book",
   "sources": [
    {
@@ -28,6 +28,10 @@
    "claim": true,
    "gate": true,
    "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-interludes-1-2-3/"
   }
  },
  {
@@ -65,6 +69,10 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Interlude_I-6"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/"
   }
  },
  {
@@ -102,6 +110,10 @@
    "claim": true,
    "gate": true,
    "url": "https://tor.com/2016/07/14/words-of-radiance-reread-chapter-88"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
   }
  },
  {
@@ -113,7 +125,7 @@
    "w03": "prologue"
   },
   "title": "Weapons that reach past flesh",
-  "hint": "The opening scenes of two stories have something in common.",
+  "hint": "Each story has an early blade worth a second look.",
   "answer": "Shardblades sever the soul, and Nightblood has a mind and a voice. Each story opens with a sword that is far more than sharp steel, a hint that weapons in these tales can reach past the body.",
   "class": "book",
   "sources": [
@@ -138,6 +150,10 @@
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
   }
  },
  {
@@ -168,6 +184,10 @@
    "ok": true,
    "claim": true,
    "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
+  },
+  "third": {
+   "ok": true,
    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
   }
  },
@@ -241,6 +261,10 @@
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/the-way-of-kings-prelude/"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://www.brandonsanderson.com/the-way-of-kings-prelude/"
   }
  },
  {
@@ -276,6 +300,10 @@
    "claim": true,
    "gate": true,
    "url": "https://www.brandonsanderson.com/the-way-of-kings-prelude/"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://www.brandonsanderson.com/the-way-of-kings-prelude/"
   }
  },
  {
@@ -287,7 +315,7 @@
   },
   "title": "The names behind the storm",
   "hint": "A voice from above and a speaker in a vision.",
-  "answer": "The storm voice invokes Tanavast and a broken pact, and the dead Almighty warns through visions. Both seem to point to the same lost authority above the Heralds, and what still echoes of it.",
+  "answer": "The storm voice invokes Tanavast and a broken pact, and the dead Almighty warns through visions. Both seem to point to the same lost authority above the Heralds.",
   "class": "book",
   "sources": [
    {
@@ -311,6 +339,10 @@
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://reactormag.com/the-way-of-kings-reread-chapter-46/"
   }
  },
  {
@@ -347,6 +379,10 @@
    "claim": true,
    "gate": true,
    "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Epigraphs"
+  },
+  "third": {
+   "ok": true,
+   "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Epigraphs"
   }
  }
 ]

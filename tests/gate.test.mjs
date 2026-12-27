@@ -14,7 +14,7 @@ let seed = 20261227; const rnd = () => (seed = (seed * 48271) % 2147483647) / 21
 const marks = progress => { const s = new Set(); for (const w of data.works) { const p = progress[w.id]; if (!p) continue; for (const c of w.chapters) { s.add(w.id + ':' + c); if (p.s === 'reading' && c === p.ch) break; } if (p.s === 'finished') s.add(w.id + ':end'); } return s; };
 const may = (m, g) => Object.keys(g).length > 0 && Object.keys(g).every(w => m.has(w + ':' + g[w]));
 // Fixed labels are checked against closed lists; every other string is checked as content.
-const FIELDS = new Set('works places glows found threads loose id title series chapters s ch kind x y hue name hint at work approx also place answer cls states status text since how words t subject section order a b ends keys w any entries facts now before until links to'.split(' '));
+const FIELDS = new Set('works places glows found threads loose id title series chapters s ch kind x y hue name hint at work approx also place answer cls states status text since how words t subject section order a b ends keys w any about entries facts now before until links to'.split(' '));
 const LABELS = { kind: ['world', 'realm', 'region', 'shard', 'person', 'magic', 'place', 'open'], cls: ['book'], how: ['knew', 'nudge', 'shown', 'words'], s: ['none', 'reading', 'finished'] };
 const strings = o => { const out = new Set(); (function walk(v, k) { if (typeof v === 'string') { if (LABELS[k]) assert.ok(LABELS[k].includes(v), 'unknown label in ' + k); else out.add(v); } else if (Array.isArray(v)) v.forEach(x => walk(x)); else if (v && typeof v === 'object') for (const [a, b] of Object.entries(v)) { assert.ok(FIELDS.has(a), 'unexpected field name'); walk(b, a); } })(o); return out; };
 
@@ -35,12 +35,13 @@ function audit(make, list = STATES) {
   for (const progress of list) for (const mode of ['none', 'half', 'all']) {
     const m = marks(progress), pick = o => mode === 'all' ? o : mode === 'none' ? {} : Object.fromEntries(Object.entries(o).filter(() => rnd() < 0.5));
     const st = { ...emptyState(), progress, found: pick(everything.found), threads: pick(everything.threads) };
-    const v = gate.view(st), cards = gate.matchable(st), seen = strings([v, cards, chronicle(v)]);
+    const v = gate.view(st), cards = gate.matchable(st), seen = strings([v, chronicle(v)]), given = strings(cards);
     const factOk = f => f.class === 'book' && may(m, f.gate);
     // what is openly known, so that a text shared with a locked item is not counted as a leak
-    const legit = new Set();
+    const legit = new Set(), legitCards = new Set(); // the matcher may read findable entries, the page may not
     for (const w of data.works) { legit.add(w.id); legit.add(w.title); legit.add(w.series); w.chapters.forEach(c => legit.add(c)); }
     for (const f of data.facts) if (factOk(f)) {
+      [f.title, f.hint, f.nudge, f.answer].forEach(x => legitCards.add(x));
       const got = Object.hasOwn(st.found, f.id); [f.id, f.hint].forEach(x => legit.add(x)); (data.keys[f.id] || []).forEach(k => k.any.forEach(a => legit.add(a)));
       if (got) { [f.title, f.answer, f.status, f.place].forEach(x => legit.add(x)); (f.revisions || []).filter(r => may(m, r.gate)).forEach(r => { legit.add(r.status); legit.add(r.text); });
         for (const o of [data.places.find(p => p.id === f.place), data.subjects.find(s => s.id === f.subject), data.sections.find(s => s.id === data.subjects.find(q => q.id === f.subject).section)]) { legit.add(o.id); o.names.filter(n => may(m, n.gate)).forEach(n => legit.add(n.text)); } }
@@ -49,7 +50,7 @@ function audit(make, list = STATES) {
     }
     const known = id => { const f = data.facts.find(x => x.id === id); return factOk(f) && Object.hasOwn(st.found, id); };
     for (const t of data.threads) if (t.class === 'book' && may(m, t.gate) && known(t.a) && known(t.b)) { legit.add(t.id); if (Object.hasOwn(st.threads, t.id)) { legit.add(t.title); legit.add(t.answer); if (!v.threads.some(x => x.id === t.id)) wrong.add(t.id); } else { legit.add(t.hint); if (!v.loose.some(x => x.id === t.id)) wrong.add(t.id); } }
-    const forbid = (id, xs) => { for (const x of xs) if (x && !legit.has(x) && seen.has(x)) wrong.add(id); };
+    const forbid = (id, xs) => { for (const x of xs) if (x && ((!legit.has(x) && seen.has(x)) || (!legit.has(x) && !legitCards.has(x) && given.has(x)))) wrong.add(id); };
     for (const f of data.facts) { forbid(f.id, [f.id, f.title, f.hint, f.nudge, f.answer, f.status, ...(data.keys[f.id] || []).flatMap(k => k.any)]); for (const r of f.revisions || []) forbid(r.id, [r.id, r.status, r.text]); }
     for (const t of data.threads) forbid(t.id, [t.id, t.title, t.hint, t.answer]);
     for (const o of [...data.places, ...data.subjects, ...data.sections]) forbid(o.id, [o.id, ...o.names.map(n => n.text)]);

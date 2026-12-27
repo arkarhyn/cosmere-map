@@ -2,6 +2,7 @@
 const STOP = new Set(('a an the and or but of to in on at is are was were be been being it its this that these those there here he she they them his her their him i me my we our you your ' +
   'with for from by as so if then than not no do does did done have has had will would can could should may might just really very some any all about into out up down over ' +
   'what who when where why how which while because like think thing things something someone maybe guess know knew seems seem also too get got one kind sort guy').split(' '));
+export const NEED = { keys: 1.5, shared: 2, many: 3 };
 const clean = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’]s\b/g, '').replace(/['’-]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const stem = w => w.length > 4 ? w.replace(/(ings?|edly|ed|ies|es|s|ly)$/, '') || w : w.length === 4 ? w.replace(/([^s])s$/, '$1') : w;
 export function sound(w) {
@@ -31,7 +32,7 @@ function same(input, alias, name) {
   if (alias.length >= 8 && d <= 2) return 0.85;
   const sa = sound(input), sb = sound(alias);
   if (sa === sb && d / L <= 0.5) return sb.length >= 3 ? 0.8 : 0.72;
-  if (sb.length >= 4 && distance(sa, sb) <= 1 && d / L <= 0.45) return 0.7;
+  if (sb.length >= 4 && distance(sa, sb) <= 1 && d / L <= 0.45) return alias.length >= 8 ? 0.72 : 0.7;
   return 0;
 }
 export function match(cards, input, max = 3) {
@@ -57,15 +58,20 @@ export function match(cards, input, max = 3) {
   // a word that fits many of the visible facts says less about which one is meant
   const spread = new Map();
   for (const c of cards) for (const a of new Set(c.keys.flatMap(k => k.any.map(clean)))) spread.set(a, (spread.get(a) || 0) + 1);
+  // Weak evidence: ordinary words shared with the entry itself, rarer words counting for more.
+  const said = new Set(all.filter(w => w.length > 2 && !STOP.has(w)).map(stem)), inEntry = new Map(), seenIn = new Map();
+  for (const c of cards) { const t = new Set(clean((c.about || []).join(' ')).split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem)); inEntry.set(c.id, t); for (const w of t) seenIn.set(w, (seenIn.get(w) || 0) + 1); }
   const out = [];
   for (const c of cards) {
     let raw = 0, score = 0, strong = false;
     for (const k of c.keys) {
       let top = 0, val = 0;
       for (const a of k.any) { const m = best(a, k.w); if (m > 0) { top = Math.max(top, m); val = Math.max(val, m * k.w / Math.sqrt(spread.get(clean(a)))); } }
-      raw += top * k.w; score += val; if (k.w === 3 && top >= 0.7) strong = true;
+      raw += top * k.w; score += val; if (k.w === 3 && top > 0.7) strong = true; // the loosest sound-alike needs a second idea beside it
     }
-    if (strong || raw >= 3) out.push({ id: c.id, found: c.found, score });
+    let shared = 0, extra = 0;
+    for (const w of said) if (inEntry.get(c.id).has(w)) { shared++; extra += 1 / Math.sqrt(seenIn.get(w)); }
+    if (strong || raw >= 3 || (raw >= NEED.keys && shared >= NEED.shared) || (raw > 0 && shared >= NEED.many)) out.push({ id: c.id, found: c.found, score: score + extra * 0.8 });
   }
   out.sort((a, b) => b.score - a.score || (a.id < b.id ? -1 : 1));
   return out.filter(o => o.score >= out[0].score * 0.45).slice(0, max);

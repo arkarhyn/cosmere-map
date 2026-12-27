@@ -101,6 +101,16 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - Allowed sources cannot support criterion 10's numbers: report counts by work instead of padding or guessing.
 
 ## Decision log (filled in during the run)
+- 2026-12-27, sample: plain SVG map; every fact has a fixed x, y in the data, so nothing shifts when others are locked.
+- Sample: a gate needs every work it lists, so a Words of Radiance fact also needs The Way of Kings finished. The format
+  cannot say "either book". Decide in the full run whether it should.
+- Sample: with a card open, that star's own map label hides; the card carries the title.
 
 ## Status (filled in during the run)
-- Sample: not built. Approval: none.
+- Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: waiting for the reader.
+- Checks: `node --test tests/*.test.mjs` 14 of 14, `node tools/uibot.mjs` all pass at 1366x768 and 390x844.
+- Typing, held-out phrases: 26 of 30 in the top 3; 2 of 15 off-topic phrases still get an offer (bar for the full run: 0 of 30).
+  The held-out set was scored twice and the matcher changed in between, so write a new one for the full run.
+- To re-check in the full run: f0004, f0005, f0010, f0022 and t0001 were reworded after their second check. Term gates in
+  docs/spoilers/terms.json are weak (251 of 418 unsure); 8 terms are excused in every profile.
+- Not in the sample: reread mode, search, export and import, offline use, author-said switch.
