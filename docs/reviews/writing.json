@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0236",
+   "ok": false,
+   "reason": "Hint tells the reader to test the in-story account against a later book, which implies that account is wrong and so points to the reversal."
+  },
+  {
+   "id": "f0445",
+   "ok": true,
+   "reason": ""
+  },
+  {
+   "id": "f0350",
+   "ok": false,
+   "reason": "title only: title states the answer outright and answers the nudge."
+  },
+  {
+   "id": "f0419",
+   "ok": true,
+   "reason": ""
+  },
+  {
+   "id": "f0374",
+   "ok": false,
+   "reason": "title only: title is essentially the answer to the nudge's question."
+  },
+  {
+   "id": "f0606",
+   "ok": false,
+   "reason": "title only: title answers most of the hint's question about where the parts come from."
+  },
+  {
+   "id": "f0803",
+   "ok": false,
+   "reason": "title only: title gives away what the hint asks about."
+  },
+  {
+   "id": "f0193",
+   "ok": false,
+   "reason": "title only: title states the outcome the hint asks the reader to watch for."
+  },
+  {
+   "id": "f0120",
+   "ok": false,
+   "reason": "Title gives away the conclusion; nudge largely repeats the hint; the parenthetical about location is below the sample's writing."
+  },
+  {
+   "id": "f0183",
+   "ok": false,
+   "reason": "title only: title answers where the journey goes."
+  },
+  {
+   "id": "f0450",
+   "ok": false,
+   "reason": "title only: title answers the hint's question of who qualifies."
+  },
+  {
+   "id": "f0766",
+   "ok": false,
+   "reason": "title only: title reveals the source the hint asks the reader to discover."
+  },
+  {
+   "id": "f0319",
+   "ok": false,
+   "reason": "title only: title names the thing to be recalled and its consequence."
+  },
+  {
+   "id": "f0681",
+   "ok": false,
+   "reason": "title only: title, though a question, implies the theory the hint leads toward."
+  },
+  {
+   "id": "f0307",
+   "ok": false,
+   "reason": "title only: title answers where the strength comes from."
+  },
+  {
+   "id": "f0679",
+   "ok": false,
+   "reason": "title only: title answers the hint's question of who is addressed."
+  },
+  {
+   "id": "f0418",
+   "ok": true,
+   "reason": ""
+  },
+  {
+   "id": "f0587",
+   "ok": false,
+   "reason": "title only: title answers what powers the vehicle."
+  },
+  {
+   "id": "f0807",
+   "ok": false,
+   "reason": "title only: title answers what the collecting is for."
+  },
+  {
+   "id": "f0540",
+   "ok": false,
+   "reason": "title only: title answers where the ocean comes from."
+  },
+  {
+   "id": "f0184",
+   "ok": false,
+   "reason": "title only: title states what the reader is meant to notice."
+  },
+  {
+   "id": "f0841",
+   "ok": false,
+   "reason": "title only: title answers how the character can tell."
+  },
+  {
+   "id": "f0732",
+   "ok": false,
+   "reason": "title only: title answers where the knowledge came from."
+  },
+  {
+   "id": "f0343",
+   "ok": false,
+   "reason": "title only: title gives away what follows."
+  },
+  {
+   "id": "f0145",
+   "ok": false,
+   "reason": "title only: title answers where the notes come from."
+  },
+  {
+   "id": "f0561",
+   "ok": false,
+   "reason": "title only: title answers what the work is for."
+  },
+  {
+   "id": "f0300",
+   "ok": false,
+   "reason": "title only: title answers why the plant is hard to picture."
+  },
+  {
+   "id": "f0379",
+   "ok": true,
+   "reason": ""
+  },
+  {
+   "id": "f0189",
+   "ok": false,
+   "reason": "Title gives away why the stirring happens; 'Commands' and 'primal' are barely explained."
+  },
+  {
+   "id": "f0569",
+   "ok": false,
+   "reason": "title only: title answers who meets the travellers."
+  },
+  {
+   "id": "f0631",
+   "ok": false,
+   "reason": "Nudge all but states the cause of the danger."
+  },
+  {
+   "id": "f0565",
+   "ok": false,
+   "reason": "title only: title answers what is adjusted."
+  },
+  {
+   "id": "f0323",
+   "ok": false,
+   "reason": "title only: title states the link the hint asks the reader to find."
+  },
+  {
+   "id": "f0110",
+   "ok": true,
+   "reason": ""
+  },
+  {
+   "id": "f0571",
+   "ok": false,
+   "reason": "title only: title contains the single word the hint asks for."
+  },
+  {
+   "id": "f0104",
+   "ok": false,
+   "reason": "title only: title gives away what is being hidden and why."
+  },
+  {
+   "id": "f0339",
+   "ok": false,
+   "reason": "title only: title gives the arithmetic the hint asks the reader to work out."
+  },
+  {
+   "id": "f0344",
+   "ok": false,
+   "reason": "title only: title answers what the newcomer does."
+  },
+  {
+   "id": "f0373",
+   "ok": false,
+   "reason": "title only: title implies the background the nudge asks the reader to deduce."
+  },
+  {
+   "id": "f0186",
+   "ok": false,
+   "reason": "title only: title answers what she is."
+  }
+ ]
+}
