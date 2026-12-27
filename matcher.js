@@ -4,7 +4,9 @@ const STOP = new Set(('a an the and or but of to in on at is are was were be bee
   'with for from by as so if then than not no do does did done have has had will would can could should may might just really very some any all about into out up down over ' +
   'what who when where why how which while because like think thing things something someone maybe guess know knew seems seem also too get got one kind sort guy').split(' '));
 export const WEAK = 0.45; // what an everyday word is worth when it doubles as a name
-export const NEED = { keys: 1.5, shared: 2, rare: 1.6 };
+// Is the phrase about these books at all? Asked once, of the best card: how much of what was said does it explain?
+// Weights were fitted on the opened practice sets plus 400 off-topic lines (tests/phrases.offtopic.json), each set judged by a fit that had not seen it.
+export const TOPIC = { base: -7.12, strong: 0.58, raw: 1.69, part: -1.12, rare: 1.92, covered: 3.8, ideas: 0.53, rareWords: 1.84, plainWords: 0.86, length: 0.83, bar: -0.4 };
 const clean = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’]s\b/g, '').replace(/['’-]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const stem = w => w.length > 4 ? w.replace(/(ings?|edly|ed|ies|es|s|ly)$/, '') || w : w.length === 4 ? w.replace(/([^s])s$/, '$1') : w;
 export function sound(w) {
@@ -37,6 +39,7 @@ function same(input, alias, name) {
   if (sb.length >= 4 && distance(sa, sb) <= 1 && d / L <= 0.45) return alias.length >= 8 ? 0.72 : 0.7;
   return 0;
 }
+const stems = new Set([...COMMON].map(stem)), everydayStem = w => COMMON.has(w) || stems.has(w);
 const plain = w => COMMON.has(w) || COMMON.has(stem(w)) || STOP.has(w) || w.length < 3;
 // Does this stretch of input look like a name at all, not like everyday talk that happens to sound like one?
 // A long name heard as two or more words that together sound right is not everyday talk.
@@ -46,7 +49,7 @@ export function match(cards, input, max = 3) {
   for (let n = 1; n <= 4; n++) for (let i = 0; i + n <= all.length; i++) {
     const g = all.slice(i, i + n);
     if (n === 1 && STOP.has(g[0])) continue;
-    grams.push({ n, s: g.join(''), words: g });
+    grams.push({ n, at: i, s: g.join(''), words: g });
   }
   if (!grams.length) return [];
   const cache = new Map();
@@ -69,18 +72,40 @@ export function match(cards, input, max = 3) {
   // Weak evidence: ordinary words shared with the entry itself, rarer words counting for more.
   const said = new Set(all.filter(w => w.length > 2 && !STOP.has(w)).map(stem)), inEntry = new Map(), seenIn = new Map();
   for (const c of cards) { const t = new Set(clean((c.about || []).join(' ')).split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem)); inEntry.set(c.id, t); for (const w of t) seenIn.set(w, (seenIn.get(w) || 0) + 1); }
-  const out = [];
+  // Rank: every idea and every shared word counts for more the fewer visible cards it fits.
+  const rarity = n => Math.log(1 + cards.length / n), out = [];
   for (const c of cards) {
-    let raw = 0, score = 0, strong = false;
+    let raw = 0, score = 0, strong = false, ideas = 0;
     for (const k of c.keys) {
       let top = 0, val = 0, sure = false;
-      for (const a of k.any) { const { m, sure: s } = best(a, k.w); if (m > 0) { sure ||= s; top = Math.max(top, m); val = Math.max(val, m * k.w / Math.sqrt(spread.get(clean(a)))); } }
-      raw += top * k.w; score += val; if (k.w === 3 && sure) strong = true; // the loosest sound-alike needs a second idea beside it
+      for (const a of k.any) { const { m, sure: s } = best(a, k.w); if (m > 0) { sure ||= s; top = Math.max(top, m); val = Math.max(val, m * rarity(spread.get(clean(a)))); } }
+      raw += top * k.w; score += val * Math.sqrt(k.w); if (top) ideas++; if (k.w === 3 && sure) strong = true;
     }
-    let shared = 0, extra = 0;
-    for (const w of said) if (inEntry.get(c.id).has(w)) { shared++; extra += 1 / Math.sqrt(seenIn.get(w)); }
-    if (strong || raw >= 3 || (raw >= NEED.keys && shared >= NEED.shared && extra >= NEED.rare)) out.push({ id: c.id, found: c.found, score: score + extra * 0.8 });
+    const shared = [...said].filter(w => inEntry.get(c.id).has(w));
+    for (const w of shared) score += rarity(seenIn.get(w));
+    if (score > 0) out.push({ id: c.id, found: c.found, score, c, raw, strong, ideas, shared });
   }
+  if (!out.length) return [];
   out.sort((a, b) => b.score - a.score || (a.id < b.id ? -1 : 1));
-  return out.filter(o => o.score >= out[0].score * 0.45).slice(0, max);
+  if (topic(out[0]) < TOPIC.bar) return [];
+  return out.filter(o => o.score >= out[0].score * 0.4).slice(0, max).map(({ id, found, score }) => ({ id, found, score }));
+
+  function topic({ c, raw, strong, ideas, shared }) {
+    const heard = new Set(), entry = inEntry.get(c.id);
+    for (const k of c.keys) for (const alias of k.any) {
+      const words = clean(alias).split(' ').filter(Boolean), a = words.filter((x, i) => i || !/^(the|a|an)$/.test(x) || words.length === 1).join('');
+      for (const g of grams) {
+        if (g.n > words.length + (k.w === 3 ? 2 : 0)) continue;
+        const v = same(g.s, a, k.w === 3);
+        if (v && !(k.w !== 3 && v < 0.95 && g.words.every(plain))) for (let q = g.at; q < g.at + g.n; q++) heard.add(q);
+      }
+    }
+    let length = 0, covered = 0, rare = 0, odd = 0;
+    all.forEach((w, i) => { if (w.length < 3 || STOP.has(w)) return; length++; if (heard.has(i) || entry.has(stem(w))) { covered++; if (!plain(w)) rare++; } else if (!plain(w)) odd++; });
+    // a bare name, or a few words that are all explained but for one everyday word
+    if ((strong || raw >= 3) && (covered === length || (length < 5 && covered === length - 1 && !odd))) return 1;
+    const plainWords = shared.filter(everydayStem).length, T = TOPIC;
+    return T.base + (strong ? T.strong : 0) + T.raw * Math.min(raw, 9) / 3 + T.part * covered / Math.max(length, 3) + T.rare * Math.min(rare, 4) / 2 + T.covered * Math.min(covered, 6) / 3 +
+      T.ideas * ideas / 3 + T.rareWords * (shared.length - plainWords) / 2 + T.plainWords * plainWords / 2 + T.length * Math.min(length, 12) / 6;
+  }
 }
