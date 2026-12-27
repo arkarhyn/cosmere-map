@@ -4039,21 +4039,16 @@
   "place": "p01",
   "subject": "e12",
   "kind": "person",
-  "title": "A sword teacher who died once?",
+  "title": "A god abroad is just a teacher",
   "hint": "While Zahel is training Kaladin, notice how this odd instructor passes the time.",
-  "nudge": "Picture how that game is played, and who played something like it in Warbreaker. What sort of people were they?",
-  "answer": "Zahel's game may be tarachin, played in Warbreaker among the Returned, people who came back from death and are worshipped as gods. Vasher is secretly one of them. If Zahel is Vasher and the game is the same, a god of another world is teaching swordplay in a Roshar practice yard.",
+  "nudge": "Picture how that game is played, and who played something like it in Warbreaker. Compare their standing there with this man’s standing here.",
+  "answer": "Zahel’s game may be tarachin, played in Warbreaker by the Returned, people worshipped as living gods. Vasher is secretly one. If Zahel is Vasher, one of those gods lives on Roshar as an ardent, a religious servant, and by his own account a poor one. Godhood on one world need not count on another.",
   "revisions": [],
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_44",
     "via": "search",
     "names_chapter": true
-   },
-   {
-    "url": "https://17thshard.com/forums/topic/56204-zahel-playing-a-game",
-    "via": "search",
-    "names_chapter": false
    },
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-prologue-part-3",
@@ -4072,7 +4067,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html"
+   "url": "https://reactormag.com/words-of-radiance-reread-chapter-44/"
   },
   "x": 484
  },
@@ -11452,19 +11447,14 @@
   "place": "p01",
   "subject": "e11",
   "kind": "person",
-  "title": "A tale with more than one teller",
-  "hint": "The story of the girl and the wall is told twice in Oathbringer. Who takes it over the second time?",
-  "nudge": "Compare where Shallan stops with what the other teller adds. Think about where that teller is from.",
-  "answer": "Shallan first tells the Rosharan folk tale of The Girl Who Looked Up. Later Wit, the jester also called Hoid, tells it back and carries it further. Hoid is no ordinary local jester. So the legends of a world can pass through a stranger's hands and change there, as each teller shapes what listeners remember.",
+  "title": "A story told as medicine",
+  "hint": "The girl and the wall come up twice in Oathbringer. How is Shallan faring the second time?",
+  "nudge": "Think about why that tale is chosen then, who tells it, and what the teller brings to it besides words.",
+  "answer": "Shallan first tells this Rosharan folk tale. Later, when Shallan is splitting into different selves and needs to hear it, Wit, also called Hoid, tells it back with his own storytelling magic. So a traveller from outside can use a local story and magic to help a Radiant, one of Roshar’s oath-bound magic users.",
   "class": "book",
   "sources": [
    {
     "url": "https://www.goodreads.com/book/show/245001554-the-girl-who-looked-up",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.dalinar.com/best-wit-and-hoid-quotes/",
     "via": "fetched",
     "names_chapter": false
    },
@@ -11480,7 +11470,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/The_Girl_Who_Looked_Up"
+   "url": "https://www.dalinar.com/best-wit-and-hoid-quotes/"
   }
  },
  {
@@ -11663,10 +11653,10 @@
   "place": "p30",
   "subject": "e0451",
   "kind": "magic",
-  "title": "When nearly everyone had a companion",
-  "hint": "Ashe makes Matisse a promise. What does Ashe say was once normal among Elantrians?",
-  "nudge": "Listen to the talk outside the Roost, after the bedtime story. Think how common something used to be.",
-  "answer": "Ashe, a seon (a thinking ball of light), says there was a time when almost no Elantrian went without one. After the city is restored, Raoden gives Dashe two seons whose masters had died. So old Elantris was a place where two kinds of beings, people and living lights, commonly shared their lives.",
+  "title": "Broken companions can be mended",
+  "hint": "After the fighting, Raoden speaks of gifts to Dashe. Listen to where those gifts came from.",
+  "nudge": "Dashe is given two seons. Ask what state they were in before the city was restored, and why they had nobody to serve.",
+  "answer": "A seon, a thinking ball of light bound to one person, goes mad when the Shaod, the change into an Elantrian, strikes that person while the city’s magic is broken. Restoring the city gives seons back their wits. Even those whose masters have died can then serve someone new, so damaged living magic can mend.",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",

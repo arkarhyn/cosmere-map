@@ -4876,18 +4876,30 @@
   {
    "w": 3,
    "any": [
-    "returned",
-    "came back from death",
-    "died and came back",
-    "back from the dead"
+    "godhood does not travel",
+    "god on one world",
+    "nobody there",
+    "worshipped at home",
+    "godhood is local"
    ]
   },
   {
    "w": 2,
    "any": [
+    "returned",
+    "came back from death",
+    "back from the dead",
+    "living gods"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "ardent",
+    "sword teacher",
+    "swordmaster",
     "zahel",
-    "vasher",
-    "sword teacher"
+    "vasher"
    ]
   },
   {
@@ -4904,7 +4916,7 @@
    "any": [
     "god",
     "gods",
-    "court of gods"
+    "worshipped"
    ]
   },
   {
@@ -15540,11 +15552,13 @@
   {
    "w": 3,
    "any": [
-    "retold",
-    "two versions",
-    "different ending",
-    "tells it again",
-    "second telling"
+    "heal",
+    "healing",
+    "help shallan",
+    "medicine",
+    "therapy",
+    "remedy",
+    "comfort"
    ]
   },
   {
@@ -15558,23 +15572,33 @@
   {
    "w": 2,
    "any": [
+    "story",
     "folk tale",
     "legend",
-    "story"
+    "tale"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "lightweaving",
+    "illusions",
+    "storytelling magic"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "split",
+    "personas",
+    "different selves",
+    "veil"
    ]
   },
   {
    "w": 1,
    "any": [
     "shallan"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "storyteller",
-    "stranger",
-    "outsider"
    ]
   }
  ],
@@ -15813,47 +15837,58 @@
   {
    "w": 3,
    "any": [
-    "every elantrian had a seon",
-    "everyone had a seon",
-    "seons were common",
-    "almost no elantrian went without"
+    "recover their wits",
+    "seons recover",
+    "seons healed",
+    "sane again",
+    "no longer mad",
+    "madness cured",
+    "got their minds back"
    ]
   },
   {
    "w": 3,
    "any": [
-    "ashe"
+    "new master",
+    "new owner",
+    "masters died",
+    "serve someone new",
+    "passed on"
    ]
   },
   {
    "w": 2,
    "any": [
     "seon",
-    "seons"
+    "seons",
+    "ball of light"
    ]
   },
   {
    "w": 2,
    "any": [
-    "used to be",
-    "once",
-    "in the old days",
-    "history"
+    "mad",
+    "insane",
+    "madness",
+    "lost their minds"
    ]
   },
   {
    "w": 2,
    "any": [
-    "companion",
-    "companions"
+    "restored",
+    "restoring",
+    "fixed",
+    "repaired",
+    "mended"
    ]
   },
   {
    "w": 1,
    "any": [
-    "matisse",
     "dashe",
-    "promise"
+    "raoden",
+    "elantris"
    ]
   }
  ],
