@@ -55,3 +55,19 @@ Way of Kings facts gated on later Stormlight books. Names of places and subjects
   sourced, still within its gate, still clear. If two facts overlap, give each its own distinct half.
 - At least 252 book facts in total must remain. No padding: if nothing honest is left to say, report the work title.
 - A changed claim needs its old `second` replaced: leave `second` out of new and re-claimed facts and list their ids, so that another agent checks them.
+
+## Pass 5: one card per fact (blocks `b1` to `b5`)
+Why: outside reviewers, given 40 random facts, still reject some as mere plot (limit 2) and fail some for writing (limit 3). Whole-set skims miss them. So take the facts of your block
+one at a time, slowly, and write a card for each in `tmp/cards-<block>.json`:
+`{id, wider, said, hint_tells, hint_only_here, terms, clear, verdict: "fine"|"fixed"|"drop"}`
+- `wider`: in one line, what this teaches about the wider Cosmere: how a magic or its source works, a Shard, spirits or other realms, a world's peoples and history, a traveller between
+  worlds, or how one book bears on another. A plot point, death, betrayal, romance or local politics is not one.
+- `said`: does the answer itself say that, plainly, in a sentence a casual reader gets? If not, rewrite the answer so that the wider point is its first or last sentence, and the title
+  points there too. Only what the fact's sources support and its gate allows; the scene shrinks to what is needed. If there is no honest wider point: `drop`.
+- `hint_tells`: could someone who has NOT got the answer read it off the hint or nudge, or half of it? Then point at the scene, object or question instead. The hint says where to look,
+  never what is found.
+- `hint_only_here`: would the hint also fit another fact of the same book? Then name the one detail that tells them apart.
+- `terms`: each special word in title and answer, and whether the text says in a few plain words what it is. The books' everyday words for people and places need none. Add the few words.
+- `clear`: read it aloud once. One idea per sentence, no pronoun without a clear owner, no clipped or tangled clause.
+Limits: answer 25 to 80 words, hint up to 25, nudge up to 35. No forward-looking clause ("later", "will", "not yet"), no new claim without a page, no `keys` or gate changes (a gate may move
+later). `f0001` to `f0030` are the approved sample: change them only for a real fault. The critics' notes are in `tmp/critic-D.json` and `tmp/critic-E.json`.

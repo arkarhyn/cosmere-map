@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0469",
+   "ok": true,
+   "reason": "Sets out the three-Realm model (physical, cognitive, spiritual) behind magic across worlds."
+  },
+  {
+   "id": "f0412",
+   "ok": true,
+   "reason": "Travellers from other worlds actively study and test how local magic works."
+  },
+  {
+   "id": "f0028",
+   "ok": true,
+   "reason": "Introduces Investiture, the shared formal term and classification for magic."
+  },
+  {
+   "id": "f0635",
+   "ok": true,
+   "reason": "Realm gateways usually follow divine power, and one world is a puzzling exception."
+  },
+  {
+   "id": "f0190",
+   "ok": true,
+   "reason": "Traces of Adonalsium persist as living things older than the Shards."
+  },
+  {
+   "id": "f0143",
+   "ok": true,
+   "reason": "Magical power can be detected and graded by a material, so it is measurable."
+  },
+  {
+   "id": "f0523",
+   "ok": false,
+   "reason": "plot: a local hereditary trait with no stated link to Shards, Investiture or any other world or book."
+  },
+  {
+   "id": "f0195",
+   "ok": true,
+   "reason": "Shards can merge into a new god, with consequences beyond one world."
+  },
+  {
+   "id": "f0810",
+   "ok": true,
+   "reason": "Possible cross-book identity of a being active on more than one world."
+  },
+  {
+   "id": "f0735",
+   "ok": true,
+   "reason": "Damage to a magic system can harm the people bound to it, and repair can reverse it."
+  },
+  {
+   "id": "f0021",
+   "ok": true,
+   "reason": "A remnant of a dead god can still bond people and grant power."
+  },
+  {
+   "id": "f0437",
+   "ok": true,
+   "reason": "Culture passes between worlds, implying ordinary cross-world traffic."
+  },
+  {
+   "id": "f0335",
+   "ok": true,
+   "reason": "Deep history: the name Adonalsium and a primordial breaking surface in a second series."
+  },
+  {
+   "id": "f0254",
+   "ok": false,
+   "reason": "plot: a gap in one character's predictions about an unidentified person; nothing wider is taught beyond a generic limit on foresight."
+  },
+  {
+   "id": "f0461",
+   "ok": true,
+   "reason": "Explains the source of one world's magic as the remains of two destroyed Shards."
+  },
+  {
+   "id": "f0243",
+   "ok": true,
+   "reason": "Foresight has a source, an Unmade tied to a Shard, and may be unreliable."
+  },
+  {
+   "id": "f0444",
+   "ok": true,
+   "reason": "A doorway between realms depends on finite power and can be shut by using it up."
+  },
+  {
+   "id": "f0238",
+   "ok": true,
+   "reason": "A Shard personally intervenes in individual lives."
+  },
+  {
+   "id": "f0841",
+   "ok": true,
+   "reason": "General rule of magic: power held in an object resists outside magic."
+  },
+  {
+   "id": "f0675",
+   "ok": true,
+   "reason": "Links lingering dead on two worlds as one phenomenon, Cognitive Shadows."
+  },
+  {
+   "id": "f0110",
+   "ok": true,
+   "reason": "A traveller from another book's world follows someone across worlds."
+  },
+  {
+   "id": "f0378",
+   "ok": true,
+   "reason": "Carries a figure from one series into a later era: magic can extend life for centuries."
+  },
+  {
+   "id": "f0453",
+   "ok": true,
+   "reason": "How one world's drawn magic works as instructions that channel an outside force."
+  },
+  {
+   "id": "f0842",
+   "ok": true,
+   "reason": "Hemalurgy can supply selfhood itself to a whole kind of being."
+  },
+  {
+   "id": "f0349",
+   "ok": true,
+   "reason": "Access to a Shard depends on Connection, which can be engineered."
+  },
+  {
+   "id": "f0121",
+   "ok": true,
+   "reason": "The source of magical fuel is not fixed: a rare person makes it from food."
+  },
+  {
+   "id": "f0623",
+   "ok": true,
+   "reason": "History: an ancient war of gods left a star system and its people scarred."
+  },
+  {
+   "id": "f0333",
+   "ok": true,
+   "reason": "A magic art carries the nature of the Shard behind it."
+  },
+  {
+   "id": "f0170",
+   "ok": true,
+   "reason": "A person can become the vessel of a primal Command."
+  },
+  {
+   "id": "f0517",
+   "ok": true,
+   "reason": "A natural substance can block a world's magic, a rule about its limits."
+  },
+  {
+   "id": "f0465",
+   "ok": true,
+   "reason": "How Forging works: an object's past can be rewritten if the new history is plausible."
+  },
+  {
+   "id": "f0010",
+   "ok": true,
+   "reason": "Ties the wanderer Hoid to knowledge of Adonalsium."
+  },
+  {
+   "id": "f0377",
+   "ok": true,
+   "reason": "A material that resists Allomancy, a limit that matters for how the magic works."
+  },
+  {
+   "id": "f0302",
+   "ok": false,
+   "reason": "plot: only notes that a dead religion had a star god; as written it teaches nothing about the wider Cosmere or another book."
+  },
+  {
+   "id": "f0419",
+   "ok": true,
+   "reason": "An outside power threatens the world, so even a two-Shard god is on the defensive."
+  },
+  {
+   "id": "f0374",
+   "ok": true,
+   "reason": "Cosmology: belief in something above the Shards and beyond death."
+  },
+  {
+   "id": "f0731",
+   "ok": false,
+   "reason": "plot: a social cameo with no purpose; teaches only that Hoid attended an event, which adds nothing about worlds or magic."
+  },
+  {
+   "id": "f0682",
+   "ok": true,
+   "reason": "Theory about how holding two opposed Shards may change their holder."
+  },
+  {
+   "id": "f0433",
+   "ok": true,
+   "reason": "Metals of rival gods repel violently, showing divine power can be weaponised."
+  },
+  {
+   "id": "f0806",
+   "ok": true,
+   "reason": "Magics from different worlds share a measurable unit, so they are one substance."
+  }
+ ]
+}

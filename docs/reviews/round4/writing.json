@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0500",
+   "ok": false,
+   "reason": "Hint names no character, place or scene, so it could sit on another narrator-reveal fact; weaker than the sample."
+  },
+  {
+   "id": "f0694",
+   "ok": true,
+   "reason": "Points without telling; terms explained. Minor: the hint repeats an approximate-place note the app already shows."
+  },
+  {
+   "id": "f0230",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0385",
+   "ok": true,
+   "reason": "Good question-style hint; answer clear enough, though the spike remark is a little compressed."
+  },
+  {
+   "id": "f0196",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0600",
+   "ok": false,
+   "reason": "Answer drops a name (Frost) that is never introduced or explained."
+  },
+  {
+   "id": "f0549",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0145",
+   "ok": false,
+   "reason": "Answer is muddled: Odium is never explained, the outsider remark is unclear, and the three tones are hard to follow."
+  },
+  {
+   "id": "f0322",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0180",
+   "ok": false,
+   "reason": "Answer does not really answer the hint: it gives no detail about who the scholar is, and is thin and vague beside the sample."
+  },
+  {
+   "id": "f0350",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0414",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0313",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0569",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0589",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0626",
+   "ok": true,
+   "reason": "Specific hint and clear core, though the opening sentence is awkward."
+  },
+  {
+   "id": "f0170",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0807",
+   "ok": false,
+   "reason": "Hint largely tells the answer (collecting something is what lets the traveller leave); answer also uses the doorway pools unexplained."
+  },
+  {
+   "id": "f0247",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0701",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0643",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0586",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0384",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0236",
+   "ok": true,
+   "reason": "Hint points without telling; answer clear, though the closing aside is slightly loose."
+  },
+  {
+   "id": "f0621",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0842",
+   "ok": true,
+   "reason": "Asks for the why without naming the thing; long but under 80 words and terms explained."
+  },
+  {
+   "id": "f0416",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0450",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0199",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0505",
+   "ok": true,
+   "reason": "Points without telling; clear. Minor: the hint repeats an approximate-place note the app already shows."
+  },
+  {
+   "id": "f0185",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0421",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0630",
+   "ok": false,
+   "reason": "Answer never addresses the childhood remark the hint asks about, and its last sentences do not connect."
+  },
+  {
+   "id": "f0583",
+   "ok": false,
+   "reason": "Answer never connects the virtue names to the culture, so the question in the hint goes unanswered and the close is unclear."
+  },
+  {
+   "id": "f0638",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0374",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0514",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0242",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0762",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  },
+  {
+   "id": "f0338",
+   "ok": true,
+   "reason": "Specific hint that points without telling; answer is short, clear and at the sample level."
+  }
+ ]
+}
