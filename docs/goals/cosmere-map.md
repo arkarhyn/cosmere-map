@@ -184,12 +184,18 @@ The reader watches the build chat, so lore must never appear in anything it disp
 - All facts not yet seen by a claims reviewer got the same exam in batches; so did the writing of all facts, twice for changed ones. What nobody could see was cut.
 - f0249 rested on an identification made only outside the books. It is rebuilt on what the book shows, since the Guided Tour names its chapter.
 - f0016 and f0022 belong to the approved sample; some judges would drop or doubt them. They stay, since the reader approved the sample.
+- Rounds 12 to 14: the first full verification gave 14 of 16. Short phrases close to a card's own title were met with silence on the page, and a sampled fact had changed after its review.
+  The matcher now counts a short phrase that a card's title fully explains, and asks for more evidence before it takes a phrase to be about the books. The seventh blind set failed (97 of 100,
+  but 1 of 30 off-topic); the eighth, written and frozen afterwards, passed.
+- All 83 threads were read against what their facts say now: 31 tightened, one gate moved later. All facts and stages were read for passing states told as current though the finished book
+  overtakes them: 41 reworded and seen by a second checker. Round 13 failed on claims (2 of 30 could not be confirmed); both were mended and a new sample was drawn.
+- A leak reader's doubt that a judge cannot settle is treated as a leak: the gate moves later (f0862) or the sentence goes (f0351).
 
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
 - Full run, 2026-12-27: 272 facts, 83 threads, 36 works, on branch `full-run`. `node tools/verify.mjs` checks all 16 criteria.
-- Round 11 (current tallies in `docs/reviews/`): coverage 1 of 40 rejected, writing 2 of 40 failed (f0200, f0315), leaks 0/0/0,
-  typing 87 of 100 in the top 3 and 0 of 30 off-topic, scored once after the freeze. Earlier rounds: `docs/reviews/round1` to `round10`.
-  Claims: 29 of 30 true, 1 wrong (f0121, limit 1), 30 of 30 gates not too early. The failed items and one doubtful fact (f0445) were mended after
-  the round, and the leak readers then read the final text again.
+- Current tallies in `docs/reviews/`, earlier rounds in `docs/reviews/round1` to `round13`. Coverage 2 of 40 rejected (limit 2), writing 3 of 40 failed (limit 3, all mended since),
+  claims 30 of 30 true and 30 of 30 gates not too early, leaks 0/0/0 on the final text, typing 89 of 100 in the top 3 and 0 of 30 off-topic, scored once after the freeze.
+  Coverage and writing passed exactly at their limits; claims and typing each failed one round before.
+- Verification: 16 of 16 PASS on 2026-12-27. A few sentences changed after that run were read again by the leak readers and the whole verification was repeated.
 - Not proven by a tool: pinch zoom and home-screen install on a real iPhone.

@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0638",
+   "ok": true,
+   "reason": "History and worlds: the earlier human home is still inhabited, beyond what f0236 teaches."
+  },
+  {
+   "id": "f0674",
+   "ok": true,
+   "reason": "Magic across worlds: beings on two worlds and their bonds work alike."
+  },
+  {
+   "id": "f0452",
+   "ok": true,
+   "reason": "Magic: a bonded living being of power on this world, and later what such beings are."
+  },
+  {
+   "id": "f0319",
+   "ok": true,
+   "reason": "Magic: spike-made beings share an exploitable weakness."
+  },
+  {
+   "id": "f0114",
+   "ok": true,
+   "reason": "Magic and history: even the deathless can be permanently ended by a made tool."
+  },
+  {
+   "id": "f0143",
+   "ok": true,
+   "reason": "Magic is measurable, and later a material from another world reaches this one."
+  },
+  {
+   "id": "f0587",
+   "ok": true,
+   "reason": "Magic: people's Investiture can be harvested as fuel."
+  },
+  {
+   "id": "f0255",
+   "ok": true,
+   "reason": "Travellers: someone beyond this world is studying it; adds the scholar behind the notes over f0248."
+  },
+  {
+   "id": "f0335",
+   "ok": true,
+   "reason": "History: the name and breaking of the original god as seen from this world's side."
+  },
+  {
+   "id": "f0141",
+   "ok": true,
+   "reason": "A living being from another world's magic is in use here; later, such messengers serve on more than one world."
+  },
+  {
+   "id": "f0632",
+   "ok": true,
+   "reason": "Worlds and Shards: this planet and its people were made by two Shards, unlike most."
+  },
+  {
+   "id": "f0802",
+   "ok": true,
+   "reason": "Worlds: a fixed natural doorway between realms exists, tied to a Shard."
+  },
+  {
+   "id": "f0505",
+   "ok": true,
+   "reason": "Magic: a made weapon can imprison living power; later it combines several worlds' arts."
+  },
+  {
+   "id": "f0831",
+   "ok": true,
+   "reason": "Travellers: places the recurring wanderer on this otherwise closed-off world."
+  },
+  {
+   "id": "f0471",
+   "ok": true,
+   "reason": "Book-to-book link: the recurring wanderer had a hand in this story too."
+  },
+  {
+   "id": "f0236",
+   "ok": true,
+   "reason": "History: humans arrived on this world from another."
+  },
+  {
+   "id": "f0440",
+   "ok": true,
+   "reason": "Travellers: a figure from one series leads a society that works across worlds."
+  },
+  {
+   "id": "f0600",
+   "ok": true,
+   "reason": "Peoples of the wider universe: how dragons are raised and why."
+  },
+  {
+   "id": "f0585",
+   "ok": true,
+   "reason": "History and travellers: the wanderer predates the breaking of God."
+  },
+  {
+   "id": "f0230",
+   "ok": false,
+   "reason": "plot: where one Herald now works is a story detail; that Heralds live on among others is already in f0001 and f0237."
+  },
+  {
+   "id": "f0765",
+   "ok": true,
+   "reason": "Book order: fixes where one series falls relative to another."
+  },
+  {
+   "id": "f0338",
+   "ok": true,
+   "reason": "Shards: human awareness comes from a piece of divine power."
+  },
+  {
+   "id": "f0313",
+   "ok": true,
+   "reason": "Magic: the origin of the inherited metal art."
+  },
+  {
+   "id": "f0232",
+   "ok": true,
+   "reason": "Magic: Investiture has an opposite that can destroy it."
+  },
+  {
+   "id": "f0379",
+   "ok": true,
+   "reason": "Shards: another god has a following here, and later an outside army."
+  },
+  {
+   "id": "f0020",
+   "ok": true,
+   "reason": "Travellers: an object made by one world's magic is on another."
+  },
+  {
+   "id": "f0554",
+   "ok": true,
+   "reason": "Worlds: travel between planets by machine is possible."
+  },
+  {
+   "id": "f0317",
+   "ok": true,
+   "reason": "Shards: a rare metal is a god's body and was deliberately kept from that god."
+  },
+  {
+   "id": "f0621",
+   "ok": true,
+   "reason": "Magic of this world: a particular metal works against the spirits of the dead."
+  },
+  {
+   "id": "f0188",
+   "ok": true,
+   "reason": "Travellers: a whole people can migrate between worlds."
+  },
+  {
+   "id": "f0120",
+   "ok": true,
+   "reason": "Magic: a person can stand partly in two realms."
+  },
+  {
+   "id": "f0110",
+   "ok": true,
+   "reason": "Travellers: people pursue each other from one book's world to another."
+  },
+  {
+   "id": "f0169",
+   "ok": true,
+   "reason": "History and Shards: primal Commands that helped unmake God."
+  },
+  {
+   "id": "f0801",
+   "ok": true,
+   "reason": "Magic: a land-bound art can be worked on another world."
+  },
+  {
+   "id": "f0522",
+   "ok": true,
+   "reason": "Magic: the sun and the planet's rotation govern where the power is available."
+  },
+  {
+   "id": "f0635",
+   "ok": true,
+   "reason": "Worlds: a realm doorway exists with no Shard present, an open puzzle."
+  },
+  {
+   "id": "f0026",
+   "ok": true,
+   "reason": "Magic: what godhood costs on this world."
+  },
+  {
+   "id": "f0524",
+   "ok": true,
+   "reason": "World and magic: the fuel an art consumes shapes a kingdom's economy and wealth."
+  },
+  {
+   "id": "f0375",
+   "ok": true,
+   "reason": "Magic: combining two arts multiplies stored power and explains an old immortality."
+  },
+  {
+   "id": "f0411",
+   "ok": false,
+   "reason": "plot: a stranger hands over an odd coin; the wanderer's presence here is known from f0305 and the coin's payoff is in f0421."
+  }
+ ]
+}
