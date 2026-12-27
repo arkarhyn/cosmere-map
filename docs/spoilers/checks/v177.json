@@ -1,0 +1,87 @@
+[
+ {
+  "id": "f0509",
+  "keep": true,
+  "set": {
+   "answer": "Hoid, the travelling storyteller, carries magic that can show a person a possible future, lived as a whole lifetime. Facing a threat she cannot yet handle, December asks for such a vision and learns about demons there. December has lived a long life like this before, so Hoid had the power to cause it."
+  }
+ },
+ {
+  "id": "f0800",
+  "keep": true,
+  "set": {
+   "answer": "Virtuosity, a Shard (a piece of an original god), once Splintered herself near this world, meaning she broke into smaller parts. The narrator suspects this is why one star can shine through the dark shroud over the city. So a Shard can shatter itself, and the results can linger over a world."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "nudge": "Notice Lift's habits, and what Lift is doing just before the strange powers come back.",
+   "answer": "Lift's powers run on food. Lift's own body turns it into Stormlight, the glowing power behind Roshar's magic, while others draw that power from gems. So even a basic rule about where magic gets its fuel can have an exception."
+  }
+ },
+ {
+  "id": "f0317",
+  "keep": true,
+  "set": {
+   "nudge": "The companion is careful about what it reveals. Think past the Contract: what might its people be guarding?"
+  }
+ },
+ {
+  "id": "f0580",
+  "keep": true,
+  "set": {
+   "nudge": "Think about what the sunrise does to crops and people here, and what other light Nomad compares it to."
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "answer": "Taravangian wrote the Diagram, a great plan, on a day of brilliance that came from the Old Magic, an ancient power that grants boons. Cultivation, who holds a Shard (a piece of godhood), had also been shaping Taravangian to take up Odium, a rival Shard. So a god can prepare, years ahead, who will hold another god's power."
+  }
+ },
+ {
+  "id": "f0586",
+  "keep": true,
+  "set": {
+   "answer": "Something Wit once did to Nomad involved a Dawnshard, one of the primal Commands tied to the making of all things. Now hunters called the Night Brigade chase Nomad over it. Nomad also bears a Torment, a curse from Wit that stops Nomad doing harm. So such a power can mark a life long afterward."
+  }
+ },
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "answer": "A Dawnshard is one of four primal Commands, orders that helped create all things, and Rysn has now become one. The Sleepless, beings made of many small creatures, bargain hard, then let Rysn keep it and promise to guard Rysn. So a world-changing power can live in an ordinary person."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "answer": "A beggar, taken to be Hoid, a wanderer who turns up in more than one book, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So the coin is a clue to something Wax knows nothing about."
+  }
+ },
+ {
+  "id": "f0245",
+  "keep": true,
+  "set": {
+   "answer": "At the Tower, dying Parshendi are still singing. These enemy people, who call themselves listeners, live by Rhythms: shared beats that each carry a mood, such as Awe or Praise, and a mood can spread through a whole crowd. So for this people, sound is a way of feeling together."
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "nudge": "Listen for the name of the living bud TwinSoul carries, and what is said about its kind's beginnings."
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "answer": "Felt, a scout from Dalinar's camp, comes from the world of the Mistborn books, so this scout has crossed between worlds. Felt also spies for the Ghostbloods, a secret society. That society had quietly placed one of its own close to Dalinar."
+  }
+ }
+]

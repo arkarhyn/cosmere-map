@@ -2176,7 +2176,7 @@
   "title": "A person can carry a Command",
   "hint": "In Dawnshard, Rysn must strike a hard bargain with Nikli before sailing home. What is really at stake?",
   "nudge": "Follow the talk about whether Rysn may leave alive, and listen for what Nikli says Rysn now is.",
-  "answer": "A Dawnshard is one of four primal Commands, orders that helped create all things, and Rysn has now become one. Nikli's people, the Sleepless, are beings made of many small creatures. After hard bargaining, they let Rysn keep it and promise to guard Rysn. So a world-changing power can live in an ordinary person.",
+  "answer": "A Dawnshard is one of four primal Commands, orders that helped create all things, and Rysn has now become one. The Sleepless, beings made of many small creatures, bargain hard, then let Rysn keep it and promise to guard Rysn. So a world-changing power can live in an ordinary person.",
   "class": "book",
   "sources": [
    {
@@ -2266,7 +2266,7 @@
   "title": "A scout from another world",
   "hint": "In Wind and Truth, Shallan finds a face from Dalinar's camp at a secret gathering. Look twice at who it is.",
   "nudge": "Get that person's name, and think about what you really know of this scout's past.",
-  "answer": "Felt, a scout from Dalinar's camp, comes from the world of the Mistborn books, so this soldier has crossed between worlds. Felt also spies for the Ghostbloods, a secret society. That society had quietly placed one of its own close to Dalinar.",
+  "answer": "Felt, a scout from Dalinar's camp, comes from the world of the Mistborn books, so this scout has crossed between worlds. Felt also spies for the Ghostbloods, a secret society. That society had quietly placed one of its own close to Dalinar.",
   "class": "book",
   "sources": [
    {
@@ -3432,8 +3432,8 @@
   "kind": "magic",
   "title": "Magic fuel can come from food",
   "hint": "In Edgedancer, Lift sometimes runs out of what she calls her awesomeness. Watch what comes just before it returns.",
-  "nudge": "Notice Lift's habits, especially what Lift is forever hunting for, just before the strange powers come back.",
-  "answer": "Lift's awesomeness runs on food. Lift's own body turns it into Stormlight, the glowing power behind Roshar's magic, while others draw that power from gems. So even a basic rule about where magic gets its fuel can have an exception.",
+  "nudge": "Notice Lift's habits, and what Lift is doing just before the strange powers come back.",
+  "answer": "Lift's powers run on food. Lift's own body turns it into Stormlight, the glowing power behind Roshar's magic, while others draw that power from gems. So even a basic rule about where magic gets its fuel can have an exception.",
   "class": "book",
   "sources": [
    {
@@ -3852,7 +3852,7 @@
   "title": "The song keeps them together",
   "hint": "In the battle at the Tower, Dalinar stands among fallen Parshendi. Listen to what reaches his ears.",
   "nudge": "Notice what the dying are still doing. Words of Radiance shows how these people use sound among themselves.",
-  "answer": "Dalinar hears dying Parshendi still singing. These enemy people, who call themselves listeners, live by Rhythms: shared beats that each carry a mood, such as Awe or Praise, and a mood can spread through a whole crowd. So for this people, sound is a way of feeling together.",
+  "answer": "At the Tower, dying Parshendi are still singing. These enemy people, who call themselves listeners, live by Rhythms: shared beats that each carry a mood, such as Awe or Praise, and a mood can spread through a whole crowd. So for this people, sound is a way of feeling together.",
   "revisions": [],
   "sources": [
    {
@@ -4184,7 +4184,7 @@
   "title": "A god plans a successor",
   "hint": "Near the end of Words of Radiance, a heading quotes the Diagram and asks a question. Where did its author get such a mind?",
   "nudge": "Follow the plan's author into Rhythm of War. Think about where that one brilliant day came from, and who might gain from it.",
-  "answer": "Taravangian wrote the Diagram, a great plan, on a day of brilliance that came from the Old Magic, an ancient power that grants boons. That day fed a longer design: Cultivation, who holds a Shard (a piece of godhood), was shaping Taravangian to take up Odium, a rival Shard. So a god can prepare another god's future holder.",
+  "answer": "Taravangian wrote the Diagram, a great plan, on a day of brilliance that came from the Old Magic, an ancient power that grants boons. Cultivation, who holds a Shard (a piece of godhood), had also been shaping Taravangian to take up Odium, a rival Shard. So a god can prepare, years ahead, who will hold another god's power.",
   "revisions": [],
   "sources": [
    {
@@ -5883,7 +5883,7 @@
   "title": "A traveller's strange coin",
   "hint": "On the way into a party, a beggar throws something back to Wax. Look closely at it.",
   "nudge": "Wax gives money to a man in the bushes. Examine what the man returns: the writing on it, and the face.",
-  "answer": "A beggar, taken to be Hoid, a wanderer who turns up in more than one book, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So the coin is a clue to a place Wax has never heard of.",
+  "answer": "A beggar, taken to be Hoid, a wanderer who turns up in more than one book, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So the coin is a clue to something Wax knows nothing about.",
   "class": "book",
   "sources": [
    {
@@ -6526,7 +6526,7 @@
   "kind": "magic",
   "title": "A magic older than this world",
   "hint": "When Moonlight explains how TwinSoul grows solid shapes, listen for where that power comes from.",
-  "nudge": "Listen for the name of the living bud TwinSoul carries, and what is said about where its kind began.",
+  "nudge": "Listen for the name of the living bud TwinSoul carries, and what is said about its kind's beginnings.",
   "answer": "TwinSoul is an aetherbound, someone partnered with a living bud of an aether, and the partnership lets TwinSoul grow solid objects. Aethers are beings that existed before this world was made. So not every magic found here was born with this world.",
   "class": "book",
   "sources": [
@@ -7186,7 +7186,7 @@
   "kind": "place",
   "title": "Guards of a god's body",
   "hint": "Listen to Vin quizzing her dog-bodied companion about its people and their Contract. What might such servants keep to themselves?",
-  "nudge": "The companion is careful about what it reveals. Think past the Contract: what might its people be protecting, and from whom?",
+  "nudge": "The companion is careful about what it reveals. Think past the Contract: what might its people be guarding?",
   "answer": "The kandra, shape-taking creatures bound to human masters by an agreement called the Contract, also keep a hidden hoard of atium. This rare metal is the solid body of Ruin, the god of destruction. So while seeming only to serve, the kandra keep part of Ruin's power out of Ruin's reach.",
   "class": "book",
   "sources": [
@@ -8937,7 +8937,7 @@
   "kind": "magic",
   "title": "Sunlight charged like another world's",
   "hint": "Nomad watches farmers scatter seeds before dawn. Which other place does the morning light bring to his mind?",
-  "nudge": "Think about what the sunrise does to crops and people here, and where Nomad has met light like that before.",
+  "nudge": "Think about what the sunrise does to crops and people here, and what other light Nomad compares it to.",
   "answer": "The sunlight on this planet is Invested, meaning charged with magical power, which is why crops shoot up and dawn kills. It reminds Nomad of Taldain, another world with charged sunlight. So a sun itself can carry magic, and a traveller between worlds can recognise the pattern.",
   "class": "book",
   "sources": [
@@ -9123,7 +9123,7 @@
   "title": "A Command casts a long shadow",
   "hint": "Nomad cannot strike anyone, and his old master accepts some of the blame. For what, exactly?",
   "nudge": "In the rainy conversation, follow what Wit and Nomad say about their shared past.",
-  "answer": "Nomad's old master is Wit, who once did something to Nomad that involved a Dawnshard, one of the primal Commands tied to the making of all things. Hunters called the Night Brigade now chase Nomad over it. Nomad also bears a Torment, a curse from Wit that stops Nomad doing harm. So such a power can mark a life long afterward.",
+  "answer": "Something Wit once did to Nomad involved a Dawnshard, one of the primal Commands tied to the making of all things. Now hunters called the Night Brigade chase Nomad over it. Nomad also bears a Torment, a curse from Wit that stops Nomad doing harm. So such a power can mark a life long afterward.",
   "class": "book",
   "sources": [
    {
@@ -9704,7 +9704,7 @@
   "title": "Hoid can show possible futures",
   "hint": "Late in the story, December wants something only the storyteller can give. What is it?",
   "nudge": "When December faces a threat she cannot yet handle, listen for exactly what she asks of Hoid, and what she gets from it.",
-  "answer": "Hoid, the travelling storyteller, carries magic that can show a person a possible future, lived as a whole lifetime. Facing a threat she cannot yet handle, December asks for such a vision and learns about demons there. So Hoid can do far more than tell tales, and can do this on purpose.",
+  "answer": "Hoid, the travelling storyteller, carries magic that can show a person a possible future, lived as a whole lifetime. Facing a threat she cannot yet handle, December asks for such a vision and learns about demons there. December has lived a long life like this before, so Hoid had the power to cause it.",
   "class": "book",
   "sources": [
    {
@@ -11911,7 +11911,7 @@
   "title": "A power that broke itself",
   "hint": "Early on, something shines through the darkness over the city, and the narrator admits to being unsure why.",
   "nudge": "In the first chapter, read the aside about the shroud and the star. Who does the narrator say did something close by?",
-  "answer": "Virtuosity, a Shard (a piece of an original god), once Splintered herself near this world, meaning she broke into smaller parts. The narrator suspects this is why one star can shine through the dark shroud over the city. So a god's breaking can leave lasting marks on the sky.",
+  "answer": "Virtuosity, a Shard (a piece of an original god), once Splintered herself near this world, meaning she broke into smaller parts. The narrator suspects this is why one star can shine through the dark shroud over the city. So a Shard can shatter itself, and the results can linger over a world.",
   "class": "book",
   "sources": [
    {
