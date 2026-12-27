@@ -1,0 +1,365 @@
+[
+ {
+  "id": "f0005",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://tor.com/2013/05/16/the-way-of-kings-reread-chapter-11",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "nudge": "Watch for the game Zahel plays. Then think back to games you have seen played in another book.",
+   "hint": "While Zahel is training Kaladin, notice how this odd instructor passes the time. Might you have seen it before?",
+   "answer": "Readers suggest that a game Zahel plays is a small version of tarachin, a ball game from the divine court in Warbreaker. The book does not say. If the guess is right, travellers carry their pastimes with them: a game of one world's living gods can turn up in a Roshar practice yard."
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "answer": "A god may guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel talks to himself and knows things about Kelsier's past that are hard to explain otherwise. So a hero's teacher may have been serving a higher power all along.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Gemmel",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Eleventh_Metal",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ruin",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "hint": "Jak goes to great lengths for a treasure that the koloss know secrets about. Read carefully what the prize turns out to be.",
+   "answer": "In Jak's account, the Survivor's Treasure that Jak pursues among the koloss is an aluminum chest of spikes for making koloss. The spikes work by Hemalurgy, the craft of moving power with metal, once tied to the destructive god Ruin. So the tools of a dead god's craft can lie hidden long after the old wars. Whoever holds them can remake people.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Allomancer_Jak_and_the_Pits_of_Eltania",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Survivor's_Treasure",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Pits_of_Eltania",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0330",
+  "keep": true,
+  "set": {
+   "status": "They come from the world of Elantris",
+   "text": "The Ire are Elantrians, magic users from the city of Elantris on the world of Sel. So people made powerful by one world's magic are at work far from home, with their eyes on another world's god.",
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/sel-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/"
+   }
+  }
+ },
+ {
+  "id": "f0434",
+  "keep": true,
+  "set": {
+   "nudge": "Note what else Harmony calls Trell, and what Harmony says this one is trying to do.",
+   "answer": "Trell is really Autonomy, a god from elsewhere who wants this world. Autonomy acts through avatars, meaning chosen vessels or guises of its own. So a god can reach into a world that has its own god, and old local gods may be its masks."
+  }
+ },
+ {
+  "id": "f0445",
+  "keep": true,
+  "set": {
+   "title": "Mail in the realm of thought",
+   "answer": "A working postal service runs in Shadesmar, the realm of thought that lies beside the physical one. MeLaan, sitting in a boat there, gets a letter from Harmony through a company called the Silverlight Mercantile. The courier is an Invested being, meaning one filled with magical power. So that other realm has everyday services of its own.",
+   "sources": [
+    {
+     "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.17thshard.com/forums/topic/114049-god-metal-effects/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/112913-ettemetal-trelliumm-explosion-questions/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Trellium",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0451",
+  "keep": true,
+  "set": {
+   "title": "A familiar face far from home",
+   "hint": "Galladon has a memorable way of checking that you follow him. Where else might this character turn up?",
+   "nudge": "Think of the travellers in the interludes of another epic series.",
+   "answer": "People from one world can turn up on another. Galladon of Elantris comes from Duladel, where people end questions with \"kolo?\". In The Way of Kings, three foreigners pay a fisherman to help find a man called Hoid. One of those three is taken to be Galladon.",
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-4",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forum/blogs/entry/998-the-way-of-kings-interlude-i-1-i-2-i-3/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "t0409",
+  "keep": true,
+  "set": {
+   "answer": "One of the three foreigners hunting Hoid across the Purelake is taken to be Galladon, of Duladel. So a man from the world of Elantris seems to be working far from home."
+  }
+ },
+ {
+  "id": "f0469",
+  "keep": true,
+  "set": {
+   "hint": "Listen as Shai teaches Gaotona about her art. What lesson about reality does Shai give?"
+  }
+ },
+ {
+  "id": "f0470",
+  "keep": true,
+  "set": {
+   "hint": "On Day Ninety-eight, watch for a man in red armor. Who dresses like that?",
+   "answer": "The Emperor's Soul shares a world with Elantris, and a faith from that book has reached this empire too. A man in red priest's armor appears near the end. That is the dress of a gyorn, a high priest of Shu-Dereth, the religion of Fjorden in Elantris. This faith seeks converts for its homeland."
+  }
+ },
+ {
+  "id": "f0564",
+  "keep": true,
+  "set": {
+   "answer": "Design, who runs the noodle shop, is the Cryptic bonded to Hoid in the Stormlight books. Cryptics are a kind of spren, the spirit-like beings of Roshar. So a spren can leave its home world, live openly on another one and even run a business there."
+  }
+ },
+ {
+  "id": "t0501",
+  "keep": true,
+  "set": {
+   "answer": "Wit bonds a Cryptic, a kind of spren, on Roshar. She is Design, who later runs a noodle shop on the world of Yumi and the Nightmare Painter. So a spren can travel to another world with its partner, keep its own mind and take a job there."
+  }
+ },
+ {
+  "id": "f0631",
+  "keep": true,
+  "set": {
+   "hint": "Read the essay on Elantris's star system. What makes crossing its realm of minds so risky?",
+   "nudge": "Recall what happened to the gods who settled there, then ask where their power went."
+  }
+ },
+ {
+  "id": "f0418",
+  "keep": true,
+  "set": {
+   "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and even the raw power behind magic. Borrowed Connection, through medallions (discs that grant powers), can even let a stranger speak another people's language. So metal magic reaches well beyond the body's usual abilities.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "only": true
+   },
+   "revisions": []
+  }
+ },
+ {
+  "id": "r0102",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0103",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/nalthis-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=vasher",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "t0314",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "45",
+    "w14": "end",
+    "w15": "end",
+    "w22": "end",
+    "w16": "end"
+   }
+  }
+ },
+ {
+  "id": "t0405",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w22": "end",
+    "w26": "12",
+    "w16": "end"
+   }
+  }
+ }
+]

@@ -19,19 +19,14 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary%3AThe_Way_of_Kings?oldid=532",
-    "via": "search",
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prelude",
+    "via": "fetched",
     "names_chapter": true
    },
    {
     "url": "https://en.wikipedia.org/wiki/The_Way_of_Kings",
     "via": "fetched",
     "names_chapter": false
-   },
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prelude",
-    "via": "fetched",
-    "names_chapter": true
    }
   ],
   "y": 111,
@@ -75,11 +70,6 @@
     "status": "A new Oathpact is forged",
     "text": "The broken pact is replaced by a new and better one. Kaladin takes Jezrien's place as a Herald, and rather than suffer torture, the Heralds can rest their minds in a peaceful vision.",
     "sources": [
-     {
-      "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
-      "via": "search",
-      "names_chapter": true
-     },
      {
       "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
       "via": "fetched",
@@ -155,21 +145,6 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://www.brandonsanderson.com/the-way-of-kings-prologue/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.goodreads.com/notes/208033371-words-of-radiance/7943035-kent-latimer/eae1d271-8acf-414d-a48a-986729649f3c",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_87",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
     "via": "fetched",
     "names_chapter": true
@@ -187,17 +162,12 @@
     "text": "These Blades are the remains of spren, living beings tied to ideas, who died when their knights broke their oaths. Touched by someone with a living bond, one can scream. The most treasured weapons in the land come from broken promises.",
     "sources": [
      {
-      "url": "https://www.goodreads.com/notes/208033371-words-of-radiance/7943035-kent-latimer/eae1d271-8acf-414d-a48a-986729649f3c",
-      "via": "search",
+      "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-104-summary",
+      "via": "fetched",
       "names_chapter": false
      },
      {
-      "url": "https://coppermind.net:443/wiki/Deadeye",
-      "via": "search",
-      "names_chapter": false
-     },
-     {
-      "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+      "url": "https://www.dalinar.com/9-things-you-missed-in-words-of-radiance/",
       "via": "fetched",
       "names_chapter": false
      }
@@ -220,12 +190,12 @@
     "text": "At a trial, Maya, a spren badly harmed by a broken bond, speaks for herself: the spren chose to take part when the knights broke their oaths. They were not only victims of human betrayal. The history that drives the spren's distrust is wrong.",
     "sources": [
      {
-      "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-four/",
-      "via": "search",
+      "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapters/chapter-94-summary",
+      "via": "fetched",
       "names_chapter": true
      },
      {
-      "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+      "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
       "via": "fetched",
       "names_chapter": false
      }
@@ -234,7 +204,7 @@
      "ok": true,
      "claim": true,
      "gate": true,
-     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapters/chapter-94-summary"
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
     }
    }
   ],
@@ -266,13 +236,18 @@
   "kind": "person",
   "title": "Strangers hunting a white-haired man",
   "hint": "A cheerful fisherman wades home after a day of asking around for some customers who seem very out of place.",
-  "nudge": "Look at the first break between parts. Who hired the fisherman, how odd are they, and whom do they want found?",
-  "answer": "Three foreigners pay a lake fisherman to search for a sharp-tongued, white-haired man called Hoid. Their manners and talk seem strange, even for foreigners. Someone is worth chasing a very long way.",
+  "nudge": "Look at the first break between parts. Who has the fisherman asking around, what are they like, and whom do they want found?",
+  "answer": "Three foreigners have a lake fisherman search for a sharp-tongued, white-haired man called Hoid, and they talk among themselves in another language. Someone is worth chasing a very long way.",
   "class": "book",
   "sources": [
    {
-    "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
-    "via": "search",
+    "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-way-of-kings",
+    "via": "fetched",
     "names_chapter": true
    }
   ],
@@ -304,6 +279,11 @@
   "answer": "A dying person speaks of a few who once ruled, out of sixteen, until a broken one took over. The passage gives the numbers no explanation. They are an oddly exact detail.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
     "via": "search",
@@ -341,21 +321,11 @@
   "title": "A letter about a dangerous power",
   "hint": "Read only the small headings through Part Two, in order. Someone is writing to somebody.",
   "nudge": "Join up the lines above the chapters in Part Two. Who is the writer worried about, and how do they address the reader?",
-  "answer": "Joined together, the headings form a plea to an old friend about a man called Rayse, who holds what the writer calls the most terrible of the Shards. The writer urges the friend to stop standing aside. It implies that some people know of, and argue about, powers on a huge scale.",
+  "answer": "Joined together, the headings form a plea to an old friend about a man called Rayse, who holds what the writer calls the most frightening of the Shards. The writer urges the friend to stop standing aside. It implies that some people know of, and argue about, powers on a huge scale.",
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/words-of-radiance-reread-part-4-epigraphs/",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/The_Way_of_Kings/Epigraphs",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://tor.com/blogs/2013/05/the-way-of-kings-reread-chapter-12",
+    "url": "https://coppermind.net:443/wiki/The_Way_of_Kings/Epigraphs",
     "via": "search",
     "names_chapter": true
    },
@@ -363,6 +333,16 @@
     "url": "https://reactormag.com/the-way-of-kings-reread-epigraphs-to-part-two/",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://www.dalinar.com/9-things-you-missed-in-words-of-radiance/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -24,
@@ -388,9 +368,14 @@
     "text": "Rayse, the one the letter warns about, tells Honor of having already eliminated Ambition, another Shard. The writer's fear was well founded.",
     "sources": [
      {
-      "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
-      "via": "search",
+      "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-104-summary",
+      "via": "fetched",
       "names_chapter": true
+     },
+     {
+      "url": "https://www.whathappened.fyi/books/wind-and-truth",
+      "via": "fetched",
+      "names_chapter": false
      }
     ],
     "second": {
@@ -422,16 +407,6 @@
   "answer": "Shallan slips into Shadesmar, a realm laid alongside the ordinary world, where a sea of small beads stands in for solid things. It is tied to Soulcasting, the art of changing one material into another. Reality here has a second side you can visit and bargain with.",
   "class": "book",
   "sources": [
-   {
-    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-45/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_1",
-    "via": "search",
-    "names_chapter": false
-   },
    {
     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
     "via": "fetched",
@@ -467,13 +442,8 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-46/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_46",
-    "via": "search",
+    "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+    "via": "fetched",
     "names_chapter": true
    }
   ],
@@ -482,7 +452,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
+   "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+   "only": true
   },
   "x": 31
  },
@@ -506,13 +477,8 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Chapter_52",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-52/",
-    "via": "search",
+    "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+    "via": "fetched",
     "names_chapter": true
    }
   ],
@@ -535,8 +501,8 @@
     "text": "The Stormfather says the knights became convinced their own powers would destroy the world, as had happened before. Giving them up was meant to save it.",
     "sources": [
      {
-      "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-and-twelve-one-hundred-and-thirteen-and-venli-interlude/",
-      "via": "search",
+      "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+      "via": "fetched",
       "names_chapter": true
      }
     ],
@@ -557,19 +523,14 @@
     "text": "A vision shows more of what broke the knights. Imprisoning an ancient spren, Ba-Ado-Mishram, did terrible harm to the singers (the people humans call parshmen). Honor also showed the knights a vision of a destroyed world.",
     "sources": [
      {
-      "url": "https://reactormag.com/wind-and-truth-reread-chapters-86-and-87-interludes-13-and-14/",
-      "via": "search",
+      "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
+      "via": "fetched",
       "names_chapter": true
      },
      {
       "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
       "via": "fetched",
       "names_chapter": false
-     },
-     {
-      "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
-      "via": "fetched",
-      "names_chapter": true
      }
     ],
     "second": {
@@ -601,11 +562,6 @@
   "answer": "The King's Wit, a court jester, says he also goes by Hoid and asks Dalinar about something called Adonalsium. Dalinar has no idea what it means. The clown seems to know about things that the people around him do not.",
   "class": "book",
   "sources": [
-   {
-    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-53-and-54/",
-    "via": "search",
-    "names_chapter": true
-   },
    {
     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
     "via": "fetched",
@@ -646,16 +602,6 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-66-and-67/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/the-way-of-kings-reread-chapter-68/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
     "via": "fetched",
     "names_chapter": true
@@ -690,18 +636,8 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/the-way-of-kings-reread-chapters-74-and-75/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/words-of-radiance-reread-chapter-82/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/words-of-radiance-reread-chapter-89/",
-    "via": "search",
+    "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+    "via": "fetched",
     "names_chapter": true
    }
   ],
@@ -717,19 +653,14 @@
     "text": "The Stormfather, the great being tied to the highstorms, says he is not the Almighty but something left of him. The god died, but not all of him is gone.",
     "sources": [
      {
-      "url": "https://reactormag.com/words-of-radiance-reread-chapter-89/",
-      "via": "search",
-      "names_chapter": true
-     },
-     {
-      "url": "https://reactormag.com/words-of-radiance-reread-chapter-82/",
-      "via": "search",
-      "names_chapter": true
-     },
-     {
       "url": "https://www.dalinar.com/words-of-radiance-ending-explained/",
       "via": "fetched",
       "names_chapter": false
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+      "via": "fetched",
+      "names_chapter": true
      }
     ],
     "second": {
@@ -745,7 +676,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/"
+   "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+   "only": true
   },
   "third": {
    "ok": true,
@@ -774,13 +706,8 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Prologue",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/words-of-radiance-reread-prologue/",
-    "via": "search",
+    "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-1-summary",
+    "via": "fetched",
     "names_chapter": true
    }
   ],
@@ -818,14 +745,14 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Interlude_I-5",
-    "via": "search",
+    "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+    "via": "fetched",
     "names_chapter": true
    },
    {
-    "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-43-summary",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -172,
@@ -848,9 +775,19 @@
     "text": "In the Everstorm, the Fused, ancient singer souls, take over listeners' bodies. A form can bring in a whole other person, not only a spren.",
     "sources": [
      {
-      "url": "https://www.supersummary.com/oathbringer/part-2-interlude-6-summary/",
-      "via": "search",
+      "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+      "via": "fetched",
       "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Oathbringer",
+      "via": "fetched",
+      "names_chapter": false
      }
     ],
     "second": {
@@ -887,11 +824,6 @@
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Interlude_I-6",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/words-of-radiance-reread-interludes-5-and-6/",
     "via": "search",
     "names_chapter": true
    },
@@ -935,12 +867,7 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/words-of-radiance-reread-part-4-epigraphs/",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://storytellingdb.com/hoid-cosmere/",
+    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
     "via": "fetched",
     "names_chapter": false
    }
@@ -975,17 +902,12 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.supersummary.com/words-of-radiance/part-2-summary/",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-99-summary",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-81-summary",
     "via": "fetched",
     "names_chapter": true
    }
@@ -1060,14 +982,9 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_87",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Words_of_Radiance",
+    "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-102-summary",
     "via": "fetched",
-    "names_chapter": false
+    "names_chapter": true
    }
   ],
   "y": -69,
@@ -1075,7 +992,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-102-summary"
+   "url": "https://en.wikipedia.org/wiki/Words_of_Radiance"
   },
   "x": 228,
   "revisions": [
@@ -1093,16 +1010,6 @@
       "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
       "via": "fetched",
       "names_chapter": true
-     },
-     {
-      "url": "https://coppermind.net/wiki/Szeth-son-son-Vallano",
-      "via": "search",
-      "names_chapter": false
-     },
-     {
-      "url": "https://www.theoryland.com/intvsresults.php?kwt=jezrien",
-      "via": "fetched",
-      "names_chapter": false
      }
     ],
     "second": {
@@ -1137,17 +1044,7 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_88",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+    "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-103-summary",
     "via": "fetched",
     "names_chapter": true
    },
@@ -1162,7 +1059,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-103-summary"
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue"
   },
   "status": "Passed to a new bearer",
   "revisions": [
@@ -1178,22 +1075,22 @@
     "text": "Drawn in battle, the sword destroys a huge stone monster. It feeds on Investiture (magical power), including its wielder's.",
     "sources": [
      {
-      "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-seventeen/",
-      "via": "search",
-      "names_chapter": false
-     },
-     {
       "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
       "via": "search",
       "names_chapter": true
      },
      {
-      "url": "https://theoryland.com/intvsresults.php?kwt=%27nightblood%27",
+      "url": "https://storytellingdb.com/nalthis-cosmere/",
       "via": "fetched",
       "names_chapter": false
      },
      {
-      "url": "https://storytellingdb.com/nalthis-cosmere/",
+      "url": "https://theoryland.com/intvsresults.php?kwt=vasher",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
       "via": "fetched",
       "names_chapter": false
      }
@@ -1229,13 +1126,8 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_89",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/words-of-radiance-reread-chapter-89/",
-    "via": "search",
+    "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+    "via": "fetched",
     "names_chapter": true
    },
    {
@@ -1264,8 +1156,8 @@
     "text": "The Stormfather carries a portion of the soul and memories of Tanavast, who once held Honor. When the power turned away from Tanavast, that remnant went into the Stormfather.",
     "sources": [
      {
-      "url": "https://reactormag.com/wind-and-truth-reread-chapters-124-125-interludes-17-and-18/",
-      "via": "search",
+      "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
+      "via": "fetched",
       "names_chapter": true
      }
     ],
@@ -1273,7 +1165,8 @@
      "ok": true,
      "claim": true,
      "gate": true,
-     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary"
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
+     "only": true
     }
    }
   ],
@@ -1300,13 +1193,8 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Epilogue",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://tor.com/2016/08/04/words-of-radiance-reread-epilogue-and-what-comes-next",
-    "via": "search",
+    "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+    "via": "fetched",
     "names_chapter": true
    }
   ],
@@ -1496,13 +1384,13 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://brandonsanderson.com/warbreaker-chapter-thirty-two",
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-thirty-two",
     "via": "fetched",
     "names_chapter": true
    },
    {
-    "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
-    "via": "search",
+    "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+    "via": "fetched",
     "names_chapter": true
    }
   ],
@@ -1576,6 +1464,11 @@
     "url": "https://en.wikipedia.org/wiki/Warbreaker",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-fifty-eight",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -726,
@@ -1608,6 +1501,11 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Warbreaker",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-epilogue",
     "via": "fetched",
     "names_chapter": false
    }
@@ -1718,9 +1616,9 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Ghostbloods",
-    "via": "search",
-    "names_chapter": false
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "via": "fetched",
+    "names_chapter": true
    },
    {
     "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/6214063-nathan/d2b9046d-74f3-4813-9ebe-c7dbabeef5b5",
@@ -1733,7 +1631,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war"
+   "url": "https://coppermind.net/wiki/Ghostbloods"
   },
   "status": "Seeking to move power off world",
   "revisions": [
@@ -1785,11 +1683,6 @@
       "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
       "via": "fetched",
       "names_chapter": true
-     },
-     {
-      "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
-      "via": "fetched",
-      "names_chapter": false
      }
     ],
     "second": {
@@ -1847,9 +1740,19 @@
     "text": "This sand behaves like the sand of the world of White Sand, which also changes color when its power is spent and restored. A material from another planet seems to have reached Roshar and ended up on a scholar's table.",
     "sources": [
      {
-      "url": "https://reactormag.com/rhythm-of-war-reread-chapter-sixty-one/",
-      "via": "search",
+      "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+      "via": "fetched",
       "names_chapter": true
+     },
+     {
+      "url": "https://storytellingdb.com/taldain/",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+      "via": "fetched",
+      "names_chapter": false
      }
     ],
     "second": {
@@ -2032,6 +1935,11 @@
   "class": "book",
   "sources": [
    {
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-eleven/",
     "via": "search",
     "names_chapter": true
@@ -2133,12 +2041,17 @@
   "title": "A pet that eats Stormlight",
   "hint": "In Dawnshard, Rysn's small winged pet is ailing. What kind of creature is it, and what sets it apart?",
   "nudge": "Watch Chiri-Chiri's colour and energy, and how they change with what is close by.",
-  "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the magical power stored in gems. The Sleepless, a secretive old people, value larkin and their giant relatives as guardians. So a living creature can counter magic: an animal that drains power can stop intruders who come wielding it.",
+  "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the magical power stored in gems. The Sleepless, a secretive old people, have bred larkin traits into creatures that guard their island by draining intruders' Stormlight. So a living creature can counter magic: it can stop those who come wielding it.",
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net:443/wiki/Dawnshard_(novella)",
-    "via": "search",
+    "url": "https://parapith.weebly.com/book-summaries/dawnshard",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://theoryland.com/intvsresults.php?kwt=%27larkin%27",
+    "via": "fetched",
     "names_chapter": false
    },
    {
@@ -2176,6 +2089,11 @@
   "answer": "Dawnshards are four primal Commands, orders so basic that they helped create all things. They were also used to undo Adonalsium, the original godlike power that became the Shards (pieces of godhood). So something exists that can harm even a god, which is why the one under Akinah is guarded and why others would hunt it.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/dawnshard",
+    "via": "fetched",
+    "names_chapter": true
+   },
    {
     "url": "https://coppermind.net/wiki/Dawnshard",
     "via": "search",
@@ -2217,6 +2135,16 @@
   "class": "book",
   "sources": [
    {
+    "url": "https://parapith.weebly.com/book-summaries/dawnshard",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.dalinar.com/dawnshard-novella-explained/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
     "url": "https://www.supersummary.com/dawnshard/chapter-16-epilogue-summary/",
     "via": "search",
     "names_chapter": true
@@ -2255,6 +2183,11 @@
   "answer": "Gavilar, the old king, keeps a scholar who comes from another world. So knowledge from elsewhere in the Cosmere, the universe of these books, was feeding a Rosharan king's experiments with strange powers even before the war began.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://www.whathappened.fyi/books/wind-and-truth/chapter-2-summary",
+    "via": "fetched",
+    "names_chapter": true
+   },
    {
     "url": "https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-preface-and-prologue/",
     "via": "search",
@@ -2635,11 +2568,16 @@
   "subject": "e0186",
   "kind": "shard",
   "title": "A remnant of the first god",
-  "hint": "In Wind and Truth, Wit gives Kaladin a flute lesson. Pay attention to what comes back after Kaladin plays. The place is approximate.",
-  "nudge": "Kaladin gets a flute lesson before he leaves. Listen to what Wit says about what was echoing the tune.",
+  "hint": "In Wind and Truth, Wit gives Kaladin a flute lesson. Pay attention when talk turns to who else heard that tune. The place is approximate.",
+  "nudge": "Kaladin gets a flute lesson before he leaves. Listen to Wit describe an old, unseen listener.",
   "answer": "The Wind is an ancient spren left behind by Adonalsium, the original god that was broken into the Shards, the great divine powers. A spren is a living idea. So something of that first god still remains on Roshar.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-4-summary",
+    "via": "fetched",
+    "names_chapter": true
+   },
    {
     "url": "https://reactormag.com/wind-and-truth-reread-chapters-49-51/",
     "via": "search",
@@ -2676,20 +2614,20 @@
   "subject": "e0185",
   "kind": "shard",
   "title": "One god had already killed another",
-  "hint": "In Wind and Truth, one of the old memories shows Honor paying a call on Rayse. Listen to Rayse brag. The place is approximate.",
-  "nudge": "Honor goes to call on Rayse. Listen to what Rayse says he has already done.",
+  "hint": "In Wind and Truth, one of the old memories of Honor shows what Rayse had done to another. The place is approximate.",
+  "nudge": "Follow the memories around Tanavast and watch what they show about Rayse, the holder of Odium.",
   "answer": "Honor's old memories show that Rayse, then the holder of Odium, did away with Ambition. Odium and Ambition are both Shards, pieces of an original godlike power. So Odium's attacks on other gods began before the wars on Roshar.",
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
     "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+    "via": "search",
+    "names_chapter": true
    }
   ],
   "y": 2363,
@@ -2864,6 +2802,11 @@
   "answer": "Roshar, the world of The Stormlight Archive, is now wrapped in a slowness bubble. Time passes far more slowly inside than outside, like a vastly larger version of the time bubbles in the Mistborn books. Many years may pass elsewhere while few pass on Roshar.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-147-summary",
+    "via": "fetched",
+    "names_chapter": true
+   },
    {
     "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
     "via": "search",
@@ -3069,7 +3012,7 @@
   "title": "An old friend from another series",
   "hint": "Above the chapters in Part Two of Oathbringer, a third letter writer sounds gentle and unsure. Have you heard that voice before?",
   "nudge": "Read the third reply in those headings for its manner and its worries, and ask what sort of person would write that way.",
-  "answer": "The third letter in Oathbringer appears to come from Sazed, a hero of the Mistborn books. He now holds Ruin and Preservation, two Shards (pieces of godhood). His letter discusses events on other worlds. So the great powers of separate series know about each other.",
+  "answer": "The third letter in Oathbringer appears to come from Sazed, a hero of the Mistborn books. He now holds Ruin and Preservation, two Shards (pieces of godhood). His letter answers a plea for help and invites the recipient to his lands. So the great powers of separate series can hear from each other.",
   "class": "book",
   "sources": [
    {
@@ -3090,7 +3033,7 @@
    "gate": true,
    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
   },
-  "status": "Writing about other worlds",
+  "status": "Answering a plea from afar",
   "revisions": [
    {
     "id": "r0433",
@@ -3148,6 +3091,11 @@
   "class": "book",
   "sources": [
    {
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
     "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-seven/",
     "via": "search",
     "names_chapter": true
@@ -3182,6 +3130,11 @@
   "answer": "Magic can reshape the person who wields it. Long use of a Soulcaster, a device that changes one material into another, is slowly turning Kaza into smoke. Kaza is sailing to Aimia in the hope of finding a cure. So using this magic can carry a heavy bodily price.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+    "via": "fetched",
+    "names_chapter": true
+   },
    {
     "url": "https://reactormag.com/oathbringer-reread-interlude-four-kaza/",
     "via": "search",
@@ -3254,25 +3207,25 @@
   "subject": "e106",
   "kind": "person",
   "title": "A captain on a hunt",
-  "hint": "In Oathbringer, a guard captain in Kholinar uses odd sayings and carries an unusual sword. Listen closely to those sayings.",
-  "nudge": "Watch how Azure talks about colors and about learning the sword, and what Azure says about the reason for this journey.",
-  "answer": "Azure appears to be Vivenna from Warbreaker. Azure's talk of colors matches how people swear in that book. Azure also fights in the same style as Adolin's sword teacher Zahel, calls Zahel an old friend, and has come looking for Zahel, who seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business.",
+  "hint": "In Oathbringer, a guard captain in Kholinar carries an unusual sword. Watch this captain's sword practice and ask where it was learned.",
+  "nudge": "Watch how Azure practises the sword, and what Azure says about the reason for this journey.",
+  "answer": "Azure appears to be Vivenna from Warbreaker, someone who came to Roshar chasing a criminal. Azure fights in the same style as Adolin's sword teacher Zahel, calls Zahel an old friend, and is looking for Zahel, who seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business.",
   "class": "book",
   "sources": [
    {
-    "url": "https://medium.com/@alifewellread/cosmere-connections-in-oathbringer-7b321b82ca18",
-    "via": "search",
+    "url": "https://bookworm.wiki/stormlight-archive/characters/azure",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://storytellingdb.com/nalthis-cosmere/",
+    "via": "fetched",
     "names_chapter": false
    },
    {
     "url": "https://www.17thshard.com/forums/topic/62912-ob-how-do-we-know-who-the-azure-is/",
     "via": "search",
     "names_chapter": false
-   },
-   {
-    "url": "https://bookworm.wiki/stormlight-archive/characters/azure",
-    "via": "fetched",
-    "names_chapter": true
    }
   ],
   "y": -463,
@@ -3335,10 +3288,15 @@
   "kind": "person",
   "title": "A blade that ends the deathless",
   "hint": "Near the end of Oathbringer, Moash is given an unusual golden knife. Look at it carefully before and after it is used.",
-  "nudge": "Follow Moash near the end. What is Moash handed, whom does Moash go to in the gardens, and what does the gem do?",
-  "answer": "Moash stabs Jezrien, now living as a beggar, with a golden knife set with a sapphire. The sapphire starts to glow, as if it has drawn something in. Jezrien is a Herald, a champion who came back from earlier deaths, but this death appears final. So even the deathless can be ended, and someone has made a tool for it.",
+  "nudge": "Follow Moash near the end. What is Moash handed, and whom does Moash go to in the gardens?",
+  "answer": "Moash stabs Jezrien, now living as a beggar, with a golden knife set with a sapphire. Jezrien is a Herald, an ancient champion who has come back from death before, but this death appears to be final. So even the deathless can be ended, and someone has made a tool for it.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+    "via": "fetched",
+    "names_chapter": true
+   },
    {
     "url": "https://summaryer.com/story/oathbringer/oathbringer-121-ideals/",
     "via": "search",
@@ -3379,6 +3337,16 @@
   "answer": "A spren (living idea) that loses its intended partner can choose another. A Cryptic, a spren of patterns, was about to bond King Elhokar. After Elhokar dies, it bonds Wit instead. That makes Wit, a jester with secrets, a Lightweaver, a Radiant (magical knight) who creates illusions.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://booksofbrilliance.com/2026/11/29/oathbringer-recap/",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/dbd2f91a-c50f-4c10-90c9-01905367139e",
     "via": "search",
@@ -3451,13 +3419,18 @@
   "title": "Magic fuel can come from food",
   "hint": "In Edgedancer, Lift keeps returning to one everyday habit that looks merely childish. Is there more to it?",
   "nudge": "Compare how Lift fares at different moments in the story, and what happens just before each change.",
-  "answer": "Magic fuel does not always come from outside. Lift turns food into Stormlight, the glowing power behind Roshar's magic, inside her own body, while others draw it from gems. Her gift is rare, perhaps unique. So even a basic rule of a magic can have exceptions.",
+  "answer": "Magic fuel does not always come from outside. Lift turns food into Stormlight, the glowing power behind Roshar's magic, inside her own body, while others draw it from gems. Her gift is unusual. So even a basic rule of a magic can have exceptions.",
   "class": "book",
   "sources": [
    {
-    "url": "https://stormlightarchive.fandom.com/wiki/Lift",
-    "via": "search",
+    "url": "https://theoryland.com/intvsresults.php?kwt=%27lift%27",
+    "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/edgedancer",
+    "via": "fetched",
+    "names_chapter": true
    },
    {
     "url": "https://coppermind.net/wiki/Lift",
@@ -3489,20 +3462,20 @@
   "subject": "e109",
   "kind": "person",
   "title": "An old man made of many",
-  "hint": "During the storm in Edgedancer, Lift meets a very polite old man beside two bodies. Take a close look at him.",
+  "hint": "During the storm in Edgedancer, Lift meets an old man beside two bodies. Take a close look at him.",
   "nudge": "Watch the old man closely as he talks with Lift, especially his skin.",
   "answer": "Arclo is one of the Sleepless: a single mind made of many small creatures, shaped to look like a man. He says others like him exist and once knew the Radiants, Roshar's oath-bound knights. So old, hidden beings are watching events, and they can disguise what they are.",
   "class": "book",
   "sources": [
    {
+    "url": "https://www.dalinar.com/edgedancer-novella-explained/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
     "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_18",
     "via": "search",
     "names_chapter": true
-   },
-   {
-    "url": "https://www.dalinar.com/edgedancer-novella-explained/",
-    "via": "search",
-    "names_chapter": false
    }
   ],
   "y": 76,
@@ -3540,14 +3513,9 @@
     "names_chapter": true
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+    "url": "https://www.dalinar.com/words-of-radiance-ending-explained/",
     "via": "fetched",
     "names_chapter": false
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
-    "via": "fetched",
-    "names_chapter": true
    }
   ],
   "class": "book",
@@ -3586,14 +3554,14 @@
     "names_chapter": true
    },
    {
+    "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
     "url": "https://coppermind.net:443/wiki/Black_sphere",
     "via": "search",
     "names_chapter": true
-   },
-   {
-    "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "class": "book",
@@ -3635,11 +3603,6 @@
     "url": "https://en.wikipedia.org/wiki/Oathbringer",
     "via": "fetched",
     "names_chapter": false
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "class": "book",
@@ -3673,24 +3636,9 @@
   "revisions": [],
   "sources": [
    {
-    "url": "https://coppermind.net:443/wiki/Baxil",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Shalash",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Oathbringer",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-132-summary",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    },
    {
     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
@@ -3771,7 +3719,7 @@
   "title": "Illusion magic has its own spren",
   "hint": "Look closely at what Shallan sketches in the great cavern of the Palanaeum. Something on her pages is not in the room.",
   "nudge": "Odd figures with symbols for heads keep appearing in Shallan's drawings. Ask what those figures want with Shallan.",
-  "answer": "The figures with symbols for heads are Cryptics, spren (living ideas) of patterns. A Cryptic bonds a person and grants Lightweaving, the power to make illusions. Cryptics are drawn to lies and truths. So each order of Knights Radiant has its own kind of spren, with tastes of its own.",
+  "answer": "The figures with symbols for heads are Cryptics, a kind of spren (living ideas). A Cryptic bonds a person and grants Lightweaving, the power to make illusions. Cryptics are drawn to lies and truths. So each order of Knights Radiant has its own kind of spren, with tastes of its own.",
   "revisions": [],
   "sources": [
    {
@@ -3780,14 +3728,9 @@
     "names_chapter": true
    },
    {
-    "url": "https://coppermind.net/wiki/Patternblade",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Shalash",
-    "via": "search",
-    "names_chapter": false
+    "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapters/chapter-45-summary",
+    "via": "fetched",
+    "names_chapter": true
    }
   ],
   "class": "book",
@@ -3824,16 +3767,6 @@
     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
     "via": "fetched",
     "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Nergaoul",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Oathbringer",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "class": "book",
@@ -3867,14 +3800,9 @@
   "revisions": [],
   "sources": [
    {
-    "url": "https://coppermind.net:443/wiki/Moelach",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net:443/wiki/Death_Rattle",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "class": "book",
@@ -3883,7 +3811,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.dalinar.com/the-unmade-explained-all-nine/"
+   "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+   "only": true
   },
   "x": 445
  },
@@ -3904,18 +3833,18 @@
   "title": "The song keeps them together",
   "hint": "In the battle at the Tower, Dalinar stands among fallen Parshendi. Listen to what reaches his ears.",
   "nudge": "Notice what the dying are still doing. Words of Radiance shows how these people use sound among themselves.",
-  "answer": "The Parshendi, who call themselves listeners, live by Rhythms. Rhythms are tones that every listener can hear, and each one carries a mood and helps them keep time together. On Roshar, sound and rhythm are built into a people, and into how they reach spren (living ideas) and magic.",
+  "answer": "The Parshendi, who call themselves listeners, live by Rhythms. A listener takes up a Rhythm such as Awe or Praise, and it carries a mood that can spread through a whole crowd. On Roshar, sound and rhythm are built into a people, and shape what they feel together.",
   "revisions": [],
   "sources": [
+   {
+    "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-43-summary",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
     "via": "fetched",
     "names_chapter": true
-   },
-   {
-    "url": "https://tor.com/2014/10/02/words-of-radiance-reread-interlude-4",
-    "via": "search",
-    "names_chapter": false
    }
   ],
   "class": "book",
@@ -3996,30 +3925,10 @@
   "kind": "person",
   "title": "A visitor from the haunted forests",
   "hint": "Rock shoos an ardent away from the bridge crew's barracks. Give that visitor a second look.",
-  "nudge": "The visitor wanted to draw the bridge crew. Find a drawing of their tattoos, and check who signed the remarks on it.",
+  "nudge": "The visitor wanted to draw the bridge crew. Look through the art in this book, and check who signed the remarks on it.",
   "answer": "The loitering ardent, a member of Roshar's religious order, appears to be Nazh, whose signed notes turn up on the art. Nazh comes from Threnody, the world of Shadows for Silence, where the dead linger as shades. So someone from that dangerous frontier world is working quietly inside Roshar's war camps.",
   "revisions": [],
   "sources": [
-   {
-    "url": "https://stormlightarchive.fandom.com/wiki/Nazh",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.17thshard.com/forums/topic/53634-list-of-cosmere-easter-eggs-in-one-spot-please-add-anything-we-missed/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Interior_art",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Nazrilof",
-    "via": "search",
-    "names_chapter": false
-   },
    {
     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-36-summary",
     "via": "fetched",
@@ -4059,27 +3968,22 @@
   "title": "A mask from far away",
   "hint": "When Shallan, as Veil, meets the Ghostbloods, take a long look at the small masked woman.",
   "nudge": "Set the mask Iyatil wears beside the peoples you have met in the Mistborn books. Where is covering one's face normal?",
-  "answer": "A woman of the Ghostbloods wears a mask like those of a people from the far south of the world in the Mistborn books. Their custom has turned up on Roshar inside this secret society, which collects rare curiosities. So the society's reach crosses worlds.",
+  "answer": "A woman of the Ghostbloods wears a mask like those of a people from the far south of the world in the Mistborn books. Their custom has turned up on Roshar inside this secret society. So the society's reach crosses worlds.",
   "revisions": [],
   "sources": [
    {
-    "url": "https://reactormag.com/words-of-radiance-reread-chapter-43/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Iyatil",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.theoryland.com/intvsresults.php?kwt=iyatil",
+    "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-52-summary",
     "via": "fetched",
-    "names_chapter": false
+    "names_chapter": true
    },
    {
     "url": "https://en.wikipedia.org/wiki/Mistborn",
     "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Iyatil",
+    "via": "search",
     "names_chapter": false
    }
   ],
@@ -4089,7 +3993,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-52-summary"
+   "url": "https://www.theoryland.com/intvsresults.php?kwt=iyatil"
   },
   "x": 563
  },
@@ -4109,9 +4013,9 @@
   "subject": "e12",
   "kind": "person",
   "title": "A game from another court?",
-  "hint": "While Zahel trains Kaladin and his men, notice how this odd instructor passes the time. Might you have seen it before?",
-  "nudge": "Look at what Zahel throws, and where it lands. Then think back to games you have seen played in another book.",
-  "answer": "Readers suggest that Zahel's colored stones are a small version of tarachin, a ball game from the divine court in Warbreaker. The book does not say. If the guess is right, travellers carry their pastimes with them: a game of one world's living gods can turn up in a Roshar practice yard.",
+  "hint": "While Zahel is training Kaladin, notice how this odd instructor passes the time. Might you have seen it before?",
+  "nudge": "Watch for the game Zahel plays. Then think back to games you have seen played in another book.",
+  "answer": "Readers suggest that a game Zahel plays is a small version of tarachin, a ball game from the divine court in Warbreaker. The book does not say. If the guess is right, travellers carry their pastimes with them: a game of one world's living gods can turn up in a Roshar practice yard.",
   "revisions": [],
   "sources": [
    {
@@ -4320,16 +4224,6 @@
   "revisions": [],
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Words_of_Radiance/Interior_art",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://tor.com/2020/05/07/the-art-of-the-cosmere-an-interview-with-isaac-stewart",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
     "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
     "via": "fetched",
     "names_chapter": false
@@ -4531,6 +4425,11 @@
     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-eleven",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -1721,
@@ -4570,6 +4469,11 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
     "via": "fetched",
     "names_chapter": false
    }
@@ -4775,14 +4679,19 @@
   "answer": "Wax's earring is a small Hemalurgic spike, a piece of metal that pierces the body to carry power. While Wax wears it, the god Harmony can speak in Wax's mind. The same craft that once let the destructive god Ruin whisper to people now connects Harmony to the wearer.",
   "sources": [
    {
-    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
     "via": "fetched",
-    "names_chapter": false
+    "names_chapter": true
    },
    {
     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -1142,
@@ -4813,17 +4722,22 @@
   "title": "A god with blind spots",
   "hint": "In the carriage, Wax hears why a god needs a mortal to hunt a killer. What holds Harmony back?",
   "nudge": "Listen to Harmony explain why help is needed to deal with the killer.",
-  "answer": "Even a god has limits. The killer is a kandra, one of the shapeshifting people who serve the god Harmony. Kandra normally carry two metal spikes, but this one goes about with only one, and Harmony has trouble finding such a servant. Holding two opposed godly powers also keeps Harmony from simply stepping in. So even someone who holds a Shard, a piece of godhood, needs people to act.",
+  "answer": "Even a god has limits. The killer is a kandra, one of the shapeshifting people who serve the god Harmony. Kandra normally carry two metal spikes, but this one goes about with only one, and Harmony has trouble finding such a servant. Holding two opposed godly powers also makes it harder for Harmony to act. So even someone who holds a Shard, a piece of godhood, needs people to help.",
   "sources": [
+   {
+    "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
     "via": "search",
     "names_chapter": true
-   },
-   {
-    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "y": -1908,
@@ -5132,6 +5046,16 @@
     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -1831,
@@ -5356,18 +5280,18 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Mistfallen",
-    "via": "search",
+    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3",
+    "via": "fetched",
     "names_chapter": false
    },
    {
     "url": "https://readingseconds.com/the-hero-of-ages-chapter-summary/",
     "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+    "via": "search",
     "names_chapter": true
    }
   ],
@@ -5397,7 +5321,7 @@
   "title": "Knowledge guides a god",
   "hint": "After the last clash, watch what Sazed does with all his years of collected study.",
   "nudge": "Sazed picks up what is left. Notice what he draws on while deciding how things should be.",
-  "answer": "Sazed takes up two godly powers and remakes the world using the faiths, maps and facts stored over a lifetime as a Keeper, a Terris guardian of lost knowledge. Raw divine power is not enough on its own. What its holder knows and believes shapes what the power builds.",
+  "answer": "Sazed takes up two godly powers and remakes the world using the faiths and facts stored over a lifetime as a Keeper, a Terris guardian of lost knowledge. Raw divine power is not enough on its own. What its holder knows and believes shapes what the power builds.",
   "class": "book",
   "sources": [
    {
@@ -5435,18 +5359,13 @@
   "subject": "e0307",
   "kind": "place",
   "title": "A world moved by hand",
-  "hint": "Gather the headings about the first man at the Well and his fight against the mists. Follow each step.",
+  "hint": "Gather the headings about what Rashek did with the power at the Well. Follow each step. The place is approximate.",
   "nudge": "Find out what Rashek moved first, and how the harm was then repaired.",
   "answer": "Rashek, who became the Lord Ruler, used the power at the Well of Ascension and shoved the planet too close to its sun. Then Rashek raised the Ashmounts, great volcanoes, to cool the air. So a god's power in human hands can reshape a planet, mistakes and all.",
   "class": "book",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Ascension_of_the_Lord_Ruler",
     "via": "search",
     "names_chapter": false
    }
@@ -5524,14 +5443,19 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+    "via": "search",
+    "names_chapter": true
    }
   ],
   "y": -1631,
@@ -5589,7 +5513,7 @@
   "id": "f0347",
   "gate": {
    "w14": "end",
-   "w22": "5-2",
+   "w22": "end",
    "w15": "end",
    "w16": "end"
   },
@@ -5597,12 +5521,12 @@
    "work": "w22",
    "ch": "5-2"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e0338",
   "kind": "person",
   "title": "Outsiders after a god's power",
-  "hint": "Inside a fortress in Secret History, eavesdrop on the robed elders. They are biding their time for a reason.",
+  "hint": "Inside a fortress in Secret History, eavesdrop on the robed elders. They are biding their time for a reason. The place is approximate.",
   "nudge": "Listen for what the elders expect to happen, and what they mean to do when it does.",
   "answer": "The Ire are waiting for Preservation to die so that one of them can take its power. Preservation is a god of this world. The Ire are a long-lived group from elsewhere, with a fortress in the in-between realm of minds. So outsiders can covet a world's god and prepare to replace it.",
   "class": "book",
@@ -5629,12 +5553,12 @@
      "w22": "end",
      "w24": "end"
     },
-    "status": "Signs of a tie to Elantris",
-    "text": "Their names resemble words built from the written symbols of Elantris, and they swear by a god of that world. These are strong signs that the Ire come from there, far beyond their home.",
+    "status": "They come from the world of Elantris",
+    "text": "The Ire are Elantrians, magic users from the city of Elantris on the world of Sel. So people made powerful by one world's magic are at work far from home, with their eyes on another world's god.",
     "sources": [
      {
-      "url": "https://www.coppermind.net/wiki/Alonoe",
-      "via": "search",
+      "url": "https://storytellingdb.com/sel-cosmere/",
+      "via": "fetched",
       "names_chapter": false
      }
     ],
@@ -5642,7 +5566,7 @@
      "ok": true,
      "claim": true,
      "gate": true,
-     "url": "https://wob.coppermind.net/adv_search/?tags=ire"
+     "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/"
     }
    }
   ],
@@ -5659,7 +5583,7 @@
   "id": "f0348",
   "gate": {
    "w14": "end",
-   "w22": "5-2",
+   "w22": "end",
    "w15": "end",
    "w16": "end"
   },
@@ -5667,12 +5591,12 @@
    "work": "w22",
    "ch": "5-2"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e0339",
   "kind": "place",
   "title": "Peoples travel the realm of thought",
-  "hint": "As Kelsier sneaks around the Ire fortress, listen to the guards guess what they might have seen.",
+  "hint": "As Kelsier sneaks around the Ire fortress, listen to the guards guess what they might have seen. The place is approximate.",
   "nudge": "The guards name a kind of visitor, and their commander checks. What does that say about who travels here?",
   "answer": "Guards at the Ire fortress wonder about a glimpsed figure, but doubt that someone from a place called Threnody could have come so far. Their general says nobody from there is within a day's march. So the Cognitive Realm, the side of reality shaped by thought, is no empty wilderness. Distant peoples travel it, and some keep track of who is near.",
   "class": "book",
@@ -5721,13 +5645,18 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Ire",
-    "via": "search",
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "via": "fetched",
     "names_chapter": false
    },
    {
     "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
     "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Ire",
+    "via": "search",
     "names_chapter": false
    }
   ],
@@ -5788,7 +5717,8 @@
   "gate": {
    "w14": "end",
    "w22": "end",
-   "w15": "end"
+   "w15": "end",
+   "w16": "end"
   },
   "at": {
    "work": "w22",
@@ -5800,7 +5730,7 @@
   "kind": "place",
   "title": "Even a fire has wishes",
   "hint": "On the long run west, watch what Kelsier does with a hearth in a poor home.",
-  "nudge": "Notice what Kelsier says to the hearth, and what he carries away from it.",
+  "nudge": "Notice what Kelsier finds in the hearth, and what he carries away from it.",
   "answer": "In the Cognitive Realm, Kelsier can rekindle the spirit of a fire and carry it along. The Cognitive Realm is the side of reality shaped by how things are thought of, and there a fire wants to burn again. So even ordinary things have inner selves that can be persuaded.",
   "class": "book",
   "sources": [
@@ -5843,7 +5773,7 @@
   "title": "A teacher who knows too much",
   "hint": "In The Eleventh Metal, pay close attention to Gemmel's odd habits while he trains Kelsier.",
   "nudge": "Gemmel knows things nobody seems to have told him. Compare that with troubled minds in the first Mistborn trilogy.",
-  "answer": "A god may guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel talks to someone nobody else can see and knows things about Kelsier's past. So a hero's teacher may have been serving a higher power all along.",
+  "answer": "A god may guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel talks to himself and knows things about Kelsier's past that are hard to explain otherwise. So a hero's teacher may have been serving a higher power all along.",
   "class": "book",
   "sources": [
    {
@@ -5852,13 +5782,13 @@
     "names_chapter": false
    },
    {
-    "url": "https://coppermind.net/wiki/Malatium",
+    "url": "https://coppermind.net/wiki/Summary:The_Eleventh_Metal",
     "via": "search",
     "names_chapter": false
    },
    {
-    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
-    "via": "fetched",
+    "url": "https://coppermind.net/wiki/Ruin",
+    "via": "search",
     "names_chapter": false
    },
    {
@@ -5898,17 +5828,12 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Malatium",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://mistborn.fandom.com/wiki/Malatium",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
     "url": "https://alchetron.com/Magic-in-the-Mistborn-series",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Hero_of_Ages",
     "via": "fetched",
     "names_chapter": false
    }
@@ -5945,7 +5870,12 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "url": "https://meta.audiosilo.app/works/the-bands-of-mourning/recap",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
     "via": "fetched",
     "names_chapter": false
    },
@@ -5955,8 +5885,8 @@
     "names_chapter": false
    },
    {
-    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-    "via": "search",
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+    "via": "fetched",
     "names_chapter": false
    }
   ],
@@ -6024,8 +5954,8 @@
   "class": "theory",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-    "via": "search",
+    "url": "https://meta.audiosilo.app/works/the-bands-of-mourning/recap",
+    "via": "fetched",
     "names_chapter": true
    },
    {
@@ -6034,14 +5964,9 @@
     "names_chapter": false
    },
    {
-    "url": "https://stormlightarchive.fandom.com/wiki/Khriss",
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
     "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheBandsOfMourning",
-    "via": "search",
-    "names_chapter": false
+    "names_chapter": true
    }
   ],
   "status": "An uninvited researcher",
@@ -6073,7 +5998,7 @@
   "title": "Powers handed to anyone",
   "hint": "On the small ship, Allik hands around some discs. What can people do while wearing them?",
   "nudge": "Think about what a person had to be born with to use a metal power, then watch what Allik's discs change.",
-  "answer": "Allik's medallions are metalminds, pieces of metal that store traits, and they give a wearer a power or two without being born to it, such as storing weight or heat. So a magic that seemed fixed by birth can be built into objects, shared and traded.",
+  "answer": "Allik's medallions are metalminds, pieces of metal that store traits, and they give a wearer a power or two without being born to it, such as storing weight or heat. So a magic that seemed fixed by birth can be built into objects, shared.",
   "class": "book",
   "sources": [
    {
@@ -6085,6 +6010,11 @@
     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://meta.audiosilo.app/works/the-bands-of-mourning/recap",
+    "via": "fetched",
+    "names_chapter": true
    }
   ],
   "y": -1426,
@@ -6118,9 +6048,9 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
    },
    {
     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
@@ -6128,9 +6058,9 @@
     "names_chapter": false
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
-    "via": "fetched",
-    "names_chapter": false
+    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "via": "search",
+    "names_chapter": true
    }
   ],
   "y": -1220,
@@ -6202,7 +6132,7 @@
   "title": "A metal that powers airships",
   "hint": "In The Bands of Mourning, Allik shows Marasi the workings of the airship. What makes the thing run?",
   "nudge": "Watch what Allik shows Marasi inside the vessel, and what else Allik's people have built from the same material.",
-  "answer": "Metal on this world can power machines, not only people. Allik's airship runs on a strange metal that explodes when it touches water, and the same metal can be built into bombs. It is not one of the familiar metals that grant powers.",
+  "answer": "Metal on this world can power machines, not only people. Allik's airship runs on a strange metal that explodes when it touches water, and the same metal can be built into bombs. So metal here can also be fuel for technology.",
   "class": "book",
   "sources": [
    {
@@ -6230,13 +6160,18 @@
     "text": "The metal that runs Allik's ship is really harmonium, a God Metal, meaning a god's power in solid form. It comes from Harmony, so the southern ships fly on a piece of a god.",
     "sources": [
      {
-      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-      "via": "search",
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
       "names_chapter": true
      },
      {
-      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
       "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
       "names_chapter": true
      }
     ],
@@ -6263,20 +6198,20 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w21": "3"
+   "w21": "end"
   },
   "at": {
    "work": "w21",
    "ch": "3"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
   "subject": "e0301",
   "kind": "magic",
   "title": "Metals that store invisible things",
-  "hint": "VenDell gives a briefing with slides. Pay attention when it turns to the rarest metals.",
+  "hint": "VenDell gives a briefing with slides. Pay attention when it turns to the rarest metals. The place is approximate.",
   "nudge": "Besides strength and speed, listen for the stranger qualities of a person that can apparently be set aside and saved.",
-  "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and even the raw power behind magic. These are traits of the spirit, not of the body. So metal magic reaches a hidden layer of a person.",
+  "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and even the raw power behind magic. Borrowed Connection, through medallions (discs that grant powers), can even let a stranger speak another people's language. So metal magic reaches well beyond the body's usual abilities.",
   "class": "book",
   "sources": [
    {
@@ -6286,6 +6221,16 @@
    },
    {
     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
     "via": "fetched",
     "names_chapter": false
    }
@@ -6299,53 +6244,8 @@
    "only": true
   },
   "x": -414,
-  "revisions": [
-   {
-    "id": "r0971",
-    "gate": {
-     "w14": "end",
-     "w16": "end",
-     "w21": "end"
-    },
-    "status": "A borrowed tongue",
-    "text": "A masked visitor swaps medallions, discs that grant powers, and can suddenly speak the other people's language by borrowing Connection. Stored ties can let strangers understand each other.",
-    "sources": [
-     {
-      "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-      "via": "search",
-      "names_chapter": true
-     },
-     {
-      "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
-      "via": "fetched",
-      "names_chapter": false
-     },
-     {
-      "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
-      "via": "fetched",
-      "names_chapter": false
-     },
-     {
-      "url": "https://www.theoryland.com/intvsresults.php?kwt=connection",
-      "via": "fetched",
-      "names_chapter": false
-     },
-     {
-      "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
-      "via": "fetched",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-     "only": true
-    }
-   }
-  ],
-  "status": "Spiritual traits can be stored"
+  "revisions": [],
+  "status": "Stranger things can be stored"
  },
  {
   "id": "f0419",
@@ -6421,12 +6321,12 @@
     "names_chapter": true
    },
    {
-    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
     "via": "fetched",
     "names_chapter": false
    },
    {
-    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
     "via": "fetched",
     "names_chapter": false
    }
@@ -6457,7 +6357,7 @@
   "kind": "magic",
   "title": "When two god metals are forced together",
   "hint": "A lab experiment left on a timer does far more damage than planned. What caused the blast?",
-  "nudge": "Check the laboratory afterward. Find out what is left of the bead, and what the team thinks happened to it.",
+  "nudge": "Check the laboratory afterward. Find out what is left of the metal, and what the team thinks happened to it.",
   "answer": "Harmonium, the solid metal of the god Harmony, and trellium, the metal of a rival god, repel each other violently. Pushing one into the other wrecked the laboratory. The same effect could be made into a terrible weapon, so the solid power of gods can be turned to destruction.",
   "class": "book",
   "sources": [
@@ -6531,8 +6431,8 @@
   "kind": "shard",
   "title": "The mystery god gets a real name",
   "hint": "Wax asks Harmony point blank about the god the Set worships. Listen for a second name.",
-  "nudge": "Note what else Harmony calls Trell, and what kind of being Harmony says this is.",
-  "answer": "Trell is really Autonomy, a Shard of Adonalsium, which means one of the pieces of the original god. Autonomy acts through avatars, partly independent faces of itself or chosen vessels, and wants this world. So a god from elsewhere can invade another's world, and old local gods may be its masks.",
+  "nudge": "Note what else Harmony calls Trell, and what Harmony says this one is trying to do.",
+  "answer": "Trell is really Autonomy, a god from elsewhere who wants this world. Autonomy acts through avatars, meaning chosen vessels or guises of its own. So a god can reach into a world that has its own god, and old local gods may be its masks.",
   "class": "book",
   "sources": [
    {
@@ -6541,9 +6441,14 @@
     "names_chapter": true
    },
    {
-    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://storytellingdb.com/taldain/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_Shadows_of_Self",
+    "via": "fetched",
+    "names_chapter": false
    },
    {
     "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapter-nineteen/",
@@ -6715,6 +6620,11 @@
     "names_chapter": true
    },
    {
+    "url": "https://www.brandonsanderson.com/pages/elantris-glossary",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
     "via": "search",
     "names_chapter": true
@@ -6786,12 +6696,17 @@
   "place": "p20",
   "subject": "e0415",
   "kind": "place",
-  "title": "Mail between the worlds",
+  "title": "Mail in the realm of thought",
   "hint": "In the closing pages, MeLaan receives bad news in a boat. Who delivers her letter?",
   "nudge": "Find out which being hands MeLaan the message, and what the delivery service is called.",
-  "answer": "A working postal service links planets, running through Shadesmar, the realm of thought that lies beside the physical one. MeLaan's letter arrives there through a company called the Silverlight Mercantile. The courier is an Invested being, meaning one filled with magical power.",
+  "answer": "A working postal service runs in Shadesmar, the realm of thought that lies beside the physical one. MeLaan, sitting in a boat there, gets a letter from Harmony through a company called the Silverlight Mercantile. The courier is an Invested being, meaning one filled with magical power. So that other realm has everyday services of its own.",
   "class": "book",
   "sources": [
+   {
+    "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
     "via": "fetched",
@@ -7043,9 +6958,9 @@
   "subject": "e0304",
   "kind": "magic",
   "title": "Drinking in the mist",
-  "hint": "At the climax of The Final Empire, Vin's metals run out. Watch where she turns next.",
-  "nudge": "Nothing is left in Vin's stomach to burn. Ask where her sudden extra strength comes from.",
-  "answer": "Vin draws the mists into herself and burns them as fuel for Allomancy, a magic that normally runs on swallowed metals. The mists give her far more strength than metals do. So metals are not the only thing that can fuel this magic.",
+  "hint": "At the climax of The Final Empire, Vin is outmatched. Watch where the extra strength comes from.",
+  "nudge": "Compare what Vin has swallowed with what Vin manages to do. Ask where the added strength comes from.",
+  "answer": "Vin draws the mists into herself and uses them to fuel Allomancy, a magic that normally runs on swallowed metals. The mists let Vin do what swallowed metals alone could not. So metals are not the only thing that can fuel this magic.",
   "class": "book",
   "sources": [
    {
@@ -7083,17 +6998,17 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-ten-part-two/",
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-eight-part-two",
     "via": "fetched",
     "names_chapter": true
    },
    {
-    "url": "https://coppermind.net/wiki/Sazed?oldid=5977",
-    "via": "search",
-    "names_chapter": false
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-sixteen-part-two",
+    "via": "fetched",
+    "names_chapter": true
    },
    {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-sixteen-part-two",
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire",
     "via": "fetched",
     "names_chapter": false
    }
@@ -7169,7 +7084,7 @@
   "title": "What is left of a mind",
   "hint": "On one of Vin's nights out, count who is watching her. One watcher is easy to overlook.",
   "nudge": "Besides the man spying on Vin, something else is there. Study its outline.",
-  "answer": "A god can be broken and still linger. The figure of mist that watches Vin is what remains of Preservation, one of this world's two gods. Preservation gave up most of its mind to build a prison for Ruin, the other god. What is left can no longer use Preservation's power. So a god's mind and power can come apart.",
+  "answer": "A god can be broken and still linger. The figure of mist that watches Vin is what remains of Preservation, one of this world's two gods. Preservation gave up its mind to build a prison for Ruin, the other god. Only a faint shadow of that mind is left, far from what Preservation once was. So a god's mind and power can come apart.",
   "class": "book",
   "sources": [
    {
@@ -7344,6 +7259,11 @@
     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
     "via": "fetched",
     "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "status": "Free after a long captivity",
@@ -7474,17 +7394,7 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-prologue",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
     "url": "https://en.wikipedia.org/wiki/Elantris",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.brandonsanderson.com/Elantris-glossary",
     "via": "fetched",
     "names_chapter": false
    }
@@ -7512,19 +7422,24 @@
   "place": "p30",
   "subject": "e0456",
   "kind": "person",
-  "title": "A speech habit seen elsewhere",
-  "hint": "Galladon has a memorable way of checking that you follow him. Have you heard it elsewhere?",
-  "nudge": "Listen to how Galladon ends sentences, then recall the travellers in the interludes of another epic series.",
-  "answer": "People from one world can turn up on another. Galladon of Elantris ends questions with \"kolo?\", a habit from the nation of Duladel. In The Way of Kings, three foreigners pay a fisherman to help find a man called Hoid. One of them talks the same way, and is taken to be Galladon.",
+  "title": "A familiar face far from home",
+  "hint": "Galladon has a memorable way of checking that you follow him. Where else might this character turn up?",
+  "nudge": "Think of the travellers in the interludes of another epic series.",
+  "answer": "People from one world can turn up on another. Galladon of Elantris comes from Duladel, where people end questions with \"kolo?\". In The Way of Kings, three foreigners pay a fisherman to help find a man called Hoid. One of those three is taken to be Galladon.",
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:The_Way_of_Kings",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
+    "via": "fetched",
+    "names_chapter": false
    },
    {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-1",
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-4",
     "via": "fetched",
     "names_chapter": true
    },
@@ -7590,18 +7505,18 @@
     "text": "Seons are Splinters, small self-aware pieces of magical power, and so are beings called skaze. On this world, two Shards (godly powers), Devotion and Dominion, were broken.",
     "sources": [
      {
-      "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
-      "via": "search",
+      "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://theoryland.com/intvsresults.php?kwt=%27seons%27",
+      "via": "fetched",
       "names_chapter": false
      },
      {
       "url": "https://coppermind.net/wiki/Splinter",
       "via": "search",
-      "names_chapter": false
-     },
-     {
-      "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
-      "via": "fetched",
       "names_chapter": false
      }
     ],
@@ -7707,21 +7622,21 @@
      "w35": "end"
     },
     "status": "A doorway between realms",
-    "text": "This pool is a perpendicularity: a place where a god's power collects so thickly that it joins the physical world to the realm of minds. Like pools on the Mistborn world, travellers can use it to move between worlds.",
+    "text": "This pool is a perpendicularity: a crossing, made by a god's power, between the physical world and the realm of minds. Like pools on the Mistborn world, travellers can use it to move between worlds.",
     "sources": [
      {
-      "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
-      "via": "search",
-      "names_chapter": false
-     },
-     {
       "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
-      "via": "search",
+      "via": "fetched",
       "names_chapter": false
      },
      {
       "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
       "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+      "via": "search",
       "names_chapter": false
      }
     ],
@@ -7764,6 +7679,11 @@
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-49-1",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/elantris",
     "via": "fetched",
     "names_chapter": true
    },
@@ -7892,9 +7812,9 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://reactormag.com/elantris-reread-chapter-sixty/",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://storytellingdb.com/sel-cosmere/",
+    "via": "fetched",
+    "names_chapter": false
    },
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-61-2",
@@ -7902,7 +7822,7 @@
     "names_chapter": true
    },
    {
-    "url": "https://www.brandonsanderson.com/Elantris-glossary",
+    "url": "https://www.brandonsanderson.com/pages/elantris-glossary",
     "via": "fetched",
     "names_chapter": false
    }
@@ -8009,17 +7929,22 @@
   "class": "book",
   "sources": [
    {
+    "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://storytellingdb.com/sel-cosmere/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
     "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
     "via": "search",
     "names_chapter": false
    },
    {
     "url": "https://coppermind.net/wiki/Dominion",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://wob.coppermind.net/events/36-arcanum-unbounded-chicago-signing/",
     "via": "search",
     "names_chapter": false
    }
@@ -8121,20 +8046,20 @@
   "subject": "e0459",
   "kind": "magic",
   "title": "Three layers to everything",
-  "hint": "Gaotona asks what a design is copied from. What lesson about reality does Shai give him?",
+  "hint": "Listen as Shai teaches Gaotona about her art. What lesson about reality does Shai give?",
   "nudge": "Follow Shai's explanation of where an object exists besides the place you can touch it.",
   "answer": "Reality, as Shai explains to Gaotona, has three layers, called Realms: the Physical (what you touch), the Cognitive (how a thing sees itself) and the Spiritual (its essence and connections). Forging, her art of rewriting an object's past, reaches below the surface into the deeper ones.",
   "class": "book",
   "sources": [
    {
+    "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
     "via": "search",
     "names_chapter": true
-   },
-   {
-    "url": "https://www.goodreads.com/work/quotes/19161502-the-emperor-s-soul",
-    "via": "search",
-    "names_chapter": false
    }
   ],
   "status": "A theory of three realms",
@@ -8150,12 +8075,22 @@
     "text": "These are the same three realms seen on Roshar. Shadesmar, the sea of beads, is the Cognitive Realm. A forger on another world describes the structure that the Knights Radiant, Roshar's magic users, stumble into.",
     "sources": [
      {
-      "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
-      "via": "search",
+      "url": "https://www.goodreads.com/questions/6414-why-is-the-emperor-s-soul-considered-to-be",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-1-summary",
+      "via": "fetched",
       "names_chapter": true
      },
      {
-      "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+      "url": "https://www.chakeira.com/the-emperors-soul/",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
       "via": "search",
       "names_chapter": true
      }
@@ -8192,9 +8127,9 @@
   "subject": "e0460",
   "kind": "person",
   "title": "One church spans both books",
-  "hint": "As Shai makes her escape on Day Ninety-eight, she passes a man in red armor. Who dresses like that?",
+  "hint": "On Day Ninety-eight, watch for a man in red armor. Who dresses like that?",
   "nudge": "Recall what the holy man in that armor in another book was sent to do there.",
-  "answer": "The Emperor's Soul shares a world with Elantris, and a faith from that book has reached this empire too. Shai passes a man in red priest's armor near the end. That is the dress of a gyorn, a high priest of Shu-Dereth, the religion of Fjorden in Elantris. This faith seeks converts for its homeland.",
+  "answer": "The Emperor's Soul shares a world with Elantris, and a faith from that book has reached this empire too. A man in red priest's armor appears near the end. That is the dress of a gyorn, a high priest of Shu-Dereth, the religion of Fjorden in Elantris. This faith seeks converts for its homeland.",
   "class": "book",
   "sources": [
    {
@@ -8235,18 +8170,18 @@
  {
   "id": "f0472",
   "gate": {
-   "w26": "3"
+   "w26": "end"
   },
   "at": {
    "work": "w26",
    "ch": "3"
   },
-  "approx": false,
+  "approx": true,
   "place": "p31",
   "subject": "e0462",
   "kind": "magic",
   "title": "Your own blood can find you",
-  "hint": "Each day a man visits Shai for a small, unpleasant payment. What is it used for?",
+  "hint": "Each day a man visits Shai for a small, unpleasant payment. What is it used for? The place is approximate.",
   "nudge": "Find out what the Bloodsealer collects from Shai, and what he does with it at her door.",
   "answer": "Blood taken from a body can still lead back to its owner. A Bloodsealer, who works magic with blood, seals Shai's door using blood taken from her, so that she can be hunted down if she flees, and the seal must be renewed often. Here magic treats blood as a thread tied to one particular person.",
   "class": "book",
@@ -8744,6 +8679,11 @@
     "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Yumi",
+    "via": "search",
+    "names_chapter": false
    }
   ],
   "y": 805,
@@ -8774,7 +8714,7 @@
   "title": "A known spren serves noodles",
   "hint": "The keeper of the noodle shop near Nikaro has odd manners and a telling name. Where might you have met her?",
   "nudge": "Say the noodle shop keeper's name slowly, and search your memory of the Stormlight books.",
-  "answer": "Design, who runs the noodle shop, is the Cryptic bonded to Hoid in the Stormlight books. Cryptics are spren (living ideas) of patterns from Roshar. So a spren can leave its home world, live openly on another one and even run a business there.",
+  "answer": "Design, who runs the noodle shop, is the Cryptic bonded to Hoid in the Stormlight books. Cryptics are a kind of spren, the spirit-like beings of Roshar. So a spren can leave its home world, live openly on another one and even run a business there.",
   "class": "book",
   "sources": [
    {
@@ -10088,18 +10028,13 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Sand_(Taldain)",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
     "url": "https://storytellingdb.com/taldain/",
     "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+    "via": "search",
     "names_chapter": false
    }
   ],
@@ -10132,13 +10067,13 @@
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Sand_(Taldain)",
-    "via": "search",
+    "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+    "via": "fetched",
     "names_chapter": false
    },
    {
-    "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
-    "via": "fetched",
+    "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+    "via": "search",
     "names_chapter": false
    }
   ],
@@ -10172,12 +10107,12 @@
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-one",
-    "via": "search",
+    "via": "fetched",
     "names_chapter": true
    },
    {
-    "url": "https://coppermind.net/wiki/Vivenna",
-    "via": "search",
+    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-chapter-twenty-two",
+    "via": "fetched",
     "names_chapter": false
    }
   ],
@@ -10192,12 +10127,17 @@
     "text": "The royal line of Idris descends from a Returned, a person who came back from death holding divine Breath (life force used in magic). Some of that nature passes down. The kingdom that distrusts this magic is led by people who carry it in their blood.",
     "sources": [
      {
-      "url": "https://coppermind.net/wiki/Vivenna",
-      "via": "search",
+      "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-thirty-two",
+      "via": "fetched",
       "names_chapter": false
      },
      {
       "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-chapter-twenty-two",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-fifty-five",
       "via": "fetched",
       "names_chapter": false
      }
@@ -10284,14 +10224,9 @@
   "answer": "The author has said that Thinker is Demoux, a soldier from the Mistborn trilogy, though the books do not name him here. Demoux is on Roshar with others, hunting a man named Hoid. They belong to a group that travels between worlds.",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Demoux",
-    "via": "search",
+    "url": "https://theoryland.com/intvsresults.php?kwt=demoux",
+    "via": "fetched",
     "names_chapter": false
-   },
-   {
-    "url": "https://supersummary.com/the-way-of-kings/interludes-1-3-summary",
-    "via": "search",
-    "names_chapter": true
    },
    {
     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
@@ -10332,8 +10267,13 @@
   "title": "The black sword copies another blade",
   "hint": "Vasher's talking black sword is a strange thing to invent. What might have given its maker the idea?",
   "nudge": "Think about what else its maker might have seen, and which weapons in other books this one brings to mind.",
-  "answer": "The author has said that Vasher visited Roshar, saw Shardblades (soul-cutting swords made from spren, which are living ideas), then went home and tried to make one with Awakening, the Breath magic of his world. Nightblood was the result. Imitating one world's magic with another produced something very different and dangerous.",
+  "answer": "The author has said that Vasher had been to Roshar before making Nightblood, and that the sword is a deliberate attempt to create a Shardblade (a soul-cutting sword) with Awakening, the Breath magic of Vasher's own world. Its maker did not know how Shardblades were made. Imitating one world's magic with another produced something very different and dangerous.",
   "sources": [
+   {
+    "url": "https://theoryland.com/intvsresults.php?kwt=%27nightblood%27",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://wob.coppermind.net/adv_search/?query=nightblood+shardblade",
     "via": "search",
@@ -10371,8 +10311,8 @@
   "answer": "The author has said that Vasher, known on Roshar as Zahel, went there because Stormlight (storm power held in gems) is easy to get. He can live on it instead of Breaths, the life force people can hand over on the world of Warbreaker. One form of magical power can stand in for another.",
   "sources": [
    {
-    "url": "https://wob.coppermind.net/adv_search/?query=zahel",
-    "via": "search",
+    "url": "https://theoryland.com/intvsresults.php?kwt=vasher",
+    "via": "fetched",
     "names_chapter": false
    }
   ],
@@ -10403,7 +10343,7 @@
   "title": "Seons and spren are cousins",
   "hint": "In Elantris, floating lights keep certain people company. What sort of beings might they be?",
   "nudge": "Look at how the thinking lights of Arelon relate to their people, then think of partnerships elsewhere.",
-  "answer": "The author has said that seons (floating, thinking lights of Elantris's world) and spren (living ideas on Roshar) are much the same sort of thing, arising from different magics, with bonds that work in similar ways. Partnerships with such beings are a pattern across worlds, not something unique to Roshar.",
+  "answer": "The author has hinted that seons (floating, thinking lights of Elantris's world) and spren (living ideas on Roshar) are much alike, and has said their bonds work in similar ways. Partnerships with such beings are a pattern across worlds, not something unique to Roshar.",
   "sources": [
    {
     "url": "https://wob.coppermind.net/adv_search/?tags=seons",
@@ -10481,17 +10421,17 @@
   "answer": "Theory: the letter in the headings of The Way of Kings was written to Frost, an old dragon of the world Yolen. The writer appeals to someone who will not step in, and Frost is known for urging that very restraint. If the theory holds, someone is urging a dragon on another world to act.",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/The_Recipient",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.17thshard.com/forum/topic/98159-how-do-we-know-about-frost/",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
     "url": "https://storytellingdb.com/hoid-cosmere/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://theoryland.com/intvsresults.php?kwt=frost",
     "via": "fetched",
     "names_chapter": false
    }
@@ -10578,6 +10518,11 @@
     "url": "https://coppermind.net/wiki/Autonomy",
     "via": "search",
     "names_chapter": false
+   },
+   {
+    "url": "https://meta.audiosilo.app/works/the-lost-metal/recap",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": 707,
@@ -10611,12 +10556,12 @@
   "answer": "Theory: Sazed, who holds the Shards Ruin and Preservation (two pieces of a shattered god) as the god Harmony, is slipping toward a harsher form called Discord. In its favour, an old Terris prophecy speaks of that name, and Sazed struggles to act with two opposed powers. Nothing in these books settles it.",
   "sources": [
    {
-    "url": "https://www.17thshard.com/forums/topic/193570-harmony-vs-discord/",
+    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
     "via": "search",
     "names_chapter": false
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+    "url": "https://www.17thshard.com/forums/topic/193570-harmony-vs-discord/",
     "via": "search",
     "names_chapter": false
    }
@@ -10651,8 +10596,18 @@
   "title": "Is the blast a meeting of opposites?",
   "hint": "The blast in the laboratory of The Lost Metal may follow a wider rule. Which other books could help explain it?",
   "nudge": "Set this blast beside the experiments of a scholar on another world, and ask what they share.",
-  "answer": "Theory: forcing trellium into harmonium, two metals made of gods' power, explodes for the same reason as Roshar's Light (magical power) meeting anti-Light, its opposite: opposed powers destroy each other. The violent push and sudden energy support this. However, the metals also split apart, so it may be more like splitting atoms.",
+  "answer": "Theory: forcing trellium into harmonium, two metals made of gods' power, explodes for the same reason as Roshar's Light (magical power) meeting anti-Light, its opposite: opposed powers destroy each other. The violent push and sudden energy support this. However, the harmonium also split into two metals, so it may be more like splitting atoms.",
   "sources": [
+   {
+    "url": "https://www.17thshard.com/forums/topic/114049-god-metal-effects/",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "via": "fetched",
+    "names_chapter": true
+   },
    {
     "url": "https://www.17thshard.com/forums/topic/112913-ettemetal-trelliumm-explosion-questions/",
     "via": "search",
@@ -10904,20 +10859,25 @@
   "subject": "e0505",
   "kind": "person",
   "title": "A White Sand scholar studies the stars",
-  "hint": "One essay on the star systems includes a personal remark about childhood. What does it tell you about the writer?",
-  "nudge": "Find where the essayist mentions early years, then ask which scholar you have met comes from that land.",
+  "hint": "The collection gives each star system its own essay. Whose observations are these, and which world is that writer from?",
+  "nudge": "The same scholar writes the appendices on magic found in other books. Ask which world that writer calls home.",
   "answer": "The essays on each star system are written by Khriss, the scholar from White Sand. So someone from that desert world has studied places far beyond it. What the pages say is one observer's view.",
   "class": "book",
   "sources": [
    {
-    "url": "https://en.wikipedia.org/wiki/Arcanum_Unbounded:_The_Cosmere_Collection",
+    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://storytellingdb.com/taldain/",
     "via": "fetched",
     "names_chapter": false
    },
    {
-    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+    "url": "https://en.wikipedia.org/wiki/Arcanum_Unbounded:_The_Cosmere_Collection",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
    }
   ],
   "y": 1156,
@@ -10944,8 +10904,8 @@
   "subject": "e0453",
   "kind": "place",
   "title": "The hardest realm to cross",
-  "hint": "The essay on Elantris's star system warns travellers. What makes crossing its realm of minds so risky?",
-  "nudge": "Recall what happened to the gods who settled there, then read what the essay says travellers meet.",
+  "hint": "Read the essay on Elantris's star system. What makes crossing its realm of minds so risky?",
+  "nudge": "Recall what happened to the gods who settled there, then ask where their power went.",
   "answer": "Travel through the Cognitive Realm, the realm of minds, is extremely dangerous on Sel, the world of Elantris. The Dor, the trapped power of two dead gods, rages there without control. Worlds are not equally easy to reach, and here the death of gods has blocked the road.",
   "class": "book",
   "sources": [
@@ -11227,14 +11187,9 @@
   "answer": "Some dangerous magic is buried on purpose. Zahel appears to be Vasher of Warbreaker. Vasher killed Shashara, a fellow scholar, to stop more swords like Nightblood, a talking black blade, from being made. Zahel advises Kaladin to choose whatever will let him sleep at night. That advice may come from this history. Travellers can carry such knowledge between worlds.",
   "sources": [
    {
-    "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_81",
-    "via": "search",
+    "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+    "via": "fetched",
     "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Vasher",
-    "via": "search",
-    "names_chapter": false
    },
    {
     "url": "https://storytellingdb.com/nalthis-cosmere/",
@@ -11242,9 +11197,14 @@
     "names_chapter": false
    },
    {
-    "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+    "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-twenty-nine",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
+   },
+   {
+    "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "x": -168,
@@ -11311,11 +11271,21 @@
   "subject": "e0302",
   "kind": "magic",
   "title": "A hoard of spikes in the wild",
-  "hint": "Jak goes to great lengths for a treasure that the koloss hold sacred. Read carefully what the prize turns out to be.",
+  "hint": "Jak goes to great lengths for a treasure that the koloss know secrets about. Read carefully what the prize turns out to be.",
   "nudge": "Look past the name of the Survivor's Treasure. Notice what the chest is made of and what is inside it.",
-  "answer": "In Jak's account, the Survivor's Treasure that the koloss hold sacred is an aluminum chest of spikes for making koloss. The spikes work by Hemalurgy, the craft of moving power with metal, once tied to the destructive god Ruin. So the tools of a dead god's craft can lie hidden long after the old wars. Whoever holds them can remake people.",
+  "answer": "In Jak's account, the Survivor's Treasure that Jak pursues among the koloss is an aluminum chest of spikes for making koloss. The spikes work by Hemalurgy, the craft of moving power with metal, once tied to the destructive god Ruin. So the tools of a dead god's craft can lie hidden long after the old wars. Whoever holds them can remake people.",
   "class": "book",
   "sources": [
+   {
+    "url": "https://coppermind.net/wiki/Allomancer_Jak_and_the_Pits_of_Eltania",
+    "via": "search",
+    "names_chapter": false
+   },
+   {
+    "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+    "via": "fetched",
+    "names_chapter": false
+   },
    {
     "url": "https://coppermind.net/wiki/Survivor's_Treasure",
     "via": "search",
@@ -11324,11 +11294,6 @@
    {
     "url": "https://coppermind.net/wiki/Pits_of_Eltania",
     "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
-    "via": "fetched",
     "names_chapter": false
    }
   ],
@@ -11415,6 +11380,16 @@
     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+    "via": "fetched",
+    "names_chapter": false
    },
    {
     "url": "https://coppermind.net/wiki/Letters",
@@ -11669,6 +11644,11 @@
   "answer": "Wax knows that the Words of Founding had given hints about electricity. These writings were left by Sazed, who became the god Harmony, and they preserve knowledge of the old world, including science and many religions. So a god did more than remake the land: Sazed chose what knowledge to pass down.",
   "sources": [
    {
+    "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
     "url": "https://coppermind.net/wiki/Words_of_Founding",
     "via": "search",
     "names_chapter": false
@@ -11677,11 +11657,6 @@
     "url": "https://coppermind.net/wiki/Harmony",
     "via": "search",
     "names_chapter": false
-   },
-   {
-    "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
-    "via": "fetched",
-    "names_chapter": true
    }
   ],
   "x": -276,
@@ -11829,6 +11804,16 @@
     "url": "https://www.goodreads.com/en/book/show/245001446-the-dog-and-the-dragon",
     "via": "fetched",
     "names_chapter": true
+   },
+   {
+    "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+    "via": "fetched",
+    "names_chapter": true
+   },
+   {
+    "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
+    "via": "fetched",
+    "names_chapter": true
    }
   ],
   "x": -265,
@@ -11859,7 +11844,7 @@
   "title": "A metal that can stop a Shardblade",
   "hint": "Hardly anything stops a Shardblade. In Dawnshard, catch the exception that someone mentions.",
   "nudge": "The exception is a material Roshar can get by changing other things into it. Note the condition about thickness.",
-  "answer": "A plain metal can block a magic weapon. Aluminum, if thick enough, stops a Shardblade, a magic sword that cuts through stone and souls. Aluminum is rare on Roshar. It can be made by Soulcasting, the art of changing one material into another, but only a few can make it that way.",
+  "answer": "A plain metal can block a magic weapon. Aluminum, if thick enough, stops a Shardblade, a magic sword that cuts through stone and souls. Aluminum is rare on Roshar, where people get it by Soulcasting, the art of changing one material into another. So ordinary-looking matter can resist great power.",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Aluminium",
@@ -12053,12 +12038,17 @@
     "names_chapter": false
    },
    {
-    "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
     "via": "fetched",
     "names_chapter": false
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+    "url": "https://storytellingdb.com/hoid-cosmere/",
+    "via": "fetched",
+    "names_chapter": false
+   },
+   {
+    "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
     "via": "fetched",
     "names_chapter": false
    }
@@ -12097,11 +12087,6 @@
     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
     "via": "fetched",
     "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Oathbringer",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "x": 308,
@@ -12138,11 +12123,6 @@
     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
     "via": "fetched",
     "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Oathbringer",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "x": 363,
@@ -12289,21 +12269,16 @@
   "place": "p03",
   "subject": "e0809",
   "kind": "magic",
-  "title": "Gatekeepers still bound by old oaths",
+  "title": "Gatekeepers still follow a dead god",
   "hint": "In the final battle, escape depends on persuading gatekeepers who have their own reason to say no.",
   "nudge": "Watch Shallan at the platform on the Shadesmar side. Who runs the gate, and what reason do they give for refusing?",
-  "answer": "The Oathgate that Shallan tries to use is one of an old network of magical gates run by spren (living ideas). The spren at this gate could let people out of Shadesmar, the realm of thought, but refuse because of oaths sworn to Honor, a god now dead. Oaths to a god can bind long after the god is gone.",
+  "answer": "The Oathgate that Shallan tries to use is one of an old network of magical gates tended by spren (living ideas). The spren at this gate refuse to let people out of Shadesmar, the realm of thought, because Honor, a god now dead, ordered them not to. A god's command can bind long after the god is gone.",
   "class": "book",
   "sources": [
    {
     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
     "via": "fetched",
     "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Oathbringer",
-    "via": "fetched",
-    "names_chapter": false
    }
   ],
   "x": -1100,
@@ -12342,7 +12317,7 @@
     "names_chapter": false
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
     "via": "fetched",
     "names_chapter": false
    }

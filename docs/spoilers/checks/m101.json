@@ -1,0 +1,1045 @@
+[
+ {
+  "id": "f0001",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prelude",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Way_of_Kings",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0003",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0004",
+  "keep": true,
+  "set": {
+   "answer": "Three foreigners have a lake fisherman search for a sharp-tongued, white-haired man called Hoid, and they talk among themselves in another language. Someone is worth chasing a very long way.",
+   "nudge": "Look at the first break between parts. Who has the fisherman asking around, what are they like, and whom do they want found?",
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-way-of-kings",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0006",
+  "keep": true,
+  "set": {
+   "answer": "Joined together, the headings form a plea to an old friend about a man called Rayse, who holds what the writer calls the most frightening of the Shards. The writer urges the friend to stop standing aside. It implies that some people know of, and argue about, powers on a huge scale.",
+   "sources": [
+    {
+     "url": "https://coppermind.net:443/wiki/The_Way_of_Kings/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/the-way-of-kings-reread-epigraphs-to-part-two/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/9-things-you-missed-in-words-of-radiance/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0007",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapters/chapter-45-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0008",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0009",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0010",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapters/chapter-54-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27wit%27",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0011",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-78-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0012",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0013",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-1-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0014",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-43-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0015",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Interlude_I-6",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-41-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/nalthis-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0016",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/9-things-you-missed-in-words-of-radiance/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0017",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/words-of-radiance-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-99-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-81-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0019",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-102-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Words_of_Radiance",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0020",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-103-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-prologue",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/words-of-radiance-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0021",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-104-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/words-of-radiance-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0022",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-105-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0027",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-thirty-two",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0029",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Warbreaker",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-fifty-eight",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0030",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Warbreaker",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-epilogue",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/words-of-radiance-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0232",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Black_sphere",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0236",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0237",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=baxil",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-132-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0240",
+  "keep": true,
+  "set": {
+   "answer": "The figures with symbols for heads are Cryptics, a kind of spren (living ideas). A Cryptic bonds a person and grants Lightweaving, the power to make illusions. Cryptics are drawn to lies and truths. So each order of Knights Radiant has its own kind of spren, with tastes of its own.",
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapters/chapter-45-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0242",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0243",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0245",
+  "keep": true,
+  "set": {
+   "answer": "The Parshendi, who call themselves listeners, live by Rhythms. A listener takes up a Rhythm such as Awe or Praise, and it carries a mood that can spread through a whole crowd. On Roshar, sound and rhythm are built into a people, and shape what they feel together.",
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-43-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "nudge": "The visitor wanted to draw the bridge crew. Look through the art in this book, and check who signed the remarks on it.",
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=nazh",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-36-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0249",
+  "keep": true,
+  "set": {
+   "answer": "A woman of the Ghostbloods wears a mask like those of a people from the far south of the world in the Mistborn books. Their custom has turned up on Roshar inside this secret society. So the society's reach crosses worlds.",
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=iyatil",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-52-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Iyatil",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0255",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=nazh",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0523",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-one",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-chapter-twenty-two",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0670",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=seventeenth+shard",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=demoux",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0672",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=vasher",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0679",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/9-things-you-missed-in-words-of-radiance/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/hoid-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=frost",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/nalthis-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-twenty-nine",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0738",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0001",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-104-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/9-things-you-missed-in-words-of-radiance/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-81-summary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0002",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/words-of-radiance-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/words-of-radiance",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0100",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/edgedancer-reread-chapters-19-and-20/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/edgedancer-novella-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0101",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0102",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oathbringer",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0103",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/nalthis-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=vasher",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=stormlight",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0141",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapters/chapter-94-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rhythm_of_War",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0180",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0181",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0182",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0183",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-104-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0511",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-thirty-two",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-chapter-twenty-two",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-fifty-five",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0950",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Words_of_Radiance",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ }
+]

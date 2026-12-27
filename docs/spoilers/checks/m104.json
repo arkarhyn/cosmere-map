@@ -1,0 +1,641 @@
+[
+ {
+  "id": "f0415",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/the-bands-of-mourning/recap",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0417",
+  "keep": true,
+  "set": {
+   "answer": "Metal on this world can power machines, not only people. Allik's airship runs on a strange metal that explodes when it touches water, and the same metal can be built into bombs. So metal here can also be fuel for technology."
+  }
+ },
+ {
+  "id": "r0412",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0418",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w21": "end"
+   },
+   "approx": true,
+   "hint": "VenDell gives a briefing with slides. Pay attention when it turns to the rarest metals. The place is approximate.",
+   "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and even Investiture (the raw power behind magic). These are far stranger things to save than strength or speed, so metal magic reaches well beyond the body's usual abilities.",
+   "status": "Stranger things can be stored"
+  }
+ },
+ {
+  "id": "f0421",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0344",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0347",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "approx": true,
+   "hint": "Inside a fortress in Secret History, eavesdrop on the robed elders. They are biding their time for a reason. The place is approximate."
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "approx": true,
+   "hint": "As Kelsier sneaks around the Ire fortress, listen to the guards guess what they might have seen. The place is approximate."
+  }
+ },
+ {
+  "id": "f0349",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ire",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0351",
+  "keep": true,
+  "set": {
+   "nudge": "Notice what Kelsier finds in the hearth, and what he carries away from it.",
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end"
+   }
+  }
+ },
+ {
+  "id": "f0675",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=%27Cognitive+Shadows%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wob.coppermind.net/adv_search/?tags=shades",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0433",
+  "keep": true,
+  "set": {
+   "nudge": "Check the laboratory afterward. Find out what is left of the metal, and what the team thinks happened to it."
+  }
+ },
+ {
+  "id": "f0434",
+  "keep": true,
+  "set": {
+   "answer": "Trell is really Autonomy, a Shard of Adonalsium, which means one of the pieces of the original god. Autonomy acts through avatars, chosen vessels or guises of its own, and wants this world. So a god from elsewhere can invade another's world, and old local gods may be its masks.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_Shadows_of_Self",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapter-nineteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0442",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "http://www.storeysofstories.com/2022/11/review-lost-metal-by-brandon-sanderson.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/pages/elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/193570-harmony-vs-discord/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "answer": "Theory: forcing trellium into harmonium, two metals made of gods' power, explodes for the same reason as Roshar's Light (magical power) meeting anti-Light, its opposite: opposed powers destroy each other. The violent push and sudden energy support this. However, the harmonium also split into two metals, so it may be more like splitting atoms.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/112913-ettemetal-trelliumm-explosion-questions/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Trellium",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0450",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/pages/elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0451",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-4",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.17thshard.com/forum/blogs/entry/998-the-way-of-kings-interlude-i-1-i-2-i-3/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-way-of-kings",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0450",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=%27seons%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Splinter",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0451",
+  "keep": true,
+  "set": {
+   "text": "This pool is a perpendicularity: a crossing, made by a god's power, between the physical world and the realm of minds. Like pools on the Mistborn world, travellers can use it to move between worlds.",
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Devotion's_Perpendicularity",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0456",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-49-1",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/elantris",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0459",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/sel-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-61-2",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/pages/elantris-glossary",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0461",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/sel-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dominion",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0674",
+  "keep": true,
+  "set": {
+   "answer": "The author has hinted that seons (floating, thinking lights of Elantris's world) and spren (living ideas on Roshar) are much alike, and has said their bonds work in similar ways. Partnerships with such beings are a pattern across worlds, not something unique to Roshar.",
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=%27seons%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wob.coppermind.net/adv_search/?tags=seons",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0465",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summarybook.net/the-emperors-soul-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0469",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.chakeira.com/the-emperors-soul/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0453",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/questions/6414-why-is-the-emperor-s-soul-considered-to-be",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-1-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.chakeira.com/the-emperors-soul/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Emperor's_Soul",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0472",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w26": "end"
+   },
+   "approx": true,
+   "hint": "Each day a man visits Shai for a small, unpleasant payment. What is it used for? The place is approximate."
+  }
+ },
+ {
+  "id": "f0521",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0522",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sand_(Taldain)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ }
+]

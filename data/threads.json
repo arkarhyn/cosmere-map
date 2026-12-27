@@ -804,7 +804,8 @@
    "w01": "45",
    "w14": "end",
    "w15": "end",
-   "w22": "end"
+   "w22": "end",
+   "w16": "end"
   },
   "title": "The other side of two worlds",
   "hint": "A sea of beads and a fire carried in a pocket have something in common.",
@@ -1137,7 +1138,8 @@
    "w14": "end",
    "w15": "end",
    "w22": "end",
-   "w26": "12"
+   "w26": "12",
+   "w16": "end"
   },
   "title": "Objects with something to say",
   "hint": "A stubborn wall in Shai's cell and a dying campfire have something in common.",
@@ -1241,7 +1243,7 @@
   },
   "title": "One of the three searchers",
   "hint": "One grumbling foreigner wading in the Purelake has a way of talking worth remembering.",
-  "answer": "One of the three foreigners hunting Hoid across the Purelake shares Galladon's way of talking and is taken to be Galladon, of Duladel. So a man from the world of Elantris seems to be working far from home.",
+  "answer": "One of the three foreigners hunting Hoid across the Purelake is taken to be Galladon, of Duladel. So a man from the world of Elantris seems to be working far from home.",
   "class": "book",
   "sources": [
    {
@@ -2032,7 +2034,7 @@
   },
   "title": "A change of career",
   "hint": "Compare the last pages of Oathbringer with the noodle shop in Yumi and the Nightmare Painter.",
-  "answer": "Wit bonds a Cryptic, a spren of patterns, on Roshar. She is Design, who later runs a noodle shop on the world of Yumi and the Nightmare Painter. So a spren can travel to another world with its partner, keep its own mind and take a job there.",
+  "answer": "Wit bonds a Cryptic, a kind of spren, on Roshar. She is Design, who later runs a noodle shop on the world of Yumi and the Nightmare Painter. So a spren can travel to another world with its partner, keep its own mind and take a job there.",
   "class": "book",
   "sources": [
    {

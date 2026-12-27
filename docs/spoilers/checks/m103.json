@@ -1,0 +1,492 @@
+[
+ {
+  "id": "f0305",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_The_Final_Empire",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Hoid",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0307",
+  "keep": true,
+  "set": {
+   "hint": "At the climax of The Final Empire, Vin is outmatched. Watch where the extra strength comes from.",
+   "nudge": "Compare what Vin has swallowed with what Vin manages to do. Ask where the added strength comes from.",
+   "answer": "Vin draws the mists into herself and uses them to fuel Allomancy, a magic that normally runs on swallowed metals. The mists let Vin do what swallowed metals alone could not. So metals are not the only thing that can fuel this magic."
+  }
+ },
+ {
+  "id": "f0311",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-eight-part-two",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-sixteen-part-two",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0313",
+  "keep": true,
+  "set": {
+   "answer": "A god can be broken and still linger. The figure of mist that watches Vin is what remains of Preservation, one of this world's two gods. Preservation gave up its mind to build a prison for Ruin, the other god. Only a faint shadow of that mind is left, far from what Preservation once was. So a god's mind and power can come apart."
+  }
+ },
+ {
+  "id": "f0322",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifty-eight/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0333",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0339",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-3-chapter-seventy",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-hero-of-ages-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0341",
+  "keep": true,
+  "set": {
+   "answer": "Sazed takes up two godly powers and remakes the world using the faiths and facts stored over a lifetime as a Keeper, a Terris guardian of lost knowledge. Raw divine power is not enough on its own. What its holder knows and believes shapes what the power builds."
+  }
+ },
+ {
+  "id": "f0342",
+  "keep": true,
+  "set": {
+   "hint": "Gather the headings about what Rashek did with the power at the Well. Follow each step. The place is approximate.",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0766",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-twenty-seven/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0353",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-thirty-eight-part-one",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://alchetron.com/Magic-in-the-Mistborn-series",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Hero_of_Ages",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0375",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-eleven",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0377",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0378",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0732",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Founding",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Harmony",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0384",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0385",
+  "keep": true,
+  "set": {
+   "answer": "Even a god has limits. The killer is a kandra, one of the shapeshifting people who serve the god Harmony. Kandra normally carry two metal spikes, but this one goes about with only one, and Harmony has trouble finding such a servant. Holding two opposed godly powers also makes it harder for Harmony to act. So even someone who holds a Shard, a piece of godhood, needs people to help.",
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0765",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Letters",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/the-bands-of-mourning/recap",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0412",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://meta.audiosilo.app/works/the-bands-of-mourning/recap",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://blog.river.me/fantasy/bands-of-mourning/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0414",
+  "keep": true,
+  "set": {
+   "answer": "Allik's medallions are metalminds, pieces of metal that store traits, and they give a wearer a power or two without being born to it, such as storing weight or heat. So a magic that seemed fixed by birth can be built into objects, shared.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://meta.audiosilo.app/works/the-bands-of-mourning/recap",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ }
+]

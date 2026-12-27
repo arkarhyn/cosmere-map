@@ -1,0 +1,730 @@
+[
+ {
+  "id": "f0671",
+  "keep": true,
+  "set": {
+   "answer": "The author has said that Vasher had been to Roshar before making Nightblood, and that the sword is a deliberate attempt to create a Shardblade (a soul-cutting sword) with Awakening, the Breath magic of Vasher's own world. Its maker did not know how Shardblades were made. Imitating one world's magic with another produced something very different and dangerous.",
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=%27nightblood%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://wob.coppermind.net/adv_search/?query=nightblood+shardblade",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "answer": "Magic fuel does not always come from outside. Lift turns food into Stormlight, the glowing power behind Roshar's magic, inside her own body, while others draw it from gems. Her gift is unusual. So even a basic rule of a magic can have exceptions.",
+   "sources": [
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=%27lift%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/edgedancer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Lift",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0122",
+  "keep": true,
+  "set": {
+   "hint": "During the storm in Edgedancer, Lift meets an old man beside two bodies. Take a close look at him.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/edgedancer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/edgedancer-novella-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_18",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0102",
+  "keep": true,
+  "set": {
+   "answer": "The third letter in Oathbringer appears to come from Sazed, a hero of the Mistborn books. He now holds Ruin and Preservation, two Shards (pieces of godhood). His letter answers a plea for help and invites the recipient to his lands. So the great powers of separate series can hear from each other.",
+   "status": "Answering a plea from afar",
+   "sources": [
+    {
+     "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-parts-1-3-review/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-61-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-seven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-62-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-interlude-four-kaza/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0107",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-nineteen/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "hint": "In Oathbringer, a guard captain in Kholinar carries an unusual sword. Watch this captain's sword practice and ask where it was learned.",
+   "nudge": "Watch how Azure practises the sword, and what Azure says about the reason for this journey.",
+   "answer": "Azure appears to be Vivenna from Warbreaker, someone who came to Roshar chasing a criminal. Azure fights in the same style as Adolin's sword teacher Zahel, calls Zahel an old friend, and is looking for Zahel, who seems to be from that world too. So travellers between worlds do not only wander: some follow each other across, with unfinished business.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://bookworm.wiki/stormlight-archive/characters/azure",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/nalthis-cosmere/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/62912-ob-how-do-we-know-who-the-azure-is/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0111",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-ninety-nine/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0114",
+  "keep": true,
+  "set": {
+   "nudge": "Follow Moash near the end. What is Moash handed, and whom does Moash go to in the gardens?",
+   "answer": "Moash stabs Jezrien, now living as a beggar, with a golden knife set with a sapphire. Jezrien is a Herald, an ancient champion who has come back from death before, but this death appears to be final. So even the deathless can be ended, and someone has made a tool for it.",
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-136-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://summaryer.com/story/oathbringer/oathbringer-121-ideals/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.tor.com/2020/04/02/oathbringer-reread-chapter-one-hundred-twenty-one/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0116",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://booksofbrilliance.com/2026/11/29/oathbringer-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/dbd2f91a-c50f-4c10-90c9-01905367139e",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://stormlightarchive.fandom.com/wiki/Design",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0680",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-thirty-three/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://coppermind.net/wiki/The_Letter",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0802",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0803",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0809",
+  "keep": true,
+  "set": {
+   "title": "Gatekeepers still follow a dead god",
+   "answer": "The Oathgate that Shallan tries to use is one of an old network of magical gates tended by spren (living ideas). The spren at this gate refuse to let people out of Shadesmar, the realm of thought, because Honor, a god now dead, ordered them not to. A god's command can bind long after the god is gone.",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Ghostbloods",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/17250966-rhythm-of-war/6214063-nathan/d2b9046d-74f3-4813-9ebe-c7dbabeef5b5",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0580",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0143",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty-four/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-sixty-one/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0140",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://storytellingdb.com/taldain/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0145",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.tor.com/2022/02/17/rhythm-of-war-reread-chapter-sixty-nine/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0146",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-seventy-six/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0150",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-epilogue/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0153",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-eleven/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0155",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-forty-two/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0739",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/en/book/show/245001446-the-dog-and-the-dragon",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-90-summary",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0165",
+  "keep": true,
+  "set": {
+   "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the magical power stored in gems. The Sleepless, a secretive old people, have bred larkin traits into creatures that guard their island by draining intruders' Stormlight. So a living creature can counter magic: it can stop those who come wielding it.",
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/dawnshard-novella-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/dawnshard",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://theoryland.com/intvsresults.php?kwt=%27larkin%27",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/dawnshard-reread-prologue-and-chapters-1-7/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0169",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/dawnshard-novella-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://parapith.weebly.com/book-summaries/dawnshard",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Dawnshard",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/dawnshard-reread-chapter-15-epilogue/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0170",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/dawnshard",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/dawnshard-novella-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.supersummary.com/dawnshard/chapter-16-epilogue-summary/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net:443/wiki/Dawnshard_(novella)",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0180",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapter-2-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-preface-and-prologue/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0190",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, Wit gives Kaladin a flute lesson. Pay attention when talk turns to who else heard that tune. The place is approximate.",
+   "nudge": "Kaladin gets a flute lesson before he leaves. Listen to Wit describe an old, unseen listener.",
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-4-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-49-51/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
+     "via": "search",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "hint": "In Wind and Truth, one of the old memories of Honor shows what Rayse had done to another. The place is approximate.",
+   "nudge": "Follow the memories around Tanavast and watch what they show about Rayse, the holder of Odium.",
+   "sources": [
+    {
+     "url": "https://winteriscoming.net/8-ways-wind-and-truth-changed-brandon-sanderson-s-cosmere-forever",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0193",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-124-125-interludes-17-and-18/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0196",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-147-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapter-147-epilogue-and-postlude/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0700",
+  "keep": true,
+  "set": {
+   "answer": "A plain metal can block a magic weapon. Aluminum, if thick enough, stops a Shardblade, a magic sword that cuts through stone and souls. Aluminum is rare on Roshar, where people get it by Soulcasting, the art of changing one material into another. So ordinary-looking matter can resist great power."
+  }
+ }
+]
