@@ -1,0 +1,65 @@
+[
+ {
+  "id": "f0821",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "3"
+   },
+   "answer": "The storyteller's asides expect listeners who know far more than December's people do, even the letters of the genetic code (the chemical alphabet of inheritance). So the tale seems aimed well beyond these townsfolk."
+  }
+ },
+ {
+  "id": "f0547",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w28": "42",
+    "w14": "end",
+    "w15": "end",
+    "w16": "end"
+   },
+   "answer": "Ulaam, the ship's surgeon, is a kandra, one of the shapeshifters from the Mistborn books, who were bound by a Contract to serve others. Hoid remarks that Sazed, by then a god, released all of Ulaam's kind. So one of this freed Mistborn people now works on a quite different world."
+  }
+ },
+ {
+  "id": "t0407",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "epilogue",
+    "w22": "end",
+    "w24": "end",
+    "w16": "end",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "t0505",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w08": "146",
+    "w30": "end"
+   }
+  }
+ },
+ {
+  "id": "t0445",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end",
+    "w28": "end"
+   },
+   "answer": "Khriss says that sixteen people killed the god Adonalsium and took up its pieces, the Shards. Hoid remembers saying 'for your own good' to sixteen other people. If both point to the same deed, Hoid was very close to that event."
+  }
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w22": "end",
+    "w31": "end",
+    "w33": "end"
+   },
+   "approx": true,
+   "hint": "Rock shoos an ardent away from the bridge crew's barracks. Give that visitor a second look. The place is approximate."
+  }
+ },
+ {
+  "id": "f0339",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end"
+   },
+   "approx": true,
+   "hint": "As people tally those struck down by the mists, pay close attention to the arithmetic. The place is approximate."
+  }
+ },
+ {
+  "id": "r0430",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w01": "end",
+    "w06": "115",
+    "w23": "end"
+   }
+  }
+ },
+ {
+  "id": "f0343",
+  "keep": true,
+  "set": {
+   "answer": "A strong enough will lets Kelsier linger after death instead of moving on. The dead normally pass through an in-between place before going to the Beyond, the unknown that follows, but Kelsier holds on. So death on this world has a waiting room, and not everyone moves on."
+  }
+ },
+ {
+  "id": "f0370",
+  "keep": true,
+  "set": {
+   "answer": "Wax was born with two kinds of metal magic. One is a power of Allomancy, which burns swallowed metals. The other is a power of Feruchemy, which stores a personal quality in worn metal. Long after the first trilogy, inherited magic mixes and changes as family lines do."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "answer": "A beggar, taken to be Hoid, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So a small handover can carry a clue to something beyond Wax's experience."
+  }
+ },
+ {
+  "id": "f0439",
+  "keep": true,
+  "set": {
+   "answer": "TwinSoul is an aetherbound, a partner to a bud of a living thing called an aether, which lets TwinSoul grow solid objects. Aethers are ancient beings that existed before this world was made. So this magic is older than the world itself."
+  }
+ },
+ {
+  "id": "r0330",
+  "keep": true,
+  "set": {
+   "text": "The Ire are Elantrians, magic users from the city of Elantris. So people made powerful by one world's magic are at work far from home, with their eyes on another world's god."
+  }
+ },
+ {
+  "id": "t0311",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "11",
+    "w14": "end",
+    "w16": "end"
+   }
+  }
+ }
+]

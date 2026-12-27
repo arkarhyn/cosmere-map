@@ -3925,76 +3925,6 @@
    ]
   }
  ],
- "f0116": [
-  {
-   "w": 2,
-   "any": [
-    "wit",
-    "hoid",
-    "hoyd"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "cryptic",
-    "pattern spren"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "lightweaver",
-    "light weaver",
-    "illusion"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "bond",
-    "spren",
-    "new partner",
-    "finds a partner",
-    "takes",
-    "took",
-    "rescues",
-    "saves it"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "elhokar",
-    "el hokar",
-    "king",
-    "dead king"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "hides",
-    "hiding",
-    "hid it",
-    "tucks it away",
-    "oath",
-    "words",
-    "ideals"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "not lost",
-    "survives",
-    "without a partner",
-    "lost its partner",
-    "damaged palace",
-    "kholinar"
-   ]
-  }
- ],
  "f0120": [
   {
    "w": 2,
@@ -4183,79 +4113,47 @@
    "any": [
     "kalak",
     "kelek",
-    "ka lak",
-    "calak",
-    "call ack"
+    "restares"
    ]
   },
   {
    "w": 3,
    "any": [
-    "restares",
-    "res tares",
-    "restaris",
-    "rest aries"
+    "high judge",
+    "judge",
+    "judges"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "honorspren",
+    "honor spren",
+    "lasting integrity",
+    "spren fortress"
    ]
   },
   {
    "w": 2,
    "any": [
     "herald",
-    "heralds",
-    "harold",
-    "harolds",
-    "immortal",
-    "immortals"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "secret society",
-    "secret group",
-    "secret organization",
-    "sons of honor",
-    "conspiracy",
-    "cult"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "led",
-    "leader",
-    "leading",
-    "ran",
-    "founded",
-    "behind",
-    "pulling strings",
-    "steering",
-    "manipulating",
-    "in charge"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "still alive",
-    "still around",
-    "still active",
-    "never left",
-    "still involved",
-    "still meddling",
-    "alive today"
+    "heralds"
    ]
   },
   {
    "w": 1,
    "any": [
-    "enemy return",
-    "bring back",
-    "voidbringers",
-    "desolation",
-    "odium",
-    "alias",
-    "turns out to be"
+    "trial",
+    "court",
+    "presides"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "shadesmar",
+    "lives among spren",
+    "among spirits"
    ]
   }
  ],
@@ -4922,58 +4820,49 @@
   {
    "w": 3,
    "any": [
-    "mistborn world",
-    "masked southerners",
-    "mistborn",
-    "mist born south",
-    "southern scadrians"
+    "mraize"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "aviar",
+    "island bird",
+    "first of the sun"
    ]
   },
   {
    "w": 2,
    "any": [
-    "mask",
-    "wears mask",
-    "masked woman",
-    "face covering"
+    "chicken",
+    "parrot",
+    "green bird",
+    "bird"
    ]
   },
   {
    "w": 2,
    "any": [
-    "ghostbloods",
-    "mraize",
-    "ghost bloods",
-    "secret society"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "far south",
-    "southerners",
-    "southern people",
-    "from the south"
+    "pet",
+    "shoulder",
+    "keeps a bird"
    ]
   },
   {
    "w": 2,
    "any": [
     "another world",
-    "cross worlds",
-    "across worlds",
-    "reach",
+    "other planet",
     "off world",
-    "offworlder"
+    "brought from"
    ]
   },
   {
    "w": 1,
    "any": [
-    "small woman",
-    "little woman",
-    "short woman",
-    "veil"
+    "collector",
+    "collection",
+    "trophies"
    ]
   }
  ],
@@ -4981,54 +4870,48 @@
   {
    "w": 3,
    "any": [
-    "tarachin",
-    "tarachen"
+    "tarachin"
    ]
   },
   {
    "w": 3,
    "any": [
     "returned",
-    "god",
-    "divine",
-    "deity"
+    "came back from death",
+    "died and came back",
+    "back from the dead"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "zahel",
+    "vasher",
+    "sword teacher"
    ]
   },
   {
    "w": 2,
    "any": [
     "game",
-    "sport",
-    "pastime",
-    "playing"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "stones",
-    "rocks",
-    "pebbles",
-    "marbles",
-    "circle",
-    "tossing"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "court of gods",
-    "warbreaker",
-    "lightsong"
+    "balls",
+    "plays",
+    "pastime"
    ]
   },
   {
    "w": 1,
    "any": [
-    "zahel",
-    "vasher",
-    "swordmaster",
-    "instructor"
+    "god",
+    "gods",
+    "court of gods"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "warbreaker",
+    "hallandren"
    ]
   }
  ],
@@ -5152,92 +5035,49 @@
   {
    "w": 3,
    "any": [
-    "diagram",
-    "the diagram",
-    "diagrams",
-    "diagramm"
+    "taravangian"
    ]
   },
   {
    "w": 3,
    "any": [
-    "wanderer",
-    "the wanderer",
-    "wandering man",
-    "wandering piece",
-    "wild piece",
-    "wild card",
-    "wild one"
+    "cultivation"
    ]
   },
   {
    "w": 2,
    "any": [
-    "blind spot",
-    "blindspot",
-    "gap",
-    "gaps",
-    "hole in the plan",
-    "cannot account",
-    "cant account",
-    "did not predict",
-    "didnt predict",
-    "unpredicted",
-    "unpredictable",
-    "unaccounted",
-    "did not see coming",
-    "didnt see coming",
-    "missed something",
-    "cant see",
-    "doesnt understand",
-    "confused",
-    "stumped",
-    "puzzled",
-    "does not know",
-    "doesnt know",
-    "cant figure out"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "prophecy",
-    "prophecies",
-    "prediction",
-    "predictions",
-    "predict",
-    "predicted",
-    "predicting",
-    "foresight",
-    "foresee",
-    "foreseen",
-    "forecast",
-    "see the future",
-    "seeing the future",
-    "sees ahead",
-    "master plan",
+    "diagram",
     "great plan"
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
-    "epigraph",
-    "epigraphs",
-    "heading",
-    "headings",
-    "chapter header",
-    "chapter quote"
+    "successor",
+    "next odium",
+    "become odium",
+    "take odium",
+    "groomed",
+    "prepared"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "boon",
+    "old magic",
+    "nightwatcher",
+    "genius",
+    "brilliant day"
    ]
   },
   {
    "w": 1,
    "any": [
-    "taravangian",
-    "taravangians",
-    "taravangan",
-    "mister t",
-    "king of kharbranth"
+    "planned ahead",
+    "manipulated",
+    "shaped"
    ]
   }
  ],
@@ -6986,78 +6826,55 @@
   {
    "w": 3,
    "any": [
-    "threnody",
-    "three nody"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "guards",
-    "guard",
     "fortress",
-    "fort",
-    "sentries",
-    "soldiers",
-    "general",
-    "the ire",
-    "ire",
-    "eyre",
-    "elantrian fortress",
-    "outpost"
+    "stronghold",
+    "castle",
+    "walls"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "spirits of stones",
+    "souls of stones",
+    "stone spirits",
+    "built from souls"
    ]
   },
   {
    "w": 2,
    "any": [
-    "keep track",
-    "keeping watch",
-    "watching",
-    "surveillance",
-    "detect",
-    "detecting",
-    "scouting",
-    "who is near",
-    "monitor",
-    "spotted someone",
-    "glimpsed",
-    "saw someone",
-    "sighting",
-    "figure"
+    "ire"
    ]
   },
   {
    "w": 2,
    "any": [
     "cognitive realm",
-    "shade smar",
-    "in between",
     "realm of thought",
-    "not empty",
-    "wilderness"
+    "shadesmar"
    ]
   },
   {
    "w": 2,
    "any": [
-    "travellers",
-    "travel",
-    "people travel",
-    "distant peoples",
-    "far off people",
-    "long way",
-    "far from home",
-    "marching distance",
-    "days march"
+    "build",
+    "built",
+    "building"
    ]
   },
   {
    "w": 1,
    "any": [
-    "intruder",
-    "stranger",
-    "mistaken",
-    "neighbours"
+    "threnodite",
+    "guards"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "kelsier sneaks",
+    "climbs the wall"
    ]
   }
  ],
@@ -7321,56 +7138,42 @@
    "w": 3,
    "any": [
     "eleventh metal",
-    "malatium"
+    "11th metal",
+    "legendary metal"
    ]
   },
   {
    "w": 3,
    "any": [
-    "atium",
-    "atm"
+    "lord ruler",
+    "emperor"
    ]
   },
   {
    "w": 2,
    "any": [
-    "alloy",
-    "mixed with",
-    "mixture",
-    "made of",
-    "made with",
-    "contains"
+    "was a terrisman",
+    "ordinary man",
+    "once mortal",
+    "just a man",
+    "not a god"
    ]
   },
   {
    "w": 2,
    "any": [
-    "legend",
-    "rumor",
-    "rumour",
-    "hope",
-    "ruins stuff",
-    "ruin",
-    "god of destruction",
-    "piece of a god"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "shows the past",
-    "persons past",
-    "see the past",
     "past",
-    "vision"
+    "history",
+    "who he used to be",
+    "reveals"
    ]
   },
   {
    "w": 1,
    "any": [
-    "kelsier",
-    "hunting",
-    "searching"
+    "weapon",
+    "legend",
+    "rumour"
    ]
   }
  ],
@@ -8430,51 +8233,42 @@
   {
    "w": 3,
    "any": [
-    "portal",
-    "doorway",
-    "gateway",
-    "perpendicularity",
-    "gate"
+    "kelsier",
+    "survivor"
    ]
   },
   {
    "w": 3,
    "any": [
-    "invasion",
-    "invade",
-    "invading army",
-    "army",
-    "enemy troops",
-    "invaders"
+    "cannot leave",
+    "stuck on the planet",
+    "tied to one world",
+    "bound to the planet",
+    "cant travel"
    ]
   },
   {
    "w": 2,
    "any": [
-    "disable",
-    "shut",
-    "close",
-    "closed",
-    "destroy the portal",
-    "seal off",
-    "block the way",
-    "stop the invasion"
+    "cognitive shadow",
+    "ghost",
+    "lingering soul",
+    "lingering dead"
    ]
   },
   {
    "w": 2,
    "any": [
-    "autonomy",
-    "trell"
+    "other worlds",
+    "leave the world",
+    "off world"
    ]
   },
   {
    "w": 1,
    "any": [
-    "marasi",
-    "other world",
-    "another world",
-    "from beyond"
+    "ghostbloods",
+    "leader"
    ]
   }
  ],
@@ -8546,76 +8340,43 @@
   {
    "w": 3,
    "any": [
-    "not green",
-    "no green",
-    "once green",
-    "used to be green",
-    "were green",
-    "green plants",
-    "brown plants",
-    "plants are brown"
+    "gold",
+    "burning gold"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "might have been",
+    "could have been",
+    "different choices",
+    "other choices",
+    "alternate self",
+    "another me"
    ]
   },
   {
    "w": 2,
    "any": [
-    "ash falls",
-    "falling ash",
-    "ashfall",
-    "ash from the sky",
-    "ash",
-    "soot"
+    "past self",
+    "sees herself",
+    "version of herself",
+    "own past"
    ]
   },
   {
    "w": 2,
    "any": [
-    "world changed",
-    "planet changed",
-    "changed the world",
-    "changed the planet",
-    "altered",
-    "something changed",
-    "used to be different",
-    "not always like this",
-    "terraformed"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "broken world",
-    "damaged",
-    "messed up",
-    "ruined",
-    "unnatural"
+    "allomancy",
+    "metal",
+    "burns"
    ]
   },
   {
    "w": 1,
    "any": [
-    "plants",
-    "leaves",
-    "green",
-    "brown",
-    "colors"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "planet",
-    "world",
-    "nature"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "kelsier",
-    "long ago",
-    "used to",
-    "once"
+    "vin",
+    "kelsier lesson"
    ]
   }
  ],
@@ -9007,76 +8768,55 @@
   {
    "w": 3,
    "any": [
-    "mist spirit",
-    "spirit in the mists",
-    "figure made of mist",
-    "mist ghost",
-    "mist figure",
-    "ghost in the mist"
+    "first mistborn",
+    "origin of mistborn",
+    "where mistborn came from",
+    "first allomancers"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "bead",
+    "nugget",
+    "metal at the well"
    ]
   },
   {
    "w": 2,
    "any": [
-    "mist",
-    "mists",
-    "ghostly figure",
-    "ghost",
-    "shadow figure",
-    "silhouette",
-    "made of mist",
-    "spirit",
-    "shape"
+    "elend"
    ]
   },
   {
    "w": 2,
    "any": [
-    "watches",
-    "watching",
-    "watched",
-    "staring",
-    "stalking",
-    "following",
-    "appears",
-    "lurking",
-    "keeps showing up"
+    "becomes mistborn",
+    "all the metals",
+    "gains allomancy"
    ]
   },
   {
    "w": 2,
    "any": [
-    "preservation",
-    "dead god",
-    "broken god",
-    "remains of a god",
-    "gods mind",
-    "leftover mind",
-    "what is left",
-    "remnant",
-    "leftover"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "mind",
-    "consciousness",
-    "thoughts",
-    "separate from power",
-    "used up",
-    "spent",
-    "prison",
-    "imprison",
-    "cage",
-    "trap ruin"
+    "swallow",
+    "swallows",
+    "eats"
    ]
   },
   {
    "w": 1,
    "any": [
-    "vin",
-    "the thing following vin"
+    "well of ascension",
+    "the well"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "noble bloodlines",
+    "inherited",
+    "nobility"
    ]
   }
  ],
@@ -9301,53 +9041,52 @@
   {
    "w": 3,
    "any": [
-    "i am free",
-    "it is free",
-    "shouts it is free"
+    "mist spirit",
+    "mist figure",
+    "mistwraith",
+    "shape in the mist"
    ]
   },
   {
    "w": 3,
    "any": [
-    "prison",
-    "imprisoned",
-    "released",
-    "escaped"
+    "warning",
+    "warn her",
+    "tried to stop",
+    "trying to stop",
+    "keep her away"
    ]
   },
   {
    "w": 2,
    "any": [
-    "voice",
-    "entity",
-    "something"
+    "preservation"
    ]
   },
   {
    "w": 2,
    "any": [
-    "well",
-    "let go",
-    "gave up power"
+    "threatened elend",
+    "warned vin",
+    "scared vin",
+    "frightened"
    ]
   },
   {
    "w": 1,
    "any": [
-    "trick",
-    "manipulated",
-    "trapped",
-    "whatever was there",
-    "thing escaped"
+    "well",
+    "prisoner",
+    "release",
+    "set free"
    ]
   },
   {
-   "w": 2,
+   "w": 1,
    "any": [
-    "got loose",
-    "broke free",
-    "set free",
-    "unleashed"
+    "dying god",
+    "weak",
+    "fading"
    ]
   }
  ],
@@ -11286,63 +11025,6 @@
    ]
   }
  ],
- "f0563": [
-  {
-   "w": 2,
-   "any": [
-    "body",
-    "flesh",
-    "her body",
-    "his body",
-    "nikaros body"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "changes",
-    "changed shape",
-    "reshapes",
-    "transform",
-    "changes shape",
-    "changes to match",
-    "appearance"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "looks like her",
-    "looks like yumi",
-    "takes her shape",
-    "turns into her",
-    "becomes her",
-    "yumis shape"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "vanished",
-    "disappeared",
-    "gone missing",
-    "missing",
-    "not there",
-    "disappear"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "body swap",
-    "possessing",
-    "inside nikaro",
-    "in his body",
-    "borrowed body",
-    "borrowing"
-   ]
-  }
- ],
  "f0564": [
   {
    "w": 3,
@@ -12251,92 +11933,6 @@
     "stolen",
     "farmed",
     "people as fuel"
-   ]
-  }
- ],
- "f0589": [
-  {
-   "w": 2,
-   "any": [
-    "spirit builders",
-    "spirits make",
-    "spirits create",
-    "spirits build",
-    "ghost workers"
-   ]
-  },
-  {
-   "w": 3,
-   "any": [
-    "chorus",
-    "choir",
-    "beaconites",
-    "beacon",
-    "people of beacon"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "shades",
-    "shade",
-    "spirits",
-    "ghosts",
-    "spirit",
-    "ghost",
-    "dead spirits",
-    "souls",
-    "the dead",
-    "dead people",
-    "ancestors"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "build",
-    "builds",
-    "building",
-    "fabricate",
-    "make parts",
-    "manufacture",
-    "make machines",
-    "machine parts",
-    "construct",
-    "create things",
-    "craft",
-    "shape matter",
-    "shape things",
-    "3d printer"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "without factories",
-    "no factories",
-    "factory",
-    "how they make things",
-    "new things",
-    "objects"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "history",
-    "memory",
-    "records",
-    "remember",
-    "keeps their past"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "aux",
-    "like nomads spirit",
-    "solid things"
    ]
   }
  ],
@@ -15710,68 +15306,42 @@
   {
    "w": 3,
    "any": [
-    "survivors treasure",
-    "survivor treasure",
-    "survivors hoard"
+    "koloss tribe",
+    "koloss clan",
+    "koloss society"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "join",
+    "become koloss",
+    "one of them",
+    "new members",
+    "recruit"
    ]
   },
   {
    "w": 2,
    "any": [
-    "treasure",
-    "hoard",
-    "sacred",
-    "stash",
-    "cache",
-    "chest",
-    "strongbox",
-    "box",
-    "aluminum",
-    "aluminium"
+    "jak"
    ]
   },
   {
    "w": 2,
    "any": [
     "spikes",
-    "spike",
-    "hemalurgy",
-    "hemalurgic",
-    "metal spikes"
+    "treasure",
+    "chest"
    ]
   },
   {
    "w": 2,
    "any": [
-    "koloss",
-    "colas",
-    "kolos",
-    "making koloss",
-    "make koloss",
-    "remake people"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "jak",
-    "jack",
-    "jaks story",
-    "broadsheet",
-    "adventure"
-   ]
-  },
-  {
-   "w": 1,
-   "any": [
-    "hidden",
-    "hidden stash",
-    "buried",
-    "in the wilds",
-    "leftover tools",
-    "ruin",
-    "dead god",
-    "old wars"
+    "free people",
+    "own customs",
+    "live in tribes",
+    "make more koloss"
    ]
   }
  ],
@@ -15845,64 +15415,48 @@
    "w": 3,
    "any": [
     "coachman",
-    "coach man",
     "carriage driver",
-    "coach driver",
-    "chauffeur"
+    "driver"
    ]
   },
   {
-   "w": 2,
+   "w": 3,
    "any": [
-    "driver",
-    "waxs driver",
-    "new driver",
-    "carriage"
+    "timeline",
+    "happens after",
+    "takes place after",
+    "comes after",
+    "later than"
    ]
   },
   {
    "w": 2,
    "any": [
     "hoid",
-    "wanderer",
-    "hoyd"
+    "wit"
    ]
   },
   {
    "w": 2,
    "any": [
-    "letter",
-    "letters",
-    "wrote",
-    "written",
-    "correspondence",
-    "pen pal",
-    "invitation",
-    "invited",
-    "message"
+    "wind and truth",
+    "stormlight"
    ]
   },
   {
    "w": 2,
    "any": [
-    "harmony",
-    "sazed",
-    "saze",
-    "this god",
-    "that god"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
+    "mistborn",
     "wax",
-    "waxillium",
-    "knows",
-    "acquainted",
-    "friends with",
-    "in touch",
-    "talking to each other",
-    "oathbringer"
+    "era two"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "regrown",
+    "grew back",
+    "new body"
    ]
   }
  ],
@@ -15979,76 +15533,48 @@
   {
    "w": 3,
    "any": [
-    "girl who looked up"
+    "girl who looked up",
+    "girl and the wall"
    ]
   },
   {
    "w": 3,
    "any": [
-    "where storms came from",
-    "origin of storms",
-    "origin of highstorms",
-    "how storms began",
-    "why there are storms",
-    "before storms",
-    "before the storms",
-    "first storm",
-    "first highstorm"
+    "retold",
+    "two versions",
+    "different ending",
+    "tells it again",
+    "second telling"
    ]
   },
   {
    "w": 2,
    "any": [
-    "theft",
-    "stole",
-    "stolen",
-    "stealing",
-    "took the light",
-    "steals light",
-    "brought light home"
+    "hoid",
+    "wit",
+    "jester"
    ]
   },
   {
    "w": 2,
    "any": [
-    "wall",
-    "climbed",
-    "climbs",
-    "over the wall",
-    "girl"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "myth",
+    "folk tale",
     "legend",
-    "tale",
-    "story",
-    "fable",
-    "folklore",
-    "folktale",
-    "folk tale"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "highstorm",
-    "highstorms",
-    "storm",
-    "storms",
-    "wall destroyed",
-    "wall fell"
+    "story"
    ]
   },
   {
    "w": 1,
    "any": [
-    "stormlight",
-    "light",
-    "glow",
     "shallan"
+   ]
+  },
+  {
+   "w": 1,
+   "any": [
+    "storyteller",
+    "stranger",
+    "outsider"
    ]
   }
  ],
@@ -16237,78 +15763,49 @@
   {
    "w": 3,
    "any": [
-    "words of founding",
-    "word of founding",
-    "founding"
+    "path",
+    "pathian",
+    "pathians",
+    "pathism"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "not worship",
+    "no worship",
+    "forbids worship",
+    "does not want worship"
    ]
   },
   {
    "w": 2,
    "any": [
-    "harmony",
-    "sazed",
-    "saze"
+    "harmony"
    ]
   },
   {
    "w": 2,
    "any": [
-    "writings",
-    "book",
-    "books",
-    "manual",
-    "instructions",
-    "instruction book",
-    "handbook",
-    "records",
-    "plans",
-    "blueprint",
-    "notes",
-    "guide",
-    "documents",
-    "texts"
+    "doing good",
+    "conscience",
+    "meditation",
+    "meditate"
    ]
   },
   {
    "w": 2,
    "any": [
-    "science",
-    "electricity",
-    "technology",
-    "inventions",
-    "knowledge",
-    "hints",
-    "clues"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "religions",
-    "hundreds of religions",
-    "faiths",
-    "beliefs"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "god",
-    "gods",
-    "passed down",
-    "chose",
-    "left behind",
-    "hand down",
-    "left out",
-    "decide"
+    "religion",
+    "faith",
+    "pray"
    ]
   },
   {
    "w": 1,
    "any": [
-    "city",
-    "elendel",
-    "built"
+    "earring",
+    "wax"
    ]
   }
  ],
@@ -16316,73 +15813,47 @@
   {
    "w": 3,
    "any": [
-    "seon",
-    "seons",
-    "say on",
-    "se on",
-    "shay on",
+    "every elantrian had a seon",
+    "everyone had a seon",
+    "seons were common",
+    "almost no elantrian went without"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
     "ashe"
    ]
   },
   {
    "w": 2,
    "any": [
-    "new master",
-    "new owner",
-    "serve again",
-    "passed on",
-    "given to",
-    "outlive",
-    "outlives",
-    "survive",
-    "no one to serve",
-    "new person",
-    "rehomed",
-    "adopted"
+    "seon",
+    "seons"
    ]
   },
   {
    "w": 2,
    "any": [
-    "died",
-    "dead masters",
-    "master died",
-    "owner died",
-    "widowed"
+    "used to be",
+    "once",
+    "in the old days",
+    "history"
    ]
   },
   {
    "w": 2,
    "any": [
-    "healed",
-    "recovered",
-    "sane again",
-    "restored",
-    "wits",
-    "sanity",
-    "came back",
-    "mind back",
-    "woke up"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "ball of light",
-    "floating light",
     "companion",
-    "bond",
-    "broken companion",
-    "raoden",
-    "ray oden"
+    "companions"
    ]
   },
   {
    "w": 1,
    "any": [
+    "matisse",
     "dashe",
-    "gift",
-    "two of them"
+    "promise"
    ]
   }
  ],
@@ -16601,66 +16072,6 @@
     "stops him",
     "puzzled",
     "doesnt get it"
-   ]
-  }
- ],
- "f0700": [
-  {
-   "w": 3,
-   "any": [
-    "aluminum",
-    "aluminium",
-    "alluminum"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "shardblade",
-    "shard blade",
-    "blade",
-    "sword",
-    "block",
-    "blocks",
-    "stop",
-    "stops",
-    "stops a blade",
-    "parry",
-    "cuts"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "resists magic",
-    "magic proof",
-    "immune",
-    "cannot cut",
-    "cant cut",
-    "anti magic",
-    "stands against magic",
-    "magic resistant",
-    "counter"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "soulcasting",
-    "soulcast",
-    "soul casting",
-    "traded",
-    "imported",
-    "rare"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "metal",
-    "thick",
-    "thick enough",
-    "thickness"
    ]
   }
  ],
@@ -18045,52 +17456,41 @@
   {
    "w": 3,
    "any": [
-    "matisse",
-    "matise",
-    "mattise"
+    "wounds heal",
+    "healed",
+    "healing",
+    "wounds close"
    ]
   },
   {
    "w": 3,
    "any": [
-    "power behind",
-    "force behind",
-    "raging behind",
-    "behind the lines",
-    "power is still there",
-    "still has power"
+    "dashe",
+    "hoed"
    ]
   },
   {
    "w": 2,
    "any": [
-    "aon",
-    "aons",
-    "aondor",
-    "drawing characters",
-    "drawn symbols",
-    "lines of light"
+    "matisse"
    ]
   },
   {
    "w": 2,
    "any": [
-    "broken magic",
-    "not working",
-    "dont work",
-    "do nothing",
-    "failed magic",
-    "fails"
+    "body",
+    "bodies",
+    "pain",
+    "injuries",
+    "cut"
    ]
   },
   {
-   "w": 1,
+   "w": 2,
    "any": [
-    "feel",
-    "sense",
-    "practise",
-    "practice",
-    "children"
+    "restored",
+    "magic fixed",
+    "city comes back"
    ]
   }
  ]

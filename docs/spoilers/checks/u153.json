@@ -1,0 +1,255 @@
+[
+ {
+  "id": "r0141",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapters/chapter-94-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-four/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0181",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-124-125-interludes-17-and-18/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "r0182",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-124-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-124-125-interludes-17-and-18/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0019",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-102-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-87/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0020",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-103-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/words-of-radiance-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-88/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/words-of-radiance/chapter-36-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/words-of-radiance-reread-chapter-31/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0111",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-ninety-nine/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/oathbringer/chapter-114-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-and-two/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0804",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-83-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/oathbringer-reread-chapter-fifty-six/",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/rhythm-of-war-reread-chapter-seventy-three/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0190",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/wind-and-truth/chapters/chapter-4-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://reactormag.com/wind-and-truth-reread-chapters-49-51/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://reactormag.com/read-wind-and-truth-by-brandon-sanderson-chapters-3-and-4/",
+     "via": "search",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0860",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-24-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0861",
+  "keep": true,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/the-way-of-kings/chapter-24-summary",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-123-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ]
+  }
+ }
+]

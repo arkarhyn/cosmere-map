@@ -761,7 +761,7 @@
   "gate": {
    "w01": "11",
    "w14": "end",
-   "w16": "71"
+   "w16": "end"
   },
   "title": "Sixteen keeps turning up",
   "hint": "Two careful counts, taken in very different places, are worth setting side by side.",
@@ -842,36 +842,41 @@
  },
  {
   "id": "t0333",
-  "a": "f0415",
+  "a": "f0625",
   "b": "f0249",
   "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w21": "end",
+   "w34": "end",
    "w01": "end",
-   "w02": "43"
+   "w02": "43",
+   "w05": "end",
+   "w06": "end"
   },
-  "title": "Where that mask comes from",
-  "hint": "Think about who covers their face on Roshar, and who does so far from there.",
-  "answer": "The masked woman among the Ghostbloods, a secret society on Roshar, dresses like the masked people in the far south of the Mistborn world. The mask is a clue that the ways of one planet's far south may have reached another planet.",
+  "title": "From a small island to a spy",
+  "hint": "One small island has a secret, and one collector has a companion. What do they share?",
+  "answer": "The birds of Patji gain their powers from a tiny worm they take in. Mraize, on Roshar, keeps one of these Aviar. So a gift that starts on one small island has travelled to another world.",
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+    "url": "https://coppermind.net/wiki/Patji's_Eye",
     "via": "search",
     "names_chapter": true
    },
    {
-    "url": "https://reactormag.com/words-of-radiance-reread-chapter-43/",
+    "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
     "via": "search",
     "names_chapter": true
+   },
+   {
+    "url": "https://coppermind.net/wiki/Mraize%27s_Aviar",
+    "via": "search",
+    "names_chapter": false
    }
   ],
   "second": {
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Southern_Scadrian"
+   "url": "https://coppermind.net/wiki/Gereh%27s_Aviar"
   }
  },
  {
@@ -1138,7 +1143,8 @@
    "w15": "epilogue",
    "w22": "end",
    "w24": "end",
-   "w16": "end"
+   "w16": "end",
+   "w35": "end"
   },
   "title": "Power that pools",
   "hint": "Compare the still liquid above Elantris with what is hidden beneath Luthadel.",
@@ -1310,7 +1316,7 @@
   },
   "title": "The number behind the excuse",
   "hint": "A scholar's history lesson in the Mistborn story gives new weight to a cabin boy's stray memory.",
-  "answer": "Khriss says that sixteen people killed the god Adonalsium and took up its pieces, the Shards. Hoid remembers using the excuse 'for your own good' along with sixteen other people. If both point to the same deed, Hoid was very close to that event.",
+  "answer": "Khriss says that sixteen people killed the god Adonalsium and took up its pieces, the Shards. Hoid remembers saying 'for your own good' to sixteen other people. If both point to the same deed, Hoid was very close to that event.",
   "class": "book",
   "sources": [
    {
@@ -1970,13 +1976,15 @@
  },
  {
   "id": "t0501",
-  "a": "f0116",
+  "a": "f0202",
   "b": "f0564",
   "gate": {
    "w01": "end",
    "w06": "end",
    "w29": "17",
-   "w05": "epilogue"
+   "w05": "end",
+   "w08": "end",
+   "w13": "end"
   },
   "title": "A change of career",
   "hint": "Compare the last pages of Oathbringer with the noodle shop in Yumi and the Nightmare Painter.",
@@ -2017,11 +2025,13 @@
    "w16": "end",
    "w23": "end",
    "w02": "43",
-   "w21": "end"
+   "w21": "end",
+   "w05": "end",
+   "w34": "end"
   },
   "title": "Orders from another world",
-  "hint": "A mask at a secret meeting may belong with someone giving orders in The Lost Metal.",
-  "answer": "The masked woman on Roshar works for the Ghostbloods, a secret society that Kelsier leads. The same group operates on the Mistborn world. So a man who died in one series gives orders that reach into another.",
+  "hint": "Think about who the bird keeper works for, and who leads that group.",
+  "answer": "Mraize, keeper of the green bird, belongs to the Ghostbloods, a secret society that Kelsier leads. The same group operates on the Mistborn world. So a man who died in one series gives orders that reach into another.",
   "class": "book",
   "sources": [
    {
@@ -2087,7 +2097,7 @@
    "w01": "end",
    "w07": "end",
    "w08": "146",
-   "w30": "10"
+   "w30": "end"
   },
   "title": "The other end of a gift",
   "hint": "Compare Sigzil's departure in Wind and Truth with the man on the run in The Sunlit Man.",
@@ -2363,42 +2373,6 @@
   }
  },
  {
-  "id": "t0484",
-  "a": "f0620",
-  "b": "f0589",
-  "gate": {
-   "w33": "end",
-   "w30": "end"
-  },
-  "title": "The dead, feared and employed",
-  "hint": "Whatever builds parts for Nomad's hosts may make you think of Silence's roadside inn.",
-  "answer": "Shades, lingering spirits of the dead, are deadly in the Forests of Hell. On Nomad's planet, people of the same background put spirits called the Chorus to work, making the objects they need. What one group survives by fearing, another has learned to use.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-seven",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Chorus"
-  }
- },
- {
   "id": "t0540",
   "a": "f0010",
   "b": "f0169",
@@ -2545,7 +2519,8 @@
    "w14": "end",
    "w16": "end",
    "w03": "32",
-   "w20": "7"
+   "w20": "7",
+   "w08": "end"
   },
   "title": "Storyteller, then coachman",
   "hint": "A tale told in one city and a carriage driven in another are worth setting side by side.",
@@ -2634,40 +2609,6 @@
   }
  },
  {
-  "id": "t0521",
-  "a": "f0700",
-  "b": "f0377",
-  "gate": {
-   "w01": "end",
-   "w07": "end",
-   "w14": "end",
-   "w16": "end",
-   "w18": "end"
-  },
-  "title": "One metal, two kinds of magic",
-  "hint": "Compare what defeats a Shardblade with what defeats a Coinshot far away.",
-  "answer": "Aluminum blocks a Shardblade on Roshar and ignores the Pushes of metal magic in the Mistborn books. The powers come from different gods, yet the same plain metal frustrates both.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Aluminium",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
-  }
- },
- {
   "id": "t0522",
   "a": "f0701",
   "b": "f0434",
@@ -2731,45 +2672,6 @@
    "claim": true,
    "gate": true,
    "url": "https://storytellingdb.com/preservation-ruin-harmony/"
-  }
- },
- {
-  "id": "t0552",
-  "a": "f0802",
-  "b": "f0444",
-  "gate": {
-   "w01": "end",
-   "w05": "end",
-   "w14": "end",
-   "w16": "end",
-   "w23": "end"
-  },
-  "title": "Doorways tied to power",
-  "hint": "Compare the route Azure would prefer with the way in that Marasi works to close.",
-  "answer": "Roshar and the Mistborn world can both be entered by special doorways. One, in Roshar's mountains, is tied to the god Cultivation, and Azure would rather travel by it. Another is an enemy's portal in The Lost Metal, which is disabled. So doorways between worlds differ: one bears a god's name, and another can be closed.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.whathappened.fyi/books/oathbringer/chapter-109-summary",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://goral.net.pl/post/cosmere-encyclopedia/",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.dalinar.com/dawnshard-novella-explained/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
   }
  },
  {

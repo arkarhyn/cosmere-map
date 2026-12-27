@@ -1,0 +1,770 @@
+[
+ {
+  "id": "f0230",
+  "keep": true,
+  "set": {
+   "title": "A Herald judges the spren",
+   "hint": "In Lasting Integrity, Adolin asks for help from a figure of legend. What office does that figure hold there?",
+   "nudge": "Look at who runs the trial in the spren fortress, and what Adolin had expected of such a being.",
+   "answer": "Kalak, one of the ten deathless Heralds, serves as High Judge in a fortress of spren (living ideas) in the realm of thought. So an ancient human champion can live among spirits and hold office there, while doubting every cause.",
+   "kind": "person",
+   "sources": [
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-92-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-103-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/rhythm-of-war-ending-explained/"
+   }
+  }
+ },
+ {
+  "id": "f0249",
+  "keep": true,
+  "set": {
+   "title": "A bird from another world",
+   "hint": "Start in the room of curiosities where Shallan meets Mraize. What living creature does this collector keep on a shoulder elsewhere?",
+   "nudge": "The collector gathers things from far away. Notice the companion that looks like an ordinary Roshar \"chicken\", and ask where birds with gifts come from.",
+   "answer": "Mraize, a collector of rare things, keeps a living one: a green bird, called a chicken on Roshar. It is an Aviar, one of the birds from the world First of the Sun that can carry powers of the mind. So magical creatures, not only people and objects, have already been carried between worlds.",
+   "kind": "magic",
+   "subject": "e0592",
+   "gate": {
+    "w01": "end",
+    "w02": "43",
+    "w05": "end",
+    "w06": "end",
+    "w34": "end"
+   },
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Mraize%27s_Aviar",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-49-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookworm.wiki/stormlight-archive/characters/mraize",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Gereh%27s_Aviar"
+   }
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "title": "A sword teacher who died once?",
+   "hint": "While Zahel is training Kaladin, notice how this odd instructor passes the time.",
+   "nudge": "Picture how that game is played, and who played something like it in Warbreaker. What sort of people were they?",
+   "answer": "Zahel's game may be tarachin, played in Warbreaker among the Returned, people who came back from death and are worshipped as gods. Vasher is secretly one of them. If Zahel is Vasher and the game is the same, a god of another world is teaching swordplay in a Roshar practice yard.",
+   "kind": "person",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Words_of_Radiance/Summary/Chapter_44",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://17thshard.com/forums/topic/56204-zahel-playing-a-game",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-warbreaker-prologue-part-3",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-twenty-two",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html"
+   }
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "title": "A god plans a successor",
+   "hint": "Near the end of Words of Radiance, a heading quotes the Diagram and asks a question. Where did its author get such a mind?",
+   "nudge": "Follow the author of the plan into Rhythm of War. Someone far greater than a king has been shaping what that mind can do.",
+   "answer": "Taravangian wrote the Diagram, with its puzzle over an unnamed wanderer, on a day of brilliance that came from the Old Magic. Cultivation, a Shard (piece of godhood), had been shaping Taravangian to take up the power of Odium, a rival Shard. So a god can prepare, years ahead, who will hold another god's power.",
+   "kind": "shard",
+   "subject": "e105",
+   "gate": {
+    "w01": "end",
+    "w02": "85",
+    "w05": "end",
+    "w06": "end"
+   },
+   "sources": [
+    {
+     "url": "https://www.tor.com/2016/06/16/words-of-radiance-reread-chapter-85/",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-127-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.whathappened.fyi/books/rhythm-of-war/chapter-50-summary",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.theoryland.com/intvsresults.php?kwt=taravangian",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://booksofbrilliance.com/2026/11/29/rhythm-of-war-recap/"
+   }
+  }
+ },
+ {
+  "id": "f0300",
+  "keep": true,
+  "set": {
+   "title": "The life you did not live",
+   "hint": "Kelsier has Vin try a metal that most Allomancers think useless. Whom does she see? The place is approximate.",
+   "nudge": "Look at the lesson about gold. Think about how the figure Vin meets differs from Vin, and why.",
+   "answer": "Allomancy, the art of burning swallowed metals, can reach beyond the present. Burning gold shows the user a self from another past: the person they might have been after different choices. So this magic can perceive paths that a life never took, not only push and pull on things.",
+   "kind": "magic",
+   "subject": "e0300",
+   "gate": {
+    "w14": "end"
+   },
+   "at": {
+    "work": "w14",
+    "ch": "end"
+   },
+   "approx": true,
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-the-final-empire",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-thirty-eight-part-one",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://recaprapture.home.blog/2019/01/17/mistborn-final-empire/"
+   }
+  }
+ },
+ {
+  "id": "f0313",
+  "keep": true,
+  "set": {
+   "title": "Where the first Mistborn came from",
+   "hint": "After the power at the Well is gone, something small in that chamber changes what Elend can do.",
+   "nudge": "Watch what Vin is urged to give the wounded Elend, and what Elend can do after swallowing it.",
+   "answer": "The bead of metal at the Well of Ascension makes Elend a Mistborn, able to use every metal power. Beads like it are where the first Mistborn came from. So this inherited magic did not simply arise in noble families: it began with a piece of a god's power that someone swallowed.",
+   "kind": "magic",
+   "subject": "e0317",
+   "gate": {
+    "w14": "end",
+    "w15": "59"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "59"
+   },
+   "approx": false,
+   "status": "",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-fifty-nine",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Well_of_Ascension",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://booksofbrilliance.com/2026/11/24/the-well-of-ascension-recap/"
+   }
+  }
+ },
+ {
+  "id": "f0322",
+  "keep": true,
+  "set": {
+   "title": "The threat that was a warning",
+   "hint": "At the Well, Vin lets the power go. Think back on who had been trying hardest to keep her away.",
+   "nudge": "Recall the figure of mist that frightened Vin and threatened Elend. What might it have wanted her not to do?",
+   "answer": "The mist spirit that frightened Vin was trying to stop her from freeing the prisoner at the Well. It was what remained of Preservation, a god of this world. Barely able to act, it could only hint and frighten. So a fading god may look like a danger while trying to save people.",
+   "kind": "shard",
+   "subject": "e0305",
+   "gate": {
+    "w14": "end",
+    "w15": "59",
+    "w16": "end"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "58"
+   },
+   "approx": false,
+   "status": "",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-fifty-nine",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-fifty-five/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-fifty-eight",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+   }
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "title": "A fortress built from souls",
+   "hint": "As Kelsier sneaks up to the Ire fortress, notice what its walls are made of. The place is approximate.",
+   "nudge": "These are not ordinary stones, and Kelsier cannot pass through them. Look at what runs through the walls, and what grows inside.",
+   "answer": "People can build in the Cognitive Realm, the side of reality shaped by thought. The fortress of a group called the Ire has walls made from the spirits of stones, laced with power. Its guards doubt that a Threnodite, someone from the world Threnody, could reach them. So the realm of thought holds strongholds, not just open country.",
+   "kind": "place",
+   "subject": "e0338",
+   "sources": [
+    {
+     "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.17thshard.com/forums/topic/52912-secret-history-threnody-spoilerswhats-happening-on-threnody/",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0353",
+  "keep": true,
+  "set": {
+   "title": "A god-emperor had a past",
+   "hint": "In The Eleventh Metal, Kelsier hears of a weapon against the Lord Ruler. Think what that metal finally revealed. The place is approximate.",
+   "nudge": "Follow the metal into The Final Empire. When Vin burns it facing the emperor, what sort of man appears?",
+   "answer": "The legendary metal that Kelsier seeks does not simply strike a ruler down. It shows a person's past. Burned before the Lord Ruler, worshipped as a god, it reveals an ordinary man from the Terris people. So even a living god here has a mortal history, and magic can uncover it.",
+   "kind": "person",
+   "subject": "e0300",
+   "gate": {
+    "w14": "end",
+    "w17": "end"
+   },
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-chapter-thirty-eight-part-one",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://recaprapture.home.blog/2019/01/17/mistborn-final-empire/"
+   }
+  }
+ },
+ {
+  "id": "f0736",
+  "keep": true,
+  "set": {
+   "title": "When nearly everyone had a companion",
+   "hint": "Ashe makes Matisse a promise. What does Ashe say was once normal among Elantrians?",
+   "nudge": "Listen to the talk outside the Roost, after the bedtime story. Think how common something used to be.",
+   "answer": "Ashe, a seon (a thinking ball of light), says there was a time when almost no Elantrian went without one. After the city is restored, Raoden gives Dashe two seons whose masters had died. So old Elantris was a place where two kinds of beings, people and living lights, commonly shared their lives.",
+   "kind": "magic",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0760",
+  "keep": true,
+  "set": {
+   "title": "A people who choose new members",
+   "hint": "Jak ends up living among koloss. Notice what they offer, and why the Survivor's Treasure matters to them.",
+   "nudge": "Look at what is inside the chest, what the koloss can do with it, and what they invite Jak to become.",
+   "answer": "In Jak's boastful account, a koloss tribe offers to make Jak one of them, and prizes a chest of the metal spikes that create more koloss. No Lord Ruler commands them now. So a people first made as weapons live on in their own tribes, deciding who may join and seeking the means to continue.",
+   "kind": "person",
+   "subject": "e0309",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Allomancer_Jak_and_the_Pits_of_Eltania",
+     "via": "search",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.adyxax.org/books/mistborn/allomancer-jak/",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.coppermind.net/wiki/Jak"
+   }
+  }
+ },
+ {
+  "id": "f0765",
+  "keep": true,
+  "set": {
+   "title": "Which story happens first",
+   "hint": "While Wax talks with a god from inside a carriage, check who is driving.",
+   "nudge": "Catch the new coachman's name. Then recall where Wind and Truth leaves that person, and which world that is.",
+   "answer": "Wax's new coachman is Hoid, known on Roshar as Wit. At the end of Wind and Truth, Hoid's body is destroyed, grows again on Wax's world, and takes this job. So these Mistborn adventures happen after the first five Stormlight books, though they can be read long before.",
+   "kind": "person",
+   "gate": {
+    "w01": "end",
+    "w08": "end",
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   },
+   "sources": [
+    {
+     "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://krenzcreative.org/cosmere/hoid"
+   }
+  }
+ },
+ {
+  "id": "f0767",
+  "keep": true,
+  "set": {
+   "title": "A tale with more than one teller",
+   "hint": "The story of the girl and the wall is told twice in Oathbringer. Who takes it over the second time?",
+   "nudge": "Compare where Shallan stops with what the other teller adds. Think about where that teller is from.",
+   "answer": "Shallan first tells the Rosharan folk tale of The Girl Who Looked Up. Later Wit, the jester also called Hoid, tells it back and carries it further. Hoid is no ordinary local jester. So the legends of a world can pass through a stranger's hands and change there, as each teller shapes what listeners remember.",
+   "kind": "person",
+   "subject": "e11",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/book/show/245001554-the-girl-who-looked-up",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://www.dalinar.com/best-wit-and-hoid-quotes/",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Brandon_Sanderson_bibliography",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/The_Girl_Who_Looked_Up"
+   }
+  }
+ },
+ {
+  "id": "f0870",
+  "keep": true,
+  "set": {
+   "title": "Magic that lives in the body",
+   "hint": "At the end of The Hope of Elantris, Matisse feels something long missing. Notice what happens to her father.",
+   "nudge": "Think about Elantrian wounds before the city changes, then watch Dashe, who had been lying helpless.",
+   "answer": "While the magic of Elantris is broken, its people's wounds never heal and pain never fades. When it is restored, Matisse's old cut closes, and Dashe rises healed after being overwhelmed by pain. So here a magic is part of its users' bodies: repairing the magic repairs them too.",
+   "kind": "magic",
+   "sources": [
+    {
+     "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Hope_of_Elantris",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://crediblenerds.com/blog/hope-of-elantris"
+   }
+  }
+ },
+ {
+  "id": "f0444",
+  "keep": true,
+  "set": {
+   "title": "A soul tied to its world",
+   "hint": "Kelsier now runs a group with agents far from home. Ask why the leader does not simply travel there in person.",
+   "nudge": "Think about what Kelsier is after dying and staying on, and what that means for leaving the planet.",
+   "answer": "Kelsier lives on as a Cognitive Shadow, a mind that lingers after death. Such a soul is tied to this planet and cannot simply leave for other worlds, even while leading the Ghostbloods, who reach across many. So lingering after death can have a price: a world may hold its ghosts close.",
+   "kind": "person",
+   "subject": "e0411",
+   "sources": [
+    {
+     "url": "https://krenzcreative.org/cosmere/kelsier",
+     "via": "fetched",
+     "names_chapter": false
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.theoryland.com/intvsresults.php?kwt=kelsier"
+   }
+  }
+ },
+ {
+  "id": "f0732",
+  "keep": true,
+  "set": {
+   "title": "A god who refuses worship",
+   "hint": "Wax puts in an earring and sits down to pray. Notice what this faith does without, and what its god forbids.",
+   "nudge": "Compare the talk about religion at the bargaining table with how Wax later spends fifteen quiet minutes.",
+   "answer": "Pathians, who follow the Path of the god Harmony, are not to worship that god. They hold no set ceremonies; doing good is the worship, with a short time of thought, wearing an earring. So the holder of divine power can shape a faith around how people act and use their own conscience.",
+   "kind": "shard",
+   "subject": "e100",
+   "status": "",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "3"
+   },
+   "at": {
+    "work": "w18",
+    "ch": "3"
+   },
+   "approx": false,
+   "sources": [
+    {
+     "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
+     "via": "fetched",
+     "names_chapter": true
+    },
+    {
+     "url": "https://www.hachette.co.uk/extract/2011/11/08/the-alloy-of-law-chapter-two/",
+     "via": "fetched",
+     "names_chapter": true
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+   }
+  }
+ },
+ {
+  "id": "t0484",
+  "drop": true
+ },
+ {
+  "id": "t0521",
+  "drop": true
+ },
+ {
+  "id": "t0552",
+  "drop": true
+ },
+ {
+  "id": "f0457",
+  "keep": true,
+  "set": {
+   "title": "A traveller who takes sides",
+   "hint": "Someone moves Sarene's crates over the wall at night. What does that helper's work make possible?",
+   "nudge": "Look closely at the ragged people Sarene employs for deliveries, and at the one who seems to lead them.",
+   "answer": "A wanderer between worlds may do more than watch. The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers are hunting in The Way of Kings. If it is the same person, Hoid takes sides and helps arm a resistance."
+  }
+ },
+ {
+  "id": "f0605",
+  "keep": true,
+  "set": {
+   "title": "A skill worth wanting",
+   "hint": "Far from any mapped route lies a flat black plain. What would someone need in order to cross it?",
+   "nudge": "Find the name for the empty regions beyond the mapped routes, and ask how anyone steers there.",
+   "answer": "Knowing how to steer through unmapped places is something other powers need. The emberdark is the name, borrowed from the people of Roshar, for the unexplored parts of Shadesmar, the realm of thought. It offers roads between planets but no landmarks."
+  }
+ },
+ {
+  "id": "f0801",
+  "keep": true,
+  "set": {
+   "title": "A land's magic, far from the land",
+   "hint": "At the last stand in Tress's story, look at what the cabin boy makes to stop a curse.",
+   "nudge": "Look closely at the shapes drawn in the final confrontation, and ask where you have seen that kind of writing before.",
+   "answer": "A magic tied to one land can be used far from home. Hoid, who serves as a cabin boy, holds the power of an Elantrian, a magic user from the book Elantris. In the Sorceress's tower, Hoid shields Tress from a curse with Aons, the written magic of Elantris."
+  }
+ },
+ {
+  "id": "f0821",
+  "keep": true,
+  "set": {
+   "title": "Some have learned far more",
+   "hint": "Listen to the storyteller's asides. How much are the listeners expected to know about science?",
+   "nudge": "Catch the remark that leans on the genetic code, and ask whether anyone in December's town could follow it.",
+   "answer": "Some people in the Cosmere, the shared universe of these books, appear to have modern learning. The storyteller's asides expect listeners who know far more than December's people do, even the letters of the genetic code (the chemical alphabet of inheritance). So knowledge has not advanced evenly everywhere."
+  }
+ },
+ {
+  "id": "t0501",
+  "keep": true,
+  "set": {
+   "a": "f0202",
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w29": "17",
+    "w05": "end",
+    "w08": "end",
+    "w13": "end"
+   }
+  }
+ },
+ {
+  "id": "t0333",
+  "keep": true,
+  "set": {
+   "a": "f0625",
+   "b": "f0249",
+   "gate": {
+    "w34": "end",
+    "w01": "end",
+    "w02": "43",
+    "w05": "end",
+    "w06": "end"
+   },
+   "title": "From a small island to a spy",
+   "hint": "One small island has a secret, and one collector has a companion. What do they share?",
+   "answer": "The birds of Patji gain their powers from a tiny worm they take in. Mraize, on Roshar, keeps one of these Aviar. So a gift that starts on one small island has travelled to another world.",
+   "sources": [
+    {
+     "url": "https://coppermind.net/wiki/Patji's_Eye",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
+     "via": "search",
+     "names_chapter": true
+    },
+    {
+     "url": "https://coppermind.net/wiki/Mraize%27s_Aviar",
+     "via": "search",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://coppermind.net/wiki/Gereh%27s_Aviar"
+   }
+  }
+ },
+ {
+  "id": "t0502",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w14": "end",
+    "w16": "end",
+    "w23": "end",
+    "w02": "43",
+    "w21": "end",
+    "w05": "end",
+    "w34": "end"
+   },
+   "hint": "Think about who the bird keeper works for, and who leads that group.",
+   "answer": "Mraize, keeper of the green bird, belongs to the Ghostbloods, a secret society that Kelsier leads. The same group operates on the Mistborn world. So a man who died in one series gives orders that reach into another."
+  }
+ },
+ {
+  "id": "t0544",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w14": "end",
+    "w16": "end",
+    "w03": "32",
+    "w20": "7",
+    "w08": "end"
+   }
+  }
+ },
+ {
+  "id": "t0130",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w01": "prelude",
+    "w06": "end"
+   }
+  }
+ },
+ {
+  "id": "t0467",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end",
+    "w30": "7",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "f0116",
+  "drop": true
+ },
+ {
+  "id": "f0563",
+  "drop": true
+ },
+ {
+  "id": "f0589",
+  "drop": true
+ },
+ {
+  "id": "f0700",
+  "drop": true
+ }
+]
