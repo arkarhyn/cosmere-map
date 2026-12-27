@@ -1,0 +1,90 @@
+[
+ {
+  "id": "t0112",
+  "keep": true,
+  "set": {
+   "answer": "Odium killed the Almighty, a god on Roshar. Now Rayse, who held Odium, has been killed too. Even godlike beings can die, although the power of Odium lives on in a new holder."
+  }
+ },
+ {
+  "id": "t0333",
+  "keep": true,
+  "set": {
+   "title": "An island and a collector's bird"
+  }
+ },
+ {
+  "id": "t0403",
+  "keep": true,
+  "set": {
+   "answer": "A letter warning of a man named Rayse reports that Aona and Skai are dead and what they held was splintered. On Sel, the world of Elantris, two godly powers, Devotion and Dominion, were also broken. These seem to be the same loss, which left the magical force called the Dor."
+  }
+ },
+ {
+  "id": "t0407",
+  "keep": true,
+  "set": {
+   "title": "Two pools, two worlds",
+   "answer": "Above Elantris lies a strange pool that can release an Elantrian from endless pain. Beneath Luthadel, the Well of Ascension holds a god's power as liquid. Both are far more than water, and it is fair to ask whether they are the same kind of thing."
+  }
+ },
+ {
+  "id": "t0423",
+  "keep": true,
+  "set": {
+   "hint": "Set something Honor remembers beside the creatures of a river kingdom."
+  }
+ },
+ {
+  "id": "t0426",
+  "keep": true,
+  "set": {
+   "title": "Two kinds of spike",
+   "answer": "The Ever-Slaying Sword, which holds down the giant demon Megalith, is built around a silver spike. Metal spikes are also the tool of Hemalurgy, the Mistborn books' craft of moving power. It is fair to ask whether a related idea is at work in both."
+  }
+ },
+ {
+  "id": "t0460",
+  "keep": true,
+  "set": {
+   "title": "A Command that follows a person",
+   "answer": "A Dawnshard, a primal Command, can shape the life of the person it touches. Rysn takes one on after a hard bargain and is promised protection. Something Wit once did to Nomad involved one too, and hunters still chase Nomad over it. Such power can follow someone for a long time."
+  }
+ },
+ {
+  "id": "t0467",
+  "keep": true,
+  "set": {
+   "answer": "The guards at the Ire fortress wonder about a Threnodite, a person from the world Threnody. The settlers in The Sunlit Man are descended from Threnodites too. So a haunted world has sent its people unexpectedly far."
+  }
+ },
+ {
+  "id": "t0470",
+  "keep": true,
+  "set": {
+   "answer": "Arclo and Chrysalis are each a single mind made of many small creatures. The same old people who kept quiet watch on Roshar also live and work among travelers between the stars."
+  }
+ },
+ {
+  "id": "t0509",
+  "keep": true,
+  "set": {
+   "answer": "The writer who answers in the Oathbringer headings appears to be Sazed, who took up two godly powers at the end of The Hero of Ages. If so, a hero of the Mistborn series is now following events on other worlds."
+  }
+ },
+ {
+  "id": "t0512",
+  "keep": true,
+  "set": {
+   "hint": "A stubborn man and an outsider's question about a settlement's dead have something in common.",
+   "answer": "Kelsier lingers after death in an in-between place through strength of will. Nomad recalls that people of the settlers' parent culture can rise after death as restless spirits called shades, and wonders about these settlers. In both places, death may not be a clean exit."
+  }
+ },
+ {
+  "id": "t0553",
+  "keep": true,
+  "set": {
+   "answer": "In Elantris, Hoid tried the pool hoping to become an Elantrian and failed. In Tress, winning a wager finally gives Hoid that power. So something out of reach in one story is won in a later one."
+  }
+ }
+]

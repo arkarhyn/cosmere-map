@@ -1,0 +1,58 @@
+[
+ {
+  "id": "t0102",
+  "keep": true,
+  "set": {
+   "answer": "The sword teacher Zahel and the guard captain Azure both seem to come from Warbreaker, and Azure calls Zahel an old friend. So two travellers from one world seem to have turned up on Roshar."
+  }
+ },
+ {
+  "id": "t0321",
+  "keep": true,
+  "set": {
+   "answer": "Wax's earring, a small metal spike, lets a god speak in Wax's mind, and spikes on Roshar give a man a new kind of sight. On both worlds, a spike through the body can open a person to things others do not perceive."
+  }
+ },
+ {
+  "id": "t0404",
+  "keep": true,
+  "set": {
+   "answer": "Shai's three Realms (physical, mental and spiritual) are the same three that meet when Dalinar opens a perpendicularity, a doorway joining them. People on very different worlds are dealing with one shared structure."
+  }
+ },
+ {
+  "id": "t0408",
+  "keep": true,
+  "set": {
+   "answer": "Hoid leaves Elantris by dropping into its pool, and on the Mistborn world Hoid also crosses through a pool. Both times a pool works as a passage to somewhere else, for someone who knows how to use it."
+  }
+ },
+ {
+  "id": "t0501",
+  "keep": true,
+  "set": {
+   "answer": "Wit bonds a Cryptic, a kind of spren, on Roshar. She is Design, who later runs a noodle shop on the world of Yumi and the Nightmare Painter. So a spren can travel to another world, keep its own mind and take a job there."
+  }
+ },
+ {
+  "id": "t0510",
+  "keep": true,
+  "set": {
+   "hint": "Set Tanavast's story beside Kelsier's struggle in Mistborn: Secret History."
+  }
+ },
+ {
+  "id": "t0513",
+  "keep": true,
+  "set": {
+   "answer": "TwinSoul, on the Mistborn world, uses the magic of an aether, a living thing that bonds with a person. The midnight spores on Tress's world are a rogue form of aether, and a person can form a bond with them too. So one kind of living magic appears on two worlds."
+  }
+ },
+ {
+  "id": "t0554",
+  "keep": true,
+  "set": {
+   "answer": "In Warbreaker, Awakening spends Breath, a life force that people can count. Far away, the same word names a unit for measuring magical power from any world. A local way of counting became a common yardstick among travellers."
+  }
+ }
+]

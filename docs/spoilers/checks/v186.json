@@ -1,0 +1,84 @@
+[
+ {
+  "id": "t0008",
+  "keep": true,
+  "set": {
+   "hint": "Compare two moments from this world's past.",
+   "answer": "Nine of the ten Heralds, deathless champions, gave up their pact. Later the Knights Radiant, sworn protectors, walked away too. The history of this world is shaped by promises that failed."
+  }
+ },
+ {
+  "id": "t0103",
+  "keep": true,
+  "set": {
+   "answer": "The reply in Words of Radiance was not the last such letter. A later one in Oathbringer appears to come from Sazed, who holds two Shards (pieces of godhood). So several knowing figures are writing, and their reach extends beyond one world."
+  }
+ },
+ {
+  "id": "t0314",
+  "keep": true,
+  "set": {
+   "answer": "Shallan and Kelsier have each entered a second side of reality that lies beside the ordinary world and can be visited. Kelsier finds that even a fire there can be persuaded. So two separate worlds each have such a hidden side.",
+   "hint": "A sea of beads and a fire Kelsier carries away have something in common."
+  }
+ },
+ {
+  "id": "t0322",
+  "keep": true,
+  "set": {
+   "title": "Why one writer struggles to act",
+   "answer": "The same Sazed appears to write letters across worlds and, in Wax's time, to need help against a killer. Holding two opposed Shards (pieces of godhood) makes it harder for him to act, which may limit what help he can give elsewhere."
+  }
+ },
+ {
+  "id": "t0405",
+  "keep": true,
+  "set": {
+   "title": "Things that can be persuaded",
+   "hint": "Shai's carved seals and a hearth Kelsier visits have something in common.",
+   "answer": "Kelsier can coax the spirit of a fire to burn again, and Shai's craft persuades objects that they had another past. In both cases, ordinary things respond when offered a convincing idea of what they could be."
+  }
+ },
+ {
+  "id": "t0422",
+  "keep": true,
+  "set": {
+   "hint": "An attacker's coating and a special kind of bullet have something in common.",
+   "answer": "Terken, a paste made from a creature's shell, stops sand mastery, and aluminum resists the Pushes and Pulls of Allomancy, the Mistborn world's metal magic. Different worlds each have materials that magic cannot grip."
+  }
+ },
+ {
+  "id": "t0425",
+  "keep": true,
+  "set": {
+   "gate": {
+    "w32": "end",
+    "w01": "end",
+    "w08": "end"
+   }
+  }
+ },
+ {
+  "id": "t0472",
+  "keep": true,
+  "set": {
+   "hint": "Consider what one companion carries in The Lost Metal, then what pushes a starship in another book.",
+   "answer": "TwinSoul is bonded to a bud of an aether, a kind of being older than the Mistborn world. The Dynamic, a starship, gets its thrust from aether spores (living growths). So one kind of living magic serves as a personal partner and also drives a spaceship."
+  }
+ },
+ {
+  "id": "t0511",
+  "keep": true,
+  "set": {
+   "hint": "Set what Honor's old memories tell about Rayse beside the history of the settlers in The Sunlit Man.",
+   "answer": "Honor's old memories show that Rayse, then holding Odium, killed Ambition, another Shard (piece of the original god). The two fought in the star system of Threnody. So one god's attack scarred the home of the culture that the settlers in The Sunlit Man come from."
+  }
+ },
+ {
+  "id": "t0514",
+  "keep": true,
+  "set": {
+   "hint": "Set what powers Elantris's magic beside the demons December knows."
+  }
+ }
+]
