@@ -8696,79 +8696,59 @@
   {
    "w": 3,
    "any": [
-    "duralumin",
-    "dura lumin",
-    "dura luminum",
-    "duraluminum",
-    "door aluminum"
+    "well of ascension",
+    "the well",
+    "wel of ascension"
    ]
   },
   {
    "w": 2,
    "any": [
-    "new metal",
-    "unknown metal",
-    "another metal",
-    "missing metal",
-    "metal they didnt know",
-    "never heard of metal",
-    "undiscovered",
-    "more metals",
-    "gaps in the list"
+    "refills",
+    "refill",
+    "fills again",
+    "fills back up",
+    "filled back up",
+    "fills up again",
+    "comes back",
+    "returns",
+    "recharges",
+    "replenishes",
+    "builds up again",
+    "gathers again"
    ]
   },
   {
    "w": 2,
    "any": [
-    "burst",
-    "flare",
-    "flares",
-    "all at once",
-    "huge blast",
-    "big blast",
-    "explosion",
-    "surge",
-    "flare up",
-    "one go",
-    "uses everything",
-    "burns everything",
-    "everything burning"
+    "thousand years",
+    "a thousand",
+    "every thousand",
+    "cycle",
+    "on a timer",
+    "schedule",
+    "periodically",
+    "over and over",
+    "again and again"
    ]
   },
   {
    "w": 2,
    "any": [
-    "boost",
-    "boosts",
-    "amplifies",
-    "enhances",
-    "supercharge",
-    "supercharged",
-    "powers up",
-    "stronger",
-    "other metals"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "allomancy",
-    "allomancer",
-    "mistborn",
-    "metal",
-    "metals",
-    "crew",
-    "vin"
+    "power",
+    "god power",
+    "divine power",
+    "energy"
    ]
   },
   {
    "w": 1,
    "any": [
-    "aluminum",
-    "aluminium",
-    "discovers",
-    "discovery",
-    "table of metals"
+    "lord ruler",
+    "rashek",
+    "vin",
+    "twice",
+    "two visits"
    ]
   }
  ],

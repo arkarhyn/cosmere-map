@@ -1,0 +1,14 @@
+[{"id":"f0315","keep":true,"set":{
+"gate":{"w14":"end","w15":"end","w16":"end"},
+"at":{"work":"w15","ch":"end"},
+"approx":true,
+"subject":"e0307",
+"kind":"magic",
+"title":"A well that fills again",
+"hint":"Compare the Lord Ruler's rise with Vin's visit to the Well. How can both happen there? The place is approximate.",
+"nudge":"Look at how long separates the two visits, and ask what was waiting there each time.",
+"answer":"A god's power can be used and then gather again. Rashek, later the Lord Ruler, took the power at the Well of Ascension. About a thousand years later, power waited there once more for Vin. The Well refills over a long cycle. So a place of divine power can matter again and again across history.",
+"sources":[{"url":"https://www.theoryland.com/intvmain.php?i=691","via":"fetched","names_chapter":false},{"url":"https://en.wikipedia.org/wiki/Mistborn:_The_Hero_of_Ages","via":"fetched","names_chapter":false}],
+"second":{"ok":true,"claim":true,"gate":true,"url":"https://coppermind.net/wiki/Well_of_Ascension"},
+"keys":[{"w":3,"any":["well of ascension","the well","wel of ascension"]},{"w":2,"any":["refills","refill","fills again","fills back up","filled back up","fills up again","comes back","returns","recharges","replenishes","builds up again","gathers again"]},{"w":2,"any":["thousand years","a thousand","every thousand","cycle","on a timer","schedule","periodically","over and over","again and again"]},{"w":2,"any":["power","god power","divine power","energy"]},{"w":1,"any":["lord ruler","rashek","vin","twice","two visits"]}]
+}}]

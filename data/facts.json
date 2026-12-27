@@ -4801,7 +4801,7 @@
   "title": "A dead god's craft still invents",
   "hint": "The things that attack Wax and TenSoon underground match no known kind of being. What made them? The place is approximate.",
   "nudge": "Look closely at what is unusual about the attackers' bodies, and think of other creatures that someone made on purpose.",
-  "answer": "A god's magic can keep producing new things after that god is gone. The attackers are new creatures made with Hemalurgy, the craft of moving power with metal spikes, once tied to the destructive god Ruin. So this old craft can still be used to design new kinds of beings.",
+  "answer": "The attackers are new creatures made with Hemalurgy, the craft of moving power with metal spikes, once tied to the destructive god Ruin. So a dead god's old craft can still be used to design new kinds of beings.",
   "sources": [
    {
     "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
@@ -6380,7 +6380,7 @@
      "w16": "end",
      "w23": "epilogue 4"
     },
-    "status": "The split worked after all",
+    "status": "The blast split harmonium",
     "text": "Dust of atium, Ruin's metal, was found in the laboratory, so the blast had split harmonium. Harmony's merged metal can be taken apart into the separate metals of its two godly powers, Ruin and Preservation.",
     "sources": [
      {
@@ -7111,26 +7111,32 @@
   "id": "f0315",
   "gate": {
    "w14": "end",
-   "w15": "8"
+   "w15": "end",
+   "w16": "end"
   },
   "at": {
    "work": "w15",
-   "ch": "8"
+   "ch": "end"
   },
-  "approx": false,
+  "approx": true,
   "place": "p20",
-  "subject": "e0300",
+  "subject": "e0307",
   "kind": "magic",
-  "title": "The list of metals has gaps",
-  "hint": "Early in The Well of Ascension, Vin takes a careful risk by swallowing something, and the outcome startles everyone watching.",
-  "nudge": "Follow what is in the vial, and compare it with what Vin was taught.",
-  "answer": "A magic system can hold more than its users know. Allomancy is the magic of swallowed metals, and Vin’s crew had not heard of one of its metals, duralumin. So even after many centuries of use, knowledge of this art was still incomplete.",
+  "title": "A well that fills again",
+  "hint": "Compare the Lord Ruler's rise with Vin's visit to the Well. How can both happen there? The place is approximate.",
+  "nudge": "Look at how long separates the two visits, and ask what was waiting there each time.",
+  "answer": "A god's power can be used and then gather again. Rashek, later the Lord Ruler, took the power at the Well of Ascension. About a thousand years later, power waited there once more for Vin. The Well refills over a long cycle. So a place of divine power can matter again and again across history.",
   "class": "book",
   "sources": [
    {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-five/",
+    "url": "https://www.theoryland.com/intvmain.php?i=691",
     "via": "fetched",
-    "names_chapter": true
+    "names_chapter": false
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Hero_of_Ages",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": -1740,
@@ -7138,7 +7144,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-2-chapter-five"
+   "url": "https://coppermind.net/wiki/Well_of_Ascension"
   },
   "x": 8
  },
