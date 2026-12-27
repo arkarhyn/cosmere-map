@@ -993,7 +993,38 @@
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Words_of_Radiance/Chapter_87"
   },
-  "x": 228
+  "x": 228,
+  "revisions": [
+   {
+    "id": "r0950",
+    "gate": {
+     "w01": "end",
+     "w02": "87",
+     "w05": "end"
+    },
+    "status": "Its first owner is named",
+    "text": "The assassin's Honorblade belonged to Jezrien, leader of the Heralds. A weapon given by a god has been in mortal hands and used for murder.",
+    "sources": [
+     {
+      "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
+      "via": "fetched",
+      "names_chapter": true
+     },
+     {
+      "url": "https://coppermind.net/wiki/Szeth-son-son-Vallano",
+      "via": "search",
+      "names_chapter": false
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-four/"
+    }
+   }
+  ],
+  "status": "A blade that lends powers"
  },
  {
   "id": "f0020",
@@ -1482,41 +1513,6 @@
   "x": 1289
  },
  {
-  "id": "f0140",
-  "gate": {
-   "w01": "end",
-   "w06": "43"
-  },
-  "at": {
-   "work": "w06",
-   "ch": "20"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e09",
-  "kind": "shard",
-  "title": "An answer in the chapter headings",
-  "hint": "Once the lecture notes above the chapters end, something more personal takes their place.",
-  "nudge": "Read the chapter headings of Part Two together, from the greeting to the very end.",
-  "answer": "The headings are a letter replying to a traveller about Rayse, who holds Odium, the enemy god's power. The writer has great power too, and speaks of being made from two others, Ruin and Preservation. So beings far from Roshar are watching this conflict and writing to each other about it.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net:443/wiki/Rhythm_of_War/Epigraphs",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -244,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Letters"
-  },
-  "x": -194
- },
- {
   "id": "f0141",
   "gate": {
    "w01": "end",
@@ -1756,41 +1752,6 @@
   "x": -62
  },
  {
-  "id": "f0144",
-  "gate": {
-   "w01": "end",
-   "w06": "97"
-  },
-  "at": {
-   "work": "w06",
-   "ch": "97"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e0142",
-  "kind": "magic",
-  "title": "Power has an opposite",
-  "hint": "A scholar hears something backwards, in a way, and the result is dangerous.",
-  "nudge": "Follow Navani's work with tones once she can reproduce them herself.",
-  "answer": "Navani makes anti-Voidlight, the opposite of the Light that comes from Odium. When the two meet they destroy each other, and it can end beings that would normally return. If power can have an opposite, then things thought immortal, perhaps even greater ones, can be threatened.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-seven/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 189,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
-  },
-  "x": -280
- },
- {
   "id": "f0145",
   "gate": {
    "w01": "end",
@@ -1860,41 +1821,6 @@
    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
   },
   "x": -54
- },
- {
-  "id": "f0147",
-  "gate": {
-   "w01": "end",
-   "w06": "97"
-  },
-  "at": {
-   "work": "w06",
-   "ch": "97"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e0144",
-  "kind": "magic",
-  "title": "A god's own metal",
-  "hint": "Notice what a certain point is made of, and what it needs to touch.",
-  "nudge": "Raboniel explains how a weapon carrying the new Light has to be used.",
-  "answer": "The weapon is made of raysium, a metal that is Odium's own power in solid form. The new Light sits in a gem and has to flow through the blade into the victim. A Shard, one of the pieces of godhood, can leave behind a physical metal that moves and channels power, something worth watching for elsewhere.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-ninety-seven/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 343,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Raboniel"
-  },
-  "x": 151
  },
  {
   "id": "f0149",
@@ -1967,76 +1893,6 @@
    "url": "https://en.wikipedia.org/wiki/Rhythm_of_War"
   },
   "x": -60
- },
- {
-  "id": "f0151",
-  "gate": {
-   "w01": "end",
-   "w06": "80"
-  },
-  "at": {
-   "work": "w06",
-   "ch": "80"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e11",
-  "kind": "person",
-  "title": "The fool has a spren",
-  "hint": "A storyteller gets help with the pictures from a companion of their own.",
-  "nudge": "Look at who helps Wit while a tale is told in a dream Kaladin shares.",
-  "answer": "Wit is bonded to Design, a Cryptic, the kind of pattern spren that grants Lightweaving. A traveller who is not from here can take a local bond and gain Roshar's powers on top of whatever else they carry. That makes Wit more than a watcher.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-eighty/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -83,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net:443/wiki/Cryptic"
-  },
-  "x": 361
- },
- {
-  "id": "f0152",
-  "gate": {
-   "w01": "end",
-   "w06": "78"
-  },
-  "at": {
-   "work": "w06",
-   "ch": "78"
-  },
-  "approx": false,
-  "place": "p03",
-  "subject": "e06",
-  "kind": "person",
-  "title": "A Herald sits as judge",
-  "hint": "The person Shallan has been hunting turns up in a very public job.",
-  "nudge": "Ask who the honorspren High Judge really is, once that official returns to the fortress.",
-  "answer": "The High Judge is Kalak, one of the Heralds, the ancient champions bound by the Oathpact, and Kalak is also the Restares who led a secret society. Some of the legendary immortals are still around, hiding under other names and taking part in present schemes.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-seventy-eight/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 1415,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.supersummary.com/rhythm-of-war/part-4-summary"
-  },
-  "x": -1152
  },
  {
   "id": "f0153",
@@ -2122,10 +1978,10 @@
   "place": "p01",
   "subject": "e0148",
   "kind": "shard",
-  "title": "A child of two gods",
+  "title": "Gods can have children",
   "hint": "The voice in the tower mentions its parents.",
   "nudge": "Pay attention when the spren of Urithiru explains where it comes from.",
-  "answer": "The Sibling, the great spren of Urithiru, is the child of Honor and Cultivation, two of the Shards or pieces of godhood. Shards can work together to make new living things, not only fight.",
+  "answer": "The Sibling, a great spren (living idea), is the child of Honor and Cultivation, two of the Shards or pieces of godhood. So two Shards can work together to make a new being. Gods in these books can create a family, not only fight.",
   "class": "book",
   "sources": [
    {
@@ -2144,114 +2000,6 @@
   "x": -378
  },
  {
-  "id": "f0156",
-  "gate": {
-   "w01": "end",
-   "w06": "I-8"
-  },
-  "at": {
-   "work": "w06",
-   "ch": "I-8"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e0151",
-  "kind": "open",
-  "title": "A rhythm under the grass",
-  "hint": "A small creature with big new thoughts keeps feeling something from below.",
-  "nudge": "In the interlude seen through Chiri-Chiri's eyes, notice what comes up through the ground.",
-  "answer": "Chiri-Chiri, now larger and beginning to form words, senses a rhythm from the ground that seems to urge it to be better. Its source is not explained. Something under or within this world may speak to creatures other than spren and people.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/rhythm-of-war-reread-interlude-eight/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 23,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net:443/wiki/Chiri-Chiri"
-  },
-  "x": 407
- },
- {
-  "id": "f0157",
-  "gate": {
-   "w01": "end",
-   "w06": "115"
-  },
-  "at": {
-   "work": "w06",
-   "ch": "115"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e0149",
-  "kind": "person",
-  "title": "A message for the master",
-  "hint": "A goodbye includes something to be passed up the chain.",
-  "nudge": "As Shallan breaks with the Ghostbloods, listen to who sends word to their leader.",
-  "answer": "Shallan passes Mraize a message from Wit meant for Thaidakar, the leader of the Ghostbloods, a secret group with interests beyond Roshar. Wit knows who is behind it. The people moving between worlds are aware of one another, and some are not friends.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/rhythm-of-war-reread-chapter-one-hundred-fifteen/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -333,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Talk:Kelsier"
-  },
-  "status": "A hidden leader",
-  "revisions": [
-   {
-    "id": "r0431",
-    "gate": {
-     "w14": "end",
-     "w16": "end",
-     "w01": "end",
-     "w06": "115",
-     "w23": "40"
-    },
-    "status": "The master is Kelsier",
-    "text": "Kelsier, the Survivor, leads the Ghostbloods here. That makes Kelsier the master called Thaidakar: a man from another world, who died long ago, directs agents on Roshar.",
-    "sources": [
-     {
-      "url": "https://coppermind.net/wiki/Ghostbloods",
-      "via": "search",
-      "names_chapter": false
-     },
-     {
-      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-      "via": "search",
-      "names_chapter": true
-     },
-     {
-      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-      "via": "fetched",
-      "names_chapter": true
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://coppermind.net/wiki/Lord_of_Scars"
-    }
-   }
-  ],
-  "x": -157
- },
- {
   "id": "f0165",
   "gate": {
    "w01": "end",
@@ -2268,7 +2016,7 @@
   "title": "A pet that eats Stormlight",
   "hint": "Consider the diet of a certain small winged companion.",
   "nudge": "Rysn worries over Chiri-Chiri, whose colour and energy are fading.",
-  "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the power stored in gems. Some animals here use Investiture, the power behind magic, as naturally as food, and can drain it from others. That makes them matter far beyond being pets.",
+  "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the power stored in gems. The Sleepless, a secretive old people, value larkin and their giant kin as guardians. An animal that drains Investiture, the power behind magic, can stop those who come wielding it.",
   "class": "book",
   "sources": [
    {
@@ -2292,81 +2040,6 @@
   "x": -240
  },
  {
-  "id": "f0166",
-  "gate": {
-   "w01": "end",
-   "w07": "5"
-  },
-  "at": {
-   "work": "w07",
-   "ch": "5"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e0150",
-  "kind": "magic",
-  "title": "The metal that upsets fabrials",
-  "hint": "A scholar aboard ship has a side project about an unusual material.",
-  "nudge": "Listen to what Rushu says is being studied besides the pieces that move Rysn.",
-  "answer": "Rushu is studying how aluminum affects fabrials, the devices that use trapped spren. A plain metal that interferes with magic is worth remembering: it could shield, block or aim powers that are otherwise hard to control, wherever they turn up.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -368,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Special:MobileDiff/134952"
-  },
-  "x": 110
- },
- {
-  "id": "f0167",
-  "gate": {
-   "w01": "end",
-   "w07": "end"
-  },
-  "at": {
-   "work": "w07",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p01",
-  "subject": "e109",
-  "kind": "person",
-  "title": "A person made of many",
-  "hint": "Some very small creatures seem to take an unusual interest in the voyage.",
-  "nudge": "Think about what Nikli is made of.",
-  "answer": "Nikli is one of the Sleepless, also called Dysian Aimians: a single mind spread across a swarm of small creatures called hordelings, which can pass together as a human. They are an old non-human people who watch in secret, and they guard things they think could endanger everything.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Sleepless",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:Dawnshard",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 247,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net:443/wiki/Nikli"
-  },
-  "x": 312
- },
- {
   "id": "f0168",
   "gate": {
    "w01": "end",
@@ -2380,10 +2053,10 @@
   "place": "p14",
   "subject": "e0153",
   "kind": "shard",
-  "title": "A picture of a god broken",
+  "title": "History kept in old art",
   "hint": "Deep under the city, a wall has something to show.",
   "nudge": "Think about the artwork in the cave that Rysn and Cord reach, and what it records.",
-  "answer": "The mural shows the Shattering of Adonalsium: the breaking of one original godlike power into the Shards. This old word, once only a puzzling question, names something that was deliberately split. The gods met in these books are pieces of it.",
+  "answer": "A mural beneath Akinah records the Shattering of Adonalsium, the breaking of one original godlike power into the Shards (pieces of godhood). Someone on Roshar thought it worth painting. Events older than any kingdom can survive in art long after people forget what they show.",
   "class": "book",
   "sources": [
    {
@@ -2488,46 +2161,6 @@
   "x": 1162
  },
  {
-  "id": "f0171",
-  "gate": {
-   "w01": "end",
-   "w07": "end"
-  },
-  "at": {
-   "work": "w07",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p14",
-  "subject": "e0151",
-  "kind": "magic",
-  "title": "Creatures bred as guardians",
-  "hint": "The beasts near the island are not there by chance.",
-  "nudge": "Ask why the Sleepless care so much about larkin and their enormous relatives.",
-  "answer": "The Sleepless call larkin and their giant kin the Ancient Guardians: they protected the Dawnshard until the ruin of Aimia nearly wiped them out. Creatures that drain Investiture, the power behind magic, make natural guards against anyone who would come wielding it.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Sleepless",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://reactormag.com/dawnshard-reread-chapter-15-epilogue/",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "y": -1903,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Larkin"
-  },
-  "x": 1408
- },
- {
   "id": "f0180",
   "gate": {
    "w01": "end",
@@ -2561,41 +2194,6 @@
    "only": true
   },
   "x": -365
- },
- {
-  "id": "f0181",
-  "gate": {
-   "w01": "end",
-   "w03": "end",
-   "w08": "I-1"
-  },
-  "at": {
-   "work": "w08",
-   "ch": "I-1"
-  },
-  "place": "p01",
-  "subject": "e04",
-  "kind": "magic",
-  "title": "Cloth that obeys and attacks",
-  "hint": "An ambush uses something soft that ought not to move at all.",
-  "nudge": "Kalak is attacked. Look at what is doing the grabbing.",
-  "answer": "Curtains are Awakened against Kalak, a Herald: they were given Breath, the life force used as magic on the world of Warbreaker, and an order to follow. Another world's magic still works on Roshar, so visitors can carry their tools with them.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/wind-and-truth-read-along-discussion-chapters-14-and-15-2/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 504,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://medium.com/@alifewellread/cosmere-connections-in-wind-and-truth-5349057a0b3a"
-  },
-  "x": -29
  },
  {
   "id": "f0182",
@@ -2816,42 +2414,6 @@
   "x": 1046
  },
  {
-  "id": "f0187",
-  "gate": {
-   "w01": "end",
-   "w02": "end",
-   "w03": "end",
-   "w08": "I-9"
-  },
-  "at": {
-   "work": "w08",
-   "ch": "I-9"
-  },
-  "place": "p01",
-  "subject": "e12",
-  "kind": "person",
-  "title": "A prisoner who forgets on purpose",
-  "hint": "A captive has a strange way of keeping secrets safe from the person hurting them.",
-  "nudge": "Zahel is held prisoner. Watch what the captor asks for in exchange for freedom.",
-  "answer": "Zahel endures torture by repeatedly wiping his own memories, and refuses to trade away half his Breaths, the life force from Warbreaker's world. His Breaths are worth capturing even on Roshar: powers from one world are sought after on others.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/wind-and-truth-reread-chapters-67-and-68-and-interludes-9-and-10/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 335,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/918e5baf-8f30-46b6-9e4d-0de45c0d6443"
-  },
-  "x": -451
- },
- {
   "id": "f0188",
   "gate": {
    "w01": "end",
@@ -2918,7 +2480,38 @@
    "gate": true,
    "url": "https://www.investedinthecosmere.com/article/ranking-the-interludes-in-wind-and-truth"
   },
-  "x": -471
+  "x": -471,
+  "revisions": [
+   {
+    "id": "r0951",
+    "gate": {
+     "w01": "end",
+     "w07": "end",
+     "w08": "146"
+    },
+    "status": "Now carried by Sigzil",
+    "text": "Hoid hands their Dawnshard to Sigzil, who is sent away through Shadesmar to keep it from Odium. These Commands can be passed on, making the bearer a target.",
+    "sources": [
+     {
+      "url": "https://reactormag.com/wind-and-truth-reread-chapters-144-146/",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/1738a7d5-66df-45c6-b8a2-c29b35a28312",
+      "via": "search",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+    }
+   }
+  ],
+  "status": "Held by Hoid"
  },
  {
   "id": "f0190",
@@ -2992,41 +2585,44 @@
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Wind_and_Truth"
   },
-  "x": 113
- },
- {
-  "id": "f0192",
-  "gate": {
-   "w01": "end",
-   "w08": "123"
-  },
-  "at": {
-   "work": "w08",
-   "ch": "123"
-  },
-  "place": "p17",
-  "subject": "e0187",
-  "kind": "shard",
-  "title": "A god remembers the breaking",
-  "hint": "An old regret is mentioned by someone who was there when everything came apart.",
-  "nudge": "In a late memory of Honor's holder, notice what deed Tanavast calls terrible.",
-  "answer": "Tanavast regrets a terrible act from long ago: these memories point to the Shattering of Adonalsium, when one god was broken into the Shards. The people who took up those powers were once ordinary beings with choices, and at least one of them looks back uneasily.",
-  "class": "book",
-  "sources": [
+  "x": 113,
+  "revisions": [
    {
-    "url": "https://reactormag.com/wind-and-truth-reread-chapters-117-120-2/",
-    "via": "search",
-    "names_chapter": true
+    "id": "r0956",
+    "gate": {
+     "w01": "end",
+     "w05": "111",
+     "w08": "104",
+     "w35": "4"
+    },
+    "status": "The battlefield is located",
+    "text": "The fight happened in the Threnodite star system. Power torn from Ambition twisted its planets and people, and the final splintering came elsewhere.",
+    "sources": [
+     {
+      "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+      "via": "fetched",
+      "names_chapter": true
+     },
+     {
+      "url": "https://coppermind.net/wiki/Threnodite_system",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://coppermind.net/wiki/Threnody",
+      "via": "search",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+    }
    }
   ],
-  "y": -1798,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Shattering"
-  },
-  "x": -1226
+  "status": "Said to be eliminated"
  },
  {
   "id": "f0193",
@@ -3061,73 +2657,6 @@
    "url": "https://screenrant.com/stormlight-archive-wind-truth-book-tragic-story-tanavast-unexpected-op-ed/"
   },
   "x": -1141
- },
- {
-  "id": "f0194",
-  "gate": {
-   "w01": "end",
-   "w07": "end",
-   "w08": "146"
-  },
-  "at": {
-   "work": "w08",
-   "ch": "146"
-  },
-  "place": "p01",
-  "subject": "e0153",
-  "kind": "magic",
-  "title": "The Command changes hands",
-  "hint": "With no time left, something precious is pushed onto someone who feels worthy of nothing.",
-  "nudge": "Hoid goes to Sigzil. Think about what Hoid has been carrying.",
-  "answer": "Hoid passes his Dawnshard, a primal Command of great power, to Sigzil, who is sent away through Shadesmar to keep it from Odium. These Commands can be handed on, and whoever carries one becomes something others will hunt across worlds.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/wind-and-truth-reread-chapters-144-146/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/1738a7d5-66df-45c6-b8a2-c29b35a28312",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "status": "Now carried by Sigzil",
-  "revisions": [
-   {
-    "id": "r0185",
-    "gate": {
-     "w01": "end",
-     "w07": "end",
-     "w30": "end",
-     "w08": "end"
-    },
-    "status": "The hunted man of The Sunlit Man",
-    "text": "This is how Sigzil, the man running from the Night Brigade in The Sunlit Man, came to carry a Dawnshard.",
-    "sources": [
-     {
-      "url": "https://winteriscoming.net/the-sunlit-man-by-brandon-sanderson-is-a-completely-different-book-after-reading-wind-and-truth",
-      "via": "search",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://coppermind.net/wiki/The_Sunlit_Man"
-    }
-   }
-  ],
-  "y": 139,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
-  },
-  "x": 532
  },
  {
   "id": "f0195",
@@ -3272,46 +2801,6 @@
   "x": -483
  },
  {
-  "id": "f0198",
-  "gate": {
-   "w01": "end",
-   "w08": "end"
-  },
-  "at": {
-   "work": "w08",
-   "ch": "end"
-  },
-  "place": "p01",
-  "subject": "e0190",
-  "kind": "place",
-  "title": "A pool under the Plains",
-  "hint": "Far below a battlefield, something glows like liquid and waits.",
-  "nudge": "Follow Venli and the listeners as they dig deeper than the fighting.",
-  "answer": "Beneath Narak lies a golden pool: a well of Odium's power. Where a Shard's power gathers like this it can act as a doorway between realms, so such pools are prizes, and they mark where a god has put down roots.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://littlecircle.substack.com/p/wind-and-truth-by-brandon-sanderson",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "approx": true,
-  "y": 328,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Venli"
-  },
-  "x": 254
- },
- {
   "id": "f0199",
   "gate": {
    "w01": "end",
@@ -3388,51 +2877,12 @@
   "x": -1057
  },
  {
-  "id": "f0201",
-  "gate": {
-   "w01": "end",
-   "w05": "end",
-   "w12": "end"
-  },
-  "at": {
-   "work": "w12",
-   "ch": "end"
-  },
-  "place": "p01",
-  "subject": "e0234",
-  "kind": "open",
-  "title": "A tale about newcomers",
-  "hint": "A girl in a tale climbs to see what her elders shut out. The teller may mean more than he says.",
-  "nudge": "Think about the wall, and which side of it the girl was on.",
-  "answer": "One reading: the tale is an old memory of how humans, who Oathbringer reveals are not native to Roshar, first arrived and met its storms. The wall stands for what sheltered or confined them. This is interpretation, not something the story states.",
-  "class": "theory",
-  "sources": [
-   {
-    "url": "https://reactormag.com/oathbringer-by-brandon-sanderson-chapters-25-27/",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/the-girl-who-looked-up-hoids-storybook-collection",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "y": -439,
-  "approx": true,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.17thshard.com/forums/topic/61819-ob-the-girl-who-looked-up/"
-  },
-  "x": 297
- },
- {
   "id": "f0202",
   "gate": {
    "w01": "end",
-   "w08": "100",
+   "w05": "end",
+   "w06": "end",
+   "w08": "end",
    "w13": "end"
   },
   "at": {
@@ -3440,23 +2890,18 @@
    "ch": "end"
   },
   "place": "p18",
-  "subject": "e0184",
-  "kind": "person",
-  "title": "Dragons are not only stories",
-  "hint": "A bedtime story has a creature in it that deserves a second thought.",
-  "nudge": "Think about who else in these books turns out to be this kind of being.",
-  "answer": "Wit's children's tale features a dragon, and dragons truly exist in the cosmere: the holder of Cultivation is one. What sounds like a fable from a storyteller who has seen many worlds may draw on real peoples.",
+  "subject": "e11",
+  "kind": "magic",
+  "title": "Illusions before the spren",
+  "hint": "A bedtime story comes with pictures made of light. Think about how its teller managed such things before.",
+  "nudge": "Wit tells Kaladin about a dog and a dragon. Consider what helps the teller paint the scenes, and whether the teller always had that help.",
+  "answer": "Wit could make faint illusions for storytelling long before bonding Design, a spren (living idea) of patterns. On Roshar the bond lets him paint whole scenes from Stormlight. So one kind of effect can have more than one source, and the storyteller carries older tricks from elsewhere.",
   "class": "book",
   "sources": [
    {
     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/introducing-the-dog-and-the-dragon-from-hoids-storybook-collection",
-    "via": "search",
+    "via": "fetched",
     "names_chapter": false
-   },
-   {
-    "url": "https://reactormag.com/wind-and-truth-reread-chapters-100-104/",
-    "via": "search",
-    "names_chapter": true
    }
   ],
   "y": 1862,
@@ -3468,86 +2913,6 @@
    "url": "https://coppermind.net/wiki/Dragon_(cosmere)"
   },
   "x": 1170
- },
- {
-  "id": "f0100",
-  "gate": {
-   "w01": "end",
-   "w05": "42"
-  },
-  "at": {
-   "work": "w05",
-   "ch": "33"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e09",
-  "kind": "open",
-  "title": "Someone writes back to Cephandrius",
-  "hint": "Read the small headings as Part Two opens. Someone there is answering mail.",
-  "nudge": "Look above the first chapters of Part Two. Note the name the writer uses for the person addressed, and the tone.",
-  "answer": "The headings form replies to an unnamed traveler, called Cephandrius. The writers are not ordinary people: they discuss great powers as neighbours would. So the person who sent the earlier messages is writing to several of them, and they answer for themselves.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://tor.com/2018/07/26/oathbringer-reread-chapter-thirty-three/",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 164,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://watchgameread.wordpress.com/2017/11/20/oathbringer-discussion-who-wrote-the-letters/"
-  },
-  "x": -179
- },
- {
-  "id": "f0101",
-  "gate": {
-   "w01": "end",
-   "w05": "55"
-  },
-  "at": {
-   "work": "w05",
-   "ch": "55"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e09",
-  "kind": "open",
-  "title": "A writer torn by two powers",
-  "hint": "One correspondent explains why even easy things are hard for them now.",
-  "nudge": "Read the last of the letters in the Part Two headings. What does the writer say about the powers they carry?",
-  "answer": "The third reply comes from someone holding powers that pull against each other so hard that simple acts are difficult. So one being can carry more than one of these great powers, and that does not make them free to act.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://reactormag.com/oathbringer-reread-parts-1-3-review/",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "y": -7,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Letters"
-  },
-  "x": 300
  },
  {
   "id": "f0102",
@@ -3638,10 +3003,10 @@
   "place": "p01",
   "subject": "e101",
   "kind": "shard",
-  "title": "The enemy says he is stuck",
+  "title": "Three gods share one world",
   "hint": "A friendly-sounding stranger interrupts an old vision and wants to talk terms.",
-  "nudge": "At the close of Part Two, listen to what Odium says about who matters here and why he has not simply left.",
-  "answer": "Odium, a Shard (one of the great powers), talks with Dalinar. He counts three that matter here: himself, Honor and Cultivation, and suggests he cannot simply leave. Even a god in this universe can be bound, and that is why one world became a battleground.",
+  "nudge": "At the close of Part Two, count the powers Odium names as mattering on this world.",
+  "answer": "Odium, one of the Shards (pieces of godhood), tells Dalinar that three great powers matter here: Odium, Honor and Cultivation. So Roshar was not the business of a single god. A world's history can be shaped by several Shards at once.",
   "class": "book",
   "sources": [
    {
@@ -3731,41 +3096,6 @@
   "x": 108
  },
  {
-  "id": "f0106",
-  "gate": {
-   "w01": "end",
-   "w05": "120"
-  },
-  "at": {
-   "work": "w05",
-   "ch": "120"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e103",
-  "kind": "magic",
-  "title": "A gem that holds a great spirit",
-  "hint": "On a ruined field, a man greets an old companion and holds something up.",
-  "nudge": "Watch what Dalinar does with the red mist, and what Lift and the others see him holding afterwards.",
-  "answer": "Dalinar draws the Thrill, the battle rage caused by Nergaoul, one of the Unmade (ancient spren serving Odium), into a large ruby and traps it there. Gemstones can hold more than light: even an ancient, mighty spren can be caught and kept. That is a weapon, and a warning.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-twenty-part-two/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 163,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://preservationandruin.tumblr.com/post/168448636197/oathbringer-liveblog-part-five-chapters-119-120"
-  },
-  "x": 244
- },
- {
   "id": "f0107",
   "gate": {
    "w01": "end",
@@ -3806,76 +3136,6 @@
   "x": -1138
  },
  {
-  "id": "f0108",
-  "gate": {
-   "w01": "end",
-   "w05": "114"
-  },
-  "at": {
-   "work": "w05",
-   "ch": "114"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e105",
-  "kind": "shard",
-  "title": "The gardener who trims memories",
-  "hint": "A grieving man asks a strange being for one thing, and someone greater steps in.",
-  "nudge": "Read the memory of the visit to the Old Magic. Who answers when the daughter cannot?",
-  "answer": "Dalinar asked the Nightwatcher for forgiveness. Her mother, Cultivation, a Shard concerned with growth, came instead and pruned his memories so he could grow before facing them again. Another great power is active on this world, and it plans long ahead.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/oathbringer-reread-chapter-one-hundred-fourteen/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 88,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.supersummary.com/oathbringer/part-5-epilogue-summary"
-  },
-  "x": -292
- },
- {
-  "id": "f0109",
-  "gate": {
-   "w01": "end",
-   "w05": "87"
-  },
-  "at": {
-   "work": "w05",
-   "ch": "87"
-  },
-  "approx": false,
-  "place": "p03",
-  "subject": "e106",
-  "kind": "person",
-  "title": "Not her first time there",
-  "hint": "When the group lands somewhere impossible, one of them seems far less lost than the rest.",
-  "nudge": "As Part Three ends, compare how the captain of the Wall Guard reacts to the new sky and ground.",
-  "answer": "Azure recognises Shadesmar, the realm of thought, as someone who has been there before. That is very unusual for a soldier in a city guard. It suggests some people already use this realm to get about, and that she is not what she seems.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/oathbringer-reread-chapter-eighty-seven/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 1482,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Oathbringer"
-  },
-  "x": -1074
- },
- {
   "id": "f0110",
   "gate": {
    "w01": "end",
@@ -3890,10 +3150,10 @@
   "place": "p01",
   "subject": "e106",
   "kind": "person",
-  "title": "A princess in a captain's coat",
+  "title": "A captain on a hunt",
   "hint": "The captain of the guard uses some very colorful comparisons and carries an unusual sword.",
   "nudge": "Watch how Azure talks about colors and about learning the sword, and what Azure says brought them to this world.",
-  "answer": "Azure appears to be Vivenna from Warbreaker, who has come to this world chasing a man and a weapon he brought. Her color sayings and sword training give it away. People from that world are moving about here, so crossing between worlds is not a one-off.",
+  "answer": "Azure appears to be Vivenna from Warbreaker, who has come to Roshar chasing a man and a weapon he brought. Her color sayings and sword training give her away. Travellers between worlds do not only wander: some follow each other across, with unfinished business.",
   "class": "book",
   "sources": [
    {
@@ -3952,46 +3212,6 @@
   "x": -901
  },
  {
-  "id": "f0112",
-  "gate": {
-   "w01": "end",
-   "w05": "111"
-  },
-  "at": {
-   "work": "w05",
-   "ch": "111"
-  },
-  "approx": false,
-  "place": "p10",
-  "subject": "e107",
-  "kind": "place",
-  "title": "Humans came from somewhere else",
-  "hint": "An old carved text is finally translated, and a familiar word changes owners.",
-  "nudge": "Read what Jasnah and Navani get out of the stele. Who were the newcomers, and what had they done?",
-  "answer": "The Eila Stele says humans arrived from another world, one they ruined using Surges (the Radiants' powers), and that the singers took them in. Humans were the first Voidbringers. People here are not native, and their magic has destroyed a world before.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:Oathbringer",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://storiluna.com/books/536f77a5-a347-4f47-9069-8f7d2d85fc6f/chapters/b7b4091d-f9f2-4028-94d6-016d98e585cb",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 2172,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Eila_Stele"
-  },
-  "x": 84
- },
- {
   "id": "f0114",
   "gate": {
    "w01": "end",
@@ -4030,42 +3250,6 @@
    "url": "https://stormlightarchive.fandom.com/wiki/The_Knife"
   },
   "x": 62
- },
- {
-  "id": "f0115",
-  "gate": {
-   "w01": "end",
-   "w03": "end",
-   "w05": "epilogue"
-  },
-  "at": {
-   "work": "w05",
-   "ch": "epilogue"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e11",
-  "kind": "magic",
-  "title": "A doll that gets up",
-  "hint": "In a fallen city, a storyteller does something small for a child and his clothes lose something.",
-  "nudge": "Watch what Wit does with the doll at the very end, and what happens to the colors around him.",
-  "answer": "Wit brings a doll to life by Awakening, the magic of Warbreaker: he spends Breath, and color drains from his clothes. He carries power from another world and can use it here. Magic is not locked to where it began.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/oathbringer-reread-epilogue-and-ars-arcanum/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 469,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
-  },
-  "x": -156
  },
  {
   "id": "f0116",
@@ -4224,41 +3408,6 @@
   "x": 326
  },
  {
-  "id": "f0123",
-  "gate": {
-   "w01": "end",
-   "w04": "19"
-  },
-  "at": {
-   "work": "w04",
-   "ch": "19"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e06",
-  "kind": "person",
-  "title": "A lawman faces the sky",
-  "hint": "On a roof in the storm, someone very sure of himself is made to look.",
-  "nudge": "At the climax, see what Lift forces Darkness to face, and what name the story starts giving him.",
-  "answer": "Darkness is Nale, a Herald, who has been killing new Radiants to stop the world-ending return he feared. Seeing the Everstorm, he admits he failed. An immortal can spend years acting on a wrong belief, and can still change course.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://reactormag.com/edgedancer-reread-chapters-19-and-20/",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -172,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://stormlightarchive.fandom.com/wiki/Edgedancer:_Chapter_19"
-  },
-  "x": -249
- },
- {
   "id": "f0230",
   "gate": {
    "w01": "prelude",
@@ -4298,47 +3447,6 @@
    "url": "https://www.coppermind.net/wiki/Kelek"
   },
   "x": -3
- },
- {
-  "id": "f0231",
-  "gate": {
-   "w01": "prologue",
-   "w06": "end"
-  },
-  "at": {
-   "work": "w01",
-   "ch": "prologue"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e0149",
-  "kind": "person",
-  "title": "A warning for a hidden master",
-  "hint": "A dying king sends word to someone who is not in the room and never explained.",
-  "nudge": "Listen to the names Gavilar guesses and warns while he lies dying. One of them is not a suspect.",
-  "answer": "Thaidakar, the name in the dying message, is the master of the Ghostbloods, a secret society whose members and interests reach beyond this world. From the first pages, an off stage power is watching events here.",
-  "revisions": [],
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Ghostbloods",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "class": "book",
-  "y": 179,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.coppermind.net/wiki/Ghostblood"
-  },
-  "x": -396
  },
  {
   "id": "f0232",
@@ -4382,134 +3490,6 @@
   "x": 395
  },
  {
-  "id": "f0233",
-  "gate": {
-   "w01": "prologue",
-   "w05": "end"
-  },
-  "at": {
-   "work": "w01",
-   "ch": "prologue"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e02",
-  "kind": "magic",
-  "title": "Whose sword the assassin carries",
-  "hint": "Watch the weapon the man in white summons. It is older than anyone at the feast supposes.",
-  "nudge": "Szeth moves in impossible ways with no companion spren. Ask where that power comes from, if not from him.",
-  "answer": "Szeth carries the Honorblade of Jezrien, leader of the Heralds. It is one of the swords the Heralds set aside, and it lends its holder their powers. A god given weapon has been in mortal hands, used as a tool for murder.",
-  "revisions": [],
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Szeth-son-son-Vallano",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "class": "book",
-  "y": 105,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-four/"
-  },
-  "x": 430
- },
- {
-  "id": "f0234",
-  "gate": {
-   "w01": "epilogue",
-   "w08": "end"
-  },
-  "at": {
-   "work": "w01",
-   "ch": "epilogue"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e06",
-  "kind": "magic",
-  "title": "The wrong sword arrived",
-  "hint": "Someone arrives at the city gates carrying a weapon. Take a careful look at it before moving on.",
-  "nudge": "At the gates of Kholinar a ragged man collapses. Note how the sword that falls beside him is described.",
-  "answer": "Taln, the Herald who held on alone, arrives carrying his Honorblade, a Herald weapon that grants powers. It was swapped for an ordinary Shardblade before he reached the Shattered Plains, and ended up in Shinovar. Someone was watching and moved fast.",
-  "revisions": [],
-  "sources": [
-   {
-    "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "class": "book",
-  "y": 256,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Talenel"
-  },
-  "x": -348
- },
- {
-  "id": "f0235",
-  "gate": {
-   "w01": "I-4",
-   "w05": "end"
-  },
-  "at": {
-   "work": "w01",
-   "ch": "I-4"
-  },
-  "approx": false,
-  "place": "p01",
-  "subject": "e0234",
-  "kind": "place",
-  "title": "Grass from another world",
-  "hint": "A merchant apprentice is unsettled by something under her feet that simply stays where it is.",
-  "nudge": "Rysn visits Shinovar. Ask why the plants there behave unlike plants everywhere else.",
-  "answer": "Shinovar is where humans were first allowed to settle after fleeing another world, which they had ruined. Its soft soil and still grass differ from the rest of Roshar. Humanity here is an arrival from elsewhere, and the land shows it.",
-  "revisions": [],
-  "sources": [
-   {
-    "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Wind_and_Truth",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Oathbringer",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "class": "book",
-  "y": 425,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net:443/wiki/Expulsion"
-  },
-  "x": 115
- },
- {
   "id": "f0236",
   "gate": {
    "w01": "72",
@@ -4526,7 +3506,7 @@
   "title": "Who the invaders really were",
   "hint": "A scholar states with confidence who an ancient enemy was. Hold on to that claim.",
   "nudge": "Jasnah shows Shallan who she believes the Voidbringers were. Notice whom she names, and how old her evidence must be.",
-  "answer": "Humans came to Roshar from another world, while the ancestors of the parshmen were already there. The first Voidbringers, the feared invaders of legend, were the humans. Histories in the Cosmere can be turned exactly backwards.",
+  "answer": "Humans came to Roshar from another world, having ruined it, while the parshmen's ancestors already lived here. The first Voidbringers, the feared invaders of legend, were those humans. They were first allowed to settle in Shinovar, where soft soil still grows unusual grass. Histories can be turned exactly backwards.",
   "revisions": [],
   "sources": [
    {
@@ -4572,7 +3552,7 @@
   "title": "An immortal erasing her own face",
   "hint": "A hired helper carries tools for an employer with a very particular and destructive hobby.",
   "nudge": "Baxil never learns why his mistress breaks what she breaks. Notice whom the broken works show.",
-  "answer": "Baxil works for Shalash, one of the ten immortal Heralds. She destroys images of herself wherever she finds them. The beings people worship are walking among them, and not at peace with how they are remembered.",
+  "answer": "Baxil works for Shalash, one of the ten immortal Heralds, who destroys images of herself wherever she finds them. Worship is not always welcome to the one worshipped. The figures behind a religion may reject the story told about them.",
   "revisions": [],
   "sources": [
    {
@@ -4700,7 +3680,7 @@
   "title": "The symbol heads are partners",
   "hint": "A young artist puts figures on the page that nobody else in the room can see.",
   "nudge": "Look at what turns up in Shallan's sketches of the great cavern. They are not there to harm her.",
-  "answer": "The figures with symbols for heads are Cryptics, spren that bond people and give them Lightweaving, the power of illusion. They are drawn to lies and truths. Radiant powers come from living minds that seek people out.",
+  "answer": "The figures with symbols for heads are Cryptics, spren (living ideas) of patterns. They grant Lightweaving, the power of illusion, and are drawn to lies and truths. So each order of knights has its own kind of spren, with tastes of its own.",
   "revisions": [],
   "sources": [
    {
@@ -4743,10 +3723,10 @@
   "place": "p01",
   "subject": "e0233",
   "kind": "magic",
-  "title": "The king was not imagining it",
+  "title": "Chosen long before any oath",
   "hint": "A man everyone thinks jumpy describes what he catches sight of. Hear the exact shapes.",
   "nudge": "Elhokar talks about faces in his mirrors. Compare them with what someone else has been sketching.",
-  "answer": "Elhokar was seeing Cryptics, the spren of illusion weaving Radiants, because one was drawing near to bond him. His fears were real. Bonds can start long before anyone swears an oath, even with people written off as weak.",
+  "answer": "Elhokar was not imagining the faces in the mirrors: a spren (living idea) was drawing near to form a bond. A spren can seek a person out long before any oath is sworn, and the early signs can look like madness, even in someone written off as weak.",
   "revisions": [],
   "sources": [
    {
@@ -4874,7 +3854,7 @@
   "title": "The quiet worker is a spy",
   "hint": "A new member joins the crew, one whom nobody expects to think, speak much or choose.",
   "nudge": "Watch the slave handed to Bridge Four. Most of the men barely trust him.",
-  "answer": "Shen, the parshman given to the bridge crew, is Rlain, a spy from the free people known as listeners. He wore dullform, a plain body shape that passes as a parshman. These people change form and mind by bonding different spren.",
+  "answer": "Shen, the quiet worker given to the bridge crew, is Rlain, a spy from the free people called listeners. He took dullform, a plain body shape that passes for a parshman, one of the servant people. A form can be a disguise, so a whole other people can stand in plain sight.",
   "revisions": [],
   "sources": [
    {
@@ -4957,10 +3937,10 @@
   "place": "p01",
   "subject": "e11",
   "kind": "person",
-  "title": "A story from very far away",
-  "hint": "Down in a dark place at night, music leads to a man who has a tale ready.",
-  "nudge": "Kaladin finds Wit with a flute. Think about where a court jester picks up stories like this.",
-  "answer": "Wit, who also calls himself Hoid, tells of a sailor seeking where the Voidbringers, legendary enemies, were born, then leaves his flute behind. He carries stories others have lost, and uses them to steer people at turning points.",
+  "title": "A tale told to change a mind",
+  "hint": "Down in a dark place at night, a man waits with a tale ready for one listener.",
+  "nudge": "Kaladin finds Wit at a low point. Think about why this story, and why now.",
+  "answer": "Wit, who also calls himself Hoid, seeks out Kaladin at a turning point and tells a tale chosen for that listener, leaving it unexplained. This traveller does not fight or command. Hoid steers people with stories, so watch who receives one and what they do next.",
   "revisions": [],
   "sources": [
    {
@@ -4999,10 +3979,10 @@
   "place": "p01",
   "subject": "e12",
   "kind": "person",
-  "title": "Colorful language from elsewhere",
+  "title": "Swearing by colors",
   "hint": "A swordmaster swears in a way that leaves his students puzzled.",
-  "nudge": "Listen to Zahel while he trains the princes. His turns of phrase keep returning to one theme.",
-  "answer": "Zahel talks in terms of colors, a habit that means little here but fits Nalthis, the world of Warbreaker, where magic drains color. Speech habits travel with people, and can give a worldhopper (someone who has crossed worlds) away.",
+  "nudge": "Listen to Zahel training the princes. His turns of phrase keep returning to one theme.",
+  "answer": "Zahel swears and compares things by colors. That habit fits Nalthis, the world of Warbreaker, where magic drains color from things, so color matters in daily life. A world's magic soaks into its ordinary language, and the words keep that mark even far from home.",
   "revisions": [],
   "sources": [
    {
@@ -5046,10 +4026,10 @@
   "place": "p01",
   "subject": "e0236",
   "kind": "person",
-  "title": "The ardent with a sketchbook",
+  "title": "An ardent who is not one",
   "hint": "Someone is shooed away from the barracks for taking an interest that seems harmless.",
   "nudge": "Rock chases off a visitor who wanted to draw. Then look at who signed notes on a nearby picture.",
-  "answer": "The loitering ardent is Nazh, who writes notes on some of the art in these books and serves a scholar who studies many worlds. Outsiders are quietly recording the people of Roshar.",
+  "answer": "The loitering ardent, a member of the religious order, is really Nazh, a visitor from off this world. A robe and a sketchbook let him wander where he likes without much question. Off-world observers can work in disguise, inside ordinary institutions.",
   "revisions": [],
   "sources": [
    {
@@ -5135,10 +4115,10 @@
   "place": "p01",
   "subject": "e12",
   "kind": "person",
-  "title": "A game of colored rocks",
+  "title": "Not every traveller has a mission",
   "hint": "A teacher passes the time with an odd pastime while a student waits to be noticed.",
   "nudge": "When Kaladin asks for training, watch what Zahel is doing with stones.",
-  "answer": "Zahel passes the time tossing colored stones into a circle. Color is the fuel of magic on Nalthis, the world of Warbreaker. Travellers between worlds can settle into humble jobs for years while keeping old habits, so ordinary teachers deserve a second look.",
+  "answer": "Zahel, a swordmaster from another world, passes the time tossing colored stones into a circle and is slow to take a student. Not every worldhopper (someone who crosses worlds) is on a mission. Some want a quiet life, and settle among locals to be left alone.",
   "revisions": [],
   "sources": [
    {
@@ -5219,10 +4199,10 @@
   "place": "p01",
   "subject": "e11",
   "kind": "magic",
-  "title": "A gift of perfect pitch",
+  "title": "A talent that came too easily",
   "hint": "While tuning up, a visitor remarks that something comes far easier than it used to.",
   "nudge": "Listen to Wit before he starts the story in the prison.",
-  "answer": "Readers take this as a sign that Hoid holds Breaths, the life force traded on Nalthis in Warbreaker. Enough of them grant perfect pitch. It would mean he collects powers from world to world. The books do not say so here.",
+  "answer": "Readers take this as a sign that Hoid holds many Breaths, the life force traded on Nalthis in Warbreaker, since a large store grants perfect pitch. Power gathered on one world can show on another as a small everyday skill. The books do not say so here.",
   "revisions": [],
   "sources": [
    {
@@ -5261,10 +4241,10 @@
   "place": "p01",
   "subject": "e12",
   "kind": "person",
-  "title": "A lake that feels like home",
+  "title": "Homesick across worlds",
   "hint": "Before a desperate day, an injured man goes looking for someone and gets a stray personal remark instead.",
   "nudge": "Zahel mentions what a certain warm, shallow water reminds him of.",
-  "answer": "Zahel says the Purelake, a vast shallow lake on Roshar, reminds him of home. His habits of speech point to Nalthis, the world of Warbreaker. Worldhoppers, people who cross between worlds, can miss the places they left.",
+  "answer": "Zahel says the Purelake, a vast, warm, shallow lake on Roshar, reminds him of home. Someone who has crossed between worlds can stay away a very long time and still miss what was left behind. Crossing worlds is not always a short visit with an easy return.",
   "revisions": [],
   "sources": [
    {
@@ -5345,10 +4325,10 @@
   "place": "p01",
   "subject": "e0236",
   "kind": "person",
-  "title": "Notes from a visiting observer",
+  "title": "The art is field notes",
   "hint": "Some of the pictures have been written on by a hand that is not the artist in the story.",
   "nudge": "Read the small handwritten remarks on the art, not just the drawings.",
-  "answer": "The notes are signed by Nazh, who gathers material for a scholar studying many worlds. He is not from Roshar. The art itself is evidence that people from elsewhere are here, collecting knowledge.",
+  "answer": "Handwritten notes on some of the art are signed by Nazh, who gathers material for a scholar studying many worlds. The pictures are a collection with an outsider's comments, not mere decoration. Read them as evidence: they show what a visitor finds strange about Roshar.",
   "revisions": [],
   "sources": [
    {
@@ -5412,115 +4392,6 @@
    "url": "https://www.hachette.co.uk/extract/2011/11/07/the-alloy-of-law-chapter-one/"
   },
   "x": 149
- },
- {
-  "id": "f0371",
-  "approx": false,
-  "place": "p20",
-  "class": "book",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w18": "3"
-  },
-  "at": {
-   "work": "w18",
-   "ch": "3"
-  },
-  "subject": "e100",
-  "kind": "shard",
-  "title": "A scholar now worshipped as god",
-  "hint": "A small piece of jewellery carries more meaning than fashion for its owner.",
-  "nudge": "Look at what Wax wears in his ear, and which faith it belongs to. Who does that faith pray to?",
-  "answer": "Wax's earring marks him as a follower of the Path. Its god, Harmony, is Sazed, the scholar from the first trilogy, who now holds two Shards (pieces of godhood), Ruin and Preservation. A character from an earlier story is now a power watching the whole world.",
-  "status": "Watches over his world",
-  "revisions": [
-   {
-    "id": "r0370",
-    "gate": {
-     "w14": "end",
-     "w16": "end",
-     "w18": "end"
-    },
-    "status": "Speaks directly to a believer",
-    "text": "Near the end, in the middle of the fight, Wax asks for help and Harmony answers him. The god will not take sides outright, since he must keep a balance, but he is willing to help and has already done a little.",
-    "sources": [
-     {
-      "url": "https://www.theoryland.com/intvmain.php?i=708",
-      "via": "fetched",
-      "names_chapter": false
-     },
-     {
-      "url": "https://marloyonocruz.com/2026/11/18/book-notes-the-alloy-of-law-by-brandon-sanderson/",
-      "via": "fetched",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
-    }
-   }
-  ],
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/The_Alloy_of_Law",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1503,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/"
-  },
-  "x": 405
- },
- {
-  "id": "f0372",
-  "approx": false,
-  "place": "p20",
-  "class": "author",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w18": "3"
-  },
-  "at": {
-   "work": "w18",
-   "ch": "3"
-  },
-  "subject": "e100",
-  "kind": "shard",
-  "title": "A god looking beyond his world",
-  "hint": "The one watching over this world may have his eyes on something farther off.",
-  "nudge": "The author wrote notes on the early chapters. What is this world's god said to be busy with?",
-  "answer": "The author says Harmony is working hard to learn what the other Shards (pieces of godhood held elsewhere) are doing, to keep another disaster from his world. He also avoids interfering much. So the god of this series has a wider game to play.",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -1269,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
-   "only": true
-  },
-  "x": -294
  },
  {
   "id": "f0373",
@@ -5598,7 +4469,39 @@
    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-ten",
    "only": true
   },
-  "x": 384
+  "x": 384,
+  "revisions": [
+   {
+    "id": "r0972",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w18": "10",
+     "w33": "end"
+    },
+    "status": "Named on another world",
+    "text": "People in the haunted forests also speak of a God Beyond who plans even disasters. The same idea appears on planets far apart.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Threnody",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+      "via": "search",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://coppermind.net/wiki/Silence_Montane"
+    }
+   }
+  ],
+  "status": "A god above all gods"
  },
  {
   "id": "f0375",
@@ -5642,42 +4545,6 @@
   "x": 358
  },
  {
-  "id": "f0376",
-  "approx": false,
-  "place": "p20",
-  "class": "book",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w18": "17"
-  },
-  "at": {
-   "work": "w18",
-   "ch": "17"
-  },
-  "subject": "e0304",
-  "kind": "magic",
-  "title": "The mists never left",
-  "hint": "The weather after dark would feel familiar to someone from three centuries earlier.",
-  "nudge": "Watch the night during the later action. What still comes, though the world was remade?",
-  "answer": "The mists still come at night, though no longer every night. In the old world they were tied to Preservation, one of the two powers Sazed now holds. The new world kept them, a sign that a god's power lingers in the weather itself.",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-seventeen",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -1268,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
-  },
-  "x": 320
- },
- {
   "id": "f0377",
   "approx": true,
   "place": "p20",
@@ -5716,7 +4583,39 @@
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
   },
-  "x": 53
+  "x": 53,
+  "revisions": [
+   {
+    "id": "r0970",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w18": "end",
+     "w26": "2"
+    },
+    "status": "Known by another name elsewhere",
+    "text": "On another world it is called ralkalest, and Forging, the art of rewriting an object's past, cannot change it. One plain metal resists very different magics.",
+    "sources": [
+     {
+      "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+      "via": "fetched",
+      "names_chapter": true
+     },
+     {
+      "url": "https://coppermind.net/wiki/Aluminum",
+      "via": "search",
+      "names_chapter": false
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://coppermind.net/wiki/Ralkalest"
+    }
+   }
+  ],
+  "status": "Proof against Allomancy"
  },
  {
   "id": "f0378",
@@ -5955,10 +4854,10 @@
   },
   "subject": "e11",
   "kind": "person",
-  "title": "A beggar at the wedding",
+  "title": "Friends on many worlds",
   "hint": "Amid the fine clothes at a society celebration, one guest seems dressed for a different sort of evening.",
   "nudge": "Before the trouble starts, watch who is speaking with the bride and groom.",
-  "answer": "The scruffy man in black talking with the newlyweds is not named, but the author has confirmed he is Hoid, the wanderer who turns up across many worlds. He seems to have friends here too.",
+  "answer": "The scruffy man in black talking with the newlyweds is not named, but the author has confirmed he is Hoid, the wanderer who turns up across many worlds. Hoid is not only scheming behind scenes: this traveller keeps personal friendships and turns up for them.",
   "sources": [
    {
     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
@@ -5999,7 +4898,7 @@
   "title": "Wild koloss keep their word",
   "hint": "The adventurer's faithful companion seems much safer among the captors than his employer is.",
   "nudge": "Read the footnotes and Jak's worries about his steward. What promise protects one of them?",
-  "answer": "The koloss, huge blue people first made as weapons, live on in the Roughs as clans with rulers and customs. They have vowed not to harm the Terris, the people of the old Keepers. Creatures once seen as mindless now keep agreements.",
+  "answer": "The koloss living as clans in the Roughs have vowed never to harm the Terris, the people of the old Keepers. A creature first made as a weapon can give its word and hold to it. Old bonds between peoples can outlast the empire that shaped them.",
   "sources": [
    {
     "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
@@ -6031,21 +4930,16 @@
    "work": "w19",
    "ch": "end"
   },
-  "subject": "e0302",
-  "kind": "magic",
-  "title": "Spikes are still in use",
-  "hint": "The treasure at the end of the adventure is not the sort a gentleman hopes for.",
-  "nudge": "Look at what lies in the pool, and what joining his captors would involve for Jak.",
-  "answer": "The prize is a cache of iron spikes. The koloss use such spikes to make new koloss, and Jak is threatened with exactly that. This is Hemalurgy, the art of moving power or changing people with metal spikes. It did not die with the old empire.",
+  "subject": "e0309",
+  "kind": "person",
+  "title": "A hero who needs correcting",
+  "hint": "Someone at the foot of the page keeps disagreeing with the hero above it.",
+  "nudge": "Compare what Jak boasts with what the footnotes say, about the koloss and about himself.",
+  "answer": "Jak's adventure is a printed serial, and his steward Handerwym's footnotes keep correcting his boasts and mistakes about the koloss, huge blue people of the Roughs. Writing from inside these worlds has its own slant. Weigh who is telling before trusting any in-world account.",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Survivor's_Treasure",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Jak",
-    "via": "search",
+    "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+    "via": "fetched",
     "names_chapter": false
    }
   ],
@@ -6054,7 +4948,8 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://brandon-sanderson.fandom.com/wiki/Allomancer_Jak_and_the_Pits_of_Eltania_(2014)"
+   "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+   "only": true
   },
   "x": -324
  },
@@ -6138,7 +5033,40 @@
    "gate": true,
    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
   },
-  "x": -206
+  "x": -206,
+  "revisions": [
+   {
+    "id": "r0953",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w20": "7",
+     "w23": "26"
+    },
+    "status": "Possibly growing weaker",
+    "text": "VenDell suggests Harmony may be hiding a decline, with a dark shadow showing itself. Two opposed Shards do not make a god twice as strong.",
+    "sources": [
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "via": "fetched",
+      "names_chapter": true
+     },
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+      "via": "search",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+     "only": true
+    }
+   }
+  ],
+  "status": "Hampered by opposed powers"
  },
  {
   "id": "f0386",
@@ -6160,7 +5088,7 @@
   "title": "A familiar name holds the reins",
   "hint": "As a carriage sets off, someone wants to ride up top and calls out to the man there.",
   "nudge": "Who drives Wax in this chapter? Catch the name Wayne uses for the new coachman.",
-  "answer": "Wax's new coachman is called Hoid. That is the name of the wanderer seen on other worlds, here quietly working for the household while its master speaks with a god. When Hoid takes a small job, it is worth asking what he is near.",
+  "answer": "Wax's new coachman is called Hoid, the name of the wanderer seen on other worlds. He drives while his master speaks with a god. Hoid has a way of being close by when gods talk to mortals, so notice who is within earshot.",
   "sources": [
    {
     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
@@ -6258,48 +5186,6 @@
    "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
   },
   "x": -414
- },
- {
-  "id": "f0389",
-  "approx": false,
-  "place": "p20",
-  "class": "book",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w20": "21"
-  },
-  "at": {
-   "work": "w20",
-   "ch": "20"
-  },
-  "subject": "e0308",
-  "kind": "person",
-  "title": "A very old guide",
-  "hint": "A four-legged companion talks about a former master as someone he actually knew.",
-  "nudge": "Who leads Wax below the city, and what does he say about the Ascendant Warrior?",
-  "answer": "TenSoon, a kandra (a shapeshifter given life by metal spikes) from the first trilogy, is still alive and remembers Vin as his last and greatest master. Kandra can live for centuries, so some witnesses to the old story can still be asked about it.",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1135,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
-   "only": true
-  },
-  "x": 248
  },
  {
   "id": "f0390",
@@ -6460,47 +5346,6 @@
   "x": -70
  },
  {
-  "id": "f0393",
-  "approx": false,
-  "place": "p20",
-  "class": "book",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w20": "7"
-  },
-  "at": {
-   "work": "w20",
-   "ch": "6"
-  },
-  "subject": "e0308",
-  "kind": "magic",
-  "title": "A shapeshifter with borrowed powers",
-  "hint": "Two friends work out that a skill seen at a crime scene was taken from someone.",
-  "nudge": "Wax shows Wayne the book he was given. What happened to the woman who could move so fast?",
-  "answer": "The killer is a kandra, a shapeshifter, who used a metal spike to take a victim's Feruchemy (the art of storing traits in metal), here stored speed. Kandra were not thought of as wielders of such powers. Spikes can move abilities into very unexpected hands.",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Shadows_of_Self",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1955,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/"
-  },
-  "x": 120
- },
- {
   "id": "f0330",
   "gate": {
    "w14": "end",
@@ -6550,10 +5395,10 @@
   "place": "p20",
   "subject": "e11",
   "kind": "person",
-  "title": "A beggar worth avoiding",
+  "title": "A disguise that feels wrong",
   "hint": "Sent to meet two people who sell what they know, someone visits only one of them.",
   "nudge": "In the besieged city, watch the second contact in the square. What do the visitor's instincts say?",
-  "answer": "Vin goes to meet an informant, a beggar called Hoid, but something about him feels wrong to her and she leaves without speaking. A sharp observer senses that this is no ordinary beggar. Remember the name.",
+  "answer": "Vin goes to meet an informant, a beggar called Hoid, but her instincts warn her and she leaves without speaking. A visitor from elsewhere can look perfectly ordinary and still feel wrong to a sharp observer. When a minor person unsettles someone watchful, remember the name.",
   "class": "book",
   "sources": [
    {
@@ -6726,10 +5571,10 @@
   "place": "p20",
   "subject": "e0333",
   "kind": "open",
-  "title": "One name, and no explanation",
+  "title": "Traces of an ancient break",
   "hint": "After much searching, the writer of the headings admits to finding only a single word.",
   "nudge": "Check the heading of chapter thirty-nine. The writer senses something far larger than this one world.",
-  "answer": "The writer of the headings senses something broken from long ago, spread across the void, and after much study can offer only one name for it: Adonalsium. Nothing explains who or what it was. It hints at something older and larger behind the two powers of this world, and the name is worth listening for anywhere.",
+  "answer": "The writer of the headings senses something broken long ago, its pieces spread across the void. With study alone, the writer recovers one name, Adonalsium, and little else. A careful mind on a single world can still detect the scars of events far larger than it.",
   "class": "book",
   "sources": [
    {
@@ -6785,42 +5630,32 @@
    "gate": true,
    "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
   },
-  "x": -273
- },
- {
-  "id": "f0337",
-  "gate": {
-   "w14": "end",
-   "w16": "55"
-  },
-  "at": {
-   "work": "w16",
-   "ch": "55"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0305",
-  "kind": "shard",
-  "title": "A god spends its own mind",
-  "hint": "A heading explains what it took to shut something away, and which promise was broken doing it.",
-  "nudge": "Read the words above chapter fifty-five. Ask what the jailer paid to build the jail.",
-  "answer": "Preservation gave up most of its own mind to build a prison for Ruin, breaking their bargain to stop it destroying what they had made. A god can be worn down, can cheat another god, and can give away part of itself.",
-  "class": "book",
-  "sources": [
+  "x": -273,
+  "revisions": [
    {
-    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
-    "via": "search",
-    "names_chapter": true
+    "id": "r0954",
+    "gate": {
+     "w14": "end",
+     "w16": "55"
+    },
+    "status": "The bargain was broken",
+    "text": "Preservation broke the pact, giving up most of its own mind to build a prison for Ruin. A god can cheat another and can give away part of itself.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+      "via": "search",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+    }
    }
   ],
-  "y": -1453,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
-  },
-  "x": -301
+  "status": "Two gods under a pact"
  },
  {
   "id": "f0338",
@@ -6903,46 +5738,6 @@
   "x": -82
  },
  {
-  "id": "f0340",
-  "gate": {
-   "w14": "end",
-   "w16": "78"
-  },
-  "at": {
-   "work": "w16",
-   "ch": "78"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0303",
-  "kind": "magic",
-  "title": "The rare metal is a body",
-  "hint": "A heading points out something very strange about where the most precious metal comes from.",
-  "nudge": "Read the note above chapter seventy-eight about what was hidden in the pits, and by whom.",
-  "answer": "Atium, the most prized metal, is wholly Ruin: part of a god's body. Preservation stole that piece and hid it in the Pits of Hathsin to weaken Ruin. A god's power can be solid, mined, traded and spent without anyone knowing what it is.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/The_Hero_of_Ages",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1790,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=4"
-  },
-  "x": 232
- },
- {
   "id": "f0341",
   "gate": {
    "w14": "end",
@@ -6956,10 +5751,10 @@
   "place": "p20",
   "subject": "e0336",
   "kind": "shard",
-  "title": "One person holds both powers",
+  "title": "Knowledge guides a god",
   "hint": "Near the very end, a lifetime of collected study is suddenly put to practical use.",
   "nudge": "Watch who picks up what is left after the last clash, and what he does with all his stored learning.",
-  "answer": "Sazed takes up the powers of both Preservation and Ruin at once and uses what he stored about many faiths and places to remake the world. Opposite powers of gods can be combined in one holder, who becomes something new.",
+  "answer": "Holding two godly powers, Sazed remakes the world using the faiths, maps and facts he stored for a lifetime as a Keeper. Raw divine power is not enough on its own. What its holder knows and believes shapes what the power builds.",
   "class": "book",
   "sources": [
    {
@@ -7147,49 +5942,6 @@
   "x": -404
  },
  {
-  "id": "f0346",
-  "gate": {
-   "w14": "end",
-   "w22": "end",
-   "w15": "end",
-   "w16": "end",
-   "w35": "end"
-  },
-  "at": {
-   "work": "w22",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p20",
-  "subject": "e0331",
-  "kind": "person",
-  "title": "The assistant from a shadowed world",
-  "hint": "The scholar does not travel alone, and her companion is particular about his knife.",
-  "nudge": "Watch the man at the campfire who comes back after the others have gone. What does he hand over, and what does he advise?",
-  "answer": "Nazh, who assists the scholar Khriss, comes from Threnody, another world. He gives Kelsier a knife and points him toward help. People from several planets move through the in-between realm, working, studying and keeping their own secrets.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1999,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Threnody"
-  },
-  "x": 210
- },
- {
   "id": "f0347",
   "gate": {
    "w14": "end",
@@ -7275,10 +6027,10 @@
   "place": "p20",
   "subject": "e0339",
   "kind": "place",
-  "title": "Guards guess at the wrong intruder",
+  "title": "A long way from home",
   "hint": "Someone on watch glimpses a shape, and a superior insists it cannot have come so far.",
   "nudge": "As Kelsier sneaks about the fortress, listen to what the guards think he might be.",
-  "answer": "Guards who may have glimpsed Kelsier wonder about a Threnodite, someone from the world Threnody, though it seems unlikely one could have travelled so far. The in-between realm links worlds, so people from one can turn up near another.",
+  "answer": "Guards who may have glimpsed Kelsier wonder about a Threnodite, a person from the world Threnody, but doubt one could have travelled so far. Even in the in-between realm, which links worlds, distance matters. Some peoples are rarely met far from home.",
   "class": "book",
   "sources": [
    {
@@ -7512,48 +6264,6 @@
   "x": -381
  },
  {
-  "id": "f0410",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w21": "3"
-  },
-  "at": {
-   "work": "w21",
-   "ch": "3"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e100",
-  "kind": "shard",
-  "title": "A god with something on the mind",
-  "hint": "Early on, a visitor explaining a mission lets slip that someone far above them has been busy.",
-  "nudge": "Listen to VenDell in the study. Who has been distracted lately, and why might that person want people to struggle on their own?",
-  "answer": "Harmony, the god who was once Sazed, has been preoccupied by something big, and wants people able to survive what is coming. Harmony holds two Shards (pieces of godhood). Whatever worries a god that strong probably comes from beyond this one world.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "status": "Distracted by something coming",
-  "y": -1184,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/"
-  },
-  "x": -307
- },
- {
   "id": "f0411",
   "gate": {
    "w01": "I-1",
@@ -7569,10 +6279,10 @@
   "place": "p20",
   "subject": "e11",
   "kind": "person",
-  "title": "A beggar with unusual change",
+  "title": "A coin from an unknown people",
   "hint": "On the way into a party, a small act of charity ends with something flying back.",
   "nudge": "Wax hands money to a man in the bushes. Look at how the man aims what he returns, and at what it turns out to be.",
-  "answer": "The beggar is taken to be Hoid, a wanderer who turns up in book after book across different worlds. He throws Wax an odd coin as change, with strange writing and a face with a spiked eye. Hoid chose who would receive it: he steers events, not only watches them.",
+  "answer": "A beggar, taken to be Hoid, the wanderer between worlds, throws Wax a strange coin as change. It has unfamiliar writing and a face with a spiked eye, unlike anything Wax knows. It is a sign that people and stories exist beyond the known lands, and that Hoid wants them noticed.",
   "class": "book",
   "sources": [
    {
@@ -7705,53 +6415,6 @@
    "url": "https://stormlightarchive.fandom.com/wiki/Khriss"
   },
   "x": -474
- },
- {
-  "id": "f0413",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w21": "22"
-  },
-  "at": {
-   "work": "w21",
-   "ch": "20"
-  },
-  "approx": false,
-  "place": "p27",
-  "subject": "e0301",
-  "kind": "magic",
-  "title": "Speaking a language by wearing it",
-  "hint": "A man who could not be understood changes one small thing, and suddenly can be.",
-  "nudge": "After the escape, watch the masked man. What does he swap on his arm, and what can he do a moment later?",
-  "answer": "The masked man puts on a different medallion and can speak the others' language. It works through Connection, a spiritual tie between a person and a place or people. If a tie like that can be stored in metal and borrowed, strangers from anywhere could be understood.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1202,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
-   "only": true
-  },
-  "x": 1343
  },
  {
   "id": "f0414",
@@ -7997,7 +6660,44 @@
    "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
    "only": true
   },
-  "x": -414
+  "x": -414,
+  "revisions": [
+   {
+    "id": "r0971",
+    "gate": {
+     "w14": "end",
+     "w16": "end",
+     "w21": "22"
+    },
+    "status": "A borrowed tongue",
+    "text": "A masked visitor swaps medallions and can suddenly speak the others' language, borrowing Connection. Stored ties can let strangers be understood.",
+    "sources": [
+     {
+      "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+      "via": "search",
+      "names_chapter": true
+     },
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+      "via": "fetched",
+      "names_chapter": false
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+      "via": "fetched",
+      "names_chapter": false
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+     "only": true
+    }
+   }
+  ],
+  "status": "Spiritual traits can be stored"
  },
  {
   "id": "f0419",
@@ -8102,10 +6802,10 @@
   "place": "p27",
   "subject": "e0411",
   "kind": "person",
-  "title": "The face behind the Sovereign",
+  "title": "Credit to the wrong saviour",
   "hint": "After everything is over, a souvenir turns out to hold somebody else's point of view.",
   "nudge": "Wax studies the coin again. Look at the arm that reaches out in the vision, and the single word spoken.",
-  "answer": "The memory shows that the Sovereign, who saved the southern people, was Kelsier, not the Lord Ruler. Kelsier died in the first Mistborn book, yet acted centuries later with a spike through one eye. Death on these worlds is not always the end of a person.",
+  "answer": "The memory shows that the Sovereign, honoured for saving the southern people, was Kelsier, not the Lord Ruler as some assumed. He carried a spike through one eye. Legends on these worlds can be credited to the wrong person, so check who was really there.",
   "class": "book",
   "sources": [
    {
@@ -8132,179 +6832,6 @@
    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning"
   },
   "x": 1414
- },
- {
-  "id": "f0422",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w21": "end"
-  },
-  "at": {
-   "work": "w21",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p20",
-  "subject": "e0373",
-  "kind": "shard",
-  "title": "A visitor to a prison cell",
-  "hint": "A locked-up man expects his friends and gets a very different caller.",
-  "nudge": "Edwarn has a visitor in the final pages. Note the eyes, whom the visitor serves, and where the prisoner is said to be going next.",
-  "answer": "A red-eyed immortal serving Trell, the god the Set follows, tells Edwarn the Set is no longer needed and that Edwarn will serve in another realm, then sets off a bomb that kills them both. Trell commands its own immortals and discards allies. A foreign power is now moving openly against this world.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1066,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
-   "only": true
-  },
-  "x": 138
- },
- {
-  "id": "f0430",
-  "gate": {
-   "w01": "I-1",
-   "w14": "end",
-   "w16": "end",
-   "w23": "5"
-  },
-  "at": {
-   "work": "w23",
-   "ch": "5"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e11",
-  "kind": "person",
-  "title": "The family driver's familiar name",
-  "hint": "A minor household employee gets one very short mention by name.",
-  "nudge": "When Wax takes off with Max, check who is left to drive Steris. Have you seen that name elsewhere?",
-  "answer": "Wax's driver is called Hoid. Hoid is the wanderer who turns up on world after world across these books, often in humble jobs. Finding him beside this family means events here are being watched closely by someone who has seen many planets and picks his moments.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1688,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-   "only": true
-  },
-  "x": 456
- },
- {
-  "id": "f0431",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w23": "12"
-  },
-  "at": {
-   "work": "w23",
-   "ch": "12"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0415",
-  "kind": "place",
-  "title": "An assignment off the planet",
-  "hint": "A breakup comes with a travel plan that goes farther than any train.",
-  "nudge": "MeLaan tells Wayne why she is leaving. Where is Harmony sending her, and which kind of place will she pass through?",
-  "answer": "Harmony sends MeLaan, a kandra (shapeshifter), on a mission off this world, the first of her kind to go, through Shadesmar, the realm of thought. A god can send agents to other worlds. Travel between planets is a real, planned thing, not just rumor.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -1543,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-   "only": true
-  },
-  "x": 500
- },
- {
-  "id": "f0432",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w23": "13"
-  },
-  "at": {
-   "work": "w23",
-   "ch": "13"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0412",
-  "kind": "magic",
-  "title": "A metal made by a god",
-  "hint": "Basement tests on an odd spike give a reading that goes off the chart.",
-  "nudge": "Look at what Wax and Steris learn with the spectroscope, and what category of metal they decide the sample belongs to.",
-  "answer": "Trellium is a God Metal: the solid form of a Shard's power, with a reading beyond the top of the scale in red. Each great power can leave its own metal behind. Finding one that is foreign to this world is physical proof another god is at work here.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -1875,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapters-twelve-and-thirteen/"
-  },
-  "x": -301
  },
  {
   "id": "f0433",
@@ -8426,90 +6953,6 @@
   "x": -388
  },
  {
-  "id": "f0435",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w23": "20"
-  },
-  "at": {
-   "work": "w23",
-   "ch": "20"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0149",
-  "kind": "person",
-  "title": "A recruiter from another planet",
-  "hint": "A chatty truck driver turns out to know exactly who is in the passenger seat.",
-  "nudge": "On the ride to Bilming, look at the driver's forearm and listen to where she says she is from.",
-  "answer": "Moonlight shows a red Ghostblood tattoo and says she is from a different planet. So the Ghostbloods, a secret society, have members from other worlds working here, and they have been sizing up Marasi. The struggle over this planet draws in outsiders.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -1923,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-   "only": true
-  },
-  "x": 286
- },
- {
-  "id": "f0436",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w23": "26"
-  },
-  "at": {
-   "work": "w23",
-   "ch": "26"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e100",
-  "kind": "shard",
-  "title": "A god quietly losing strength",
-  "hint": "A loyal servant admits something worrying about an employer who is not in the room.",
-  "nudge": "In custody at the station, listen to VenDell on why Harmony may be hard to reach, and what has started to appear.",
-  "answer": "VenDell suggests Harmony may be hiding a decline, with a dark shadow of Harmony showing itself. Holding two opposed Shards, Ruin and Preservation, does not simply make a god twice as strong. The two can strain against each other, leaving this world's protector weaker than it looks.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -1658,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-   "only": true
-  },
-  "x": -467
- },
- {
   "id": "f0437",
   "gate": {
    "w14": "end",
@@ -8551,49 +6994,6 @@
    "only": true
   },
   "x": -71
- },
- {
-  "id": "f0438",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w01": "end",
-   "w23": "39"
-  },
-  "at": {
-   "work": "w23",
-   "ch": "39"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0416",
-  "kind": "person",
-  "title": "Office work in a foreign script",
-  "hint": "At a hideout, a member is busy with a letter in a language from very far away.",
-  "nudge": "When the team reaches the safehouse, note what the woman there is translating. Which language is it, and whose world speaks it?",
-  "answer": "A Ghostblood is translating a letter written in Thaylen, a language of Roshar. The society here is in regular written contact with people on another planet. The same organisation spans both series, sharing news, orders and interests across worlds.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -1461,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-   "only": true
-  },
-  "x": -582
  },
  {
   "id": "f0439",
@@ -8678,48 +7078,6 @@
   "x": 25
  },
  {
-  "id": "f0441",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w26": "end",
-   "w23": "42"
-  },
-  "at": {
-   "work": "w23",
-   "ch": "42"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0418",
-  "kind": "magic",
-  "title": "Stamps that rewrite a wall",
-  "hint": "A teammate has packed a few small tools that do not come from any metal.",
-  "nudge": "On the train to the factory, ask Moonlight what she carries and what each one does. Which other story used tools like these?",
-  "answer": "Moonlight carries soulstamps: carved seals that rewrite an object's history so it becomes something else, such as a wall with a door. This is Forging, the art from The Emperor's Soul. Magic from another story's world works here, far from home.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -1969,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Wan_ShaiLu"
-  },
-  "x": -287
- },
- {
   "id": "f0442",
   "gate": {
    "w14": "end",
@@ -8761,47 +7119,6 @@
    "url": "https://coppermind.net/wiki/Wan_ShaiLu"
   },
   "x": 120
- },
- {
-  "id": "f0443",
-  "gate": {
-   "w14": "end",
-   "w16": "end",
-   "w23": "50"
-  },
-  "at": {
-   "work": "w23",
-   "ch": "50"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e104",
-  "kind": "place",
-  "title": "The back door for an army",
-  "hint": "After a rescue, someone explains which route the invaders are expected to take.",
-  "nudge": "Moonlight talks about how Autonomy's troops will arrive. Which realm will they cross, and what can Autonomy open for them?",
-  "answer": "The army would likely come through Shadesmar, the realm of thought. Autonomy can open perpendicularities, gateways between that realm and the physical one, away from the usual crossing. A Shard can therefore move soldiers from world to world, so distance is little protection.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -1103,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
-  },
-  "x": -273
  },
  {
   "id": "f0444",
@@ -9058,40 +7375,6 @@
   "x": 18
  },
  {
-  "id": "f0304",
-  "gate": {
-   "w14": "19"
-  },
-  "at": {
-   "work": "w14",
-   "ch": "19"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0304",
-  "kind": "magic",
-  "title": "The mists answer to magic",
-  "hint": "The weather seems to take an interest when certain people get to work.",
-  "nudge": "On a night outing, watch what the mist does around someone who is burning metals.",
-  "answer": "The mists swirl around people who use Allomancy, the magic of burning swallowed metals. They are not ordinary weather but part of the magic of this world. Something in the air itself responds to power, which hints at a source behind it.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-nineteen-part-one/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -1392,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Mist"
-  },
-  "x": 21
- },
- {
   "id": "f0305",
   "gate": {
    "w14": "19",
@@ -9132,40 +7415,6 @@
   "x": 38
  },
  {
-  "id": "f0306",
-  "gate": {
-   "w14": "38"
-  },
-  "at": {
-   "work": "w14",
-   "ch": "38"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0304",
-  "kind": "open",
-  "title": "Mist that keeps its distance",
-  "hint": "Near certain figures, something that usually draws close does the opposite.",
-  "nudge": "In the final confrontation, compare how the air behaves around Vin and around her captor.",
-  "answer": "The mists are drawn to Allomancers, users of metal magic, yet they are pushed away from Inquisitors, the spike-eyed hunters. Both use powers, so something about how the Inquisitors got theirs must differ. Where a power comes from can matter as much as what it does.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-two/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -1447,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Mist"
-  },
-  "x": -105
- },
- {
   "id": "f0307",
   "gate": {
    "w14": "38"
@@ -9198,118 +7447,6 @@
    "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
   },
   "x": -177
- },
- {
-  "id": "f0308",
-  "gate": {
-   "w14": "epilogue"
-  },
-  "at": {
-   "work": "w14",
-   "ch": "38"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0301",
-  "kind": "magic",
-  "title": "Two arts that feed each other",
-  "hint": "An old man is very attached to some jewellery. Watch what happens without it.",
-  "nudge": "Look at what Vin takes from her enemy at the end, and at what follows.",
-  "answer": "The Lord Ruler stores traits such as youth in metal he wears, the Terris art called Feruchemy, then burns that metal with Allomancy for far greater returns. That kept him alive for ages. Combining two magic systems can break the limits of both.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-four/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-fifteen/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -1363,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
-  },
-  "x": -99
- },
- {
-  "id": "f0309",
-  "gate": {
-   "w14": "29"
-  },
-  "at": {
-   "work": "w14",
-   "ch": "29"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0301",
-  "kind": "magic",
-  "title": "Power you must save up first",
-  "hint": "A borrowed bit of metal gives its borrower nothing at all. Why not?",
-  "nudge": "Watch what Vin tries with a piece of Sazed's metal, and why it fails.",
-  "answer": "Terris Keepers store their own traits in metal and draw them out later. Vin can get nothing from Sazed's piece, because she put nothing there. Unlike burning metals, this art creates no extra power: it only saves what you already have.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-twenty-nine/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -1678,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn"
-  },
-  "x": -96
- },
- {
-  "id": "f0310",
-  "gate": {
-   "w14": "38"
-  },
-  "at": {
-   "work": "w14",
-   "ch": "38"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0300",
-  "kind": "open",
-  "title": "More metals than anyone taught",
-  "hint": "The rulebook everyone recites keeps turning out to be short a few pages.",
-  "nudge": "Think about the odd extra metal the crew was chasing, and what its working implies about the list.",
-  "answer": "The accepted list of Allomantic metals, the ones that grant powers when swallowed and burned, is incomplete. What people know has limits. In these books, a tidy chart of magic is best treated as a map with blank spaces.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-three/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-one/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -1385,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
-  },
-  "x": 122
  },
  {
   "id": "f0311",
@@ -9421,42 +7558,6 @@
   "x": 213
  },
  {
-  "id": "f0314",
-  "gate": {
-   "w14": "end",
-   "w15": "15"
-  },
-  "at": {
-   "work": "w15",
-   "ch": "15"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0304",
-  "kind": "open",
-  "title": "The mists turn dangerous",
-  "hint": "What a people were raised to fear may not have been a silly tale after all.",
-  "nudge": "Follow the report of a village and what befell the people who went outdoors.",
-  "answer": "People are being harmed by the mists: some die, some have fits and recover. For ages they seemed harmless. Why a power would strike some and spare others is an open question worth holding, because these mists may be far more than weather.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-fifteen/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "status": "Cause unknown",
-  "y": -1425,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  },
-  "x": -203
- },
- {
   "id": "f0315",
   "gate": {
    "w14": "end",
@@ -9490,41 +7591,6 @@
    "url": "https://coppermind.net/wiki/Summary:The_Well_of_Ascension"
   },
   "x": 8
- },
- {
-  "id": "f0316",
-  "gate": {
-   "w14": "end",
-   "w15": "19"
-  },
-  "at": {
-   "work": "w15",
-   "ch": "19"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0309",
-  "kind": "place",
-  "title": "An army that is not human",
-  "hint": "A scholar on the road learns that a fourth party is coming, and it is not made up of people.",
-  "nudge": "Follow the man hurrying home, and what he saw on the way.",
-  "answer": "Koloss are huge, violent creatures that the empire used as soldiers and that even its ruler kept away from towns. With him gone, they are loose. Peoples this unlike humans are worth watching: ask where they come from.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-nineteen/",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -1422,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
-  },
-  "x": 213
  },
  {
   "id": "f0317",
@@ -9598,48 +7664,6 @@
   "x": -193
  },
  {
-  "id": "f0320",
-  "gate": {
-   "w14": "end",
-   "w15": "27",
-   "w16": "end"
-  },
-  "at": {
-   "work": "w15",
-   "ch": "27"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0315",
-  "kind": "open",
-  "title": "Pain that quiets a voice",
-  "hint": "A man has found an odd way to get some peace inside his head.",
-  "nudge": "Look at why Zane cuts himself, and what changes when he does.",
-  "answer": "Zane hears a voice he calls God, and pain makes it weaker. The Hero of Ages shows that Ruin, the god of destruction, can whisper to people pierced by metal spikes, which suggests Zane's voice was no delusion. Treat any voice claiming to be divine with care.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-twenty-seven/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-mistborn-3-chapter-forty-one",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "status": "Zane calls it God",
-  "y": -1319,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Zane_Venture"
-  },
-  "x": 189
- },
- {
   "id": "f0321",
   "gate": {
    "w14": "end",
@@ -9693,10 +7717,10 @@
   "place": "p20",
   "subject": "e0316",
   "kind": "open",
-  "title": "Something shouts that it is free",
+  "title": "A god can be locked up",
   "hint": "Doing the selfless thing draws a very unwelcome reaction.",
   "nudge": "At the Well, listen to what is said just after the power is let go.",
-  "answer": "When Vin releases the power, something held there escapes, crying that it is free. The Well was tied to a prison, and the old prophecies led people to open it. There are beings here far larger than any ruler.",
+  "answer": "When Vin releases the power at the Well of Ascension, something held there escapes, crying that it is free. The Well was tied to a prison. So a being far greater than any ruler can be locked away, and can get out again.",
   "class": "book",
   "sources": [
    {
@@ -9734,10 +7758,10 @@
   "place": "p20",
   "subject": "e0317",
   "kind": "magic",
-  "title": "A bead that makes a Mistborn",
+  "title": "Powers that can be given",
   "hint": "A very small thing sits waiting in the chamber, easy to overlook beside a whole pool of power.",
   "nudge": "Think about what saves Elend, and where it was found.",
-  "answer": "A bead of metal from the chamber turns Elend, who had no powers, into a Mistborn, someone who can burn every Allomantic metal. So power can be handed to a person in solid form, which raises the question of where else such metal exists.",
+  "answer": "A bead of metal from the chamber turns Elend, who had no powers, into a Mistborn, someone who can burn every Allomantic metal (metals swallowed for powers). So Allomancy is not only a matter of birth: it can be handed to someone, raising the question of how it first began.",
   "class": "book",
   "sources": [
    {
@@ -9805,10 +7829,10 @@
   "place": "p20",
   "subject": "e0318",
   "kind": "open",
-  "title": "The prophecy was tampered with",
+  "title": "Writing that cannot be trusted",
   "hint": "Two careful copies disagree with what their maker remembers writing.",
   "nudge": "Follow Sazed and the passage that goes missing from his rubbing.",
-  "answer": "Words that Sazed copied have changed, and the Terris prophecies that guided everyone had been bent by the imprisoned thing to get itself freed. Some power here can alter writing and belief. Treat any prophecy in these books with suspicion.",
+  "answer": "Words that Sazed copied have changed. An imprisoned power had been altering text, bending the old Terris prophecies to get itself freed. A god can edit what people write and believe. In these books, treat prophecies and written records with suspicion, unless something protects them.",
   "class": "book",
   "sources": [
    {
@@ -9832,46 +7856,6 @@
   "x": 120
  },
  {
-  "id": "f0325",
-  "gate": {
-   "w14": "end",
-   "w15": "12"
-  },
-  "at": {
-   "work": "w15",
-   "ch": "12"
-  },
-  "approx": false,
-  "place": "p20",
-  "subject": "e0302",
-  "kind": "magic",
-  "title": "Where Inquisitors are made",
-  "hint": "A lone walker with a metal memory describes rooms that were never meant for visitors.",
-  "nudge": "Follow Sazed through the old stronghold in the south and mind what he finds on the way down.",
-  "answer": "Sazed explores the Conventical, where Inquisitors are made. The signs are grisly: metal spikes and traces of brutal deaths. What was done here is not burning or storing metal as his friends know it, so how these hunters get their powers is a question to keep.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-twelve/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.brandonsanderson.com/annotation-mistborn-chapter-thirty-eight-part-two/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -1782,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Conventical_of_Seran"
-  },
-  "x": 101
- },
- {
   "id": "f0450",
   "gate": {
    "w24": "prologue"
@@ -9887,7 +7871,7 @@
   "title": "The city of former gods",
   "hint": "The very first page speaks of a place in the past tense. What did its people use to be?",
   "nudge": "Read the opening lines. How did someone come to live there, and what changed ten years before the story?",
-  "answer": "Elantris was a shining city whose people had godlike powers. Anyone could be chosen by a sudden change called the Shaod. Ten years ago it failed: the city decayed and the change became a curse. On this world, great power was once handed to ordinary people, and then it broke.",
+  "answer": "Elantris was a shining city whose people had godlike powers. Anyone could be chosen for that life by a sudden change called the Shaod. Then, ten years ago, the age of glory ended. On this world, great power was once handed to ordinary people, and it could be lost.",
   "class": "book",
   "sources": [
    {
@@ -10074,45 +8058,6 @@
   "x": -1266
  },
  {
-  "id": "f0454",
-  "gate": {
-   "w24": "19"
-  },
-  "at": {
-   "work": "w24",
-   "ch": "19"
-  },
-  "approx": false,
-  "place": "p30",
-  "subject": "e0453",
-  "kind": "magic",
-  "title": "A force behind a faith",
-  "hint": "A short word that is not one of the written characters keeps coming up. A man once mentioned it while upset.",
-  "nudge": "Recall what Galladon said on hearing news of his homeland, and what the old Duladen faith asks people to live in harmony with.",
-  "answer": "The Dor is a force pressing from beyond the world. Galladon's Duladen religion, Jesker, treats it as an overspirit that guides nature, while AonDor draws it through written shapes. One source of power can look like faith to one people and engineering to another.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-chapter-19",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.brandonsanderson.com/Elantris-glossary",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -40,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
-  },
-  "x": -1142
- },
- {
   "id": "f0455",
   "gate": {
    "w24": "25"
@@ -10125,10 +8070,10 @@
   "place": "p30",
   "subject": "e0454",
   "kind": "place",
-  "title": "A pool that offers peace",
+  "title": "A pool that takes people",
   "hint": "A guide who can barely speak leads the way uphill. Look at where the path ends.",
   "nudge": "Follow Raoden, Galladon and Karata out of the city. What happens to a person placed into the still water?",
-  "answer": "Above the city lies a pool of strange liquid. A Hoed, an Elantrian lost to pain, is placed in it and dissolves away, released. Something far beyond ordinary water has gathered in this spot. Remember it: a pool that takes people is not a small thing.",
+  "answer": "Above the city lies a pool of strange liquid. A Hoed, an Elantrian lost to endless pain, is placed in it and dissolves away, released. So even someone who seemed unable to die has a way out. Power gathered in one place can end what nothing else can.",
   "class": "book",
   "sources": [
    {
@@ -10244,7 +8189,7 @@
   "title": "The beggar who carries shipments",
   "hint": "Someone has to move the crates over the wall at night, and prefers not to be greeted.",
   "nudge": "Look closely at the ragged people Sarene employs for her deliveries, and at the one who seems to be in charge.",
-  "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name of the wanderer three strangers hunt in The Way of Kings. The author has said they are one person. He takes humble roles close to turning points, and here he has found his way to another world.",
+  "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers hunt in The Way of Kings. The author has said they are one person. This wanderer does more than watch: Hoid takes sides and helps arm a resistance.",
   "class": "book",
   "sources": [
    {
@@ -10394,7 +8339,38 @@
    "gate": true,
    "url": "https://recaptains.co.uk/2017/12/elantris-by-brandon-sanderson/"
   },
-  "x": -1081
+  "x": -1081,
+  "revisions": [
+   {
+    "id": "r0957",
+    "gate": {
+     "w24": "end",
+     "w01": "I-1",
+     "w28": "64"
+    },
+    "status": "He wins it later",
+    "text": "Long afterwards Hoid bets a Sorceress that he can enter her tower while cursed, wins, and is made an Elantrian. He collects powers from world to world on purpose.",
+    "sources": [
+     {
+      "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+      "via": "fetched",
+      "names_chapter": true
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+      "via": "fetched",
+      "names_chapter": false
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
+    }
+   }
+  ],
+  "status": "Still without that power"
  },
  {
   "id": "f0461",
@@ -10440,51 +8416,6 @@
    "url": "https://en.wikipedia.org/wiki/Hoid"
   },
   "x": -1183
- },
- {
-  "id": "f0462",
-  "gate": {
-   "w24": "end",
-   "w35": "end"
-  },
-  "at": {
-   "work": "w24",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p30",
-  "subject": "e0453",
-  "kind": "magic",
-  "title": "Shapes are the key here",
-  "hint": "Writing, motion, carving: notice how often a precise form is what unlocks anything at all.",
-  "nudge": "List every art on this world you have seen. What do they demand of the person using them, and why might place matter?",
-  "answer": "Because the Dor sits in the Cognitive Realm, where location and meaning matter, it answers to forms tied to a land: its written characters, its movements, its carvings. That is why the arts differ from region to region, and why they weaken away from home.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Sel?mobileaction=toggle_view_desktop",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://wob.coppermind.net/events/36-arcanum-unbounded-chicago-signing/",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/annotation-elantris-62-2",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 72,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.17thshard.com/forums/topic/56841-au-spoilers-dissection-of-the-new-conetent/"
-  },
-  "x": -1488
  },
  {
   "id": "f0463",
@@ -10637,76 +8568,6 @@
   "x": -1208
  },
  {
-  "id": "f0467",
-  "gate": {
-   "w26": "2"
-  },
-  "at": {
-   "work": "w26",
-   "ch": "2"
-  },
-  "approx": false,
-  "place": "p31",
-  "subject": "e0458",
-  "kind": "magic",
-  "title": "The unForgeable metal",
-  "hint": "An escape plan has to get around one material that refuses to be anything else.",
-  "nudge": "Listen to Shai explain what is really behind the wall of her cell, and why the builders chose it.",
-  "answer": "Ralkalest is a metal that Forging cannot change, so it is used to hold Forgers. It is weak and soft, yet magic slides off it. When a material resists power like this, it is worth asking whether other worlds have found the same thing.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Aluminum",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "status": "A metal that resists Forging",
-  "revisions": [
-   {
-    "id": "r0452",
-    "gate": {
-     "w26": "2",
-     "w01": "end",
-     "w06": "end"
-    },
-    "status": "It is aluminum",
-    "text": "Raboniel, on Roshar, uses the same word, ralkalest, for aluminum. The metal that stops a Forger is the one that troubles magic elsewhere: it is a rule that reaches across worlds, not a local quirk.",
-    "sources": [
-     {
-      "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
-      "via": "fetched",
-      "names_chapter": true
-     },
-     {
-      "url": "https://coppermind.net/wiki/Aluminum",
-      "via": "search",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://coppermind.net/wiki/Ralkalest"
-    }
-   }
-  ],
-  "y": -1449,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Ralkalest"
-  },
-  "x": -1173
- },
- {
   "id": "f0468",
   "gate": {
    "w24": "end",
@@ -10836,10 +8697,10 @@
   "place": "p31",
   "subject": "e0460",
   "kind": "person",
-  "title": "Red armor in the palace",
+  "title": "A church that reaches far",
   "hint": "While someone hurries through the palace, a visitor in very distinctive clothing is glimpsed.",
   "nudge": "Watch the figures Shai passes on the night she leaves. Where have you seen that color of armor on a holy man?",
-  "answer": "A foreign priest in blood red armor is the mark of a gyorn, a high priest of Shu-Dereth from Fjorden. Hrathen held that rank in Elantris. The same church that pressed on Arelon is also reaching into this empire's court.",
+  "answer": "A foreign priest in blood red armor is a gyorn, a high priest of Shu-Dereth, the religion of Fjorden that pressed on Arelon in Elantris. Here its priests are at work in another empire's court. A faith with an army and a plan does not stay in one book.",
   "class": "book",
   "sources": [
    {
@@ -10987,45 +8848,6 @@
   "x": -1321
  },
  {
-  "id": "f0541",
-  "gate": {
-   "w28": "13"
-  },
-  "at": {
-   "work": "w28",
-   "ch": "13"
-  },
-  "approx": false,
-  "place": "p45",
-  "subject": "e11",
-  "kind": "person",
-  "title": "The teller is in the tale",
-  "hint": "A deckhand helps with a bucket and talks nonsense. Listen to who says they used to be sharper.",
-  "nudge": "Third Part, early on. The voice telling the story admits something about one member of the crew.",
-  "answer": "The cabin boy Hoid is the one telling this story. A Sorceress has cursed away much of the mind and manners. So the narrator is not a distant voice but someone who travels, joins crews and can be caught by magic like anyone.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -613,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/tress-chapter-four"
-  },
-  "x": -1196
- },
- {
   "id": "f0542",
   "gate": {
    "w28": "15"
@@ -11038,10 +8860,10 @@
   "place": "p45",
   "subject": "e0541",
   "kind": "place",
-  "title": "A talking board from elsewhere",
+  "title": "A wizard with goods to sell",
   "hint": "A man who cannot hear still holds conversations. Ask where he got the thing he uses.",
   "nudge": "Over a bad meal, the quartermaster says how he came by his board. Pay attention to who sold it.",
-  "answer": "Fort speaks through a board that shows words. He traded for it with a wizard who, the narrator says, came from another world. Goods as well as people cross between worlds, and even a small ship can carry something made far away.",
+  "answer": "Fort speaks through a board that shows words, traded from a wizard who, the narrator says, came from another world. To locals, an off-world visitor and their device look like magic. Travellers between worlds can do quiet business in ordinary ports.",
   "class": "book",
   "sources": [
    {
@@ -11095,81 +8917,6 @@
   "x": -1183
  },
  {
-  "id": "f0543",
-  "gate": {
-   "w28": "22"
-  },
-  "at": {
-   "work": "w28",
-   "ch": "22"
-  },
-  "approx": false,
-  "place": "p45",
-  "subject": "e0542",
-  "kind": "person",
-  "title": "A doctor who came for one patient",
-  "hint": "The crew member least bothered by bullets has a reason for being at sea, and it is not piracy.",
-  "nudge": "When Tress asks the surgeon what is wrong with a shipmate, listen to why the surgeon is on this planet at all.",
-  "answer": "The surgeon Ulaam, a gray, red-eyed being with no heartbeat, travelled to this planet because Hoid asked. Friends and helpers follow Hoid between worlds, so the wanderer is not working entirely alone.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -607,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
-   "only": true
-  },
-  "x": -1334
- },
- {
-  "id": "f0544",
-  "gate": {
-   "w28": "22"
-  },
-  "at": {
-   "work": "w28",
-   "ch": "22"
-  },
-  "approx": false,
-  "place": "p45",
-  "subject": "e0150",
-  "kind": "magic",
-  "title": "A lining against silver",
-  "hint": "A new job comes with a key and a small room. Notice what the room is wrapped in, and why.",
-  "nudge": "The captain shows the new sprouter where the work is done. Silver protects the crew, so what protects the spores?",
-  "answer": "The sprouter's cabin is lined with aluminum so that the silver protecting the ship does not deaden the spores kept inside. A plain metal here blocks a protective effect, a small detail about how one material can shield against another.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -693,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
-   "only": true
-  },
-  "x": -1138
- },
- {
   "id": "f0545",
   "gate": {
    "w28": "31"
@@ -11201,43 +8948,33 @@
    "gate": true,
    "url": "https://coppermind.net/wiki/Aether_spores"
   },
-  "x": -1396
- },
- {
-  "id": "f0546",
-  "gate": {
-   "w28": "31",
-   "w01": "end",
-   "w02": "end"
-  },
-  "at": {
-   "work": "w28",
-   "ch": "31"
-  },
-  "approx": false,
-  "place": "p45",
-  "subject": "e0414",
-  "kind": "magic",
-  "title": "Not the bond of a Radiant",
-  "hint": "While explaining one partnership, the teller pauses to say what it is not.",
-  "nudge": "Reread the short lecture that comes before the black spores are watered. Which named bond does it set aside?",
-  "answer": "The narrator contrasts the Luhel bond with the Nahel bond, the tie between a Radiant and a spren in the Stormlight books. Nahel trades thought and a hold on the real world; Luhel trades physical stuff. Bonds with living magic come in kinds.",
-  "class": "book",
-  "sources": [
+  "x": -1396,
+  "revisions": [
    {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
+    "id": "r0955",
+    "gate": {
+     "w28": "31",
+     "w01": "end",
+     "w02": "end"
+    },
+    "status": "Unlike a Radiant bond",
+    "text": "The narrator contrasts this Luhel bond, which trades physical substance, with the Nahel bond of Roshar's Radiants, which trades thought. Bonds with living magic come in kinds.",
+    "sources": [
+     {
+      "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
+    }
    }
   ],
-  "y": -717,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
-  },
-  "x": -1489
+  "status": "A working partnership"
  },
  {
   "id": "f0547",
@@ -11332,7 +9069,7 @@
   "title": "A dragon who trades in servants",
   "hint": "At the end of a long tunnel below the sea waits someone who will bargain, within rules.",
   "nudge": "Follow the walk down from the ship. Who receives the captain, and what is offered in exchange for a person?",
-  "answer": "Under the Crimson Sea lives Xisis, a dragon who talks, reasons and follows a formal pact: a boon in return for a new servant. A dragon here is a person with manners and powerful goods, not a beast, and can live hidden where few people ever go.",
+  "answer": "Under the Crimson Sea lives Xisis, a dragon who follows a formal pact: a boon in return for a new servant. Bringing the right offering and keeping the rules gets results. Great powers on a world may sit hidden, open to bargaining by anyone who can reach them.",
   "class": "book",
   "sources": [
    {
@@ -11394,117 +9131,6 @@
   "x": -1096
  },
  {
-  "id": "f0551",
-  "gate": {
-   "w28": "59",
-   "w03": "end"
-  },
-  "at": {
-   "work": "w28",
-   "ch": "59"
-  },
-  "approx": false,
-  "place": "p45",
-  "subject": "e0543",
-  "kind": "magic",
-  "title": "Soldiers of metal given orders",
-  "hint": "The guards on the island are not alive in the usual way. A familiar word tells you how they move.",
-  "nudge": "As the island comes into view, notice what the metal soldiers are called, and weigh that one word.",
-  "answer": "The Sorceress's metal soldiers are Awakened: the magic of Warbreaker, where an object is given Breath, a kind of life force, and a command. That art, or one very like it, is in use far from the world where you learned it.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -899,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Sorceress's_island"
-  },
-  "x": -1219
- },
- {
-  "id": "f0552",
-  "gate": {
-   "w28": "60",
-   "w24": "end"
-  },
-  "at": {
-   "work": "w28",
-   "ch": "60"
-  },
-  "approx": false,
-  "place": "p45",
-  "subject": "e0544",
-  "kind": "magic",
-  "title": "A drawn symbol on the floor",
-  "hint": "Step through the last door and look down before you climb.",
-  "nudge": "Just inside the tower, a shape marks the ground. Look closely at the word used to describe it.",
-  "answer": "Inside the tower is an Aon symbol, one of the written characters that Elantrians draw to work magic. It points to the Sorceress knowing the art of Elantris, so a craft tied to one land in its own book has been carried to another world.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -882,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Tress_of_the_Emerald_Sea",
-   "only": true
-  },
-  "x": -1407
- },
- {
-  "id": "f0553",
-  "gate": {
-   "w28": "64",
-   "w24": "end"
-  },
-  "at": {
-   "work": "w28",
-   "ch": "64"
-  },
-  "approx": false,
-  "place": "p45",
-  "subject": "e11",
-  "kind": "person",
-  "title": "A bet that pays in power",
-  "hint": "When the door finally opens, watch what the newcomer draws to stop the curse.",
-  "nudge": "At the climax, the old quarrel between the cabin boy and the Sorceress is explained. What did he stand to win?",
-  "answer": "Hoid had a bet with the Sorceress: get into the tower while cursed and be made an Elantrian, one of the magic users of Elantris. Hoid wins and shields Tress with Aons, their drawn symbols. The wanderer collects powers from world after world, on purpose.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": -570,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
-  },
-  "x": -1439
- },
- {
   "id": "f0554",
   "gate": {
    "w28": "64"
@@ -11544,40 +9170,6 @@
   "x": -1081
  },
  {
-  "id": "f0560",
-  "gate": {
-   "w29": "3"
-  },
-  "at": {
-   "work": "w29",
-   "ch": "3"
-  },
-  "approx": false,
-  "place": "p47",
-  "subject": "e0550",
-  "kind": "place",
-  "title": "The star is another world",
-  "hint": "A painter has tried more than once to paint a certain light in the sky. Find out why it is news.",
-  "nudge": "On the first patrol, look at the blank wall and what was painted there, and what announcement inspired it.",
-  "answer": "The bright star over the city is really a planet with living things on it, and a spaceship is going to travel there. A world learning to cross space by machine matters in a universe where crossing between worlds is usually secret.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 2509,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-three"
-  },
-  "x": 1016
- },
- {
   "id": "f0561",
   "gate": {
    "w29": "32"
@@ -11615,64 +9207,6 @@
    "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-four"
   },
   "x": 1392
- },
- {
-  "id": "f0562",
-  "gate": {
-   "w29": "6"
-  },
-  "at": {
-   "work": "w29",
-   "ch": "6"
-  },
-  "approx": false,
-  "place": "p46",
-  "subject": "e0552",
-  "kind": "person",
-  "title": "The teller arrives and stops",
-  "hint": "Before returning to the girl in her wagon, the narrator says something odd about their own arrival.",
-  "nudge": "Read how the storyteller came to know what these two were thinking. In what state was the storyteller?",
-  "answer": "The narrator says they froze on first reaching this world, and then began to hear and see the two young people. The storyteller is not safely outside the tale: arriving on a new world went badly wrong this time.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "status": "Stuck in place",
-  "revisions": [
-   {
-    "id": "r0541",
-    "gate": {
-     "w29": "another epilogue"
-    },
-    "status": "Thawed and leaving",
-    "text": "Hoid was a statue in the noodle shop all along. A built-in safeguard had locked the body when the machine tried to pull away its Investiture, the power that fuels magic.",
-    "sources": [
-     {
-      "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-      "via": "fetched",
-      "names_chapter": true
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://krenzcreative.org/cosmere/hoid"
-    }
-   }
-  ],
-  "y": 617,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.brandonsanderson.com/blogs/blog/yumi-chapter-six"
-  },
-  "x": 1173
  },
  {
   "id": "f0563",
@@ -11780,41 +9314,6 @@
   "x": 1160
  },
  {
-  "id": "f0566",
-  "gate": {
-   "w29": "32",
-   "w01": "end"
-  },
-  "at": {
-   "work": "w29",
-   "ch": "32"
-  },
-  "approx": false,
-  "place": "p46",
-  "subject": "e0555",
-  "kind": "magic",
-  "title": "A device from home, far away",
-  "hint": "Two tired people get examined with an instrument. Notice what the keeper calls it.",
-  "nudge": "When the keeper decides to take measurements, notice what kind of gadget comes out.",
-  "answer": "Design reads their souls with a fabrial, a device of the kind made on Roshar with trapped spren (living ideas). Roshar's technology is in use on another world, to measure magic that has nothing to do with Roshar. These tools travel and still work.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 850,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Aura_fabrial"
-  },
-  "x": 1369
- },
- {
   "id": "f0567",
   "gate": {
    "w29": "32"
@@ -11849,42 +9348,6 @@
   "x": 1312
  },
  {
-  "id": "f0568",
-  "gate": {
-   "w29": "33",
-   "w01": "end",
-   "w04": "18"
-  },
-  "at": {
-   "work": "w29",
-   "ch": "33"
-  },
-  "approx": false,
-  "place": "p46",
-  "subject": "e109",
-  "kind": "person",
-  "title": "One friend is many creatures",
-  "hint": "Behind a wall covered in numbers, a friend admits to being something else and begs for silence.",
-  "nudge": "A map of the wasteland is needed. Who has scouted it, and how does that person say they did so?",
-  "answer": "Masaka, one of the painter friends, is not human: Masaka explores through hordelings, small creatures that are parts of a single mind. That makes Masaka one of the Sleepless, met in the Stormlight books, living quietly here and fond of an ordinary life.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 521,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Masaka"
-  },
-  "x": 1432
- },
- {
   "id": "f0569",
   "gate": {
    "w29": "30"
@@ -11917,41 +9380,6 @@
    "url": "https://www.supersummary.com/yumi-and-the-nightmare-painter/part-3-chapters-25-30-summary/"
   },
   "x": 1174
- },
- {
-  "id": "f0570",
-  "gate": {
-   "w29": "39"
-  },
-  "at": {
-   "work": "w29",
-   "ch": "39"
-  },
-  "approx": false,
-  "place": "p46",
-  "subject": "e0556",
-  "kind": "magic",
-  "title": "The darkness was made of people",
-  "hint": "The narrator pauses to say where the black fog came from. It was not weather.",
-  "nudge": "When the history of the machine is laid out, follow what it took first, before it turned to other fuel.",
-  "answer": "The machine, switched on long ago to draw power from spirits, first consumed the souls of the Torish people, and the shroud was left behind. Souls are fuel that a careless invention can burn, and the leftovers can persist for centuries.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 604,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Yumi_and_the_Nightmare_Painter",
-   "only": true
-  },
-  "x": 1399
  },
  {
   "id": "f0571",
@@ -12023,40 +9451,6 @@
    "only": true
   },
   "x": 1460
- },
- {
-  "id": "f0573",
-  "gate": {
-   "w29": "another epilogue"
-  },
-  "at": {
-   "work": "w29",
-   "ch": "another epilogue"
-  },
-  "approx": false,
-  "place": "p46",
-  "subject": "e0559",
-  "kind": "place",
-  "title": "A way station out among stars",
-  "hint": "Two old companions plan their exit over a bag of recipes. Listen for where they are heading.",
-  "nudge": "In the very last pages, look at what they mean to borrow and the name of the stop they aim for.",
-  "answer": "Hoid and Design plan to take a new spaceship and fly to the Iron Seven Waystation. So travellers between worlds have stops out in space, which most people on these planets know nothing about.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 520,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Space_bus"
-  },
-  "x": 1217
  },
  {
   "id": "f0580",
@@ -12206,45 +9600,6 @@
   "x": 1367
  },
  {
-  "id": "f0594",
-  "gate": {
-   "w30": "7"
-  },
-  "at": {
-   "work": "w30",
-   "ch": "7"
-  },
-  "approx": false,
-  "place": "p52",
-  "subject": "e0588",
-  "kind": "magic",
-  "title": "A language borrowed from the land",
-  "hint": "A tongue that was noise a little while ago starts making sense, with no lessons at all.",
-  "nudge": "Before the pilot reaches home, notice what Aux promises to do once fed, and what Nomad can suddenly follow.",
-  "answer": "With enough power, Aux gives Nomad a Connection, a spiritual tie, to the planet. His soul then acts as if he grew up there, so the local language comes naturally. A tie of the soul can be made on purpose, which lets travelers blend in on any world.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://www.brandonsanderson.com/first-look-at-secret-project-four-hint-its-stormlight-adjacent/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -107,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Nomad"
-  },
-  "x": 1464
- },
- {
   "id": "f0584",
   "gate": {
    "w30": "8"
@@ -12357,7 +9712,32 @@
    "gate": true,
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
   },
-  "x": 1395
+  "x": 1395,
+  "revisions": [
+   {
+    "id": "r0952",
+    "gate": {
+     "w30": "28",
+     "w07": "end"
+    },
+    "status": "Still linked to it",
+    "text": "The Night Brigade could kill Nomad and make a spike from his soul to lead them to the next holder. A former bearer stays tied to the Command.",
+    "sources": [
+     {
+      "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+      "via": "fetched",
+      "names_chapter": true
+     }
+    ],
+    "second": {
+     "ok": true,
+     "claim": true,
+     "gate": true,
+     "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+    }
+   }
+  ],
+  "status": "Given up, yet hunted"
  },
  {
   "id": "f0587",
@@ -12399,40 +9779,6 @@
   "x": 1423
  },
  {
-  "id": "f0588",
-  "gate": {
-   "w30": "16"
-  },
-  "at": {
-   "work": "w30",
-   "ch": "16"
-  },
-  "approx": false,
-  "place": "p52",
-  "subject": "e0587",
-  "kind": "place",
-  "title": "A guidebook for travelers between worlds",
-  "hint": "A ruler's grand ideas about kings elsewhere came from something he took off a dead man.",
-  "nudge": "Over drinks, the Cinder King explains how he learned about other places. What did he read?",
-  "answer": "The Cinder King read a guidebook from Silverlight that an off-world visitor carried. Silverlight produces handbooks for people who travel between planets, so worldhopping is common enough to need travel guides, and knowledge leaks to worlds that never asked for it.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 151,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Cinder_King"
-  },
-  "x": 1283
- },
- {
   "id": "f0589",
   "gate": {
    "w30": "22"
@@ -12465,41 +9811,6 @@
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
   },
   "x": 1464
- },
- {
-  "id": "f0590",
-  "gate": {
-   "w30": "28",
-   "w07": "end"
-  },
-  "at": {
-   "work": "w30",
-   "ch": "28"
-  },
-  "approx": false,
-  "place": "p52",
-  "subject": "e0586",
-  "kind": "open",
-  "title": "Hunters who can follow a spike",
-  "hint": "On a freezing summit, someone recalls walking into custody and believing it would end things.",
-  "nudge": "Read the memory Aux raises on the mountaintop. What could the hunters still do with him?",
-  "answer": "Nomad once turned himself in, thinking the Night Brigade would lose interest once he no longer held the Dawnshard, a primal Command. Instead, they could kill him and make a spike from his soul that would lead them to its next holder. A former bearer stays linked, and that link can be used.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 184,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  },
-  "x": 1187
  },
  {
   "id": "f0591",
@@ -12542,41 +9853,6 @@
   "x": 1059
  },
  {
-  "id": "f0592",
-  "gate": {
-   "w30": "44",
-   "w24": "end"
-  },
-  "at": {
-   "work": "w30",
-   "ch": "44"
-  },
-  "approx": false,
-  "place": "p52",
-  "subject": "e0453",
-  "kind": "magic",
-  "title": "Bottled power for the road",
-  "hint": "Down in the buried ship, one container interests the visitor more than any person there.",
-  "nudge": "Look around the research vessel with Nomad. What would let him leave at once?",
-  "answer": "The Scadrian researchers keep a jar of Dor, purified Investiture: the power of the world of Elantris, packaged so it can travel. It could fuel Nomad's next jump. What once stayed tied to one world is now a supply carried between them.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -210,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Scadrian_research_facility"
-  },
-  "x": 1221
- },
- {
   "id": "f0593",
   "gate": {
    "w30": "47"
@@ -12609,40 +9885,6 @@
    "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
   },
   "x": 1097
- },
- {
-  "id": "f0595",
-  "gate": {
-   "w30": "epilogue"
-  },
-  "at": {
-   "work": "w30",
-   "ch": "epilogue"
-  },
-  "approx": false,
-  "place": "p52",
-  "subject": "e0586",
-  "kind": "open",
-  "title": "The hunters keep company with shades",
-  "hint": "A man leaves a meeting under false pretences, and others in the room drift out behind him.",
-  "nudge": "At the end, follow the sergeant back to his commander and count who else is present.",
-  "answer": "The Night Brigade, led by an Admiral, moves with shades, restless spirits, and even infiltrates local talks. Having lost Nomad, they turn to the Scadrian research ship. The hunters outlast any one world's story and are still at large.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": -121,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
-  },
-  "x": 1142
  },
  {
   "id": "f0600",
@@ -12723,45 +9965,6 @@
   "x": -1401
  },
  {
-  "id": "f0607",
-  "gate": {
-   "w31": "9"
-  },
-  "at": {
-   "work": "w31",
-   "ch": "9"
-  },
-  "approx": false,
-  "place": "p51",
-  "subject": "e0595",
-  "kind": "place",
-  "title": "The visitors' own name for it",
-  "hint": "A bird shows someone's death, and the writing on the uniform is worth copying out.",
-  "nudge": "Follow the foreign symbols Dusk and Vathi copy from the vision, and what they say when read.",
-  "answer": "The writing from the vision calls Vathi colonial governor of the occupied planet Drominad. The visitors from the stars have their own name for this world and can picture it as a possession. Planets are now counted, named and claimed by outside powers.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:Isles_of_the_Emberdark",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": 816,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Vathi"
-  },
-  "x": -1360
- },
- {
   "id": "f0610",
   "gate": {
    "w31": "end"
@@ -12799,45 +10002,6 @@
    "url": "https://coppermind.net/wiki/Dakwara"
   },
   "x": -1216
- },
- {
-  "id": "f0612",
-  "gate": {
-   "w31": "end"
-  },
-  "at": {
-   "work": "w31",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p51",
-  "subject": "e104",
-  "kind": "place",
-  "title": "The sacred pool is a door",
-  "hint": "A visitor asks about places where people vanish, and one island has an answer.",
-  "nudge": "Consider the odd pool on the greatest island, and where someone entering it ends up.",
-  "answer": "Patji's pool is a perpendicularity, a spot where the physical world joins Shadesmar, the realm of thought. Outside powers want it because it opens a road to other worlds. Such doors make even a remote island strategically precious.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://www.goodreads.com/notes/231319913-isles-of-the-emberdark/61513509-samantha",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": 816,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Patji's_Eye"
-  },
-  "x": -1180
  },
  {
   "id": "f0605",
@@ -13005,10 +10169,10 @@
   "place": "p53",
   "subject": "e109",
   "kind": "person",
-  "title": "The ship's doctor is many",
+  "title": "Old watchers go to space",
   "hint": "The crew keep their distance from the one who is supposed to patch them up.",
   "nudge": "Think about what Chrysalis, the ship's doctor, really is, and why she stays hidden aboard.",
-  "answer": "Chrysalis is one of the Sleepless, a single mind made of many small creatures. She works as ship's doctor under a vow of nonviolence and hides from the Scadrians. These old secretive beings now live among travelers, feared even by their shipmates.",
+  "answer": "Chrysalis, a ship's doctor under a vow of nonviolence, is one of the Sleepless: a single mind made of many small creatures. She hides what she is from the Scadrians. An ancient, secretive people have followed everyone else out among the stars, and still cannot live openly.",
   "class": "book",
   "sources": [
    {
@@ -13030,118 +10194,6 @@
    "url": "https://coppermind.net/wiki/Chrysalis"
   },
   "x": -101
- },
- {
-  "id": "f0604",
-  "gate": {
-   "w31": "end"
-  },
-  "at": {
-   "work": "w31",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p53",
-  "subject": "e11",
-  "kind": "person",
-  "title": "The captain who is not aboard",
-  "hint": "The crew were gathered by someone who is not there to lead them.",
-  "nudge": "Ask who assembled the Dynamic's crew, and who taught its young first officer.",
-  "answer": "Hoid, the wanderer of many names, recruited the crew of the Dynamic and is their absent captain, and Starling is his apprentice. Even far in the future he is building teams and training students, and speaks to Starling when she needs a push.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
-    "via": "fetched",
-    "names_chapter": false
-   },
-   {
-    "url": "https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": 1841,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.sffinsiders.com/blog/review-isles-of-the-emberdark-by-brandon-sanderson"
-  },
-  "x": 115
- },
- {
-  "id": "f0614",
-  "gate": {
-   "w31": "end"
-  },
-  "at": {
-   "work": "w31",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p53",
-  "subject": "e0184",
-  "kind": "person",
-  "title": "A dragon in the shipping business",
-  "hint": "The crew answer to an owner who can hold a person to decades of work.",
-  "nudge": "Look at who owns the ship, and what Starling stakes when she makes her wager.",
-  "answer": "Xisis, who owns the Dynamic, is a dragon. Starling wagers that she can confirm a new doorway between realms within six months, or serve him fifty years. Dragons are not only ancient sages: some run ships, debts and contracts across worlds.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": 1633,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Illistandrista"
-  },
-  "x": 33
- },
- {
-  "id": "f0617",
-  "gate": {
-   "w31": "epilogue"
-  },
-  "at": {
-   "work": "w31",
-   "ch": "epilogue"
-  },
-  "approx": false,
-  "place": "p51",
-  "subject": "e0593",
-  "kind": "place",
-  "title": "Guides instead of goods",
-  "hint": "Half a year on, what one people offer the stars is not what the stars came to take.",
-  "nudge": "At the very end, see what the first newly trained team manages to do.",
-  "answer": "The Eelakin train Navigators who can feel their way through the emberdark, the uncharted realm between worlds. Selling that skill rather than their birds makes them partners instead of prey. A small people now has a place in the dealings of the Cosmere.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://summaryhive.com/isles-of-the-emberdark-summary/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://booksthatslay.com/isles-of-the-emberdark-summary-characters-and-themes/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": 871,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Patji's_Eye"
-  },
-  "x": -1258
  },
  {
   "id": "f0500",
@@ -13283,10 +10335,10 @@
   "place": "p40",
   "subject": "e0501",
   "kind": "magic",
-  "title": "Demons that walk and listen",
+  "title": "Rivers colored like blood",
   "hint": "Something small with four legs turns up outside a door. What exactly is it?",
   "nudge": "On the trip upriver, watch the cat-like creature and remember what kind of thing it is.",
-  "answer": "December meets a demon in the shape of a cat. In this land demons are not distant horrors: they are living, thinking things tied to its magic and its colored blood rivers. A world where power can have a mind of its own is worth knowing about.",
+  "answer": "In December's land, rivers run in strange colors and are tied to its magic, and a demon can walk about in the shape of a cat. The landscape itself is made partly of power. On some worlds magic is not a skill people learn but something in the water.",
   "class": "book",
   "sources": [
    {
@@ -13337,40 +10389,6 @@
    "url": "https://se7en.ws/brandon-sanderson-reveals-excerpt-from-new-cosmere-book-the-fires-of-december/?lang=en"
   },
   "x": -114
- },
- {
-  "id": "f0503",
-  "gate": {
-   "w32": "16"
-  },
-  "at": {
-   "work": "w32",
-   "ch": "16"
-  },
-  "approx": false,
-  "place": "p40",
-  "subject": "e11",
-  "kind": "person",
-  "title": "Can the narrator be killed?",
-  "hint": "Talk about a certain count gives December a pointed reason to want to meet him.",
-  "nudge": "When the talk turns to the count awaiting trial, note what December most wants to learn from him.",
-  "answer": "December learns that Count Flint is awaiting trial and resolves to get close enough to find out whether the count killed Hoid, the very storyteller telling this tale. A narrator who may have died and yet still narrates is a puzzle worth holding on to, since Hoid travels between many worlds.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 1248,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis"
-  },
-  "x": -6
  },
  {
   "id": "f0504",
@@ -13483,181 +10501,6 @@
    "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december"
   },
   "x": 143
- },
- {
-  "id": "f0506",
-  "gate": {
-   "w32": "26"
-  },
-  "at": {
-   "work": "w32",
-   "ch": "26"
-  },
-  "approx": false,
-  "place": "p40",
-  "subject": "e0500",
-  "kind": "open",
-  "title": "A legend with odd details",
-  "hint": "A tour guide tells an old victory story. Two details sound stranger than legend needs.",
-  "nudge": "At the great sword, listen for what shape the hero took and what held the blade in place.",
-  "answer": "The guide says the Prophet became a winged serpent to defeat the demon, and fixed the sword with a rune, a written symbol with power. Legends garble things, but changing shape and writing power into a symbol are unusually precise details for a legend.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "status": "Told as temple legend",
-  "revisions": [
-   {
-    "id": "r0507",
-    "gate": {
-     "w32": "end",
-     "w08": "end",
-     "w24": "end"
-    },
-    "status": "Read as a dragon and an Aon",
-    "text": "Readers match the winged serpent to a dragon, and the rune to an Aon from Elantris. It points to a dragon working here beside a traveller who knew other worlds' magic.",
-    "sources": [
-     {
-      "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
-      "via": "fetched",
-      "names_chapter": false
-     },
-     {
-      "url": "https://coppermind.net/wiki/Megalith",
-      "via": "search",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://coppermind.net/wiki/Ever-Slaying_Sword"
-    }
-   }
-  ],
-  "y": 1013,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Megalith",
-   "only": true
-  },
-  "x": 123
- },
- {
-  "id": "f0507",
-  "gate": {
-   "w32": "27"
-  },
-  "at": {
-   "work": "w32",
-   "ch": "27"
-  },
-  "approx": false,
-  "place": "p40",
-  "subject": "e11",
-  "kind": "person",
-  "title": "A face in a lantern",
-  "hint": "Something offered for sale to the witches is not an ordinary household object.",
-  "nudge": "When the count bargains with the hexers, look hard at what he puts on the table.",
-  "answer": "Count Flint offers the hexers a lantern with Hoid in it, and they are tempted by the old magical knowledge he carries. Hoid seems able to persist in forms an ordinary person could not. It also shows how valuable his memory is: people would pay to get at what he knows.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Hoid",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "y": 1133,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
-   "only": true
-  },
-  "x": -185
- },
- {
-  "id": "f0508",
-  "gate": {
-   "w32": "27"
-  },
-  "at": {
-   "work": "w32",
-   "ch": "27"
-  },
-  "approx": false,
-  "place": "p40",
-  "subject": "e0503",
-  "kind": "shard",
-  "title": "What the storyteller was seeking",
-  "hint": "When the narrator finally explains his errand, one name is the whole point.",
-  "nudge": "As Hoid accounts for himself, note whom he says he came to find.",
-  "answer": "Hoid says he came looking for Valor, who is revered here, and remembers nothing afterward. Hoid does not travel for sightseeing. Someone revered here as a local figure of worship was worth crossing worlds to find.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Fires_of_December",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Valor",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "status": "Sought, not found",
-  "revisions": [
-   {
-    "id": "r0508",
-    "gate": {
-     "w32": "end",
-     "w08": "end"
-    },
-    "status": "A Shard, and a possible ally",
-    "text": "Valor is one of the sixteen Shards, the pieces of the original god. The book falls after Wind and Truth, when Hoid needs help against Retribution, the new combined power. That is why finding her is urgent.",
-    "sources": [
-     {
-      "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/",
-      "via": "fetched",
-      "names_chapter": false
-     },
-     {
-      "url": "https://zachlaengert.wixsite.com/proseandcontext/post/the-fires-of-december-by-brandon-sanderson-review-analysis",
-      "via": "fetched",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://coppermind.net/wiki/Valor"
-    }
-   }
-  ],
-  "y": 1294,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://booksofbrilliance.com/2026/12/21/the-fires-of-december-ending-explained/"
-  },
-  "x": 78
  },
  {
   "id": "f0509",
@@ -13855,75 +10698,6 @@
   "x": -114
  },
  {
-  "id": "f0513",
-  "gate": {
-   "w27": "prologue"
-  },
-  "at": {
-   "work": "w27",
-   "ch": "prologue"
-  },
-  "approx": false,
-  "place": "p41",
-  "subject": "e0505",
-  "kind": "person",
-  "title": "A scholar from the night side",
-  "hint": "One traveller arrives with a letter, a bodyguard and a great many questions.",
-  "nudge": "Before meeting the sand masters, watch who has come looking for them and how she works.",
-  "answer": "Khriss is a noblewoman and scholar from the dark side of this world, searching for the sand mages a lost prince sought. She studies magic as something to investigate, not fear. A curious mind asking how powers work is a rare thing.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:White_Sand",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://grokipedia.com/page/White_Sand_(graphic_novel)",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "status": "A scholar seeking the sand masters",
-  "revisions": [
-   {
-    "id": "r0510",
-    "gate": {
-     "w27": "end",
-     "w35": "end"
-    },
-    "status": "She goes on to study many worlds",
-    "text": "The essays on star systems in Arcanum Unbounded are presented as her work. The visitor learning about sand becomes one of the main scholars of the whole Cosmere, a source for how other worlds work.",
-    "sources": [
-     {
-      "url": "https://coppermind.net/wiki/Khrissalla",
-      "via": "search",
-      "names_chapter": false
-     },
-     {
-      "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
-      "via": "search",
-      "names_chapter": false
-     }
-    ],
-    "second": {
-     "ok": true,
-     "claim": true,
-     "gate": true,
-     "url": "https://coppermind.net/wiki/Taldain"
-    }
-   }
-  ],
-  "y": 1272,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Khrissalla"
-  },
-  "x": 1175
- },
- {
   "id": "f0514",
   "gate": {
    "w27": "1"
@@ -14093,10 +10867,10 @@
   "place": "p41",
   "subject": "e0508",
   "kind": "magic",
-  "title": "Wet sand that shines",
+  "title": "Studying magic without wielding it",
   "hint": "A visitor tries a very simple experiment and gets a surprising glow.",
   "nudge": "Watch what happens when Khriss and Cynder add a little water to white sand.",
-  "answer": "White sand glows when dabbed with water, with no sand master needed, so Khriss, a scholar from the dark side, can study it. The same stored power behaves differently when the trigger changes. A magic thought to be only for masters can be studied by anyone patient.",
+  "answer": "Khriss, a scholar from the dark side, makes white sand glow simply by dabbing it with water. She has no power of sand mastery, yet can test how the magic behaves. These worlds reward experiment: someone who cannot use a magic may still work out its rules.",
   "class": "book",
   "sources": [
    {
@@ -14118,46 +10892,6 @@
    "url": "https://coppermind.net/wiki/Baon"
   },
   "x": 1051
- },
- {
-  "id": "f0519",
-  "gate": {
-   "w27": "end",
-   "w01": "end"
-  },
-  "at": {
-   "work": "w27",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p41",
-  "subject": "e11",
-  "kind": "person",
-  "title": "The musician by the door",
-  "hint": "Someone making music near an important building is easy to walk straight past.",
-  "nudge": "Around the hearings, and again aboard ship, pay attention to the hooded player.",
-  "answer": "A hooded musician who lingers near the Hall of Judgement is taken to be Hoid, the wandering storyteller of the Cosmere. Sanderson has said he gave him a small part in the comic. Even this cut-off world has had a visit from him.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://stormlightarchive.fandom.com/wiki/Hoid",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Hoid",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "y": 1175,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.17thshard.com/forums/topic/86243-hoid-in-white-sand/"
-  },
-  "x": 949
  },
  {
   "id": "f0520",
@@ -14542,40 +11276,6 @@
   }
  },
  {
-  "id": "f0673",
-  "class": "author",
-  "gate": {
-   "w03": "end"
-  },
-  "at": {
-   "work": "w03",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p02",
-  "subject": "e08",
-  "kind": "magic",
-  "title": "The Returned are Cognitive Shadows",
-  "hint": "What exactly comes back when one of these gods comes back? Fragments of an old life offer a clue.",
-  "nudge": "Think about the god who keeps glimpsing things that happened before he died.",
-  "answer": "The author has confirmed that the Returned are Cognitive Shadows: the mind of a dead person, given a body again and kept going by Investiture, the power behind magic. That is why they need a steady supply of it to stay. It is a general pattern of the cosmere (the shared universe), not a quirk of one religion.",
-  "sources": [
-   {
-    "url": "https://wob.coppermind.net/adv_search/?tags=cognitive+shadows",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "y": -614,
-  "x": 1465,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://wob.coppermind.net/adv_search/?tags=returned"
-  }
- },
- {
   "id": "f0674",
   "class": "author",
   "gate": {
@@ -14645,89 +11345,9 @@
    "claim": true,
    "gate": true,
    "url": "https://theoryland.com/intvsresults.php?kwt=%27Cognitive+Shadows%27"
-  }
- },
- {
-  "id": "f0677",
-  "class": "author",
-  "gate": {
-   "w14": "end",
-   "w15": "end",
-   "w16": "27"
   },
-  "at": {
-   "work": "w15",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p20",
-  "subject": "e11",
-  "kind": "person",
-  "title": "A disguised visitor near the Well",
-  "hint": "A wanderer you have brushed past before is in this volume too, though the name never appears.",
-  "nudge": "Think about strangers on the edges of the story while the second book heads toward the Well.",
-  "answer": "The author has confirmed that Hoid, the wanderer who turns up on many worlds, appears in The Well of Ascension, deeply disguised and mostly away from the main characters. His name is left out because he would not have used it. Missing him is no failure: he does not always announce himself.",
-  "sources": [
-   {
-    "url": "https://wob.coppermind.net/adv_search/?query=hoid",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": -1224,
-  "x": -204,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://faq.brandonsanderson.com/knowledge-base/is-_____-hoid/"
-  }
- },
- {
-  "id": "f0678",
-  "class": "author",
-  "gate": {
-   "w01": "end",
-   "w07": "end",
-   "w30": "end"
-  },
-  "at": {
-   "work": "w07",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p01",
-  "subject": "e11",
-  "kind": "person",
-  "title": "Why Hoid cannot do harm",
-  "hint": "The wandering fool has a squeamishness that is more than good manners.",
-  "nudge": "Someone else who once carried a primal Command is stopped from hurting people. Compare.",
-  "answer": "The author has said Hoid once held a Dawnshard, one of the primal Commands used to break the original god, and that the change it made to his spirit is why he still cannot physically harm people or eat meat. A power long given up can leave a lasting mark on a soul.",
-  "sources": [
-   {
-    "url": "https://www.17thshard.com/forums/topic/92869-dawnshard-spoiler-about-hoid-and-everything-else/",
-    "via": "search",
-    "names_chapter": false
-   },
-   {
-    "url": "https://wob.coppermind.net/adv_search/?query=Hoid+dawnshard",
-    "via": "search",
-    "names_chapter": false
-   }
-  ],
-  "y": -509,
-  "x": 231,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Hoid"
-  }
+  "revisions": [],
+  "status": "Two worlds, one kind of spirit"
  },
  {
   "id": "f0679",
@@ -14954,7 +11574,7 @@
   "title": "Three rules that keep you alive",
   "hint": "Everyone at the roadside inn lives by a short list of things never to do after dark. Ask what the list protects against.",
   "nudge": "Fire, violence and haste each get a ban. Watch what gathers when one is broken.",
-  "answer": "Shades, the lingering spirits of the dead, are roused by kindled flame, spilled blood and running at night. So daily life is built around not provoking them. Here the dead stay in the world, and their limits shape how the living cook, fight and flee.",
+  "answer": "Shades, lingering spirits of the dead, are roused by kindled flame, spilled blood and running at night. Their touch withers flesh and can kill, so daily life is built around not provoking them. Here the dead stay in the world, and their limits shape how the living behave.",
   "class": "book",
   "sources": [
    {
@@ -15017,46 +11637,6 @@
   }
  },
  {
-  "id": "f0622",
-  "gate": {
-   "w33": "end"
-  },
-  "at": {
-   "work": "w33",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p55",
-  "subject": "e0620",
-  "kind": "magic",
-  "title": "A touch that withers flesh",
-  "hint": "A wound in the dark forest does not bleed like other wounds. Watch what happens to the skin.",
-  "nudge": "Look at what a brush from one of the pale figures does, and what can follow if it is bad.",
-  "answer": "A shade is what remains of a dead person: a pale, barely thinking figure. Its touch blackens and withers living flesh, and a bad enough contact kills, sometimes leaving a new shade. So death here can continue, and can spread.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Shade",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Threnody",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 2047,
-  "x": -1051,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Shade",
-   "only": true
-  }
- },
- {
   "id": "f0623",
   "gate": {
    "w33": "end"
@@ -15098,45 +11678,6 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Homeland"
-  }
- },
- {
-  "id": "f0624",
-  "gate": {
-   "w33": "end"
-  },
-  "at": {
-   "work": "w33",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p55",
-  "subject": "e0370",
-  "kind": "shard",
-  "title": "A god spoken of from beyond",
-  "hint": "An old believer in this family had a reason for everything, even the disaster. Whose plan did she name?",
-  "nudge": "Recall what the grandmother held about why the old land was lost.",
-  "answer": "Silence's grandmother held that the coming of the Evil, the disaster that emptied the old homeland, was part of the plan of the God Beyond, a greater god behind events. People here reach past any god they can name. Keep that phrase in mind.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Threnody",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 1962,
-  "x": -1158,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Silence_Montane"
   }
  },
  {
@@ -15220,84 +11761,6 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Kokerlii"
-  }
- },
- {
-  "id": "f0627",
-  "gate": {
-   "w34": "end"
-  },
-  "at": {
-   "work": "w34",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p51",
-  "subject": "e0592",
-  "kind": "magic",
-  "title": "A bird that shows your death",
-  "hint": "The trapper sometimes sees something no living person should, and then steps elsewhere.",
-  "nudge": "Look at what the second bird puts before his eyes, and what he does with the warning.",
-  "answer": "Sak, one of Dusk's birds, shows him visions of his own imminent death, so he can avoid it. That is a glimpse of a possible future, not a fixed one. Sight of what may come is a rare power, and here it rides on a bird.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Sak",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 523,
-  "x": -1255,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "http://www.dbbooksandreviews.com/2015/11/review-sixth-of-dusk.html"
-  }
- },
- {
-  "id": "f0628",
-  "gate": {
-   "w34": "end"
-  },
-  "at": {
-   "work": "w34",
-   "ch": "end"
-  },
-  "approx": true,
-  "place": "p51",
-  "subject": "e0623",
-  "kind": "open",
-  "title": "Visitors whose gift is bait",
-  "hint": "People from far overhead have been generous. Watch what the trapper concludes about a present they left.",
-  "nudge": "Look at the machine carried to the island and what it is built to find.",
-  "answer": "Beings called the Ones Above, visitors from the stars, let a company have a device that would map every Aviar on the island. Dusk judges it a trap. Other worlds already watch this one and want something here; who they are stays open in this story.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Sixth_of_the_Dusk",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://madscientistbooks.wordpress.com/2015/02/03/sixth-of-the-dusk-brandon-sanderson/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": 909,
-  "x": -1363,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Summary:Sixth_of_the_Dusk"
   }
  },
  {
@@ -15422,91 +11885,6 @@
   }
  },
  {
-  "id": "f0633",
-  "gate": {
-   "w35": "3",
-   "w27": "end"
-  },
-  "at": {
-   "work": "w35",
-   "ch": "3"
-  },
-  "approx": false,
-  "place": "p41",
-  "subject": "e0509",
-  "kind": "shard",
-  "title": "A god who locks only one door",
-  "hint": "The writer is openly annoyed about their own home system. Read the complaint for what is being allowed elsewhere.",
-  "nudge": "Contrast who may visit this system with what its god does in other places.",
-  "answer": "Autonomy, the Shard of this system, blocks outsiders from coming in, yet interferes in other worlds. Khriss objects to exactly that. A god that values standing alone is still reaching out, so watch for its hand far from Taldain.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://storytellingdb.com/taldain/",
-    "via": "fetched",
-    "names_chapter": false
-   }
-  ],
-  "y": 1518,
-  "x": 949,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://coppermind.net/wiki/Autonomy"
-  }
- },
- {
-  "id": "f0634",
-  "gate": {
-   "w35": "4",
-   "w05": "111"
-  },
-  "at": {
-   "work": "w35",
-   "ch": "4"
-  },
-  "approx": false,
-  "place": "p55",
-  "subject": "e0185",
-  "kind": "shard",
-  "title": "A battlefield between two gods",
-  "hint": "The fourth essay explains why this system is so strange. Look for who met here long ago.",
-  "nudge": "Two Shards fought nearby. Ask what was torn loose and where it ended up.",
-  "answer": "Just after the old god broke apart, Odium caught Ambition, another Shard (piece of that god), in this system and mortally wounded it. Power torn from Ambition twisted the planets, including Threnody and its people. The final splintering happened elsewhere.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
-    "via": "fetched",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Threnodite_system",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Threnody",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 1832,
-  "x": -931,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
-  }
- },
- {
   "id": "f0635",
   "gate": {
    "w35": "5",
@@ -15544,46 +11922,6 @@
    "claim": true,
    "gate": true,
    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded"
-  }
- },
- {
-  "id": "f0636",
-  "gate": {
-   "w35": "5",
-   "w34": "end"
-  },
-  "at": {
-   "work": "w35",
-   "ch": "5"
-  },
-  "approx": false,
-  "place": "p51",
-  "subject": "e0587",
-  "kind": "open",
-  "title": "Expeditions that did not come back",
-  "hint": "The essay mentions people who set out to study this system firsthand. Note how that went.",
-  "nudge": "Ask who sent people toward the island world, from where, and what became of them.",
-  "answer": "The essay says the region around this world's doorway from Shadesmar, the realm of minds, is very dangerous, and that the few expeditions sent there from a place called Silverlight have not returned. Even well informed travelers have blind spots.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://coppermind.net/wiki/Summary:Arcanum_Unbounded",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://coppermind.net/wiki/Drominad_system",
-    "via": "search",
-    "names_chapter": true
-   }
-  ],
-  "y": 899,
-  "x": -1158,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
   }
  },
  {
@@ -15666,78 +12004,6 @@
    "claim": true,
    "gate": true,
    "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
-  }
- },
- {
-  "id": "f0639",
-  "gate": {
-   "w32": "end",
-   "w36": "1"
-  },
-  "at": {
-   "work": "w36",
-   "ch": "1"
-  },
-  "approx": false,
-  "place": "p40",
-  "subject": "e0501",
-  "kind": "magic",
-  "title": "Many demons, one sleeping body",
-  "hint": "A visiting researcher begins by assuming these creatures cannot think. Read why that seemed reasonable.",
-  "nudge": "Look at what the researcher says they are parts of, and why they copy what is around them.",
-  "answer": "At first the researcher takes the demons to be limbs of one dormant being, the Megalith, not individuals: Investiture (magical power) as living liquid, shaping itself on what it sees. So their faces and voices are borrowed from the world around them.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 1337,
-  "x": -29,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
-   "only": true
-  }
- },
- {
-  "id": "f0640",
-  "gate": {
-   "w32": "end",
-   "w36": "6"
-  },
-  "at": {
-   "work": "w36",
-   "ch": "5"
-  },
-  "approx": false,
-  "place": "p40",
-  "subject": "e0501",
-  "kind": "magic",
-  "title": "Being asked makes a self",
-  "hint": "One demon changes a little each time the conversation turns personal. Watch its outline.",
-  "nudge": "Notice what happens around the question of having a name.",
-  "answer": "Talking with people makes a demon grow: it discovers that it has desires, gains a name and becomes visibly more defined. Investiture, magical power that can think, becomes a person through contact. Other demons kill those who grow this way.",
-  "class": "book",
-  "sources": [
-   {
-    "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
-    "via": "fetched",
-    "names_chapter": true
-   }
-  ],
-  "y": 1005,
-  "x": -187,
-  "second": {
-   "ok": true,
-   "claim": true,
-   "gate": true,
-   "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
-   "only": true
   }
  },
  {
@@ -15874,10 +12140,10 @@
   "place": "p01",
   "subject": "e11",
   "kind": "open",
-  "title": "The voyage sought the wrong birthplace",
-  "hint": "A captain sails after the birthplace of an old enemy. Think about what you later learned of where that enemy came from.",
-  "nudge": "Set the captain's goal beside what an old stone record says about the first invaders.",
-  "answer": "Derethil sails to find where the Voidbringers, the legendary destroyers, came from. Oathbringer shows the first Voidbringers were humans, arriving from another world. The tale keeps a real question alive while its sailors are descendants of the answer. Stories can preserve what history turned around.",
+  "title": "Peoples beyond the known map",
+  "hint": "A captain sails to the end of the world. Pay attention to whom he meets there.",
+  "nudge": "Look past the goal of the voyage to the people Derethil lives among, and whose orders they follow.",
+  "answer": "Sailing to the edge of the world, Derethil finds the Uvara, peaceful people who turn brutal when their Emperor commands. Wit leaves open what the tale means. Roshar's old stories may remember lands and peoples that the main books have never visited.",
   "class": "book",
   "sources": [
    {
@@ -15980,7 +12246,8 @@
   "id": "f0647",
   "gate": {
    "w13": "end",
-   "w31": "end"
+   "w31": "end",
+   "w06": "end"
   },
   "at": {
    "work": "w13",
@@ -15988,23 +12255,18 @@
   },
   "approx": true,
   "place": "p18",
-  "subject": "e0184",
-  "kind": "person",
-  "title": "The storyteller knows real dragons",
-  "hint": "The fable's great creature has a few particular traits. Check them against anything you later meet in the flesh.",
-  "nudge": "List what the dog tries to copy, then think of the person on the trading ship.",
-  "answer": "The dog tries to copy the dragon's scales, flight and speech. Real dragons, met in Isles of the Emberdark, are winged, scaled and able to talk. Wit is not inventing a monster: the storyteller describes a kind of people he knows from other worlds.",
+  "subject": "e11",
+  "kind": "magic",
+  "title": "A story that enters a nightmare",
+  "hint": "Someone trapped in a bleak dream receives an unexpected visitor with something to tell.",
+  "nudge": "Look at who built the nightmare, and at who manages to step into it anyway.",
+  "answer": "Wit reaches into a nightmare that enemies built to trap Kaladin, and answers it with an illusion and a tale about a dog and a dragon. A mind under magical attack can also be reached by a friend. Investiture, the power behind magic, can contest what happens inside a dream.",
   "class": "book",
   "sources": [
    {
-    "url": "https://coppermind.net/wiki/Dragon_(cosmere)",
-    "via": "search",
-    "names_chapter": true
-   },
-   {
-    "url": "https://www.17thshard.com/blogs/entry/886-chapter-80",
-    "via": "search",
-    "names_chapter": true
+    "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/introducing-the-dog-and-the-dragon-from-hoids-storybook-collection",
+    "via": "fetched",
+    "names_chapter": false
    }
   ],
   "y": 1955,

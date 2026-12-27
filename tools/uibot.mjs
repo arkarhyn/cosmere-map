@@ -62,6 +62,7 @@ const CHECK = {
       const found = Object.fromEntries(v.glows.map(g => [g.id, { how: 'knew', t: 1 }])); await seed(p, { progress, found }); text += '\n[lit, not joined]\n' + await everything(p);
       const loose = gate.view({ ...st, found }).loose, threads = Object.fromEntries(loose.map(l => [l.id, { t: 1 }])); await seed(p, { progress, found, threads });
       for (const g of v.glows) { await enter(p, g.id); text += '\n' + await p.js(() => document.querySelector('#card').innerText); }
+      await p.js(() => { if (!document.querySelector('#books').hidden) document.querySelector('#open-map').click(); }); await sleep(100);
       for (const tab of ['chronicle', 'find', 'save']) { await panel(p, tab); if (tab === 'find') for (const q of ['a', 'the', 'who']) { await p.js(q => { const i = document.querySelector('#find-text'); i.value = q; i.dispatchEvent(new Event('input')); }, q); text += '\n[find]\n' + await p.js(() => document.querySelector('#find-out').innerText); } else text += `\n[${tab}]\n` + await everything(p); }
       for (const w of Object.keys(progress)) { await panel(p, 'reread'); const back = await p.js(() => { const b = [...document.querySelectorAll('#chron .row .quiet')][0]; b?.click(); }); await p.tap(`[data-reread="${w}"]`); await sleep(40); text += '\n[reread]\n' + await p.js(() => document.querySelector('#chron').innerText); }
       // typing the locked titles must not bring anything out either

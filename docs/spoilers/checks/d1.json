@@ -1,0 +1,1912 @@
+[
+ {
+  "id": "t0103",
+  "keep": true,
+  "set": {
+   "a": "f0016",
+   "b": "f0102",
+   "gate": {
+    "w01": "end",
+    "w02": "end",
+    "w05": "57",
+    "w16": "end"
+   },
+   "answer": "The reply in the earlier book was not the only one. A later answer comes from another writer, who holds two great powers. The sender has been asking several great beings for help."
+  }
+ },
+ {
+  "id": "t0123",
+  "keep": true,
+  "set": {
+   "a": "f0190",
+   "b": "f0168",
+   "gate": {
+    "w01": "end",
+    "w08": "123",
+    "w07": "19"
+   },
+   "answer": "Both lead back to Adonalsium: one god was broken into the Shards, and traces of it remain in the Wind."
+  }
+ },
+ {
+  "id": "t0332",
+  "keep": true,
+  "set": {
+   "a": "f0444",
+   "b": "f0321",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "64",
+    "w01": "end",
+    "w08": "end",
+    "w15": "58"
+   },
+   "answer": "Where a Shard's power gathers as liquid, it can act as a way between realms. The Well and the pool under Bilming belong to different powers but work on the same principle.",
+   "hint": "A chamber under one city, a glow beneath another."
+  }
+ },
+ {
+  "id": "t0401",
+  "keep": true,
+  "set": {
+   "a": "f0465",
+   "b": "f0442",
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "54",
+    "w26": "end",
+    "w24": "end"
+   },
+   "answer": "Moonlight's soulstamps are Forging, the art Shai practises. A craft that depends on knowing an object's past has been carried to the Mistborn world and still works there."
+  }
+ },
+ {
+  "id": "t0424",
+  "keep": true,
+  "set": {
+   "a": "f0510",
+   "b": "f0345",
+   "gate": {
+    "w32": "end",
+    "w08": "end",
+    "w14": "end",
+    "w22": "3-2",
+    "w15": "end",
+    "w16": "end"
+   },
+   "answer": "Valor, the one Hoid hunts, is one of the sixteen pieces of the original god that a knowledgeable traveller describes in the Mistborn books. A local goddess turns out to be a peer of Ruin and Preservation."
+  }
+ },
+ {
+  "id": "t0508",
+  "keep": true,
+  "set": {
+   "a": "f0195",
+   "b": "f0510",
+   "gate": {
+    "w01": "end",
+    "w08": "epilogue",
+    "w32": "end"
+   },
+   "answer": "Once Honor and Odium are joined as Retribution, Hoid needs allies, and by the close of Wind and Truth he means to find Valor, one of the sixteen Shards (pieces of the original god). In The Fires of December he has gone looking."
+  }
+ },
+ {
+  "id": "t0451",
+  "keep": true,
+  "set": {
+   "a": "f0567",
+   "b": "f0238",
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w29": "32"
+   },
+   "answer": "Cultivation took memories from Dalinar, and Yumi's spiritual pattern shows memories cut away. Both books treat memory as something on a person's spirit that another power can remove."
+  }
+ },
+ {
+  "id": "t0467",
+  "keep": true,
+  "set": {
+   "a": "f0348",
+   "b": "f0583",
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end",
+    "w30": "7",
+    "w35": "end"
+   },
+   "answer": "The guards at the fortress wonder about a Threnodite. The people of the sunburnt world descend from Threnodites too. A small, haunted world has sent its people unexpectedly far.",
+   "hint": "A guard's guess in one book, a people's ancestry in another."
+  }
+ },
+ {
+  "id": "t0468",
+  "keep": true,
+  "set": {
+   "a": "f0255",
+   "b": "f0602",
+   "gate": {
+    "w14": "end",
+    "w22": "end",
+    "w15": "end",
+    "w16": "end",
+    "w31": "end",
+    "w35": "end",
+    "w01": "end",
+    "w02": "end"
+   },
+   "answer": "The Nazh who signed notes on drawings appears aboard the Dynamic far later as a shade, a lingering spirit. Threnody's dead can persist, so a familiar name can outlast a lifetime.",
+   "hint": "A signature on the art, a member of a much later crew."
+  }
+ },
+ {
+  "id": "t0501",
+  "keep": true,
+  "set": {
+   "a": "f0116",
+   "b": "f0564",
+   "gate": {
+    "w01": "end",
+    "w06": "80",
+    "w29": "17",
+    "w05": "epilogue"
+   },
+   "answer": "Wit bonds a Cryptic (pattern spren) on Roshar. She is Design, who later runs a noodle shop on the world of the hion lines. A spren can cross worlds with its partner, keep its own mind and take a job there.",
+   "hint": "A new bond in one book, a shopkeeper in another."
+  }
+ },
+ {
+  "id": "t0502",
+  "keep": true,
+  "set": {
+   "a": "f0231",
+   "b": "f0440",
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w14": "end",
+    "w16": "end",
+    "w23": "40"
+   },
+   "answer": "The Thaidakar named by a dying king is Kelsier, who leads the Ghostbloods. The same secret society works on Roshar and on the Mistborn world, so a man who died in one series gives orders in another.",
+   "hint": "A strange name at the start, a face shown from far away."
+  }
+ },
+ {
+  "id": "t0503",
+  "keep": true,
+  "set": {
+   "a": "f0142",
+   "b": "f0442",
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w30": "44",
+    "w24": "end",
+    "w14": "end",
+    "w16": "end",
+    "w26": "end",
+    "w23": "54"
+   },
+   "answer": "The Ghostbloods want to move magical power off Roshar, but its spiritual tie to home gets in the way. Moonlight carries bottled Dor, the power of the world of Elantris, far from its source. What one group still lacks, another already does.",
+   "hint": "A problem of export in one book, a full bottle in another."
+  }
+ },
+ {
+  "id": "t0505",
+  "keep": true,
+  "set": {
+   "a": "f0189",
+   "b": "f0586",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w08": "146",
+    "w30": "10"
+   },
+   "answer": "Hoid passes his Dawnshard, a primal Command, to Sigzil near the end of Wind and Truth. In The Sunlit Man, Sigzil, now called Nomad, has given it up but still suffers its after effects and is still hunted for it."
+  }
+ },
+ {
+  "id": "t0509",
+  "keep": true,
+  "set": {
+   "a": "f0102",
+   "b": "f0341",
+   "gate": {
+    "w01": "end",
+    "w06": "43",
+    "w14": "end",
+    "w16": "end",
+    "w05": "57"
+   },
+   "answer": "The writer who answers in the headings holds two great powers. They are the two Sazed took up at the end of the first trilogy. The hero of one series is following events in another.",
+   "hint": "A correspondent in one book, a final act in another."
+  }
+ },
+ {
+  "id": "t0511",
+  "keep": true,
+  "set": {
+   "a": "f0191",
+   "b": "f0583",
+   "gate": {
+    "w01": "end",
+    "w05": "111",
+    "w08": "104",
+    "w30": "7",
+    "w35": "end"
+   },
+   "answer": "Rayse says he has eliminated Ambition, another Shard (piece of the original god). Odium and Ambition fought in the star system of Threnody, the home culture of the settlers in The Sunlit Man. One god's attack marked a whole people."
+  }
+ },
+ {
+  "id": "t0470",
+  "keep": true,
+  "set": {
+   "a": "f0122",
+   "b": "f0603",
+   "gate": {
+    "w01": "end",
+    "w07": "end",
+    "w31": "end",
+    "w04": "18"
+   },
+   "answer": "Arclo and Chrysalis are both single minds made of many creatures. The same old people who kept watch quietly on Roshar later live and work among starfarers.",
+   "hint": "A strange old man in one book, a ship's doctor in another."
+  }
+ },
+ {
+  "id": "t0463",
+  "keep": true,
+  "set": {
+   "a": "f0333",
+   "b": "f0586",
+   "gate": {
+    "w14": "end",
+    "w16": "33",
+    "w30": "28",
+    "w07": "end"
+   },
+   "answer": "On Scadrial, metal spikes steal and move powers. The Night Brigade could make a spike from Nomad's soul to lead them to the Dawnshard he once held. Spikes can act on the soul's ties far from the world that knows them best."
+  }
+ },
+ {
+  "id": "t0113",
+  "drop": true
+ },
+ {
+  "id": "t0120",
+  "drop": true
+ },
+ {
+  "id": "t0121",
+  "drop": true
+ },
+ {
+  "id": "t0131",
+  "drop": true
+ },
+ {
+  "id": "t0303",
+  "drop": true
+ },
+ {
+  "id": "t0312",
+  "drop": true
+ },
+ {
+  "id": "t0313",
+  "drop": true
+ },
+ {
+  "id": "t0320",
+  "drop": true
+ },
+ {
+  "id": "t0323",
+  "drop": true
+ },
+ {
+  "id": "t0330",
+  "drop": true
+ },
+ {
+  "id": "t0335",
+  "drop": true
+ },
+ {
+  "id": "t0440",
+  "drop": true
+ },
+ {
+  "id": "t0441",
+  "drop": true
+ },
+ {
+  "id": "t0446",
+  "drop": true
+ },
+ {
+  "id": "t0447",
+  "drop": true
+ },
+ {
+  "id": "t0449",
+  "drop": true
+ },
+ {
+  "id": "t0461",
+  "drop": true
+ },
+ {
+  "id": "t0462",
+  "drop": true
+ },
+ {
+  "id": "t0464",
+  "drop": true
+ },
+ {
+  "id": "t0482",
+  "drop": true
+ },
+ {
+  "id": "t0483",
+  "drop": true
+ },
+ {
+  "id": "t0485",
+  "drop": true
+ },
+ {
+  "id": "t0486",
+  "drop": true
+ },
+ {
+  "id": "t0487",
+  "drop": true
+ },
+ {
+  "id": "t0500",
+  "drop": true
+ },
+ {
+  "id": "t0515",
+  "drop": true
+ },
+ {
+  "id": "t0516",
+  "drop": true
+ },
+ {
+  "id": "t0104",
+  "drop": true
+ },
+ {
+  "id": "t0507",
+  "drop": true
+ },
+ {
+  "id": "f0103",
+  "keep": true,
+  "set": {
+   "title": "Three gods share one world",
+   "hint": "A friendly-sounding stranger interrupts an old vision and wants to talk terms.",
+   "nudge": "At the close of Part Two, count the powers Odium names as mattering on this world.",
+   "answer": "Odium, one of the Shards (pieces of godhood), tells Dalinar that three great powers matter here: Odium, Honor and Cultivation. So Roshar was not the business of a single god. A world's history can be shaped by several Shards at once.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "odium"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "three shards",
+      "three gods",
+      "three powers"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "cultivation",
+      "honor"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "roshar",
+      "this world",
+      "vision"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0110",
+  "keep": true,
+  "set": {
+   "title": "A captain on a hunt",
+   "answer": "Azure appears to be Vivenna from Warbreaker, who has come to Roshar chasing a man and a weapon he brought. Her color sayings and sword training give her away. Travellers between worlds do not only wander: some follow each other across, with unfinished business."
+  }
+ },
+ {
+  "id": "f0155",
+  "keep": true,
+  "set": {
+   "title": "Gods can have children",
+   "answer": "The Sibling, a great spren (living idea), is the child of Honor and Cultivation, two of the Shards or pieces of godhood. So two Shards can work together to make a new being. Gods in these books can create a family, not only fight."
+  }
+ },
+ {
+  "id": "f0165",
+  "keep": true,
+  "set": {
+   "answer": "Chiri-Chiri is a larkin, a rare winged creature that feeds on Stormlight, the power stored in gems. The Sleepless, a secretive old people, value larkin and their giant kin as guardians. An animal that drains Investiture, the power behind magic, can stop those who come wielding it."
+  }
+ },
+ {
+  "id": "f0202",
+  "keep": true,
+  "set": {
+   "title": "Illusions before the spren",
+   "subject": "e11",
+   "kind": "magic",
+   "hint": "A bedtime story comes with pictures made of light. Think about how its teller managed such things before.",
+   "nudge": "Wit tells Kaladin about a dog and a dragon. Consider what helps the teller paint the scenes, and whether the teller always had that help.",
+   "answer": "Wit could make faint illusions for storytelling long before bonding Design, a spren (living idea) of patterns. On Roshar the bond lets him paint whole scenes from Stormlight. So one kind of effect can have more than one source, and the storyteller carries older tricks from elsewhere.",
+   "sources": [
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/introducing-the-dog-and-the-dragon-from-hoids-storybook-collection",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "design",
+      "hoid",
+      "wit"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "illusion",
+      "illusions",
+      "lightweaving"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "before the bond",
+      "older tricks",
+      "other source"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "story",
+      "dog and dragon"
+     ]
+    }
+   ],
+   "gate": {
+    "w01": "end",
+    "w05": "end",
+    "w06": "end",
+    "w08": "end",
+    "w13": "end"
+   }
+  }
+ },
+ {
+  "id": "f0647",
+  "keep": true,
+  "set": {
+   "title": "A story that enters a nightmare",
+   "subject": "e11",
+   "kind": "magic",
+   "hint": "Someone trapped in a bleak dream receives an unexpected visitor with something to tell.",
+   "nudge": "Look at who built the nightmare, and at who manages to step into it anyway.",
+   "answer": "Wit reaches into a nightmare that enemies built to trap Kaladin, and answers it with an illusion and a tale about a dog and a dragon. A mind under magical attack can also be reached by a friend. Investiture, the power behind magic, can contest what happens inside a dream.",
+   "gate": {
+    "w13": "end",
+    "w31": "end",
+    "w06": "end"
+   },
+   "sources": [
+    {
+     "url": "https://www.dragonsteelbooks.com/blogs/the-cognitive-realm/introducing-the-dog-and-the-dragon-from-hoids-storybook-collection",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "wit",
+      "hoid"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "nightmare",
+      "dream",
+      "inside the mind"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "story",
+      "dog",
+      "tale"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "illusion",
+      "rescue"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0236",
+  "keep": true,
+  "set": {
+   "answer": "Humans came to Roshar from another world, having ruined it, while the parshmen's ancestors already lived here. The first Voidbringers, the feared invaders of legend, were those humans. They were first allowed to settle in Shinovar, where soft soil still grows unusual grass. Histories can be turned exactly backwards."
+  }
+ },
+ {
+  "id": "f0240",
+  "keep": true,
+  "set": {
+   "answer": "The figures with symbols for heads are Cryptics, spren (living ideas) of patterns. They grant Lightweaving, the power of illusion, and are drawn to lies and truths. So each order of knights has its own kind of spren, with tastes of its own."
+  }
+ },
+ {
+  "id": "f0241",
+  "keep": true,
+  "set": {
+   "title": "Chosen long before any oath",
+   "answer": "Elhokar was not imagining the faces in the mirrors: a spren (living idea) was drawing near to form a bond. A spren can seek a person out long before any oath is sworn, and the early signs can look like madness, even in someone written off as weak."
+  }
+ },
+ {
+  "id": "f0244",
+  "keep": true,
+  "set": {
+   "answer": "Shen, the quiet worker given to the bridge crew, is Rlain, a spy from the free people called listeners. He took dullform, a plain body shape that passes for a parshman, one of the servant people. A form can be a disguise, so a whole other people can stand in plain sight."
+  }
+ },
+ {
+  "id": "f0246",
+  "keep": true,
+  "set": {
+   "title": "A tale told to change a mind",
+   "hint": "Down in a dark place at night, a man waits with a tale ready for one listener.",
+   "nudge": "Kaladin finds Wit at a low point. Think about why this story, and why now.",
+   "answer": "Wit, who also calls himself Hoid, seeks out Kaladin at a turning point and tells a tale chosen for that listener, leaving it unexplained. This traveller does not fight or command. Hoid steers people with stories, so watch who receives one and what they do next.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "wit",
+      "hoid"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "story",
+      "tale",
+      "storyteller"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "steers",
+      "turning point",
+      "nudges people",
+      "change his mind"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "kaladin",
+      "chasm",
+      "night"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "title": "Swearing by colors",
+   "nudge": "Listen to Zahel training the princes. His turns of phrase keep returning to one theme.",
+   "answer": "Zahel swears and compares things by colors. That habit fits Nalthis, the world of Warbreaker, where magic drains color from things, so color matters in daily life. A world's magic soaks into its ordinary language, and the words keep that mark even far from home.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "zahel",
+      "nalthis"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "color",
+      "colors",
+      "colour"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "language",
+      "swearing",
+      "sayings",
+      "speech"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "warbreaker",
+      "magic"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "title": "An ardent who is not one",
+   "answer": "The loitering ardent, a member of the religious order, is really Nazh, an outsider who serves a scholar studying many worlds. A robe and a sketchbook let a visitor wander where he likes. Off-world observers work in disguise, inside ordinary institutions.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "nazh"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "disguise",
+      "fake ardent",
+      "ardent"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "sketch",
+      "drawing",
+      "sketchbook"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "spy",
+      "observer",
+      "outsider"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "title": "Not every traveller has a mission",
+   "answer": "Zahel, a swordmaster from another world, passes the time tossing colored stones into a circle and is slow to take a student. Not every worldhopper (someone who crosses worlds) is on a mission. Some want a quiet life, and settle among locals to be left alone.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "zahel"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "quiet life",
+      "retired",
+      "hiding",
+      "left alone"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "stones",
+      "rocks"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "worldhopper",
+      "traveller",
+      "teacher"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0252",
+  "keep": true,
+  "set": {
+   "title": "Breath sharpens the ear",
+   "answer": "Readers take this as a sign that Hoid holds many Breaths, the life force traded on Nalthis in Warbreaker. A large store of them grants perfect pitch. Breath is more than fuel: simply holding enough changes what a person can perceive. The books do not say so here.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "breath",
+      "breaths"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "perfect pitch",
+      "pitch"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "senses",
+      "hearing",
+      "tuning"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "hoid",
+      "wit"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0253",
+  "keep": true,
+  "set": {
+   "title": "Homesick across worlds",
+   "answer": "Zahel says the Purelake, a vast, warm, shallow lake on Roshar, reminds him of home. Someone who has crossed between worlds can stay away a very long time and still miss what was left behind. Crossing worlds is not always a short visit with an easy return.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "purelake"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "zahel"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "home",
+      "homesick",
+      "misses"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "lake",
+      "water"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0255",
+  "keep": true,
+  "set": {
+   "title": "The art is field notes",
+   "answer": "Handwritten notes on some of the art are signed by Nazh, who gathers material for a scholar studying many worlds. The pictures are a collection with an outsider's comments, not mere decoration. Read them as evidence: they show what a visitor finds strange about Roshar.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "nazh"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "notes",
+      "annotations",
+      "handwriting"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "art",
+      "drawings",
+      "illustrations",
+      "pictures"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "scholar",
+      "collector"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0322",
+  "keep": true,
+  "set": {
+   "title": "A god can be locked up",
+   "answer": "When Vin releases the power at the Well of Ascension, something held there escapes, crying that it is free. The Well was tied to a prison. So a being far greater than any ruler can be locked away, and can get out again."
+  }
+ },
+ {
+  "id": "f0323",
+  "keep": true,
+  "set": {
+   "title": "Powers that can be given",
+   "answer": "A bead of metal from the chamber turns Elend, who had no powers, into a Mistborn, someone who can burn every Allomantic metal (metals swallowed for powers). So Allomancy is not only a matter of birth: it can be handed to someone, raising the question of how it first began."
+  }
+ },
+ {
+  "id": "f0324",
+  "keep": true,
+  "set": {
+   "title": "Writing that cannot be trusted",
+   "answer": "Words that Sazed copied have changed. An imprisoned power had been altering text, bending the old Terris prophecies to get itself freed. A god can edit what people write and believe. In these books, treat prophecies and written records with suspicion, unless something protects them."
+  }
+ },
+ {
+  "id": "f0331",
+  "keep": true,
+  "set": {
+   "title": "A disguise that feels wrong",
+   "answer": "Vin goes to meet an informant, a beggar called Hoid, but her instincts warn her and she leaves without speaking. A visitor from elsewhere can look perfectly ordinary and still feel wrong to a sharp observer. When a minor person unsettles someone watchful, remember the name."
+  }
+ },
+ {
+  "id": "f0348",
+  "keep": true,
+  "set": {
+   "title": "A long way from home",
+   "answer": "Guards who may have glimpsed Kelsier wonder about a Threnodite, a person from the world Threnody, but doubt one could have travelled so far. Even in the in-between realm, which links worlds, distance matters. Some peoples are rarely met far from home.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "threnodite",
+      "threnody"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "far from home",
+      "distance",
+      "travel so far"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "guards",
+      "fortress"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "cognitive realm",
+      "in between"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0381",
+  "keep": true,
+  "set": {
+   "title": "Friends on many worlds",
+   "answer": "The scruffy man in black talking with the newlyweds is not named, but the author has confirmed he is Hoid, the wanderer who turns up across many worlds. Hoid is not only scheming behind scenes: this traveller keeps personal friendships and turns up for them."
+  }
+ },
+ {
+  "id": "f0383",
+  "keep": true,
+  "set": {
+   "title": "A hero who needs correcting",
+   "subject": "e0309",
+   "kind": "person",
+   "hint": "Someone at the foot of the page keeps disagreeing with the hero above it.",
+   "nudge": "Compare what Jak boasts with what the footnotes say, about the koloss and about himself.",
+   "answer": "Jak's adventure is a printed serial, and his steward Handerwym's footnotes keep correcting his boasts and mistakes about the koloss, huge blue people of the Roughs. Writing from inside these worlds has its own slant. Weigh who is telling before trusting any in-world account.",
+   "sources": [
+    {
+     "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+     "via": "fetched",
+     "names_chapter": false
+    }
+   ],
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+    "only": true
+   },
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "jak",
+      "handerwym"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "footnotes",
+      "footnote",
+      "annotations"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "unreliable",
+      "exaggerates",
+      "boasts",
+      "wrong"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "broadsheet",
+      "serial",
+      "story"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "title": "A coin from an unknown people",
+   "answer": "A beggar, taken to be Hoid, the wanderer between worlds, throws Wax a strange coin as change. It has unfamiliar writing and a face with a spiked eye, unlike anything Wax knows. It is a sign that people and stories exist beyond the known lands, and that Hoid wants them noticed.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "coin"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "spike eye",
+      "spiked eye",
+      "strange writing"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "unknown people",
+      "foreign",
+      "another land"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "beggar",
+      "hoid"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "title": "A pool that takes people",
+   "hint": "A guide who can barely speak leads the way uphill. Look at where the path ends.",
+   "answer": "Above the city lies a pool of strange liquid. A Hoed, an Elantrian lost to endless pain, is placed in it and dissolves away, released. So even someone who seemed unable to die has a way out. Power gathered in one place can end what nothing else can.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "pool"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "dissolve",
+      "dissolves",
+      "disappears"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "release",
+      "end pain",
+      "death",
+      "die"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "hoed",
+      "elantrian"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0470",
+  "keep": true,
+  "set": {
+   "title": "A church that reaches far",
+   "answer": "A foreign priest in blood red armor is a gyorn, a high priest of Shu-Dereth, the religion of Fjorden that pressed on Arelon in Elantris. Here its priests are at work in another empire's court. A faith with an army and a plan does not stay in one book."
+  }
+ },
+ {
+  "id": "f0502",
+  "keep": true,
+  "set": {
+   "title": "Rivers colored like blood",
+   "answer": "In December's land, rivers run in strange colors and are tied to its magic, and a demon can walk about in the shape of a cat. The landscape itself is made partly of power. On some worlds magic is not a skill people learn but something in the water.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "river",
+      "rivers",
+      "aether"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "colored",
+      "colors",
+      "blood"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "magic in the land",
+      "water",
+      "landscape"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "demon",
+      "cat"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "title": "Old watchers go to space",
+   "answer": "Chrysalis, a ship's doctor under a vow of nonviolence, is one of the Sleepless: a single mind made of many small creatures. She hides what she is from the Scadrians. An ancient, secretive people have followed everyone else out among the stars, and still cannot live openly."
+  }
+ },
+ {
+  "id": "f0620",
+  "keep": true,
+  "set": {
+   "answer": "Shades, lingering spirits of the dead, are roused by kindled flame, spilled blood and running at night. Their touch withers flesh and can kill, so daily life is built around not provoking them. Here the dead stay in the world, and their limits shape how the living behave."
+  }
+ },
+ {
+  "id": "f0644",
+  "keep": true,
+  "set": {
+   "title": "Peoples beyond the known map",
+   "hint": "A captain sails to the end of the world. Pay attention to whom he meets there.",
+   "nudge": "Look past the goal of the voyage to the people Derethil lives among, and whose orders they follow.",
+   "answer": "Sailing to the edge of the world, Derethil finds the Uvara, peaceful people who turn brutal when their Emperor commands. Wit leaves open what the tale means. Roshar's old stories may remember lands and peoples that the main books have never visited.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "uvara",
+      "derethil"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "emperor",
+      "commands",
+      "brutal"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "unknown people",
+      "far land",
+      "end of the world"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "voyage",
+      "sailor",
+      "wandersail"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0450",
+  "keep": true,
+  "set": {
+   "answer": "Elantris was a shining city whose people had godlike powers. Anyone could be chosen for that life by a sudden change called the Shaod. Then, ten years ago, the age of glory ended. On this world, great power was once handed to ordinary people, and it could be lost."
+  }
+ },
+ {
+  "id": "f0019",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0950",
+     "gate": {
+      "w01": "end",
+      "w02": "87",
+      "w05": "end"
+     },
+     "status": "Its first owner is named",
+     "text": "The assassin's Honorblade belonged to Jezrien, leader of the Heralds. A weapon given by a god has been in mortal hands and used for murder.",
+     "sources": [
+      {
+       "url": "https://www.brandonsanderson.com/blogs/blog/the-way-of-kings-prologue",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Szeth-son-son-Vallano",
+       "via": "search",
+       "names_chapter": false
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://reactormag.com/oathbringer-reread-chapter-sixty-four/"
+     }
+    }
+   ],
+   "status": "A blade that lends powers"
+  }
+ },
+ {
+  "id": "f0189",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0951",
+     "gate": {
+      "w01": "end",
+      "w07": "end",
+      "w08": "146"
+     },
+     "status": "Now carried by Sigzil",
+     "text": "Hoid hands their Dawnshard to Sigzil, who is sent away through Shadesmar to keep it from Odium. These Commands can be passed on, making the bearer a target.",
+     "sources": [
+      {
+       "url": "https://reactormag.com/wind-and-truth-reread-chapters-144-146/",
+       "via": "search",
+       "names_chapter": true
+      },
+      {
+       "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/1738a7d5-66df-45c6-b8a2-c29b35a28312",
+       "via": "search",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/"
+     }
+    }
+   ],
+   "status": "Held by Hoid"
+  }
+ },
+ {
+  "id": "f0586",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0952",
+     "gate": {
+      "w30": "28",
+      "w07": "end"
+     },
+     "status": "Still linked to it",
+     "text": "The Night Brigade could kill Nomad and make a spike from his soul to lead them to the next holder. A former bearer stays tied to the Command.",
+     "sources": [
+      {
+       "url": "https://parapith.weebly.com/book-summaries/the-sunlit-man",
+       "via": "fetched",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=2"
+     }
+    }
+   ],
+   "status": "Given up, yet hunted"
+  }
+ },
+ {
+  "id": "f0385",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0953",
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w20": "7",
+      "w23": "26"
+     },
+     "status": "Possibly growing weaker",
+     "text": "VenDell suggests Harmony may be hiding a decline, with a dark shadow showing itself. Two opposed Shards do not make a god twice as strong.",
+     "sources": [
+      {
+       "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+       "via": "search",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+      "only": true
+     }
+    }
+   ],
+   "status": "Hampered by opposed powers"
+  }
+ },
+ {
+  "id": "f0336",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0954",
+     "gate": {
+      "w14": "end",
+      "w16": "55"
+     },
+     "status": "The bargain was broken",
+     "text": "Preservation broke the pact, giving up most of its own mind to build a prison for Ruin. A god can cheat another and can give away part of itself.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/The_Hero_of_Ages/Epigraphs",
+       "via": "search",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+     }
+    }
+   ],
+   "status": "Two gods under a pact"
+  }
+ },
+ {
+  "id": "f0545",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0955",
+     "gate": {
+      "w28": "31",
+      "w01": "end",
+      "w02": "end"
+     },
+     "status": "Unlike a Radiant bond",
+     "text": "The narrator contrasts this Luhel bond, which trades physical substance, with the Nahel bond of Roshar's Radiants, which trades thought. Bonds with living magic come in kinds.",
+     "sources": [
+      {
+       "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+       "via": "fetched",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://townsendwright.com/review-tress-of-the-emerald-sea/"
+     }
+    }
+   ],
+   "status": "A working partnership"
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0956",
+     "gate": {
+      "w01": "end",
+      "w05": "111",
+      "w08": "104",
+      "w35": "4"
+     },
+     "status": "The battlefield is located",
+     "text": "The fight happened in the Threnodite star system. Power torn from Ambition twisted its planets and people, and the final splintering came elsewhere.",
+     "sources": [
+      {
+       "url": "https://beerrantsandbooks.wordpress.com/2018/12/12/book-review-arcanum-unbounded-the-cosmere-collection-by-brandon-sanderson/",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Threnodite_system",
+       "via": "search",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Threnody",
+       "via": "search",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://www.goodreads.com/notes/29958044-arcanum-unbounded/181191017-preston-padgett"
+     }
+    }
+   ],
+   "status": "Said to be eliminated"
+  }
+ },
+ {
+  "id": "f0460",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0957",
+     "gate": {
+      "w24": "end",
+      "w01": "I-1",
+      "w28": "64"
+     },
+     "status": "He wins it later",
+     "text": "Long afterwards Hoid bets a Sorceress that he can enter her tower while cursed, wins, and is made an Elantrian. He collects powers from world to world on purpose.",
+     "sources": [
+      {
+       "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Tress_of_the_Emerald_Sea",
+       "via": "fetched",
+       "names_chapter": false
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html"
+     }
+    }
+   ],
+   "status": "Still without that power"
+  }
+ },
+ {
+  "id": "f0675",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0958",
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w22": "end",
+      "w33": "end",
+      "w03": "end"
+     },
+     "status": "The Returned are too",
+     "text": "The author has also confirmed that the Returned of Warbreaker are Cognitive Shadows. They are dead people given bodies again, and need Investiture to remain.",
+     "sources": [
+      {
+       "url": "https://wob.coppermind.net/adv_search/?tags=cognitive+shadows",
+       "via": "search",
+       "names_chapter": false
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://wob.coppermind.net/adv_search/?tags=returned"
+     }
+    }
+   ],
+   "status": "Two worlds, one kind of spirit"
+  }
+ },
+ {
+  "id": "f0100",
+  "drop": true
+ },
+ {
+  "id": "f0101",
+  "drop": true
+ },
+ {
+  "id": "f0106",
+  "drop": true
+ },
+ {
+  "id": "f0108",
+  "drop": true
+ },
+ {
+  "id": "f0109",
+  "drop": true
+ },
+ {
+  "id": "f0112",
+  "drop": true
+ },
+ {
+  "id": "f0123",
+  "drop": true
+ },
+ {
+  "id": "f0140",
+  "drop": true
+ },
+ {
+  "id": "f0144",
+  "drop": true
+ },
+ {
+  "id": "f0147",
+  "drop": true
+ },
+ {
+  "id": "f0151",
+  "drop": true
+ },
+ {
+  "id": "f0152",
+  "drop": true
+ },
+ {
+  "id": "f0156",
+  "drop": true
+ },
+ {
+  "id": "f0157",
+  "drop": true
+ },
+ {
+  "id": "f0166",
+  "drop": true
+ },
+ {
+  "id": "f0167",
+  "drop": true
+ },
+ {
+  "id": "f0171",
+  "drop": true
+ },
+ {
+  "id": "f0181",
+  "drop": true
+ },
+ {
+  "id": "f0187",
+  "drop": true
+ },
+ {
+  "id": "f0192",
+  "drop": true
+ },
+ {
+  "id": "f0194",
+  "drop": true
+ },
+ {
+  "id": "f0198",
+  "drop": true
+ },
+ {
+  "id": "f0201",
+  "drop": true
+ },
+ {
+  "id": "f0233",
+  "drop": true
+ },
+ {
+  "id": "f0234",
+  "drop": true
+ },
+ {
+  "id": "f0235",
+  "drop": true
+ },
+ {
+  "id": "f0304",
+  "drop": true
+ },
+ {
+  "id": "f0306",
+  "drop": true
+ },
+ {
+  "id": "f0308",
+  "drop": true
+ },
+ {
+  "id": "f0309",
+  "drop": true
+ },
+ {
+  "id": "f0310",
+  "drop": true
+ },
+ {
+  "id": "f0314",
+  "drop": true
+ },
+ {
+  "id": "f0316",
+  "drop": true
+ },
+ {
+  "id": "f0320",
+  "drop": true
+ },
+ {
+  "id": "f0325",
+  "drop": true
+ },
+ {
+  "id": "f0337",
+  "drop": true
+ },
+ {
+  "id": "f0340",
+  "drop": true
+ },
+ {
+  "id": "f0346",
+  "drop": true
+ },
+ {
+  "id": "f0371",
+  "drop": true
+ },
+ {
+  "id": "f0372",
+  "drop": true
+ },
+ {
+  "id": "f0376",
+  "drop": true
+ },
+ {
+  "id": "f0389",
+  "drop": true
+ },
+ {
+  "id": "f0393",
+  "drop": true
+ },
+ {
+  "id": "f0410",
+  "drop": true
+ },
+ {
+  "id": "f0422",
+  "drop": true
+ },
+ {
+  "id": "f0430",
+  "drop": true
+ },
+ {
+  "id": "f0431",
+  "drop": true
+ },
+ {
+  "id": "f0432",
+  "drop": true
+ },
+ {
+  "id": "f0435",
+  "drop": true
+ },
+ {
+  "id": "f0436",
+  "drop": true
+ },
+ {
+  "id": "f0438",
+  "drop": true
+ },
+ {
+  "id": "f0441",
+  "drop": true
+ },
+ {
+  "id": "f0443",
+  "drop": true
+ },
+ {
+  "id": "f0454",
+  "drop": true
+ },
+ {
+  "id": "f0462",
+  "drop": true
+ },
+ {
+  "id": "f0503",
+  "drop": true
+ },
+ {
+  "id": "f0506",
+  "drop": true
+ },
+ {
+  "id": "f0507",
+  "drop": true
+ },
+ {
+  "id": "f0508",
+  "drop": true
+ },
+ {
+  "id": "f0513",
+  "drop": true
+ },
+ {
+  "id": "f0519",
+  "drop": true
+ },
+ {
+  "id": "f0541",
+  "drop": true
+ },
+ {
+  "id": "f0543",
+  "drop": true
+ },
+ {
+  "id": "f0544",
+  "drop": true
+ },
+ {
+  "id": "f0546",
+  "drop": true
+ },
+ {
+  "id": "f0551",
+  "drop": true
+ },
+ {
+  "id": "f0552",
+  "drop": true
+ },
+ {
+  "id": "f0553",
+  "drop": true
+ },
+ {
+  "id": "f0560",
+  "drop": true
+ },
+ {
+  "id": "f0562",
+  "drop": true
+ },
+ {
+  "id": "f0568",
+  "drop": true
+ },
+ {
+  "id": "f0570",
+  "drop": true
+ },
+ {
+  "id": "f0573",
+  "drop": true
+ },
+ {
+  "id": "f0588",
+  "drop": true
+ },
+ {
+  "id": "f0590",
+  "drop": true
+ },
+ {
+  "id": "f0592",
+  "drop": true
+ },
+ {
+  "id": "f0594",
+  "drop": true
+ },
+ {
+  "id": "f0595",
+  "drop": true
+ },
+ {
+  "id": "f0604",
+  "drop": true
+ },
+ {
+  "id": "f0607",
+  "drop": true
+ },
+ {
+  "id": "f0612",
+  "drop": true
+ },
+ {
+  "id": "f0614",
+  "drop": true
+ },
+ {
+  "id": "f0617",
+  "drop": true
+ },
+ {
+  "id": "f0622",
+  "drop": true
+ },
+ {
+  "id": "f0628",
+  "drop": true
+ },
+ {
+  "id": "f0633",
+  "drop": true
+ },
+ {
+  "id": "f0634",
+  "drop": true
+ },
+ {
+  "id": "f0636",
+  "drop": true
+ },
+ {
+  "id": "f0639",
+  "drop": true
+ },
+ {
+  "id": "f0640",
+  "drop": true
+ },
+ {
+  "id": "f0673",
+  "drop": true
+ },
+ {
+  "id": "f0677",
+  "drop": true
+ },
+ {
+  "id": "f0678",
+  "drop": true
+ }
+]

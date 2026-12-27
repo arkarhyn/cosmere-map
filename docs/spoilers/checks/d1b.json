@@ -1,0 +1,326 @@
+[
+ {
+  "id": "t0502",
+  "keep": true,
+  "set": {
+   "a": "f0249",
+   "b": "f0440",
+   "gate": {
+    "w01": "end",
+    "w06": "end",
+    "w14": "end",
+    "w16": "end",
+    "w23": "40",
+    "w02": "43",
+    "w21": "end"
+   },
+   "answer": "A masked member of the Ghostbloods works on Roshar, and the society is led by Kelsier. The same group operates on both worlds, so a man who died in one series gives orders that reach another.",
+   "hint": "A mask in one book, a face shown from far away in another."
+  }
+ },
+ {
+  "id": "t0422",
+  "keep": true,
+  "set": {
+   "a": "f0517",
+   "b": "f0377",
+   "gate": {
+    "w27": "10",
+    "w26": "2",
+    "w14": "end",
+    "w16": "end",
+    "w18": "end"
+   },
+   "answer": "Terken oil stops sand mastery, and aluminum defeats Allomantic Pushes. Different worlds each have materials that magic cannot grip, which suggests a wider rule about how Investiture can be blocked.",
+   "hint": "A coated attacker in one story, a prized cargo in another."
+  }
+ },
+ {
+  "id": "t0132",
+  "drop": true
+ },
+ {
+  "id": "t0481",
+  "drop": true
+ },
+ {
+  "id": "t0406",
+  "drop": true
+ },
+ {
+  "id": "t0101",
+  "drop": true
+ },
+ {
+  "id": "f0168",
+  "keep": true,
+  "set": {
+   "title": "History kept in old art",
+   "answer": "A mural beneath Akinah records the Shattering of Adonalsium, the breaking of one original godlike power into the Shards (pieces of godhood). Someone on Roshar thought it worth painting. Events older than any kingdom can survive in art long after people forget what they show."
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "answer": "The loitering ardent, a member of the religious order, is really Nazh, a visitor from off this world. A robe and a sketchbook let him wander where he likes without much question. Off-world observers can work in disguise, inside ordinary institutions."
+  }
+ },
+ {
+  "id": "f0335",
+  "keep": true,
+  "set": {
+   "title": "Traces of an ancient break",
+   "answer": "The writer of the headings senses something broken long ago, its pieces spread across the void. With study alone, the writer recovers one name, Adonalsium, and little else. A careful mind on a single world can still detect the scars of events far larger than it."
+  }
+ },
+ {
+  "id": "f0341",
+  "keep": true,
+  "set": {
+   "title": "Knowledge guides a god",
+   "answer": "Holding two godly powers, Sazed remakes the world using the faiths, maps and facts he stored for a lifetime as a Keeper. Raw divine power is not enough on its own. What its holder knows and believes shapes what the power builds."
+  }
+ },
+ {
+  "id": "f0421",
+  "keep": true,
+  "set": {
+   "title": "Credit to the wrong saviour",
+   "answer": "The memory shows that the Sovereign, honoured for saving the southern people, was Kelsier, not the Lord Ruler as some assumed. He carried a spike through one eye. Legends on these worlds can be credited to the wrong person, so check who was really there."
+  }
+ },
+ {
+  "id": "f0382",
+  "keep": true,
+  "set": {
+   "answer": "The koloss living as clans in the Roughs have vowed never to harm the Terris, the people of the old Keepers. A creature first made as a weapon can give its word and hold to it. Old bonds between peoples can outlast the empire that shaped them."
+  }
+ },
+ {
+  "id": "f0386",
+  "keep": true,
+  "set": {
+   "answer": "Wax's new coachman is called Hoid, the name of the wanderer seen on other worlds. He drives while his master speaks with a god. Hoid has a way of being close by when gods talk to mortals, so notice who is within earshot."
+  }
+ },
+ {
+  "id": "f0457",
+  "keep": true,
+  "set": {
+   "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers hunt in The Way of Kings. The author has said they are one person. This wanderer does more than watch: Hoid takes sides and helps arm a resistance."
+  }
+ },
+ {
+  "id": "f0518",
+  "keep": true,
+  "set": {
+   "title": "Studying magic without wielding it",
+   "answer": "Khriss, a scholar from the dark side, makes white sand glow simply by dabbing it with water. She has no power of sand mastery, yet can test how the magic behaves. These worlds reward experiment: someone who cannot use a magic may still work out its rules."
+  }
+ },
+ {
+  "id": "f0542",
+  "keep": true,
+  "set": {
+   "title": "A wizard with goods to sell",
+   "answer": "Fort speaks through a board that shows words, traded from a wizard who, the narrator says, came from another world. To locals, an off-world visitor and their device look like magic. Travellers between worlds can do quiet business in ordinary ports."
+  }
+ },
+ {
+  "id": "f0549",
+  "keep": true,
+  "set": {
+   "answer": "Under the Crimson Sea lives Xisis, a dragon who follows a formal pact: a boon in return for a new servant. Bringing the right offering and keeping the rules gets results. Great powers on a world may sit hidden, open to bargaining by anyone who can reach them."
+  }
+ },
+ {
+  "id": "f0237",
+  "keep": true,
+  "set": {
+   "answer": "Baxil works for Shalash, one of the ten immortal Heralds, who destroys images of herself wherever she finds them. Worship is not always welcome to the one worshipped. The figures behind a religion may reject the story told about them."
+  }
+ },
+ {
+  "id": "f0252",
+  "keep": true,
+  "set": {
+   "title": "A talent that came too easily",
+   "answer": "Readers take this as a sign that Hoid holds many Breaths, the life force traded on Nalthis in Warbreaker, since a large store grants perfect pitch. Power gathered on one world can show on another as a small everyday skill. The books do not say so here.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "perfect pitch",
+      "pitch"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "breath",
+      "breaths"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "comes easier",
+      "talent",
+      "tuning"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "hoid",
+      "wit"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0377",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0970",
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w18": "end",
+      "w26": "2"
+     },
+     "status": "Known by another name elsewhere",
+     "text": "On another world it is called ralkalest, and Forging, the art of rewriting an object's past, cannot change it. One plain metal resists very different magics.",
+     "sources": [
+      {
+       "url": "https://www.brandonsanderson.com/blogs/blog/the-emperors-soul-excerpt",
+       "via": "fetched",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Aluminum",
+       "via": "search",
+       "names_chapter": false
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://coppermind.net/wiki/Ralkalest"
+     }
+    }
+   ],
+   "status": "Proof against Allomancy"
+  }
+ },
+ {
+  "id": "f0418",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0971",
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w21": "22"
+     },
+     "status": "A borrowed tongue",
+     "text": "A masked visitor swaps medallions and can suddenly speak the others' language, borrowing Connection. Stored ties can let strangers be understood.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+       "via": "search",
+       "names_chapter": true
+      },
+      {
+       "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning",
+       "via": "fetched",
+       "names_chapter": false
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+       "via": "fetched",
+       "names_chapter": false
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+      "only": true
+     }
+    }
+   ],
+   "status": "Spiritual traits can be stored"
+  }
+ },
+ {
+  "id": "f0374",
+  "keep": true,
+  "set": {
+   "revisions": [
+    {
+     "id": "r0972",
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w18": "10",
+      "w33": "end"
+     },
+     "status": "Named on another world",
+     "text": "People in the haunted forests also speak of a God Beyond who plans even disasters. The same idea appears on planets far apart.",
+     "sources": [
+      {
+       "url": "https://coppermind.net/wiki/Threnody",
+       "via": "search",
+       "names_chapter": true
+      },
+      {
+       "url": "https://coppermind.net/wiki/Summary:Shadows_for_Silence_in_the_Forests_of_Hell",
+       "via": "search",
+       "names_chapter": true
+      }
+     ],
+     "second": {
+      "ok": true,
+      "claim": true,
+      "gate": true,
+      "url": "https://coppermind.net/wiki/Silence_Montane"
+     }
+    }
+   ],
+   "status": "A god above all gods"
+  }
+ },
+ {
+  "id": "f0115",
+  "drop": true
+ },
+ {
+  "id": "f0231",
+  "drop": true
+ },
+ {
+  "id": "f0413",
+  "drop": true
+ },
+ {
+  "id": "f0467",
+  "drop": true
+ },
+ {
+  "id": "f0624",
+  "drop": true
+ },
+ {
+  "id": "f0627",
+  "drop": true
+ }
+]
