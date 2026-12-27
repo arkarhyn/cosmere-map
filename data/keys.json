@@ -3985,18 +3985,18 @@
    "any": [
     "kalak",
     "kelek",
-    "res tares",
-    "call ack",
     "ka lak",
-    "calak"
+    "calak",
+    "call ack"
    ]
   },
   {
    "w": 3,
    "any": [
     "restares",
-    "rest aries",
-    "restaris"
+    "res tares",
+    "restaris",
+    "rest aries"
    ]
   },
   {
@@ -4007,25 +4007,33 @@
     "harold",
     "harolds",
     "immortal",
-    "immortals",
-    "ancient being",
-    "servant of god",
-    "served a god",
-    "gods servant"
+    "immortals"
    ]
   },
   {
    "w": 2,
    "any": [
     "secret society",
-    "hunting",
-    "hunted",
-    "looking for",
-    "searching for",
-    "tracked down",
-    "ghostbloods",
-    "manhunt",
-    "want to find"
+    "secret group",
+    "secret organization",
+    "sons of honor",
+    "conspiracy",
+    "cult"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "led",
+    "leader",
+    "leading",
+    "ran",
+    "founded",
+    "behind",
+    "pulling strings",
+    "steering",
+    "manipulating",
+    "in charge"
    ]
   },
   {
@@ -4033,26 +4041,23 @@
    "any": [
     "still alive",
     "still around",
-    "living witness",
-    "survivor from ancient times",
-    "lived through history",
-    "alive today",
-    "still walking around"
+    "still active",
+    "never left",
+    "still involved",
+    "still meddling",
+    "alive today"
    ]
   },
   {
    "w": 1,
    "any": [
-    "hiding",
-    "secret name",
+    "enemy return",
+    "bring back",
+    "voidbringers",
+    "desolation",
+    "odium",
     "alias",
-    "in disguise",
-    "secretly was",
-    "fake name",
-    "undercover",
-    "other name",
-    "goes by",
-    "new name"
+    "turns out to be"
    ]
   }
  ],
@@ -4523,40 +4528,63 @@
   {
    "w": 3,
    "any": [
-    "eat the wrong flower",
     "wrong flower",
+    "eat the wrong flower",
     "eating the wrong flower",
     "eats the wrong flower",
     "ate the wrong flower",
-    "eat a flower",
-    "eating a flower",
-    "eats flowers",
-    "eat flowers",
     "flower saying",
     "flower line",
-    "flower thing",
     "flower comment"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
+    "connection",
+    "connected",
+    "spiritual tie",
+    "spiritual link",
+    "spiritual bond"
    ]
   },
   {
    "w": 2,
    "any": [
-    "idiom",
-    "idioms",
-    "saying",
-    "sayings",
-    "expression",
-    "expressions",
-    "phrase",
-    "phrasing",
-    "figure of speech",
-    "turn of phrase",
-    "metaphor",
-    "slang",
-    "proverb",
-    "odd line",
-    "weird line",
-    "strange line"
+    "language",
+    "languages",
+    "speak",
+    "speaks",
+    "speaking",
+    "tongue",
+    "fluent",
+    "fluently",
+    "translate",
+    "translation"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "without studying",
+    "never studied",
+    "without learning",
+    "never learned",
+    "instantly",
+    "suddenly",
+    "by magic",
+    "magically",
+    "for free"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "azish",
+    "allik",
+    "medallion",
+    "medallions",
+    "dalinar"
    ]
   },
   {
@@ -4564,53 +4592,28 @@
    "any": [
     "zahel",
     "zahels",
-    "zaheel",
     "zahell",
-    "zahil",
     "sahel",
     "vasher",
     "vashar",
-    "vasha",
     "swordmaster",
     "sword master",
-    "sword teacher",
-    "sword instructor",
-    "swordsman trainer",
-    "fencing teacher"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "another world",
-    "other world",
-    "different world",
-    "foreign",
-    "foreigner",
-    "outsider",
-    "off worlder",
-    "offworlder",
-    "not from roshar",
-    "not from around here",
-    "from elsewhere"
+    "sword teacher"
    ]
   },
   {
    "w": 1,
    "any": [
-    "flower",
-    "flowers",
-    "words",
-    "speak",
-    "speaks",
-    "speech",
-    "talk",
-    "talks",
-    "talking",
-    "language",
-    "wording",
-    "says",
-    "said"
+    "idiom",
+    "saying",
+    "expression",
+    "figure of speech",
+    "odd phrase",
+    "foreigner",
+    "outsider",
+    "not from here",
+    "another world",
+    "local"
    ]
   }
  ],
@@ -8176,25 +8179,47 @@
    "any": [
     "not green",
     "no green",
+    "once green",
+    "used to be green",
+    "were green",
     "green plants",
     "brown plants",
-    "brown"
+    "plants are brown"
    ]
   },
   {
    "w": 2,
    "any": [
-    "flowers",
     "ash falls",
     "falling ash",
     "ashfall",
+    "ash from the sky",
+    "ash",
     "soot"
    ]
   },
   {
    "w": 2,
    "any": [
-    "ash"
+    "world changed",
+    "planet changed",
+    "changed the world",
+    "changed the planet",
+    "altered",
+    "something changed",
+    "used to be different",
+    "not always like this",
+    "terraformed"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "broken world",
+    "damaged",
+    "messed up",
+    "ruined",
+    "unnatural"
    ]
   },
   {
@@ -8202,25 +8227,26 @@
    "any": [
     "plants",
     "leaves",
-    "planet",
-    "world"
+    "green",
+    "brown",
+    "colors"
    ]
   },
   {
    "w": 1,
    "any": [
-    "broken world",
-    "unhealthy"
+    "planet",
+    "world",
+    "nature"
    ]
   },
   {
-   "w": 2,
+   "w": 1,
    "any": [
-    "wrong",
-    "messed up",
-    "broke",
-    "damaged",
-    "weird"
+    "kelsier",
+    "long ago",
+    "used to",
+    "once"
    ]
   }
  ],
@@ -9936,6 +9962,15 @@
   {
    "w": 3,
    "any": [
+    "essence mark",
+    "essence marks",
+    "essence stamp",
+    "essence stamps"
+   ]
+  },
+  {
+   "w": 3,
+   "any": [
     "svordish",
     "svorden",
     "sword dish"
@@ -9944,50 +9979,61 @@
   {
    "w": 2,
    "any": [
-    "language",
-    "book",
-    "tongue",
-    "foreign language",
-    "foreign book",
-    "unreadable"
+    "rewrite a person",
+    "rewrite herself",
+    "rewrite her soul",
+    "change a person",
+    "change who she is",
+    "new personality",
+    "different history",
+    "new past",
+    "become someone else",
+    "forge a soul",
+    "forge herself"
    ]
   },
   {
    "w": 2,
    "any": [
-    "same world",
-    "elantris",
-    "same planet",
-    "same universe",
-    "sel",
-    "connected to elantris"
+    "soul",
+    "souls",
+    "personality",
+    "identity"
    ]
   },
   {
    "w": 2,
    "any": [
-    "hard to read",
-    "difficult to read",
-    "confusing",
-    "cant read him",
-    "hard to figure",
-    "inscrutable"
+    "five stamps",
+    "five stones",
+    "soulstamp",
+    "soulstamps",
+    "stamps",
+    "seals"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "only works on her",
+    "only works for her",
+    "one person",
+    "individual",
+    "unique",
+    "attuned",
+    "keyed to",
+    "matched"
    ]
   },
   {
    "w": 1,
    "any": [
-    "gaotona",
-    "connection"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "another country",
-    "across mountains",
-    "other nation",
-    "far land"
+    "elantris",
+    "same world",
+    "same planet",
+    "foreign language",
+    "foreign book",
+    "connected books"
    ]
   }
  ],
@@ -15460,19 +15506,35 @@
   {
    "w": 3,
    "any": [
-    "girl who looked up",
-    "the girl who looked up"
+    "girl who looked up"
    ]
   },
   {
    "w": 3,
    "any": [
+    "where storms came from",
+    "origin of storms",
+    "origin of highstorms",
+    "how storms began",
+    "why there are storms",
     "before storms",
     "before the storms",
-    "no storms",
-    "no highstorms",
     "first storm",
-    "age before storms"
+    "first highstorm"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "punishment",
+    "punished",
+    "stole",
+    "stolen",
+    "theft",
+    "stealing",
+    "took the light",
+    "price",
+    "retribution"
    ]
   },
   {
@@ -15482,39 +15544,39 @@
     "climbed",
     "climbs",
     "over the wall",
-    "girl",
-    "village"
+    "girl"
    ]
   },
   {
    "w": 2,
    "any": [
-    "stormlight",
-    "light",
-    "darkness",
-    "glow",
-    "glowing"
-   ]
-  },
-  {
-   "w": 2,
-   "any": [
-    "beginning",
-    "origin",
-    "where storms came from",
     "myth",
     "legend",
     "tale",
     "story",
     "fable",
+    "folklore",
+    "folktale",
     "folk tale"
+   ]
+  },
+  {
+   "w": 2,
+   "any": [
+    "highstorm",
+    "highstorms",
+    "storm",
+    "storms",
+    "origin"
    ]
   },
   {
    "w": 1,
    "any": [
-    "shallan",
-    "hoid"
+    "stormlight",
+    "light",
+    "glow",
+    "shallan"
    ]
   }
  ],

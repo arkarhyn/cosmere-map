@@ -3948,7 +3948,7 @@
   "title": "A language can come by magic",
   "hint": "On the practice grounds, Zahel grumbles about having to say things twice. What does it take to talk that easily and still sound strange?",
   "nudge": "Hear the end of that grumble. Then recall who, in two other books, suddenly speaks a tongue never studied, and what made it possible.",
-  "answer": "A language can be had without studying it. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. In Wax's world it lets Allik, a stranger from the far south, talk with northerners through a medallion, a piece of metal that holds a stored trait. So fluent speech proves little about where someone was born. Zahel's odd grumble about eating the wrong flower says more than the fluency does.",
+  "answer": "A language can be had without studying it. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. In Wax's world it lets Allik, a stranger from the far south, talk with northerners through a medallion, a piece of metal that holds a stored trait. So an easy speaker need not be a local. Zahel talks with ease, yet his grumble about eating the wrong flower sounds like no local saying.",
   "revisions": [],
   "sources": [
    {
@@ -3973,7 +3973,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://coppermind.net/wiki/Allik_Neverfar"
+   "url": "https://coppermind.net/wiki/Vasher"
   },
   "x": 328
  },
@@ -8083,8 +8083,8 @@
   "kind": "magic",
   "title": "Stamps that rewrite one person",
   "hint": "On Day Two, a small box is brought out and Shai's heart leaps. Ask what is inside, and whom it could serve.",
-  "nudge": "Look at the five stones laid out beside a worn notebook. Find out what they do when used, and to whom.",
-  "answer": "Forging can rewrite a person, not only an object. Shai, who finds Gaotona as hard to read as a book in Svordish (a language named in Elantris), owns Essence Marks. These seals give her a different history, personality and soul for a short time. Each one fits a single individual. So here every soul is distinct, and magic must match it exactly to change it.",
+  "nudge": "Look at the five stones set in a case with a worn notebook. Find out what they do when used, and to whom.",
+  "answer": "Forging, magic worked with carved stamps, can rewrite a person, not only an object. Shai owns five Essence Marks, stamps that give her a different history, personality and soul for a short time. Each Mark must be matched to one individual, and these fit Shai. So here magic treats every soul as distinct. The books also connect: just before the box appears, Shai likens a hard-to-read man to a book in Svordish, a language named in Elantris.",
   "class": "book",
   "sources": [
    {
@@ -11496,7 +11496,7 @@
   "title": "A myth of where storms came from",
   "hint": "The story of the girl and the wall seems to be about courage. What in Roshar's everyday life might it also try to explain?",
   "nudge": "Notice when the tale is said to happen. Then compare how Shallan's own telling of it ends in Oathbringer.",
-  "answer": "A Rosharan folk tale offers an origin for highstorms, the great storms that fill gems with Stormlight, a magical power. In Shallan's telling, a girl takes light from beyond a wall, and the storms follow as punishment. Shallan calls it a made-up story. Even so, it shows folklore treating this world's storms, and the power they bring, as the price of something taken.",
+  "answer": "One telling of a Rosharan folk tale explains where highstorms came from. These are the great storms that fill gems with a magical power called Stormlight. In Shallan's version, a girl takes light from beyond a wall, and storms follow as punishment. Shallan says the story is not true. Even so, it shows a story of this world tying its storms, and the power in them, to a theft.",
   "class": "book",
   "sources": [
    {

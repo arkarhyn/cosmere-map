@@ -1,0 +1,51 @@
+[
+ {
+  "id": "f0247",
+  "set": {
+   "answer": "A language can be had without studying it. Connection, a spiritual tie to people and places, lets Dalinar suddenly speak Azish, the language of Azir. In Wax's world it lets Allik, a stranger from the far south, talk with northerners through a medallion, a piece of metal that holds a stored trait. So an easy speaker need not be a local. Zahel talks with ease, yet his grumble about eating the wrong flower sounds like no local saying."
+  },
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Vasher",
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Vasher"
+  }
+ },
+ {
+  "id": "f0468",
+  "set": {
+   "answer": "Forging, magic worked with carved stamps, can rewrite a person, not only an object. Shai owns five Essence Marks, stamps that give her a different history, personality and soul for a short time. Each Mark must be matched to one individual, and these fit Shai. So here magic treats every soul as distinct. The books also connect: just before the box appears, Shai likens a hard-to-read man to a book in Svordish, a language named in Elantris.",
+   "nudge": "Look at the five stones set in a case with a worn notebook. Find out what they do when used, and to whom."
+  },
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul",
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://parapith.weebly.com/book-summaries/the-emperors-soul"
+  }
+ },
+ {
+  "id": "f0767",
+  "set": {
+   "answer": "One telling of a Rosharan folk tale explains where highstorms came from. These are the great storms that fill gems with a magical power called Stormlight. In Shallan's version, a girl takes light from beyond a wall, and storms follow as punishment. Shallan says the story is not true. Even so, it shows a story of this world tying its storms, and the power in them, to a theft."
+  },
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/The_Girl_Who_Looked_Up",
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/The_Girl_Who_Looked_Up"
+  }
+ }
+]

@@ -154,6 +154,14 @@ The reader watches the build chat, so lore must never appear in anything it disp
   with the first change, next to the earlier one. The tests for criterion 5 were tightened to catch this. This is the one place where a card differs from the approved sample.
 - Threads resting on the author's word join only when "Outside the books" is on. Three threads were dropped when their facts no longer supported a link.
 - Before the first push the unpublished history is rewritten once so that the public repo carries no real name or private email.
+- Review round 6: coverage passed (2 of 40), leak readers 0 on three profiles, writing failed (5 of 40, limit 3), claims failed (29 of 30 confirmed, but one later
+  stage of an entry came too early and one gate was not confirmed). Tallies in docs/reviews/round6.
+- Whole-set exam after round 6: the same questions were put to every fact instead of a sample. First pass 32 of 246 failed on writing and 9 of 276 on coverage; after
+  the repairs a new judge, blind to the first, failed 5 of 246. Those 5 took the judge's own replacement text. A new random sample follows with new reviewers.
+- Later stages: all 43 had their gate checked from scratch; 10 now unlock later, 7 were cut back.
+- f0016 and f0022 belong to the approved sample. The coverage judge would drop both; they keep their point because the reader approved them.
+- f0311 and f0455 now make another point but keep their typing keys, because those are frozen by the held-out test. The other facts with a new point got new keys.
+- khanlist.com carried a copy of another site's article: blocked, and nothing cites it.
 
 ## Status (filled in during the run)
 - Sample: built 2026-12-27, 30 facts, 10 threads, 3 works. Approval: APPROVED by the reader 2026-12-27, no changes asked for.
