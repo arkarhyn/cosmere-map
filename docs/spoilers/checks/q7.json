@@ -1,0 +1,353 @@
+[
+ {
+  "id": "f0116",
+  "keep": true,
+  "set": {
+   "nudge": "Follow Wit in the closing pages. Recall who fell in that palace, and notice what Wit finds there."
+  }
+ },
+ {
+  "id": "f0120",
+  "keep": true,
+  "set": {
+   "hint": "Somewhere in Edgedancer, in a spot hard to pin down, Lift does something with Wyndle that takes Wyndle by surprise.",
+   "nudge": "Think about what Wyndle is, and where such beings mostly exist. Then ask what Lift should be unable to do with one."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "hint": "Lift has a habit in Edgedancer that looks like plain childish appetite. Ask whether there is more to it.",
+   "nudge": "Compare how Lift fares at different moments in the story, and what happens just before each change."
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "nudge": "Think about what Mraize wants from Shallan in the long run, and where the Ghostbloods' interests lie."
+  }
+ },
+ {
+  "id": "f0143",
+  "keep": true,
+  "set": {
+   "nudge": "Watch what happens to Raboniel's gift when it is brought near a gemstone."
+  }
+ },
+ {
+  "id": "f0153",
+  "keep": true,
+  "set": {
+   "nudge": "Think about what Ishar was trying to do, and look closely at the results."
+  }
+ },
+ {
+  "id": "f0155",
+  "keep": true,
+  "set": {
+   "nudge": "The Sibling is the spren of Urithiru. Notice whom it names when it speaks of its own beginning."
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "nudge": "Get that person's name, then search your memory of other books you have read."
+  }
+ },
+ {
+  "id": "f0189",
+  "keep": true,
+  "set": {
+   "answer": "Hoid and Rysn each hold a Dawnshard, and the two pull toward each other when brought close. A Dawnshard is one of four primal Commands, very basic orders that helped create all things and were later used to break apart the god Adonalsium. These two nearly join, which is meant never to happen. So these relics are rare and still moving through the worlds."
+  }
+ },
+ {
+  "id": "f0195",
+  "keep": true,
+  "set": {
+   "nudge": "Near the close, notice what Odium is now called, and what happened just before the name changed."
+  }
+ },
+ {
+  "id": "f0236",
+  "keep": true,
+  "set": {
+   "hint": "In a quiet lesson, Jasnah tells Shallan who the Voidbringers were. Keep her account in mind.",
+   "nudge": "Note whom Jasnah names as the ancient enemy, then carry that answer with you as you read on into Oathbringer."
+  }
+ },
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "nudge": "Look at what Zahel throws, and where it lands. Then think back to games you have seen played in another book."
+  }
+ },
+ {
+  "id": "f0254",
+  "keep": true,
+  "set": {
+   "hint": "Near the end of Words of Radiance, the headings quote the Diagram. Notice how its writer sounds from one passage to the next.",
+   "nudge": "Read the heading above chapter 85. What is the writer asking about there, and of whom?"
+  }
+ },
+ {
+  "id": "f0255",
+  "keep": true,
+  "set": {
+   "hint": "In Words of Radiance, do not skip the art pages. Look beyond the drawings themselves.",
+   "nudge": "Check the margins of the pictures, and ask who might have put anything there."
+  }
+ },
+ {
+  "id": "f0303",
+  "keep": true,
+  "set": {
+   "nudge": "Watch the fighter who burns it. What appears around the opponent, and how does the fight change?"
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "hint": "Early in The Well of Ascension, Vin takes a careful risk with something swallowed, and the outcome startles everyone watching.",
+   "nudge": "Follow what is in the vial, and compare it with what Vin was taught."
+  }
+ },
+ {
+  "id": "f0323",
+  "keep": true,
+  "set": {
+   "nudge": "Think about the mists as well as the pool and the bead, and read on before deciding."
+  }
+ },
+ {
+  "id": "f0324",
+  "keep": true,
+  "set": {
+   "nudge": "Set the two wordings side by side, and consider who would gain from any difference."
+  }
+ },
+ {
+  "id": "f0333",
+  "keep": true,
+  "set": {
+   "answer": "Hemalurgy, which moves abilities between people using metal spikes, belongs to Ruin, the god of destruction. It grants great gifts but always loses something along the way, so each use breaks things down a little. Each magic art here carries the character of the god behind it."
+  }
+ },
+ {
+  "id": "f0334",
+  "keep": true,
+  "set": {
+   "hint": "In The Hero of Ages, set the Terris people's art beside the two other metal arts, and think like an accountant. The place is approximate.",
+   "nudge": "Compare what a Feruchemist puts in with what comes back. Then do the same for the two sister arts."
+  }
+ },
+ {
+  "id": "f0390",
+  "keep": true,
+  "set": {
+   "nudge": "Look closely at what is unusual about the attackers' bodies, and think of other creatures that someone made on purpose."
+  }
+ },
+ {
+  "id": "f0392",
+  "keep": true,
+  "set": {
+   "nudge": "Watch the religious unrest, and listen for the titles people use. Have you met anyone who earned them?"
+  }
+ },
+ {
+  "id": "f0456",
+  "keep": true,
+  "set": {
+   "nudge": "Look again at what every Aon has in common, then ask what has happened to the ground since the magic last worked."
+  }
+ },
+ {
+  "id": "f0458",
+  "keep": true,
+  "set": {
+   "nudge": "Recall what changed when the city woke again, and ask how far that change reaches."
+  }
+ },
+ {
+  "id": "f0460",
+  "keep": true,
+  "set": {
+   "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian, one of the city's magic users. He has not. A dark floating sphere mocks him, and he leaves through the pool. Hoid wanted this world's power, a sign that he tries to gain abilities from other worlds."
+  }
+ },
+ {
+  "id": "f0509",
+  "keep": true,
+  "set": {
+   "answer": "Facing a threat she cannot yet handle, December asks Hoid to send her ahead again, and she lives another lifetime learning about demons. So it was within Hoid's power to cause the long life she lived earlier. He carries a power that shows possible futures, a tool that could matter anywhere."
+  }
+ },
+ {
+  "id": "f0517",
+  "keep": true,
+  "set": {
+   "nudge": "Read what is learned about the attacker afterward, and think about the creatures living beneath the desert."
+  }
+ },
+ {
+  "id": "f0520",
+  "keep": true,
+  "set": {
+   "nudge": "Look in the essay for the name of the Shard here, and for what that power has done to this star system."
+  }
+ },
+ {
+  "id": "f0565",
+  "keep": true,
+  "set": {
+   "answer": "Design, the keeper of the noodle shop, lengthens the Connection, a spiritual tie, between Nikaro and the body Yumi is using, so the two can move farther apart. Ties between souls are real things here, and someone with the right skill can adjust them. They are more than a figure of speech."
+  }
+ },
+ {
+  "id": "f0603",
+  "keep": true,
+  "set": {
+   "answer": "Chrysalis, the ship's doctor, is one of the Sleepless, a people also found on Roshar: each is a single mind made of many small creatures. So members of this people also work far from that world. Others fear her kind, and Chrysalis must hide from the Scadrians, people from another planet, who come aboard."
+  }
+ },
+ {
+  "id": "f0631",
+  "keep": true,
+  "set": {
+   "nudge": "Recall what happened to the gods who settled there, then read what the essay says travellers meet."
+  }
+ },
+ {
+  "id": "f0635",
+  "keep": true,
+  "set": {
+   "nudge": "Set what the writer says about gods in this system beside what you saw on the island."
+  }
+ },
+ {
+  "id": "f0671",
+  "keep": true,
+  "set": {
+   "nudge": "Think about what else its maker might have seen, and which weapons in other books this one brings to mind."
+  }
+ },
+ {
+  "id": "f0675",
+  "keep": true,
+  "set": {
+   "nudge": "Think about stories from other worlds in which something of a dead person stays behind."
+  }
+ },
+ {
+  "id": "f0683",
+  "keep": true,
+  "set": {
+   "nudge": "Set this blast beside the experiments of a scholar on another world, and ask what they share."
+  }
+ },
+ {
+  "id": "f0690",
+  "keep": true,
+  "set": {
+   "answer": "Some dangerous magic is buried on purpose. Zahel appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, to stop the making of more swords like Nightblood, a talking black blade. Zahel tells Kaladin he wishes he had made the choice that would let him sleep, which may look back on this. A traveller can carry dangerous knowledge between worlds."
+  }
+ },
+ {
+  "id": "f0730",
+  "keep": true,
+  "set": {
+   "answer": "The author says Harmony, this world's god, will not take direct control of people unless they have given themselves to Harmony, as most kandra (a shapeshifting people) have by now. Even then Harmony usually only nudges. So a god's own beliefs can limit it. The author also draws attention to Trell, the name Miles calls on: a god from the old religions Sazed described."
+  }
+ },
+ {
+  "id": "f0731",
+  "keep": true,
+  "set": {
+   "answer": "The author has said that the scruffy guest is Hoid, a wanderer between worlds, who came only for the wedding and was not much interested in what was happening on that world. Hoid's involvement goes only as deep as Hoid's interest. So spotting this wanderer does not always mean something huge is under way: sometimes it is just a social call."
+  }
+ },
+ {
+  "id": "f0736",
+  "keep": true,
+  "set": {
+   "hint": "After Ashe's tale, Raoden recalls rewarding a father. Ask how that gift came to be available to give."
+  }
+ },
+ {
+  "id": "f0738",
+  "keep": true,
+  "set": {
+   "nudge": "Wit asks for somebody to be looked after. Think over what Kaladin's own men have said about their pasts."
+  }
+ },
+ {
+  "id": "f0766",
+  "keep": true,
+  "set": {
+   "nudge": "Find the same street scene told from another point of view in Secret History, and watch who else is there."
+  }
+ },
+ {
+  "id": "f0768",
+  "keep": true,
+  "set": {
+   "nudge": "Keep hold of what Amaal quotes from the Prophet, and watch for those words turning up where you would not expect scripture."
+  }
+ },
+ {
+  "id": "f0800",
+  "keep": true,
+  "set": {
+   "answer": "The narrator says that Virtuosity, a Shard (a piece of an original god), Splintered herself close to here, and suspects that is why the star's light gets through. To Splinter is to break a Shard into smaller parts. So a Shard can shatter itself, and the results can linger over a world."
+  }
+ },
+ {
+  "id": "f0801",
+  "keep": true,
+  "set": {
+   "answer": "Aons, the written magic of Elantris, mark the floor in the Sorceress's tower, and Hoid draws them to shield Tress. Hoid gains the power of an Elantrian, one of the magic users of that book, by winning a wager with the Sorceress. So a magic tied to one land can be carried and passed on far from home."
+  }
+ },
+ {
+  "id": "f0804",
+  "keep": true,
+  "set": {
+   "nudge": "Follow Venli's past. Which of the Unmade is the account about, and what followed for the singers?"
+  }
+ },
+ {
+  "id": "f0809",
+  "keep": true,
+  "set": {
+   "answer": "The Oathgate used in that escape, part of an old network of magical gates, is run by two spren (living ideas). They could move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, ordered them not to. So these gates reach further than city to city, and old divine orders still bind."
+  }
+ },
+ {
+  "id": "f0841",
+  "keep": true,
+  "set": {
+   "hint": "Before questioning a prisoner, Wax decides something about the metal bands on the man's arms. How can he tell?",
+   "nudge": "Notice which of his own powers Wax turns on the bands, and how easily it works."
+  }
+ },
+ {
+  "id": "f0843",
+  "keep": true,
+  "set": {
+   "nudge": "Follow the times Kenton pushes himself hardest, and what his body goes through afterward."
+  }
+ },
+ {
+  "id": "f0860",
+  "keep": true,
+  "set": {
+   "nudge": "In the chapter Starfalls, notice how strange the bodies of the attackers are and what leaves their wounds."
+  }
+ }
+]

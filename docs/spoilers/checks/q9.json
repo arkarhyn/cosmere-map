@@ -1,0 +1,489 @@
+[
+ {
+  "id": "f0300",
+  "keep": true,
+  "set": {
+   "answer": "Plants on this world are not green, and nothing flowers. Ash falls from the sky, and the people living there treat all of it as perfectly normal."
+  }
+ },
+ {
+  "id": "f0302",
+  "keep": true,
+  "set": {
+   "answer": "A dead religion saw the stars as the thousand eyes of its god, Trell. Sazed, who collects lost faiths, describes that old religion to Vin."
+  }
+ },
+ {
+  "id": "f0303",
+  "keep": true,
+  "set": {
+   "answer": "Atium, an extremely rare metal, lets its user see a moment into the future: other people trail shadows showing what they are about to do. So seeing ahead is possible here and can be bought at a price."
+  }
+ },
+ {
+  "id": "f0307",
+  "keep": true,
+  "set": {
+   "answer": "Vin draws the mists into herself and burns them as fuel for Allomancy, a magic that normally runs on swallowed metals. The mists give her far more strength than metals do. So metals may not be the only thing that can fuel this magic."
+  }
+ },
+ {
+  "id": "f0311",
+  "keep": true,
+  "set": {
+   "answer": "Sazed belongs to the Keepers, a secret order of Terris people who preserve the religions that the empire wiped out. Their records are a memory of the world before the empire."
+  }
+ },
+ {
+  "id": "f0312",
+  "keep": true,
+  "set": {
+   "answer": "Lord Renoux, the nobleman who fronts for the crew, is played by a kandra. Kandra are a whole people, not human, who take on a person's look after consuming the body. So shape-takers live quietly among humans here."
+  }
+ },
+ {
+  "id": "f0315",
+  "keep": true,
+  "set": {
+   "answer": "A magic system can hold more than its users know. Duralumin is a metal for Allomancy, the magic of swallowed metals, that Vin's crew had not heard of. It makes whatever else Vin is burning go off in one huge burst."
+  }
+ },
+ {
+  "id": "f0322",
+  "keep": true,
+  "set": {
+   "status": "Free after a long captivity"
+  }
+ },
+ {
+  "id": "f0323",
+  "keep": true,
+  "set": {
+   "answer": "A god's power can be a mist, a liquid or a solid metal, much as water can be steam, liquid or ice. Preservation, one of this world's two gods, shows all three: the mists, the pool at the Well of Ascension, and the bead of metal that Elend swallows.",
+   "nudge": "Think about the mists as well as the pool and the bead."
+  }
+ },
+ {
+  "id": "f0324",
+  "keep": true,
+  "set": {
+   "answer": "Sazed's copy of an old warning no longer matches the original cut in steel. The imprisoned power had been altering writing, bending the Terris prophecies so that someone would free it. So a mighty being can change what people write and believe."
+  }
+ },
+ {
+  "id": "f0332",
+  "keep": true,
+  "set": {
+   "answer": "Some magic is powered by a god, not by the person using it. Allomancy, the art of burning swallowed metals, gives more than the user puts in, and the extra comes from Preservation, a god of this world. So this power draws on someone else’s strength."
+  }
+ },
+ {
+  "id": "f0333",
+  "keep": true,
+  "set": {
+   "answer": "Hemalurgy, which moves abilities between people using metal spikes, belongs to Ruin, the god of destruction. It grants great gifts but always loses something along the way, so each use breaks things down a little. So a magic art can carry the character of the god behind it."
+  }
+ },
+ {
+  "id": "f0335",
+  "keep": true,
+  "set": {
+   "answer": "The history behind a world can be far bigger than anything its people remember. After a long search, the writer of the chapter headings recovers only one name from that past: Adonalsium. The writer also senses something broken long ago, its pieces spread across the void."
+  }
+ },
+ {
+  "id": "f0339",
+  "keep": true,
+  "set": {
+   "answer": "Exactly sixteen in a hundred people are struck down by the mists, matching the sixteen metals used in metal magic. The figure is a deliberate sign left by Preservation, one of this world's gods, in a form that Ruin, the other god, could not alter."
+  }
+ },
+ {
+  "id": "f0343",
+  "keep": true,
+  "set": {
+   "answer": "A strong enough will lets Kelsier linger after death instead of moving on. The dead normally pass through an in-between place before going to what lies Beyond, and the power Kelsier wielded in life helps him stay. So death on this world has a waiting room, and not everyone moves on."
+  }
+ },
+ {
+  "id": "f0345",
+  "keep": true,
+  "set": {
+   "answer": "Preservation and Ruin are two of sixteen pieces of one great power. Khriss, a scholar from another world, explains that sixteen people killed a god called Adonalsium and each took a piece. The other pieces are elsewhere."
+  }
+ },
+ {
+  "id": "f0351",
+  "keep": true,
+  "set": {
+   "answer": "In the Cognitive Realm, Kelsier can rekindle the spirit of a fire and carry it with him. The Cognitive Realm is the side of reality shaped by how things are thought of, and there a fire wants to burn again. Things have inner selves that can be persuaded."
+  }
+ },
+ {
+  "id": "f0352",
+  "keep": true,
+  "set": {
+   "answer": "A god may guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel knows things about Kelsier, and about a secret metal, that he could hardly have learned alone. So a hero's teacher may serve a higher power long before anyone knows it exists."
+  }
+ },
+ {
+  "id": "f0353",
+  "keep": true,
+  "set": {
+   "hint": "In The Eleventh Metal, Kelsier hunts for a rumoured metal. The Mistborn trilogy can tell you what went into it."
+  }
+ },
+ {
+  "id": "f0374",
+  "keep": true,
+  "set": {
+   "title": "A God Beyond the god",
+   "status": "Talk of a higher god"
+  }
+ },
+ {
+  "id": "f0377",
+  "keep": true,
+  "set": {
+   "answer": "Aluminum cannot be Pushed or Pulled by Allomancy, the magic fueled by swallowing metals. Guns and bullets made of aluminum are therefore deadly against people who use that power, and the metal is precious. So an ordinary-looking material can shrug off a magic.",
+   "title": "A metal Allomancy cannot touch"
+  }
+ },
+ {
+  "id": "f0378",
+  "keep": true,
+  "set": {
+   "answer": "A legend here can be a living witness. The figure called Ironeyes, spoken of as Death, is Marsh, Kelsier's brother. Marsh became an Inquisitor, a servant changed by metal spikes, and is still alive centuries later, handing Marasi a book for Wax. So magic can stretch a life across ages."
+  }
+ },
+ {
+  "id": "f0379",
+  "keep": true,
+  "set": {
+   "hint": "At the execution, Miles preaches to the very end. Whose name, and which colors, come up?",
+   "status": "Rulers foretold in a last sermon",
+   "answer": "Miles dies preaching about Trell, a god from one of the old religions that Sazed studied, and warns that men of gold and red, bearers of the final metal, will come and rule. Miles does not say who they are. So someone here follows a god other than Harmony, this world's known god, and expects new rulers to arrive."
+  }
+ },
+ {
+  "id": "f0392",
+  "keep": true,
+  "set": {
+   "answer": "Kelsier is now worshipped as the Survivor and Vin as the Ascendant Warrior, alongside a faith in the god Harmony. Within a few centuries, people from the first trilogy became scripture, and rival faiths can be stirred into riots. Here, history can turn into religion."
+  }
+ },
+ {
+  "id": "f0411",
+  "keep": true,
+  "set": {
+   "answer": "A traveller between worlds can hand odd things to local people. A beggar, taken to be the wanderer Hoid, throws Wax a coin as change, marked with unfamiliar writing and a face with a spike through one eye. It is unlike the coins Wax knows.",
+   "title": "A beggar's odd change",
+   "status": "An unfamiliar coin changes hands"
+  }
+ },
+ {
+  "id": "f0417",
+  "keep": true,
+  "set": {
+   "answer": "Allik's ship runs on a strange metal that explodes when it touches water and can be built into bombs. It is not one of the familiar metals used for powers. A material holding this much energy can drive machines, and can also destroy."
+  }
+ },
+ {
+  "id": "f0418",
+  "keep": true,
+  "set": {
+   "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and even the raw power behind magic. These are traits of the spirit, not of the body. So metal magic reaches a hidden layer of a person."
+  }
+ },
+ {
+  "id": "f0419",
+  "keep": true,
+  "set": {
+   "answer": "Harmony has been holding off an outside threat, a red haze around this world that even Harmony does not fully understand. A god holding two godly powers is on the defensive, so something powerful may be reaching in from beyond the planet. Even a god can face threats from outside."
+  }
+ },
+ {
+  "id": "f0421",
+  "keep": true,
+  "set": {
+   "answer": "The coin's memory shows that the Sovereign, honoured for saving the southern people, was Kelsier, not the Lord Ruler as some assumed. Legends here can be credited to the wrong person."
+  }
+ },
+ {
+  "id": "f0455",
+  "keep": true,
+  "set": {
+   "status": "A pool above the city",
+   "answer": "Above the city lies a pool of strange liquid. A suffering Elantrian, lost to endless pain, is placed in the pool and dissolves away, finally released. So even someone who seemed unable to die has a way out."
+  }
+ },
+ {
+  "id": "f0450",
+  "keep": true,
+  "set": {
+   "answer": "Some magic picks people by where they belong. The Shaod, a sudden change that once turned people into godlike Elantrians, takes only those of local blood living in Arelon or close by. People from far lands are passed over. So a power can be tied to one land and its peoples."
+  }
+ },
+ {
+  "id": "f0457",
+  "keep": true,
+  "set": {
+   "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers are hunting in The Way of Kings. If they are one person, this wanderer does more than watch: Hoid takes sides and helps arm a resistance."
+  }
+ },
+ {
+  "id": "f0460",
+  "keep": true,
+  "set": {
+   "status": "Left without that power",
+   "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian, one of the city's magic users. He has not. A dark floating sphere mocks him, and he leaves through the pool. Hoid wanted this world's power, and left without it."
+  }
+ },
+ {
+  "id": "f0469",
+  "keep": true,
+  "set": {
+   "answer": "Shai explains that everything exists in three Realms: the Physical (what you touch), the Cognitive (how a thing sees itself) and the Spiritual (its essence and connections). Forging, her art of rewriting an object's past, reaches below the surface. This is a clear description of how her magic works."
+  }
+ },
+ {
+  "id": "f0500",
+  "keep": true,
+  "set": {
+   "answer": "The oddly dressed stranger December noticed at the inn is Hoid, who is telling this tale. Hoid is a storyteller who turns up across the Cosmere, the shared universe of these books. So this fairy tale belongs to that universe, and its narrator appears in it."
+  }
+ },
+ {
+  "id": "f0509",
+  "keep": true,
+  "set": {
+   "answer": "Facing a threat she cannot yet handle, December asks Hoid to send her ahead again, and she lives another lifetime learning about demons. So it was within Hoid's power to cause the long life she lived earlier. He carries a power that shows possible futures."
+  }
+ },
+ {
+  "id": "f0511",
+  "keep": true,
+  "set": {
+   "answer": "This world's demons appear to come from Ambition, a Shard (a piece of the original god) that was destroyed. Its remains spread across worlds as living power, magic with form and mind. A war between gods long ago still shapes daily life in a distant kingdom.",
+   "title": "Where the demons may come from"
+  }
+ },
+ {
+  "id": "t0514",
+  "keep": true,
+  "set": {
+   "answer": "The Dor is the crammed remains of Devotion and Dominion, two destroyed Shards (pieces of the original god). The demons of December's world appear to come from Ambition, another destroyed Shard. A god's death leaves behind power that keeps shaping life, as raw force or living things."
+  }
+ },
+ {
+  "id": "f0517",
+  "keep": true,
+  "set": {
+   "answer": "An assassin coated in terken oil, made from the shell of a creature that lives deep in the sand, cannot be moved by Kenton's sand. A natural substance cancels the magic."
+  }
+ },
+ {
+  "id": "f0540",
+  "keep": true,
+  "set": {
+   "answer": "The seas of Tress's world are made of spores that pour down from twelve low-hanging moons. A drop of water makes spores burst into sudden growth, while salt or silver deadens them. A whole ocean here is magic falling from the sky."
+  }
+ },
+ {
+  "id": "f0545",
+  "keep": true,
+  "set": {
+   "answer": "Midnight spores are a rogue form of aether, a living magic, and they can form a Luhel bond, a partnership, with a person. The person pays with water from their body, then steers the black shape and sees through it. The narrator says true aethers work as real partners."
+  }
+ },
+ {
+  "id": "f0554",
+  "keep": true,
+  "set": {
+   "answer": "The Sorceress leaves the planet inside her tower, which turns out to be a spaceship. Some people in this universe can simply fly between worlds in machines, with no magic doorway required. That changes who can reach whom."
+  }
+ },
+ {
+  "id": "f0563",
+  "keep": true,
+  "set": {
+   "answer": "Nikaro's body takes on Yumi's appearance while she is in it because she is so highly Invested, meaning filled with the power behind magic. A strong enough soul can rewrite the flesh around it."
+  }
+ },
+ {
+  "id": "f0567",
+  "keep": true,
+  "set": {
+   "answer": "A person's memory is part of their soul, so losing memories can leave a wound there. An examination of Yumi's spiritweb, the spiritual pattern that makes up a person, finds a wound suggesting that memories have been cut out. So here a gap in memory can be damage to the spirit, which a skilled examiner may detect."
+  }
+ },
+ {
+  "id": "f0591",
+  "keep": true,
+  "set": {
+   "answer": "Nomad gives the Bridge Four salute, the sign of Kaladin's crew on Roshar: he is Sigzil, once one of its members. A side character from The Stormlight Archive is still alive much later, wandering between worlds."
+  }
+ },
+ {
+  "id": "f0600",
+  "keep": true,
+  "set": {
+   "answer": "Dragons spend their first thirty years in human form before they can change shape, so that they learn empathy for mortals. Frost treats this as an old and deliberate wisdom."
+  }
+ },
+ {
+  "id": "f0621",
+  "keep": true,
+  "set": {
+   "answer": "Silver is the one thing that works against shades, the dangerous spirits of the dead, and it can stop the withering their touch causes. Contact with them spoils the metal, so it must be maintained and replaced."
+  }
+ },
+ {
+  "id": "f0630",
+  "keep": true,
+  "set": {
+   "answer": "Khriss, the scholar from White Sand, writes the essays on each star system. So she has studied places far beyond the desert where you met her. What the pages say is one observer's view."
+  }
+ },
+ {
+  "id": "f0635",
+  "keep": true,
+  "set": {
+   "answer": "No Shard (piece of the old god) lives in the Drominad system, yet its first planet has a pool joining the physical world to the Cognitive Realm, the realm of minds. Such doorways usually form where divine power gathers, so this gateway is a puzzle."
+  }
+ },
+ {
+  "id": "f0638",
+  "keep": true,
+  "set": {
+   "answer": "Ashyn, the world that humans ruined and fled before settling Roshar, still has people on it, said to live in floating cities. The disaster did not finish that planet. A whole branch of humanity lives next door."
+  }
+ },
+ {
+  "id": "f0682",
+  "keep": true,
+  "set": {
+   "answer": "Theory: Sazed, who holds the Shards Ruin and Preservation (two pieces of a shattered god) as the god Harmony, is slipping toward a harsher form called Discord. In its favour, The Lost Metal raises that name, while Sazed struggles to act with opposed powers. Nothing in these books settles it."
+  }
+ },
+ {
+  "id": "f0730",
+  "keep": true,
+  "set": {
+   "answer": "The author says Harmony, this world's god, will not take direct control of people unless they have given themselves to Harmony, as most kandra (a shapeshifting people) have by now. Even then Harmony usually only nudges. So a god's own beliefs can limit it."
+  }
+ },
+ {
+  "id": "f0732",
+  "keep": true,
+  "set": {
+   "answer": "People of the city draw on the Words of Founding, writings left by Sazed, who became the god Harmony. They give hints about science, such as electricity, and describe hundreds of religions. So someone holding godly power did more than remake the land: Sazed chose what knowledge to pass down."
+  }
+ },
+ {
+  "id": "f0735",
+  "keep": true,
+  "set": {
+   "answer": "When the magic of Elantris is restored, old wounds close at once. Dashe, left in endless pain with a sword through the chest, rises healed. So damage to a magic was damage to the people bound to it, and repairing it repaired them. What looked like a permanent curse was a fault that could be fixed."
+  }
+ },
+ {
+  "id": "f0737",
+  "keep": true,
+  "set": {
+   "answer": "A demon here is magical power in the shape of a pigeon. The more Tyvneri talks with it, the more it acts like a person with its own wishes, and it accepts a name. So living power can seem to grow a self through contact with people."
+  }
+ },
+ {
+  "id": "f0766",
+  "keep": true,
+  "set": {
+   "answer": "Vin's unease about the beggar, who is the wanderer Hoid, was not just instinct. Kelsier, dead but lingering in the Cognitive Realm (the realm of minds), recognised Hoid and strained to make Vin leave. In time he found that Vin could sense him. So the dead can sometimes nudge the living, and a gut feeling here may have an author."
+  }
+ },
+ {
+  "id": "f0768",
+  "keep": true,
+  "set": {
+   "answer": "A religion's sayings can carry working magic. The mandata, holy sayings of the Prophet, double as the command words for the sword that binds a giant demon. A Command is a spoken order that magic obeys."
+  }
+ },
+ {
+  "id": "f0820",
+  "keep": true,
+  "set": {
+   "answer": "The three great rivers of Mountaincrest, December's kingdom, are the blood of a single demon, a huge magical creature. Priests say a prophet pinned it with a sword centuries ago. Towns live along this blood, so a whole kingdom depends on a single creature."
+  }
+ },
+ {
+  "id": "f0831",
+  "keep": true,
+  "set": {
+   "answer": "The hooded musician on the ship to Darkside, the other half of this planet, is widely taken to be Hoid, the storyteller who also appears on Roshar. The figure can be spotted in the background earlier too. If so, this desert world is on Hoid's travels."
+  }
+ },
+ {
+  "id": "f0840",
+  "keep": true,
+  "set": {
+   "answer": "Someone can be born able to use Allomancy, the magic of swallowed metals, and never know it. The gift usually wakes only after terrible strain, such as a savage beating or a brush with death. This is called Snapping. It shows that harm can open a person to power."
+  }
+ },
+ {
+  "id": "f0841",
+  "keep": true,
+  "set": {
+   "answer": "Wax can tell that a prisoner's bracers are not metalminds, metal that stores a personal quality for later. If they were, he would have more trouble Pushing on them, which means shoving on metal with magic. So power held inside an object helps it resist outside magic."
+  }
+ },
+ {
+  "id": "f0842",
+  "keep": true,
+  "set": {
+   "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. The killer uses only one at a time, so pulling that one would turn the killer back into a mistwraith, a mindless creature. So Hemalurgy, the craft of moving power with spikes, can supply selfhood itself. On this world metal can create a thinking being, and taking it away can end one."
+  }
+ },
+ {
+  "id": "f0844",
+  "keep": true,
+  "set": {
+   "answer": "A common belief says that people from Darkside, the dim half of this planet, cannot master sand. Then Baon, a Darksider, takes the test and gets an unusually strong response. So the gift is not limited to one people. What people here believed about who can use this magic was wrong."
+  }
+ },
+ {
+  "id": "t0407",
+  "keep": true,
+  "set": {
+   "answer": "The pool above Elantris and the Well of Ascension are both places where the power of a Shard, a godly force, has gathered in physical form. Two different worlds hold the same kind of thing."
+  }
+ },
+ {
+  "id": "t0422",
+  "keep": true,
+  "set": {
+   "answer": "Terken oil stops sand mastery, and aluminum resists the Pushes of Allomancy, the Mistborn world's metal magic. Different worlds each have materials that magic cannot grip."
+  }
+ },
+ {
+  "id": "t0503",
+  "keep": true,
+  "set": {
+   "title": "A way around the problem",
+   "answer": "The Ghostbloods want to move magical power off Roshar, but its spiritual tie to home gets in the way. Moonlight carries bottled Dor, the power from the world of Elantris, far from its source. What the Ghostbloods want for Stormlight has already been done with Dor."
+  }
+ },
+ {
+  "id": "t0506",
+  "keep": true,
+  "set": {
+   "answer": "Wit may be swallowing metal for Allomancy, the Mistborn art of burning swallowed metals for powers. That would mean Wit uses a power from another world while standing on Roshar."
+  }
+ },
+ {
+  "id": "t0521",
+  "keep": true,
+  "set": {
+   "answer": "Aluminum blocks a Shardblade on Roshar and ignores the Pushes of metal magic in the Mistborn books. The powers come from different gods, yet the same plain metal frustrates both."
+  }
+ }
+]

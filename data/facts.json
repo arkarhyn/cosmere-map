@@ -101,7 +101,7 @@
   "title": "Light that can be breathed in",
   "hint": "Watch what happens to the lamps as a man in white moves down a hallway.",
   "nudge": "Follow the assassin in the opening fight. Where does his strength come from, and what does it do for his injuries?",
-  "answer": "Stormlight is power stored in gems. A trained person can draw it in, bend how things fall or stick, and even heal. It leaks away quickly, so more is always needed. This is a key pattern: here magic runs on a fuel you can hold and spend.",
+  "answer": "Stormlight is power stored in gems. A trained person can draw it in, bend how things fall or stick, and even heal. It leaks away quickly, so more is always needed. Here magic runs on a fuel you can hold and spend.",
   "class": "book",
   "sources": [
    {
@@ -265,12 +265,12 @@
   },
   "approx": false,
   "place": "p01",
-  "subject": "e09",
+  "subject": "e871",
   "kind": "open",
   "title": "A count of sixteen",
   "hint": "The few lines above one chapter near the end of Part One were spoken by someone with little time left.",
   "nudge": "Check the dying words at the head of the chapter where Part One closes. Pay attention to the numbers.",
-  "answer": "A dying person speaks of a few who once ruled, out of sixteen, until a broken one took over. Nothing nearby explains the numbers. They are an oddly exact detail, worth remembering as you read on.",
+  "answer": "A dying person speaks of a few who once ruled, out of sixteen, until a broken one took over. The passage gives the numbers no explanation. They are an oddly exact detail.",
   "class": "book",
   "sources": [
    {
@@ -1382,7 +1382,7 @@
   "title": "A storyteller with a familiar name",
   "hint": "A queen with questions about the past is introduced to an old man whose pockets are full of odds and ends.",
   "nudge": "Watch the history lesson in the arena. What is the teller's name, and where else have you heard it?",
-  "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. A man who turns up in two unconnected worlds, telling stories and knowing history, is a thread to keep pulling.",
+  "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. A name that turns up in two unconnected worlds, with a teller of stories who knows history, is a curious thread.",
   "class": "book",
   "sources": [
    {
@@ -1494,7 +1494,7 @@
   "title": "Older than he lets on",
   "hint": "A scruffy swordsman turns out to have a place in the history books.",
   "nudge": "Think about who did the research that created the armies and the worst weapons, then look at what Vasher admits.",
-  "answer": "Vasher is one of the Five Scholars, the ancient experts who discovered much of what Breath can do. He has lived for centuries under changing names. In these books, a single person can be far older and more important than they appear.",
+  "answer": "Vasher is one of the Five Scholars, the ancient experts who discovered much of what Breath can do. He has lived for centuries under changing names. In this book, a single person can be far older and more important than they appear.",
   "class": "book",
   "sources": [
    {
@@ -1600,8 +1600,8 @@
   "subject": "e01",
   "kind": "magic",
   "title": "Light that will not leave home",
-  "hint": "In Rhythm of War, Mraize lets Shallan see the long game of the Ghostbloods. What do they want that they cannot yet do?",
-  "nudge": "Think about what Mraize wants from Shallan in the long run, and why a better gemstone would not be enough.",
+  "hint": "In Rhythm of War, Mraize lets Shallan see the long game of the Ghostbloods. What do they want that they cannot do?",
+  "nudge": "Think about what Mraize wants from Shallan in the long run, and where the Ghostbloods' interests lie.",
   "answer": "The Ghostbloods, a secret society, want to carry Stormlight, a magical power kept in gems, to other worlds. Keeping it in a gem is not enough, because Investiture, the power behind magic, is tied to its own land by a spiritual link called Connection. Moving magic between worlds would be a huge prize.",
   "class": "book",
   "sources": [
@@ -1701,8 +1701,8 @@
   "kind": "magic",
   "title": "Sand that notices power",
   "hint": "In Rhythm of War, Raboniel sends Navani something to help with her experiments. Look closely at how it behaves.",
-  "nudge": "Look at what Raboniel sends so that Navani can judge how strong a gemstone is.",
-  "answer": "A black sand can measure the strength of magical power. It turns white near Stormlight, the power stored in gems, and changes faster when the power is stronger. No known Rosharan craft makes such a tool. That raises the question of where this useful material came from.",
+  "nudge": "Watch what happens to Raboniel's gift when it is brought near a gemstone.",
+  "answer": "A black sand can measure the strength of magical power. It turns white near Stormlight, the power stored in gems, and changes faster when the power is stronger.",
   "class": "book",
   "sources": [
    {
@@ -1804,7 +1804,7 @@
   "title": "Two Lights learn to harmonize",
   "hint": "In Rhythm of War, Navani and Raboniel keep working at one stubborn experiment. What finally makes it succeed?",
   "nudge": "Watch the two of them over a waiting gemstone. Listen to what each one does.",
-  "answer": "Stormlight and Voidlight, glowing powers from two rival gods, can be blended to fill one gem. The trick is to sing the rhythms of Honor and Odium in harmony. Those two are Shards, pieces of godhood. So divine powers can be joined as well as set against each other.",
+  "answer": "Stormlight and Voidlight, glowing powers from two rival gods, can be blended to fill one gem. The trick is to sing the rhythms of Honor and Odium in harmony. Those two are Shards, pieces of godhood. So the Lights of rival gods can be joined, not only set against each other.",
   "class": "book",
   "sources": [
    {
@@ -1910,8 +1910,8 @@
   "kind": "magic",
   "title": "Spren forced into flesh",
   "hint": "In Rhythm of War, Ishar flees and Dalinar's group looks around what he left behind. What have they found?",
-  "nudge": "Look at what Dalinar and the others find after Ishar has fled.",
-  "answer": "Ishar has been dragging spren into the physical world, where they grow bodies and die. Ishar is a Herald, one of the ancient champions of the Almighty, Roshar's God. Spren are living ideas that normally have no flesh here. So the border between thought and matter can be forced, which hints at what else might cross.",
+  "nudge": "Think about what Ishar was trying to do, and look closely at the results.",
+  "answer": "Ishar has been dragging spren into the physical world, where they grow bodies and die. Ishar is a Herald, one of the ancient champions of the Almighty, Roshar's God. Spren are living ideas that normally have no flesh here. So the border between thought and matter can be forced.",
   "class": "book",
   "sources": [
    {
@@ -1946,7 +1946,7 @@
   "title": "A god held to its word",
   "hint": "In Rhythm of War, Dalinar and Odium bargain over a contest of champions. Ask what keeps either side honest.",
   "nudge": "Dalinar presses Odium on what would happen if the deal were broken.",
-  "answer": "Odium agrees to a contest of champions and says he cannot break his word. Odium is a Shard, a piece of godhood, and a Shard is bound by the agreements it makes. So careful wording can limit a being that no army could. Any loophole in such a deal matters enormously.",
+  "answer": "Odium agrees to a contest of champions and says he cannot break his word. Odium is a Shard, a piece of godhood, and a Shard is bound by the agreements it makes. So careful wording can limit a being that no army could.",
   "class": "book",
   "sources": [
    {
@@ -1980,8 +1980,8 @@
   "kind": "shard",
   "title": "Gods can have children",
   "hint": "In Rhythm of War, the voice in the tower tells Navani about itself. Listen to where it says it came from.",
-  "nudge": "Pay attention when the spren of Urithiru explains where it comes from.",
-  "answer": "The Sibling, the great spren of the tower city Urithiru, is the child of Honor and Cultivation. A spren is a living idea, and Honor and Cultivation are Shards, pieces of godhood. So two Shards can work together to make a new being. Gods in these books can create a family, not only fight.",
+  "nudge": "The Sibling is the spren of Urithiru. Notice whom it names when it speaks of its own beginning.",
+  "answer": "The Sibling, the great spren of the tower city Urithiru, is the child of Honor and Cultivation. A spren is a living idea, and Honor and Cultivation are Shards, pieces of godhood. So two Shards can work together to make a new being.",
   "class": "book",
   "sources": [
    {
@@ -2135,7 +2135,7 @@
   "title": "A scholar from another world",
   "hint": "In the prologue of Wind and Truth, Gavilar talks of the help he has. Who is doing his research?",
   "nudge": "Listen to what Gavilar says about his researcher, and where that person belongs.",
-  "answer": "Gavilar, the old king, keeps a scholar who comes from another world. So visitors from elsewhere are not only watching events on Roshar. At least one such visitor was helping a king experiment with strange powers before the war even began.",
+  "answer": "Gavilar, the old king, keeps a scholar who comes from another world. So a visitor from elsewhere was helping a king experiment with strange powers before the war even began.",
   "class": "book",
   "sources": [
    {
@@ -2171,8 +2171,8 @@
   "kind": "person",
   "title": "An old soldier from the mists",
   "hint": "In Wind and Truth, Shallan finds a face from Dalinar's camp at a secret gathering. Look twice at who it is.",
-  "nudge": "Shallan looks around a secret gathering. One face there served in Dalinar's own camp.",
-  "answer": "Felt, a soldier and scout from Dalinar's camp, is a spy for the Ghostbloods, a secret society. He is the same Felt who served in the Mistborn trilogy, so he has crossed between worlds. The Ghostbloods quietly place people from elsewhere inside the households that matter.",
+  "nudge": "Get that person's name, then search your memory of other books you have read.",
+  "answer": "Felt, a soldier and scout from Dalinar's camp, is a spy for the Ghostbloods, a secret society. He is the same Felt who served in the Mistborn trilogy, so he has crossed between worlds. So the Ghostbloods had quietly placed someone from elsewhere inside a household that matters.",
   "class": "book",
   "sources": [
    {
@@ -2216,7 +2216,7 @@
   "title": "A third realm to step into",
   "hint": "In Wind and Truth, Wit warns Dalinar before a very unusual journey. Where is Dalinar going, and what could go wrong?",
   "nudge": "Dalinar is preparing a journey. Listen to the dangers Wit lays out.",
-  "answer": "Beyond the physical world and Shadesmar, the realm of thought, lies the Spiritual Realm. It is the deepest layer of reality. There the past can be witnessed, and it is easy to become lost. A layer this deep can keep power hidden for ages.",
+  "answer": "Beyond the physical world and Shadesmar, the realm of thought, lies the Spiritual Realm. It is the deepest layer of reality. There the past can be witnessed, and it is easy to become lost.",
   "class": "book",
   "sources": [
    {
@@ -2255,7 +2255,7 @@
   "title": "The other gods look away",
   "hint": "In a Wind and Truth interlude, Cultivation shows the new Odium something far beyond Roshar. What does he notice?",
   "nudge": "Cultivation visits Odium. Pay attention to what she shows him beyond Roshar.",
-  "answer": "Most of the other Shards are paying Roshar no attention. Shards are the great divine powers spread across the cosmere, the universe of these books. Cultivation shows them to the new holder of Odium, and some are still hurt from old fights with that power. Their neglect of Roshar leaves him an opening.",
+  "answer": "Most of the other Shards are paying Roshar no attention. Shards are the great divine powers spread across the cosmere, the universe of these books. Cultivation shows them to the new holder of Odium, and some are still hurt from old fights with that power.",
   "class": "book",
   "sources": [
    {
@@ -2354,7 +2354,7 @@
   "title": "A god who was a dragon",
   "hint": "In Wind and Truth, Honor's old memories show a woman arriving to join him. Watch for small remarks about what she is.",
   "nudge": "In the first of the long memories of the god called Honor, meet who arrives to join him.",
-  "answer": "Koravellium Avast, who holds Cultivation, is a dragon who came from another world. Cultivation is a Shard, one of the pieces of divine power. Dragons are people in the cosmere, the universe of these books, and at least one became a god. That changes how to picture the gods here.",
+  "answer": "Koravellium Avast, who holds Cultivation, is a dragon who came from another world. Cultivation is a Shard, one of the pieces of divine power. So a dragon can be a person, and can become a god. That changes how to picture the gods here.",
   "class": "book",
   "sources": [
    {
@@ -2423,7 +2423,7 @@
   "title": "Two Commands pull at each other",
   "hint": "In Wind and Truth, Rysn goes to a meeting and something inside her stirs. Watch who has just walked in.",
   "nudge": "Rysn attends a meeting. Watch how her body reacts to who walks in.",
-  "answer": "Hoid and Rysn each hold a Dawnshard, and the two pull toward each other when brought close. Dawnshards are primal Commands tied to the breaking of the god Adonalsium. These two nearly join, which is meant never to happen. So these relics are rare and still moving through the worlds.",
+  "answer": "Hoid and Rysn each hold a Dawnshard, and the two pull toward each other when brought close. A Dawnshard is one of four primal Commands, very basic orders that helped create all things and were later used to break apart the god Adonalsium. These two nearly join, which is meant never to happen.",
   "class": "book",
   "sources": [
    {
@@ -2528,7 +2528,7 @@
   "title": "A god already killed a god",
   "hint": "In Wind and Truth, one of the old memories shows Honor paying a call on Rayse. Listen to Rayse brag.",
   "nudge": "Honor goes to call on Rayse. Listen to what Rayse says he has already done.",
-  "answer": "Rayse, who holds Odium, tells Honor that he has eliminated Ambition. Odium and Ambition are both Shards, pieces of an original godlike power. So Odium's attacks on other gods began before the wars on Roshar, and the damage lies out among other worlds.",
+  "answer": "Rayse, who holds Odium, tells Honor that he has eliminated Ambition. Odium and Ambition are both Shards, pieces of an original godlike power. So Odium's attacks on other gods began before the wars on Roshar.",
   "class": "book",
   "sources": [
    {
@@ -2632,7 +2632,7 @@
   "kind": "shard",
   "title": "Two Shards become one",
   "hint": "In the closing chapters of Wind and Truth, Odium begins to go by another name. Ask why.",
-  "nudge": "Near the close, notice what Odium is now called, and what went into it.",
+  "nudge": "Near the close, notice what Odium is now called, and what happened just before the name changed.",
   "answer": "The powers of Honor and Odium are joined in one holder, now called Retribution. Honor and Odium are Shards, pieces of godhood. So Shards can combine into a new god with a new nature. One this strong is a danger to more than Roshar.",
   "class": "book",
   "sources": [
@@ -2700,7 +2700,7 @@
   "title": "A whole world in slow time",
   "hint": "In the last epilogue of Wind and Truth, Ulaam answers a worried patient. One remark about Roshar itself deserves a second hearing.",
   "nudge": "Listen to Ulaam describe what now surrounds Roshar, and think about what that means for anyone outside it.",
-  "answer": "Roshar, the world of The Stormlight Archive, is now wrapped in a slowness bubble. Time passes far more slowly inside than outside, like a vastly larger version of the time bubbles in later Mistborn books. Many years may pass elsewhere while few pass on Roshar. So Roshar's next contact with the rest may come long after everyone outside has moved on.",
+  "answer": "Roshar, the world of The Stormlight Archive, is now wrapped in a slowness bubble. Time passes far more slowly inside than outside, like a vastly larger version of the time bubbles in the Mistborn books. Many years may pass elsewhere while few pass on Roshar.",
   "class": "book",
   "sources": [
    {
@@ -2812,7 +2812,7 @@
   "title": "A traveller from Relam",
   "hint": "Jasnah meets a historian in Shadesmar. Read what that same scholar says about home, while living among demons.",
   "nudge": "Follow Tyvneri from Jasnah's story into the demon field notes. Where is this scholar from?",
-  "answer": "Tyvneri, an old historian who turns up in Jasnah's short story, comes from a world called Relam and has visited many others. So some people cross between worlds as scholars, studying how others live, and the Cosmere holds peoples and places that readers have barely heard of.",
+  "answer": "Tyvneri, an old historian who turns up in Jasnah's short story, comes from a world called Relam and has visited many others. So some people cross between worlds as scholars, studying how others live.",
   "class": "book",
   "sources": [
    {
@@ -3001,7 +3001,7 @@
   "title": "Long use of magic remakes people",
   "hint": "In an Oathbringer interlude, a passenger named Kaza sails toward Aimia. Notice what she is hiding from those around her.",
   "nudge": "Follow Kaza between parts. Look at the device she uses, and at her own body.",
-  "answer": "Magic can reshape the person who wields it. Long use of a Soulcaster, a device that changes one material into another, slowly turns its user into the things it makes. Kaza is sailing to Aimia, once the source of knowledge about these devices, in search of help. So watch what years of power do to anyone, on any world.",
+  "answer": "Magic can reshape the person who wields it. Long use of a Soulcaster, a device that changes one material into another, slowly turns its user into the things it makes. Kaza is sailing to Aimia, once the source of knowledge about these devices, in search of help.",
   "class": "book",
   "sources": [
    {
@@ -3117,7 +3117,7 @@
   "title": "Ships sail the other side",
   "hint": "In Oathbringer, Kaladin, Shallan and Adolin are stranded somewhere strange, far from where they want to be. How do they travel?",
   "nudge": "Follow the group in Part Four after the lighthouse. How do they get around, and where can they head?",
-  "answer": "Shadesmar, the realm of thought, has ships, ports and spren who live and trade there. Spren are living ideas. Travelers can cross Shadesmar to reach far places. That makes it a road between distant points, which matters for anyone who wants to travel far.",
+  "answer": "Shadesmar, the realm of thought, has ships, ports and spren who live and trade there. Spren are living ideas. Travelers can cross Shadesmar to reach far places. That makes it a road between distant points.",
   "class": "book",
   "sources": [
    {
@@ -3191,8 +3191,8 @@
   "kind": "person",
   "title": "The traveler gets a spren",
   "hint": "In the last pages of Oathbringer, Wit searches a damaged palace in Kholinar. What is he looking for?",
-  "nudge": "Follow Wit in the closing pages. Whose intended partner does he find, and what does he offer?",
-  "answer": "Wit bonds a Cryptic that had been about to bond King Elhokar. A Cryptic is a spren (living idea) made of patterns. The bond makes Wit a Lightweaver, a kind of Radiant (magical knight) who creates illusions. So a man who moves between worlds now holds Roshar's magic too.",
+  "nudge": "Follow Wit in the closing pages. Recall who fell in that palace, and notice what Wit finds there.",
+  "answer": "Wit bonds a Cryptic that had been about to bond King Elhokar. A Cryptic is a spren (living idea) made of patterns. The bond makes Wit a Lightweaver, a kind of Radiant (magical knight) who creates illusions. So the jester, who seems to be far more than that, now holds Roshar's magic.",
   "class": "book",
   "sources": [
    {
@@ -3230,8 +3230,8 @@
   "subject": "e108",
   "kind": "magic",
   "title": "Halfway into the other side",
-  "hint": "In Edgedancer (the exact spot is uncertain), watch Lift on the move with Wyndle, who gets a surprise. What should not be possible?",
-  "nudge": "Watch Lift and Wyndle on the move. What can she do with him that surprises even him?",
+  "hint": "Somewhere in Edgedancer, in a spot hard to pin down, Lift does something with Wyndle that takes Wyndle by surprise.",
+  "nudge": "Think about what Wyndle is, and where such beings mostly exist. Then ask what Lift should be unable to do with one.",
   "answer": "Lift can touch Wyndle as if he were solid. Wyndle is her spren, a living idea that mostly exists in Shadesmar, the realm of thought. It seems Lift is partly there herself. So a person can be altered to stand partly in two realms.",
   "class": "book",
   "sources": [
@@ -3265,9 +3265,9 @@
   "subject": "e108",
   "kind": "magic",
   "title": "Magic fuel can come from food",
-  "hint": "Edgedancer gives Lift's meals a lot of attention. Ask why the story keeps returning to them.",
-  "nudge": "Compare what Lift can do when she is hungry and after she eats. Ask where her power is coming from.",
-  "answer": "The fuel for magic need not be collected from outside. Lift turns food into Stormlight inside her own body, while others must draw that power from gems. Her gift is rare, perhaps unique. So some people can break a rule that seemed fixed, which raises the question of what else could make this power.",
+  "hint": "Lift has a habit in Edgedancer that looks like plain childish appetite. Ask whether there is more to it.",
+  "nudge": "Compare how Lift fares at different moments in the story, and what happens just before each change.",
+  "answer": "The fuel for magic need not be collected from outside. Lift turns food into Stormlight inside her own body, while others must draw that power from gems. Her gift is rare, perhaps unique. So some people can break a rule that seemed fixed.",
   "class": "book",
   "sources": [
    {
@@ -3308,7 +3308,7 @@
   "title": "An old man made of many",
   "hint": "During the storm in Edgedancer, Lift meets a very polite old man beside two bodies. Take a close look at him.",
   "nudge": "Watch the old man closely as he talks with Lift, especially his skin.",
-  "answer": "Arclo is one of the Sleepless: a single mind made of many small creatures, shaped to look like a man. He says others like him exist and once knew the Radiants, Roshar's oath-bound knights. So old, hidden peoples are watching events, and they can disguise what they are.",
+  "answer": "Arclo is one of the Sleepless: a single mind made of many small creatures, shaped to look like a man. He says others like him exist and once knew the Radiants, Roshar's oath-bound knights. So old, hidden beings are watching events, and they can disguise what they are.",
   "class": "book",
   "sources": [
    {
@@ -3428,8 +3428,8 @@
   "subject": "e0234",
   "kind": "place",
   "title": "Who the invaders really were",
-  "hint": "In a quiet lesson, Jasnah tells Shallan who the Voidbringers were. Test that account against what comes out in Oathbringer.",
-  "nudge": "Notice whom Jasnah names as the ancient enemy, and how old the evidence behind that answer must be.",
+  "hint": "In a quiet lesson, Jasnah tells Shallan who the Voidbringers were. Keep her account in mind.",
+  "nudge": "Note whom Jasnah names as the ancient enemy, then carry that answer with you as you read on into Oathbringer.",
   "answer": "The first Voidbringers, the feared invaders of legend, were humans. They came to Roshar after ruining their old world, while the ancestors of the parshmen, a servant people, already lived there. Humans were first allowed to settle in Shinovar, where soft soil still grows unusual grass. History can be turned exactly backwards.",
   "revisions": [],
   "sources": [
@@ -3476,7 +3476,7 @@
   "title": "The worshipped can reject worship",
   "hint": "In an interlude, Baxil hauls tools for an employer with a very particular and destructive hobby. Look at what gets ruined.",
   "nudge": "Baxil never learns why his mistress breaks what she breaks. Notice whom the damaged artworks show.",
-  "answer": "People at the heart of a religion can be alive and want no part of it. Baxil's mysterious employer is Shalash, one of the ten immortal Heralds, who destroys images of herself wherever she finds them. So holy art may show real, long-lived people who would tell the story very differently. Read every faith with that in mind.",
+  "answer": "People at the heart of a religion can be alive and want no part of it. Baxil's mysterious employer is Shalash, one of the ten immortal Heralds, who destroys images of herself wherever she finds them. So holy art may show real, long-lived people who would tell the story very differently.",
   "revisions": [],
   "sources": [
    {
@@ -3522,7 +3522,7 @@
   "title": "A god took that memory",
   "hint": "Watch what happens whenever Dalinar's late wife comes up. Is ordinary grief enough to explain it?",
   "nudge": "Dalinar cannot hold on to anything about his wife, not even a name. Later, find out where Dalinar once went for help.",
-  "answer": "Cultivation, one of Roshar's gods, took Dalinar's memories of his wife. Dalinar had gone to the Old Magic, an ancient power people visit to ask for a boon, and Cultivation dealt with him personally. A god of growth is quietly shaping people for the long game.",
+  "answer": "Cultivation, one of Roshar's gods, took Dalinar's memories of his wife. Dalinar had gone to the Old Magic, an ancient power people visit to ask for a boon, and Cultivation dealt with him personally. So a god of growth has quietly had a hand in shaping Dalinar.",
   "revisions": [],
   "sources": [
    {
@@ -3609,7 +3609,7 @@
   "title": "The battle joy is a being",
   "hint": "Follow the Thrill, the rush that soldiers prize, through Dalinar's fighting, especially the moment it turns sour.",
   "nudge": "In the middle of battle, compare how Dalinar feels before and after joy turns to sickness. Treat the feeling as a clue.",
-  "answer": "The Thrill comes from Nergaoul, one of the Unmade. The Unmade are ancient, powerful spren (living ideas) that serve the god Odium. So the battle joy that a whole nation honors is an outside influence. Gods in the Cosmere, the universe of these books, can work through people's emotions.",
+  "answer": "The Thrill comes from Nergaoul, one of the Unmade. The Unmade are ancient, powerful spren (living ideas) that serve the god Odium. So the battle joy that a whole nation honors is an outside influence: here a god can work through people's emotions.",
   "revisions": [],
   "sources": [
    {
@@ -3739,7 +3739,7 @@
   "title": "Strange words on the practice grounds",
   "hint": "On the practice grounds, one of Zahel's expressions sounds out of place. Why would a swordmaster talk like that?",
   "nudge": "Hear how Zahel grumbles about having to repeat things. Does anyone else around you talk that way?",
-  "answer": "Zahel grumbles that having to repeat himself makes him eat the wrong flower, a saying that sounds unlike anything from Roshar, the world of this story. Zahel appears to be Vasher, a swordsman from the world of the novel Warbreaker. So an odd figure of speech is worth noticing: it can be the mark of a traveller from another world.",
+  "answer": "Zahel grumbles that having to repeat himself makes him eat the wrong flower, a saying that sounds unlike anything from Roshar, the world of this story. Zahel appears to be Vasher, a swordsman from the world of the novel Warbreaker. So an odd figure of speech can be the mark of a traveller from another world.",
   "revisions": [],
   "sources": [
    {
@@ -3881,7 +3881,7 @@
   "kind": "person",
   "title": "A god in the practice yard",
   "hint": "While Zahel trains Kaladin and his men, notice how this odd instructor passes the time. Might you have seen it before?",
-  "nudge": "Look at what Zahel throws, and where it lands. Then recall how a pampered god in Warbreaker fills an afternoon.",
+  "nudge": "Look at what Zahel throws, and where it lands. Then think back to games you have seen played in another book.",
   "answer": "Zahel's colored stones may be a small version of tarachin, a ball game from the divine court in Warbreaker. Readers suggest this; the book does not say. Zahel appears to be Vasher, a Returned: someone who died, came back and counts there as a god. If so, one world's god can live on another as a grumpy sword teacher.",
   "revisions": [],
   "sources": [
@@ -3934,7 +3934,7 @@
   "title": "What was in that cup",
   "hint": "In a flashback, young Shallan talks with a visiting stranger. Watch what goes into the stranger's drink.",
   "nudge": "The stranger is Wit. Follow the powder into the cup, and ask what such a powder could be made of.",
-  "answer": "Wit almost surely swallows metal in that cup. Metal is the fuel of Allomancy, the magic of the Mistborn books, where swallowed metals grant powers such as nudging emotions. So Hoid, as Wit is also known, carries abilities from other worlds and quietly uses them on Roshar.",
+  "answer": "Wit almost surely swallows metal in that cup. Metal is the fuel of Allomancy, the magic of the Mistborn books, where swallowed metals grant powers such as nudging emotions. So Hoid, as Wit is also known, seems to carry an ability from another world and quietly use it on Roshar.",
   "revisions": [],
   "sources": [
    {
@@ -4026,8 +4026,8 @@
   "subject": "e0870",
   "kind": "magic",
   "title": "A blind spot in the foresight",
-  "hint": "Near the end of Words of Radiance, the headings come from the Diagram. Find where its writer sounds lost.",
-  "nudge": "Read the heading above chapter 85. How sure of itself does this book of predictions sound there?",
+  "hint": "Near the end of Words of Radiance, the headings quote the Diagram. Notice how its writer sounds from one passage to the next.",
+  "nudge": "Read the heading above chapter 85. What is the writer asking about there, and of whom?",
   "answer": "The Diagram is a great plan and book of predictions that Taravangian wrote on one day of extraordinary intelligence. One passage asks about a wanderer, a loose piece in events that its writer cannot make sense of. So seeing far ahead is not the same as seeing everything: even foresight this powerful can have gaps.",
   "revisions": [],
   "sources": [
@@ -4073,8 +4073,8 @@
   "subject": "e0236",
   "kind": "person",
   "title": "The art is field notes",
-  "hint": "Some art pages in Words of Radiance carry writing that the artist in the story did not add.",
-  "nudge": "Read the small handwritten remarks on the pictures, and the name signed to them, not just the drawings.",
+  "hint": "In Words of Radiance, do not skip the art pages. Look beyond the drawings themselves.",
+  "nudge": "Check the margins of the pictures, and ask who might have put anything there.",
   "answer": "Handwritten notes on some of the art are signed by Nazh, who gathers material for a scholar studying many worlds. So the pictures are a collection with an outsider's comments, not mere decoration. Read them as evidence of what a visitor finds strange about Roshar.",
   "revisions": [],
   "sources": [
@@ -4197,7 +4197,7 @@
   },
   "subject": "e0370",
   "kind": "open",
-  "title": "A God above the god",
+  "title": "A God Beyond the god",
   "hint": "Around the time Wayne's old guilt comes out, listen to how Wayne talks about matters of faith.",
   "nudge": "Wayne knows the local religions. Notice whom he thinks of when none of them seems big enough.",
   "answer": "Wayne speaks of a God Beyond, a greater god of everything, above Harmony, the god of his world. The idea leaves open whether anything stands above even the known gods, and what lies past death.",
@@ -4248,7 +4248,7 @@
     }
    }
   ],
-  "status": "A god above all gods"
+  "status": "Talk of a higher god"
  },
  {
   "id": "f0375",
@@ -4307,10 +4307,10 @@
   },
   "subject": "e0150",
   "kind": "magic",
-  "title": "A metal that powers cannot touch",
+  "title": "A metal Allomancy cannot touch",
   "hint": "The Vanishers want one kind of cargo far more than its ordinary uses would explain. What is it good for?",
   "nudge": "Look at what the Vanishers are stockpiling, and at what happens when someone tries to Push on it with Allomancy.",
-  "answer": "Aluminum cannot be Pushed or Pulled by Allomancy, the magic fueled by swallowing metals. Guns and bullets made of aluminum are therefore deadly against people who use that power, and the metal is precious. A material that shrugs off magic matters wherever magic is found.",
+  "answer": "Aluminum cannot be Pushed or Pulled by Allomancy, the magic fueled by swallowing metals. Guns and bullets made of aluminum are therefore deadly against people who use that power, and the metal is precious. So an ordinary-looking material can shrug off a magic.",
   "sources": [
    {
     "url": "https://meta.audiosilo.app/works/the-alloy-of-law/recap",
@@ -4353,7 +4353,7 @@
   "title": "Legends may be living people",
   "hint": "After Miles is executed, a figure out of legend has a delivery for Marasi. Who is this figure really?",
   "nudge": "Read the last pages with Marasi. Look closely at the figure's face, and listen to what it says about family.",
-  "answer": "A legend on these worlds can be a living witness. The figure called Ironeyes, spoken of as Death, is Marsh, Kelsier's brother. Marsh became an Inquisitor, a servant changed by metal spikes, and is still alive centuries later, handing Marasi a book for Wax. So magic can stretch a life across ages, and people who saw ancient events may still be acting.",
+  "answer": "A legend here can be a living witness. The figure called Ironeyes, spoken of as Death, is Marsh, Kelsier's brother. Marsh became an Inquisitor, a servant changed by metal spikes, and is still alive centuries later, handing Marasi a book for Wax. So magic can stretch a life across ages.",
   "sources": [
    {
     "url": "https://www.supersummary.com/the-alloy-of-law/chapter-16-epilogue-summary",
@@ -4425,9 +4425,9 @@
   "subject": "e0372",
   "kind": "open",
   "title": "Last words for another god",
-  "hint": "At the execution, Miles preaches to the very end. Whose name, and which colors, should you remember?",
+  "hint": "At the execution, Miles preaches to the very end. Whose name, and which colors, come up?",
   "nudge": "Listen for the divine name Miles uses, then for the colors of those Miles says will come.",
-  "answer": "Miles dies preaching about Trell, a god from one of the old religions that Sazed studied, and warns that men of gold and red, bearers of the final metal, will come and rule. The book does not say who they are. So a god besides Harmony, this world's known god, has a follower here, one who expects new rulers to arrive.",
+  "answer": "Miles dies preaching about Trell, a god from one of the old religions that Sazed studied, and warns that men of gold and red, bearers of the final metal, will come and rule. Miles does not say who they are. So someone here follows a god other than Harmony, this world's known god, and expects new rulers to arrive.",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Miles_Dagouter",
@@ -4461,7 +4461,7 @@
    }
   ],
   "y": -1604,
-  "status": "A threat not yet seen",
+  "status": "Rulers foretold in a last sermon",
   "revisions": [
    {
     "id": "r0434",
@@ -4634,7 +4634,7 @@
   "kind": "magic",
   "title": "A dead god's craft still invents",
   "hint": "The things that attack Wax and TenSoon underground match no known kind of being. What made them?",
-  "nudge": "Look closely at the attackers' bodies, and compare them with the older creatures built using metal spikes.",
+  "nudge": "Look closely at what is unusual about the attackers' bodies, and think of other creatures that someone made on purpose.",
   "answer": "A god's magic can keep producing new things after that god is gone. The attackers are a fresh design made with Hemalurgy, the craft of moving power with metal spikes, once tied to the destructive god Ruin. They differ from the older spiked creatures. So anyone who learns the rules can invent new beings with them.",
   "sources": [
    {
@@ -4751,8 +4751,8 @@
   "kind": "place",
   "title": "The old crew became faiths",
   "hint": "People in Elendel invoke certain names the way others invoke saints. Whose names are they?",
-  "nudge": "Watch the religious unrest, and notice who the worshippers mean by the Survivor and the Ascendant Warrior.",
-  "answer": "Kelsier is now worshipped as the Survivor and Vin as the Ascendant Warrior, alongside a faith in the god Harmony. Within a few centuries, people from the first trilogy became scripture, and rival faiths can be stirred into riots. On these worlds, history can turn into religion.",
+  "nudge": "Watch the religious unrest, and listen for the titles people use. Have you met anyone who earned them?",
+  "answer": "Kelsier is now worshipped as the Survivor and Vin as the Ascendant Warrior, alongside a faith in the god Harmony. Within a few centuries, people from the first trilogy became scripture, and rival faiths can be stirred into riots. Here, history can turn into religion.",
   "sources": [
    {
     "url": "https://meta.audiosilo.app/works/shadows-of-self/recap",
@@ -4828,7 +4828,7 @@
   "title": "Magic fuelled by a god",
   "hint": "In The Hero of Ages, read the heading above Elend's ball in a hostile city. It comments on one metal art.",
   "nudge": "Compare what goes into Allomancy with what comes out, and ask what could make up any difference.",
-  "answer": "Some magic is powered by a god, not by the person using it. Allomancy, the art of burning swallowed metals, gives more than the user puts in, and the extra comes from Preservation, a god of this world. So when a power seems to give something for nothing, look for whose strength is paying.",
+  "answer": "Some magic is powered by a god, not by the person using it. Allomancy, the art of burning swallowed metals, gives more than the user puts in, and the extra comes from Preservation, a god of this world. So this power draws on someone else’s strength.",
   "class": "book",
   "sources": [
    {
@@ -4863,7 +4863,7 @@
   "title": "Spikes are the other god's art",
   "hint": "In The Hero of Ages, one chapter heading passes judgement on the craft of metal spikes. Find it, and see which power it names.",
   "nudge": "Look for the note tying Hemalurgy to one of the two opposed powers. Compare what goes in with what comes out.",
-  "answer": "Hemalurgy belongs to Ruin, the god of destruction. Hemalurgy moves abilities between people using metal spikes. It grants great gifts but always loses something along the way, so each use breaks things down a little. Each magic art here carries the character of the god behind it.",
+  "answer": "Hemalurgy, which moves abilities between people using metal spikes, belongs to Ruin, the god of destruction. It grants great gifts but always loses something along the way, so each use breaks things down a little. So a magic art can carry the character of the god behind it.",
   "class": "book",
   "sources": [
    {
@@ -4896,8 +4896,8 @@
   "subject": "e0301",
   "kind": "magic",
   "title": "The art that only saves up",
-  "hint": "In The Hero of Ages, set the Terris people's art beside the two other metal arts. Which one comes out even? The place is approximate.",
-  "nudge": "Compare what a Feruchemist puts in with what comes back. Then place that beside the two sister arts.",
+  "hint": "In The Hero of Ages, set the Terris people's art beside the two other metal arts, and think like an accountant. The place is approximate.",
+  "nudge": "Compare what a Feruchemist puts in with what comes back. Then do the same for the two sister arts.",
   "answer": "Feruchemy is the balanced art among the three metal arts. It stores a personal quality in metal to draw out later, and gives back only what was put in. Allomancy gains, Hemalurgy loses, and Feruchemy balances. Together they mirror the two gods of this world and the middle ground between them.",
   "class": "book",
   "sources": [
@@ -4938,7 +4938,7 @@
   "title": "A name outlasts its whole story",
   "hint": "Around chapter thirty-nine of The Hero of Ages, the heading writer admits how little a long search turned up. See what was found.",
   "nudge": "The writer senses something far larger than this one world. Note the single thing recovered about it.",
-  "answer": "The history behind a world can be far bigger than anything its people remember. After a long search, the writer of the chapter headings recovers only one name from that past: Adonalsium. The writer also senses something broken long ago, its pieces spread across the void. Watch for that name wherever old records survive.",
+  "answer": "The history behind a world can be far bigger than anything its people remember. After a long search, the writer of the chapter headings recovers only one name from that past: Adonalsium. The writer also senses something broken long ago, its pieces spread across the void.",
   "class": "book",
   "sources": [
    {
@@ -5078,7 +5078,7 @@
   "title": "Exactly sixteen in a hundred",
   "hint": "As people tally those struck down by the mists, pay close attention to the arithmetic.",
   "nudge": "Follow the counting of the sick, and what the headings and characters make of the share that falls.",
-  "answer": "Exactly sixteen in a hundred people are struck down by the mists, matching the sixteen metals used in metal magic. The figure is a deliberate sign left by Preservation, one of this world's gods, in a form that Ruin, the other god, could not alter. Sixteen is a number to watch for.",
+  "answer": "Exactly sixteen in a hundred people are struck down by the mists, matching the sixteen metals used in metal magic. The figure is a deliberate sign left by Preservation, one of this world's gods, in a form that Ruin, the other god, could not alter.",
   "class": "book",
   "sources": [
    {
@@ -5198,7 +5198,7 @@
   "title": "Not every soul leaves at once",
   "hint": "In the opening chapters of Secret History, Kelsier throws a punch. Watch who receives it and what follows for Kelsier.",
   "nudge": "Kelsier is among other new arrivals. Compare what happens to them with what happens to him.",
-  "answer": "A strong enough will lets Kelsier linger after death instead of moving on. The dead normally pass through an in-between place before going to what lies Beyond, and the power Kelsier wielded in life helps him stay. So death on this world has a waiting room, and it can be gamed.",
+  "answer": "A strong enough will lets Kelsier linger after death instead of moving on. The dead normally pass through an in-between place before going to what lies Beyond, and the power Kelsier wielded in life helps him stay. So death on this world has a waiting room, and not everyone moves on.",
   "class": "book",
   "sources": [
    {
@@ -5282,7 +5282,7 @@
   "title": "Sixteen pieces of one god",
   "hint": "Beside a campfire on a lake, Khriss says more than she meant to. Hear her out about Kelsier's two quarrelling gods.",
   "nudge": "In the third part, Khriss explains where Preservation and Ruin came from. Count how many others like them there are.",
-  "answer": "Preservation and Ruin are two of sixteen pieces of one great power. Khriss, a scholar from another world, explains that sixteen people killed a god called Adonalsium and each took a piece. The other pieces are elsewhere. That division is the frame behind world after world.",
+  "answer": "Preservation and Ruin are two of sixteen pieces of one great power. Khriss, a scholar from another world, explains that sixteen people killed a god called Adonalsium and each took a piece. The other pieces are elsewhere.",
   "class": "book",
   "sources": [
    {
@@ -5520,7 +5520,7 @@
   "title": "Even a fire has wishes",
   "hint": "On the long run west, watch what Kelsier does with a hearth in a poor home.",
   "nudge": "Notice what Kelsier says to the hearth, and what he carries away from it.",
-  "answer": "In the Cognitive Realm, Kelsier can rekindle the spirit of a fire and carry it with him. The Cognitive Realm is the side of reality shaped by how things are thought of, and there a fire wants to burn again. Things have inner selves that can be persuaded, a rule to remember.",
+  "answer": "In the Cognitive Realm, Kelsier can rekindle the spirit of a fire and carry it with him. The Cognitive Realm is the side of reality shaped by how things are thought of, and there a fire wants to burn again. Things have inner selves that can be persuaded.",
   "class": "book",
   "sources": [
    {
@@ -5562,7 +5562,7 @@
   "title": "A teacher who knows too much",
   "hint": "In The Eleventh Metal, pay close attention to Gemmel's odd habits while he trains Kelsier.",
   "nudge": "Gemmel knows things nobody seems to have told him. Compare that with troubled minds in the first Mistborn trilogy.",
-  "answer": "A god can guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel knows things about Kelsier, and about a secret metal, that he could hardly have learned alone. So a hero's teacher may serve a higher power long before anyone knows it exists.",
+  "answer": "A god may guide events through a damaged person. Ruin, the god of destruction, seems to have been steering Gemmel, the man who taught Kelsier. Gemmel knows things about Kelsier, and about a secret metal, that he could hardly have learned alone. So a hero's teacher may serve a higher power long before anyone knows it exists.",
   "class": "book",
   "sources": [
    {
@@ -5601,7 +5601,7 @@
   "subject": "e0303",
   "kind": "magic",
   "title": "The legendary metal has a parent",
-  "hint": "In The Eleventh Metal, Kelsier hunts for a rumoured metal. Later books can tell you what went into it.",
+  "hint": "In The Eleventh Metal, Kelsier hunts for a rumoured metal. The Mistborn trilogy can tell you what went into it.",
   "nudge": "Watch what the sought metal does when Kelsier uses it, then ask what it is an alloy of.",
   "answer": "The Eleventh Metal is malatium, an alloy of gold and atium that shows other lives a person might have led. Atium is a rare metal that is really the substance of Ruin, the god of destruction. So the hopeful legend that drives Kelsier rests on a piece of a destructive god.",
   "class": "book",
@@ -5642,10 +5642,10 @@
   "place": "p20",
   "subject": "e11",
   "kind": "person",
-  "title": "A traveller slips someone a clue",
+  "title": "A beggar's odd change",
   "hint": "On the way into a party, a beggar throws something back to Wax. Look closely at it.",
   "nudge": "Wax gives money to a man in the bushes. Examine what the man returns: the writing on it, and the face.",
-  "answer": "A traveller between worlds can slip clues to local people. A beggar, taken to be the wanderer Hoid, throws Wax a coin as change, marked with unfamiliar writing and a face with a spike through one eye. It is unlike the coins Wax knows. So watch what this wanderer chooses to pass on, and to whom.",
+  "answer": "A traveller between worlds can hand odd things to local people. A beggar, taken to be the wanderer Hoid, throws Wax a coin as change, marked with unfamiliar writing and a face with a spike through one eye. It is unlike the coins Wax knows.",
   "class": "book",
   "sources": [
    {
@@ -5664,7 +5664,7 @@
     "names_chapter": false
    }
   ],
-  "status": "Handing out clues in disguise",
+  "status": "An unfamiliar coin changes hands",
   "revisions": [
    {
     "id": "r0410",
@@ -5908,7 +5908,7 @@
   "title": "A metal that hates water",
   "hint": "Allik's ship carries something at its core that must never get wet. What is it?",
   "nudge": "Watch what Allik shows Marasi inside the vessel, and what else Allik's people have built from the same material.",
-  "answer": "Allik's ship runs on a strange metal that explodes when it touches water and can be built into bombs. It is not one of the familiar metals used for powers. A material holding this much energy can drive machines, and can also destroy on a huge scale.",
+  "answer": "Allik's ship runs on a strange metal that explodes when it touches water and can be built into bombs. It is not one of the familiar metals used for powers. A material holding this much energy can drive machines, and can also destroy.",
   "class": "book",
   "sources": [
    {
@@ -5981,7 +5981,7 @@
   "title": "Metals that store invisible things",
   "hint": "VenDell gives a briefing with slides. Pay attention when it turns to the rarest metals.",
   "nudge": "Besides strength and speed, listen for the stranger qualities of a person that can apparently be set aside and saved.",
-  "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and even the raw power behind magic. These are traits of the spirit, not of the body. So metal magic reaches the hidden layer that other worlds' powers seem to work on.",
+  "answer": "Rare metals can store Identity (what marks you as you), Connection (your tie to people and places), Fortune and even the raw power behind magic. These are traits of the spirit, not of the body. So metal magic reaches a hidden layer of a person.",
   "class": "book",
   "sources": [
    {
@@ -6060,7 +6060,7 @@
   "title": "Something red around the world",
   "hint": "When Wax sees the planet from above between life and death, something surrounds it. What is it?",
   "nudge": "Harmony shows Wax the world from above. Note the color around it, and how much Harmony admits to knowing.",
-  "answer": "Harmony has been holding off an outside threat, a red haze around this world that even Harmony does not fully understand. A god holding two godly powers is on the defensive, so another great power is reaching in from beyond the planet. Gods can act against each other's worlds.",
+  "answer": "Harmony has been holding off an outside threat, a red haze around this world that even Harmony does not fully understand. A god holding two godly powers is on the defensive, so something powerful may be reaching in from beyond the planet. Even a god can face threats from outside.",
   "class": "book",
   "sources": [
    {
@@ -6106,7 +6106,7 @@
   "title": "Credit to the wrong saviour",
   "hint": "When Wax studies the coin once more, watch the vision closely. Whose memory is it really?",
   "nudge": "Look at the arm that reaches out in the vision, and at the single word that is spoken.",
-  "answer": "The coin's memory shows that the Sovereign, honoured for saving the southern people, was Kelsier, not the Lord Ruler as some assumed. Kelsier carried a spike through one eye. Legends on these worlds can be credited to the wrong person, so check who was really there.",
+  "answer": "The coin's memory shows that the Sovereign, honoured for saving the southern people, was Kelsier, not the Lord Ruler as some assumed. Legends here can be credited to the wrong person.",
   "class": "book",
   "sources": [
    {
@@ -6520,7 +6520,7 @@
   "title": "A world without green",
   "hint": "Among Kelsier's crew, someone struggles to picture an ordinary plant. Why should that be so hard?",
   "nudge": "Listen to the talk of colors and growing things around the time Vin begins her training.",
-  "answer": "Plants on this world are not green, and nothing flowers. Ash falls from the sky, and people treat all of it as normal. A world this far from healthy suggests that something was done to it, so compare the condition of each world as you travel.",
+  "answer": "Plants on this world are not green, and nothing flowers. Ash falls from the sky, and the people living there treat all of it as perfectly normal.",
   "class": "book",
   "sources": [
    {
@@ -6588,7 +6588,7 @@
   "title": "A god with a thousand eyes",
   "hint": "When Vin hears about old religions from Sazed, catch the one suited to someone who likes the night.",
   "nudge": "Note the name of that faith's god, and how its followers looked at the sky.",
-  "answer": "A dead religion saw the stars as the thousand eyes of its god, Trell. Sazed, who collects lost faiths, describes that religion to Vin. It sounds like one more forgotten belief among hundreds. Still, the name Trell is worth remembering.",
+  "answer": "A dead religion saw the stars as the thousand eyes of its god, Trell. Sazed, who collects lost faiths, describes that old religion to Vin.",
   "class": "book",
   "sources": [
    {
@@ -6656,8 +6656,8 @@
   "kind": "magic",
   "title": "Magic that sees what comes next",
   "hint": "Watch closely the first fight in which someone burns the metal the crew wants to steal.",
-  "nudge": "Look for what appears around one of the fighters just before each movement.",
-  "answer": "Atium, an extremely rare metal, lets its user see a moment into the future: other people trail shadows showing what they are about to do. So seeing ahead is possible here and can be bought at a price. A metal so unlike the ordinary ones also raises the question of its origin.",
+  "nudge": "Watch the fighter who burns it. What appears around the opponent, and how does the fight change?",
+  "answer": "Atium, an extremely rare metal, lets its user see a moment into the future: other people trail shadows showing what they are about to do. So seeing ahead is possible here and can be bought at a price.",
   "class": "book",
   "sources": [
    {
@@ -6731,7 +6731,7 @@
   "title": "Drinking in the mist",
   "hint": "At the climax of The Final Empire, Vin's metals run out. Watch where she turns next.",
   "nudge": "Nothing is left in Vin's stomach to burn. Ask where her sudden extra strength comes from.",
-  "answer": "Vin draws the mists into herself and burns them as fuel for Allomancy, a magic that normally runs on swallowed metals. The mists give her far more strength than metals do. So the mists are a reserve of power, and a greater source can feed magic directly.",
+  "answer": "Vin draws the mists into herself and burns them as fuel for Allomancy, a magic that normally runs on swallowed metals. The mists give her far more strength than metals do. So metals may not be the only thing that can fuel this magic.",
   "class": "book",
   "sources": [
    {
@@ -6765,7 +6765,7 @@
   "title": "Collectors of dead religions",
   "hint": "Notice what Sazed, a servant, keeps offering to teach people. Wonder why he knows so much of it.",
   "nudge": "Sazed carries a great many religions in his head. Why would anyone need to save them?",
-  "answer": "Sazed belongs to the Keepers, a secret order of Terris people who preserve the religions that the empire wiped out. Their records are a memory of the world before the empire. Old beliefs saved this way may hold true information about powers that are still around.",
+  "answer": "Sazed belongs to the Keepers, a secret order of Terris people who preserve the religions that the empire wiped out. Their records are a memory of the world before the empire.",
   "class": "book",
   "sources": [
    {
@@ -6799,7 +6799,7 @@
   "title": "A people who can wear faces",
   "hint": "Lord Renoux lends Kelsier's crew a house and a name. Keep an eye on that dignified old man.",
   "nudge": "Think about how Renoux behaves among the crew, and what they let slip about him.",
-  "answer": "Lord Renoux, the nobleman who fronts for the crew, is played by a kandra. Kandra are a whole people, not human, who take on a person's look after consuming the body. So shape-takers live quietly among humans here. Across these books, never assume that a face tells you who someone is.",
+  "answer": "Lord Renoux, the nobleman who fronts for the crew, is played by a kandra. Kandra are a whole people, not human, who take on a person's look after consuming the body. So shape-takers live quietly among humans here.",
   "class": "book",
   "sources": [
    {
@@ -6879,9 +6879,9 @@
   "subject": "e0300",
   "kind": "magic",
   "title": "The list of metals has gaps",
-  "hint": "Early in The Well of Ascension, Vin cautiously tries an alloy that none of her lessons covered.",
-  "nudge": "Follow the testing of the unfamiliar vial, and how the result takes everyone by surprise.",
-  "answer": "A magic system can hold more than its users know. Duralumin is a metal for Allomancy, the magic of swallowed metals, that Vin's crew had not heard of. It makes whatever else Vin is burning go off in one huge burst. A missing metal turning up suggests that others may wait to be found.",
+  "hint": "Early in The Well of Ascension, Vin takes a careful risk with something swallowed, and the outcome startles everyone watching.",
+  "nudge": "Follow what is in the vial, and compare it with what Vin was taught.",
+  "answer": "A magic system can hold more than its users know. Duralumin is a metal for Allomancy, the magic of swallowed metals, that Vin's crew had not heard of. It makes whatever else Vin is burning go off in one huge burst.",
   "class": "book",
   "sources": [
    {
@@ -7017,7 +7017,7 @@
     "names_chapter": false
    }
   ],
-  "status": "Freed, and unnamed",
+  "status": "Free after a long captivity",
   "y": -1537,
   "second": {
    "ok": true,
@@ -7044,8 +7044,8 @@
   "kind": "magic",
   "title": "One god, three forms",
   "hint": "At the Well, notice what else waits beside the pool. What might the two have in common?",
-  "nudge": "Think of the mists, the liquid in the Well and the bead together. Later chapters show where all three come from.",
-  "answer": "A god's power can be a mist, a liquid or a solid metal, much as water can be steam, liquid or ice. Preservation, one of this world's two gods, shows all three: the mists, the pool at the Well of Ascension, and the bead of metal that Elend swallows. Elsewhere, odd mists, pools and metals deserve a second look.",
+  "nudge": "Think about the mists as well as the pool and the bead.",
+  "answer": "A god's power can be a mist, a liquid or a solid metal, much as water can be steam, liquid or ice. Preservation, one of this world's two gods, shows all three: the mists, the pool at the Well of Ascension, and the bead of metal that Elend swallows.",
   "class": "book",
   "sources": [
    {
@@ -7096,8 +7096,8 @@
   "kind": "open",
   "title": "Writing that cannot be trusted",
   "hint": "At the very end, Sazed returns to an old metal inscription. Watch what comes of comparing it with the copy Sazed relied on.",
-  "nudge": "A passage no longer matches. Consider who would gain from the new wording.",
-  "answer": "Sazed's copy of an old warning no longer matches the original cut in steel. The imprisoned power had been altering writing, bending the Terris prophecies so that someone would free it. So a mighty being can change what people write and believe. In these books, treat prophecies and records with suspicion unless something protects them.",
+  "nudge": "Set the two wordings side by side, and consider who would gain from any difference.",
+  "answer": "Sazed's copy of an old warning no longer matches the original cut in steel. The imprisoned power had been altering writing, bending the Terris prophecies so that someone would free it. So a mighty being can change what people write and believe.",
   "class": "book",
   "sources": [
    {
@@ -7136,7 +7136,7 @@
   "title": "Magic that chooses by homeland",
   "hint": "The first page of Elantris looks back on a shining city. Who could become one of its people, and who could not?",
   "nudge": "Gather where each new Elantrian was born or lived when the change took them.",
-  "answer": "Some magic picks people by where they belong. The Shaod, a sudden change that once turned people into godlike Elantrians, takes only those of local blood living in Arelon or close by. People from far lands are passed over. So a power can be tied to one land and its peoples, a thing to check on other worlds.",
+  "answer": "Some magic picks people by where they belong. The Shaod, a sudden change that once turned people into godlike Elantrians, takes only those of local blood living in Arelon or close by. People from far lands are passed over. So a power can be tied to one land and its peoples.",
   "class": "book",
   "sources": [
    {
@@ -7338,7 +7338,7 @@
   "title": "A pool that takes people",
   "hint": "Follow Raoden, Galladon and Karata up out of the city. What waits where the path ends?",
   "nudge": "Watch what happens to the suffering person who is lowered into the still liquid.",
-  "answer": "Above the city lies a pool of strange liquid. A suffering Elantrian, lost to endless pain, is placed in the pool and dissolves away, finally released. So even someone who seemed unable to die has a way out. This strange pool is worth remembering.",
+  "answer": "Above the city lies a pool of strange liquid. A suffering Elantrian, lost to endless pain, is placed in the pool and dissolves away, finally released. So even someone who seemed unable to die has a way out.",
   "class": "book",
   "sources": [
    {
@@ -7357,7 +7357,7 @@
     "names_chapter": false
    }
   ],
-  "status": "An unexplained pool",
+  "status": "A pool above the city",
   "revisions": [
    {
     "id": "r0451",
@@ -7413,7 +7413,7 @@
   "kind": "magic",
   "title": "Magic shaped by the land",
   "hint": "Raoden finally sees why the drawings fail. Which feature of the countryside holds the clue?",
-  "nudge": "Compare the basic shape inside every Aon with a map of the country, and ask what has changed in the land.",
+  "nudge": "Look again at what every Aon has in common, then ask what has happened to the ground since the magic last worked.",
   "answer": "On this world magic takes its form from the land itself. Each Aon, a magic character, is built on a picture of the country of Arelon. When an earthquake split a chasm across it, the old shapes no longer matched and the magic failed, until a line for the chasm was added. Place can be part of how magic works.",
   "class": "book",
   "sources": [
@@ -7454,7 +7454,7 @@
   "title": "The beggar who carries shipments",
   "hint": "Someone moves Sarene's crates over the wall at night. What name does this beggar go by?",
   "nudge": "Look closely at the ragged people Sarene employs for deliveries, and at the one who seems to lead them.",
-  "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers are hunting in The Way of Kings. The author has said they are one person. So this wanderer does more than watch: Hoid takes sides and helps arm a resistance.",
+  "answer": "The beggar who runs Sarene's night deliveries of supplies and weapons goes by Hoid, the name three strangers are hunting in The Way of Kings. If they are one person, this wanderer does more than watch: Hoid takes sides and helps arm a resistance.",
   "class": "book",
   "sources": [
    {
@@ -7497,7 +7497,7 @@
   "kind": "magic",
   "title": "Strength that fades with distance",
   "hint": "Raoden's drawn magic comes out much weaker in Teod. What makes the difference?",
-  "nudge": "Compare what Raoden can do with Aons far from home with what worked beside the city.",
+  "nudge": "Recall what changed when the city woke again, and ask how far that change reaches.",
   "answer": "Far from Arelon, Aons (magic drawn as characters) get none of the extra strength that restoring the city of Elantris brought nearby. The city works like a giant conduit that focuses the Dor, the world's magical force, and feeds the land around it. Some magic depends heavily on where you stand.",
   "class": "book",
   "sources": [
@@ -7583,7 +7583,7 @@
   "title": "Hoid wants what Elantrians have",
   "hint": "In a scene added to some editions, someone bandaged sits by the pool. What is he hoping to find?",
   "nudge": "In the anniversary edition, watch the man by the water check his hands, and notice what taunts him.",
-  "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian. He has not. A dark floating sphere mocks him, and he leaves through the pool. Hoid wanted this world's power, a sign that he tries to gain abilities from other worlds.",
+  "answer": "In the added scene, Hoid unwraps himself beside the pool to see whether he has become an Elantrian, one of the city's magic users. He has not. A dark floating sphere mocks him, and he leaves through the pool. Hoid wanted this world's power, and left without it.",
   "class": "book",
   "sources": [
    {
@@ -7635,7 +7635,7 @@
     }
    }
   ],
-  "status": "Still without that power"
+  "status": "Left without that power"
  },
  {
   "id": "f0461",
@@ -7778,7 +7778,7 @@
   "title": "Three layers to everything",
   "hint": "Gaotona asks what a design is copied from. What lesson about reality does Shai give him?",
   "nudge": "Follow Shai's explanation of where an object exists besides the place you can touch it.",
-  "answer": "Shai explains that everything exists in three Realms: the Physical (what you touch), the Cognitive (how a thing sees itself) and the Spiritual (its essence and connections). Forging, her art of rewriting an object's past, reaches below the surface. This is one of the clearest descriptions of how such magic works.",
+  "answer": "Shai explains that everything exists in three Realms: the Physical (what you touch), the Cognitive (how a thing sees itself) and the Spiritual (its essence and connections). Forging, her art of rewriting an object's past, reaches below the surface. This is a clear description of how her magic works.",
   "class": "book",
   "sources": [
    {
@@ -7983,7 +7983,7 @@
   "title": "Seas poured down from the moons",
   "hint": "Before Tress ever sails, the narrator explains her strange ocean. What is it made of, and where does it come from?",
   "nudge": "In the first chapter, look up at the sky, then note what water does to what falls from it.",
-  "answer": "The seas of Tress's world are made of spores that pour down from twelve low-hanging moons. A drop of water makes spores burst into sudden growth, while salt or silver deadens them. A whole ocean here is magic falling from the sky, and silver is a defence worth remembering.",
+  "answer": "The seas of Tress's world are made of spores that pour down from twelve low-hanging moons. A drop of water makes spores burst into sudden growth, while salt or silver deadens them. A whole ocean here is magic falling from the sky.",
   "class": "book",
   "sources": [
    {
@@ -8096,7 +8096,7 @@
   "title": "A living aether that trades water",
   "hint": "In the ship's cabin, Tress grows something black from a few grains. What does it ask of her, and what can she then do?",
   "nudge": "Watch the night experiment with midnight spores, and hear what the narrator says about how such a partnership should work.",
-  "answer": "Midnight spores are a rogue form of aether, a living magic, and they can form a Luhel bond, a partnership, with a person. The person pays with water from their body, then steers the black shape and sees through it. The narrator says true aethers work as real partners, so there is far more to aethers than the seas.",
+  "answer": "Midnight spores are a rogue form of aether, a living magic, and they can form a Luhel bond, a partnership, with a person. The person pays with water from their body, then steers the black shape and sees through it. The narrator says true aethers work as real partners.",
   "class": "book",
   "sources": [
    {
@@ -8310,7 +8310,7 @@
   "title": "The tower leaves the planet",
   "hint": "When the Sorceress loses the final quarrel and must leave, watch closely. What happens to her tower?",
   "nudge": "After the standoff she is ordered off the world. Think about what her home had been all along.",
-  "answer": "The Sorceress leaves the planet inside her tower, which turns out to be a spaceship. Some people in this universe can simply fly between worlds in machines, with no magic doorway required. That changes who can reach whom, and how quickly worlds might meet.",
+  "answer": "The Sorceress leaves the planet inside her tower, which turns out to be a spaceship. Some people in this universe can simply fly between worlds in machines, with no magic doorway required. That changes who can reach whom.",
   "class": "book",
   "sources": [
    {
@@ -8388,7 +8388,7 @@
   "title": "Strong power reshapes a body",
   "hint": "Yumi borrows Nikaro's body, yet eats, tires and even looks like herself. What explanation comes over the noodles?",
   "nudge": "In the noodle shop, hear why this borrowed body does not keep its owner's shape.",
-  "answer": "Nikaro's body takes on Yumi's appearance while she is in it because she is so highly Invested, meaning filled with the power behind magic. A strong enough soul can rewrite the flesh around it. That idea helps explain oddities in powerful people elsewhere.",
+  "answer": "Nikaro's body takes on Yumi's appearance while she is in it because she is so highly Invested, meaning filled with the power behind magic. A strong enough soul can rewrite the flesh around it.",
   "class": "book",
   "sources": [
    {
@@ -8458,7 +8458,7 @@
   "title": "A spiritual tie can be stretched",
   "hint": "Yumi and Nikaro cannot walk far apart until the noodle shop keeper helps. What does Design actually adjust?",
   "nudge": "At the counter, while others eat, Design works on something that nobody can see.",
-  "answer": "Design lengthens the Connection, a spiritual tie, between Nikaro and the body Yumi is using, so the two can move farther apart. Ties between souls are real things here, and someone with the right skill can adjust them. They are more than a figure of speech.",
+  "answer": "Design, the keeper of the noodle shop, lengthens the Connection, a spiritual tie, between Nikaro and the body Yumi is using, so the two can move farther apart. Ties between souls are real things here, and someone with the right skill can adjust them. They are more than a figure of speech.",
   "class": "book",
   "sources": [
    {
@@ -8493,7 +8493,7 @@
   "title": "Memory is part of the soul",
   "hint": "When Yumi and Nikaro have their souls read, one result holds a surprise. What has happened to Yumi?",
   "nudge": "Compare what the examination shows for each of them, and look for something that should be there but is not.",
-  "answer": "A person's memory is part of their soul, so losing memories can leave a wound there. An examination of Yumi's spiritweb, the spiritual pattern that makes up a person, finds a wound suggesting that memories have been cut out. So in these books a gap in memory can be damage to the spirit, which a skilled examiner may detect.",
+  "answer": "A person's memory is part of their soul, so losing memories can leave a wound there. An examination of Yumi's spiritweb, the spiritual pattern that makes up a person, finds a wound suggesting that memories have been cut out. So here a gap in memory can be damage to the spirit, which a skilled examiner may detect.",
   "class": "book",
   "sources": [
    {
@@ -8954,7 +8954,7 @@
   "title": "A salute from a bridge crew",
   "hint": "After driving off attackers without a kill, Nomad makes a small gesture nobody there understands. Where have you seen it?",
   "nudge": "Watch how the fight ends: a practice routine, then a sign with the hands and a name.",
-  "answer": "Nomad gives the Bridge Four salute, the sign of Kaladin's crew on Roshar: he is Sigzil, once one of its members. A side character from The Stormlight Archive is still alive much later, wandering between worlds. People from early books carry on into later ones.",
+  "answer": "Nomad gives the Bridge Four salute, the sign of Kaladin's crew on Roshar: he is Sigzil, once one of its members. A side character from The Stormlight Archive is still alive much later, wandering between worlds.",
   "class": "book",
   "sources": [
    {
@@ -8993,7 +8993,7 @@
   "title": "Dragons grow up as people",
   "hint": "In the prologue of Isles of the Emberdark, a child waits years for one morning. What is the long wait meant to teach?",
   "nudge": "In the opening pages, listen to Frost explain what the young cannot yet do, and why.",
-  "answer": "Dragons spend their first thirty years in human form before they can change shape, so that they learn empathy for mortals. Frost treats this as an old and deliberate wisdom. So a person met on any world might really be a young dragon.",
+  "answer": "Dragons spend their first thirty years in human form before they can change shape, so that they learn empathy for mortals. Frost treats this as an old and deliberate wisdom.",
   "class": "book",
   "sources": [
    {
@@ -9264,7 +9264,7 @@
   "title": "A Roshar people among the stars",
   "hint": "The crew keep their distance from Chrysalis, who is meant to patch them up. What is their doctor really?",
   "nudge": "Think about how Chrysalis is built, and how others react to her kind.",
-  "answer": "Chrysalis, the ship's doctor, is one of the Sleepless, a people also found on Roshar: each is a single mind made of many small creatures. So members of this people also work far from that world. Others fear her kind, and Chrysalis must hide from the Scadrians who come aboard.",
+  "answer": "Chrysalis, the ship's doctor, is one of the Sleepless, a people also found on Roshar: each is a single mind made of many small creatures. So members of this people also work far from that world. Others fear her kind, and Chrysalis must hide from the Scadrians, people from another planet, who come aboard.",
   "class": "book",
   "sources": [
    {
@@ -9308,7 +9308,7 @@
   "title": "Who is telling this story",
   "hint": "Think about the voice telling this tale. Who might be speaking, and how would they know it all?",
   "nudge": "Think back to the people December noticed early on. Watch how the voice telling the tale speaks of one of them.",
-  "answer": "The oddly dressed stranger December noticed at the inn is Hoid, who is telling this tale. Hoid is a storyteller who turns up across the Cosmere, the shared universe of these books. So this fairy tale belongs to that universe, and its narrator played a part in the events.",
+  "answer": "The oddly dressed stranger December noticed at the inn is Hoid, who is telling this tale. Hoid is a storyteller who turns up across the Cosmere, the shared universe of these books. So this fairy tale belongs to that universe, and its narrator appears in it.",
   "class": "book",
   "sources": [
    {
@@ -9416,7 +9416,7 @@
   "title": "Another look ahead, on request",
   "hint": "Late in the story, December wants something only the storyteller can give. What is it? The place is approximate.",
   "nudge": "Remember how she came to have a whole lifetime of memories, then listen for what she asks Hoid to do.",
-  "answer": "Facing a threat she cannot yet handle, December asks Hoid to send her ahead again, and she lives another lifetime learning about demons. So Hoid could cause the long life she lived earlier. He carries a power that shows possible futures, a tool that could matter anywhere.",
+  "answer": "Facing a threat she cannot yet handle, December asks Hoid to send her ahead again, and she lives another lifetime learning about demons. So it was within Hoid's power to cause the long life she lived earlier. He carries a power that shows possible futures.",
   "class": "book",
   "sources": [
    {
@@ -9515,10 +9515,10 @@
   "place": "p40",
   "subject": "e0501",
   "kind": "magic",
-  "title": "Demons from a dead god",
+  "title": "Where the demons may come from",
   "hint": "The demons of this river land must have come from somewhere. Do other books offer a clue?",
   "nudge": "Look at what runs in the colored rivers, and recall which godly power another series says was destroyed.",
-  "answer": "This world's demons are understood to come from Ambition, a Shard (a piece of the original god) that was destroyed. Its remains spread across worlds as living power, magic with form and mind. A war between gods long ago still shapes daily life in a distant kingdom.",
+  "answer": "This world's demons appear to come from Ambition, a Shard (a piece of the original god) that was destroyed. Its remains spread across worlds as living power, magic with form and mind. A war between gods long ago still shapes daily life in a distant kingdom.",
   "class": "book",
   "sources": [
    {
@@ -9635,8 +9635,8 @@
   "kind": "magic",
   "title": "An oil that switches magic off",
   "hint": "One assassin should be easy for Kenton to fling aside, but the sand fails. What has she done?",
-  "nudge": "Find out what the attacker has put on her skin, and where that substance comes from.",
-  "answer": "An assassin coated in terken oil, made from the shell of a creature that lives deep in the sand, cannot be moved by Kenton's sand. A natural substance cancels the magic. Materials that resist or block powers appear on several worlds, so each one is worth remembering.",
+  "nudge": "Read what is learned about the attacker afterward, and think about the creatures living beneath the desert.",
+  "answer": "An assassin coated in terken oil, made from the shell of a creature that lives deep in the sand, cannot be moved by Kenton's sand. A natural substance cancels the magic.",
   "class": "book",
   "sources": [
    {
@@ -9675,7 +9675,7 @@
   "kind": "shard",
   "title": "A world that keeps visitors out",
   "hint": "Pair this desert story with the essay on its star system. Which godly power lies behind the sand?",
-  "nudge": "Look in the essay for the name of the Shard here, and for its attitude toward visitors.",
+  "nudge": "Look in the essay for the name of the Shard here, and for what that power has done to this star system.",
   "answer": "This world's magical power comes from Autonomy, a Shard (a piece of the original god). Autonomy has blocked outsiders' access to this star system. So one god's temperament can make a whole world hard to reach.",
   "class": "book",
   "sources": [
@@ -9794,7 +9794,7 @@
   "title": "Hair that tells on you",
   "hint": "In the plain court of Idris, what might a careful watcher learn about the princesses without hearing them say a word?",
   "nudge": "Early on, watch Siri, Vivenna and their father when feelings run high.",
-  "answer": "The royal family of Idris have the Royal Locks, hair that changes color with their mood unless they control it. It is a small magic carried in the blood, in a kingdom that distrusts magic. Powers that pass down through a family are worth watching across worlds.",
+  "answer": "The royal family of Idris have the Royal Locks, hair that changes color with their mood unless they control it. It is a small magic carried in the blood, in a kingdom that distrusts magic.",
   "class": "book",
   "sources": [
    {
@@ -9862,7 +9862,7 @@
   "title": "Dye that feeds magic",
   "hint": "T'Telir is drenched in color. As Vivenna walks the Hallandren capital, what does she learn about where that brightness comes from?",
   "nudge": "Follow Vivenna through the Hallandren capital and think about where the city's famous dyes come from.",
-  "answer": "Whoever supplies what a magic uses up can hold real power. Awakening, which works with Breath (life force), also drains away color. The Tears of Edgli, flowers that give cheap rich dyes, bring Hallandren wealth and a ready stock of color. Raw materials for magic can shape trade and politics, so watch who controls them.",
+  "answer": "Whoever supplies what a magic uses up can hold real power. Awakening, which works with Breath (life force), also drains away color. The Tears of Edgli, flowers that give cheap rich dyes, bring Hallandren wealth and a ready stock of color. Raw materials for magic can shape trade and politics.",
   "class": "book",
   "sources": [
    {
@@ -9948,7 +9948,7 @@
   "kind": "magic",
   "title": "The black sword copies another blade",
   "hint": "Vasher's talking black sword is a strange thing to invent. What might have given its maker the idea?",
-  "nudge": "Think about where Vasher had travelled before forging it, and what is carried there.",
+  "nudge": "Think about what else its maker might have seen, and which weapons in other books this one brings to mind.",
   "answer": "The author has said that Vasher visited Roshar, saw Shardblades (soul-cutting swords made from spren), then went home and tried to make one with Awakening, the Breath magic of his world. Nightblood was the result. Imitating one world's magic with another produced something very different and dangerous.",
   "sources": [
    {
@@ -10056,7 +10056,7 @@
   "kind": "magic",
   "title": "Lingering souls and shades are one kind",
   "hint": "Kelsier refused to move on after death. What exactly has he become?",
-  "nudge": "Think of other dead who will not leave, on a world where the nights are dangerous.",
+  "nudge": "Think about stories from other worlds in which something of a dead person stays behind.",
   "answer": "The author has said that Kelsier's lingering spirit is the same kind of thing as a shade from the Forests of Hell. Both are Cognitive Shadows, minds of the dead kept going by Investiture (magical power). Shades behave differently because of their world's own Investiture and its lack of a Shard (piece of a god).",
   "sources": [
    {
@@ -10220,7 +10220,7 @@
   "title": "Is Harmony turning into something else?",
   "hint": "The god who watches over the Mistborn world is acting strangely in The Lost Metal. What might be happening to him?",
   "nudge": "Weigh what is said about the two halves of his power pulling apart, and who gains from his hesitation.",
-  "answer": "Theory: Sazed, who holds the Shards Ruin and Preservation (two pieces of a shattered god) as the god Harmony, is slipping toward a harsher form called Discord. In its favour, The Lost Metal raises that name, while Sazed struggles to act with opposed powers. Nothing settles it yet.",
+  "answer": "Theory: Sazed, who holds the Shards Ruin and Preservation (two pieces of a shattered god) as the god Harmony, is slipping toward a harsher form called Discord. In its favour, The Lost Metal raises that name, while Sazed struggles to act with opposed powers. Nothing in these books settles it.",
   "sources": [
    {
     "url": "https://www.17thshard.com/forums/topic/193570-harmony-vs-discord/",
@@ -10262,7 +10262,7 @@
   "kind": "open",
   "title": "Is the blast a meeting of opposites?",
   "hint": "The blast in the laboratory of The Lost Metal may follow a wider rule. Which other books could help explain it?",
-  "nudge": "Compare what happens when two god metals are forced together with what a Roshar scholar learned about Light.",
+  "nudge": "Set this blast beside the experiments of a scholar on another world, and ask what they share.",
   "answer": "Theory: forcing trellium into harmonium, two metals made of gods' power, explodes for the same reason as Roshar's Light (magical power) meeting anti-Light, its opposite: opposed powers destroy each other. The repulsion and sudden energy support this. However, the metals also split apart, so it may be more like splitting atoms.",
   "sources": [
    {
@@ -10340,7 +10340,7 @@
   "title": "A metal the dead cannot ignore",
   "hint": "In the Forests of Hell, which costly household supply do people reach for when a fight turns desperate?",
   "nudge": "Look at what coats blades and bolts, and what is rubbed on a wounded person afterwards.",
-  "answer": "Silver is the one thing that works against shades, the dangerous spirits of the dead, and it can stop the withering their touch causes. Contact with them spoils the metal, so it must be maintained and replaced. An ordinary metal that acts on spirits is worth watching for elsewhere.",
+  "answer": "Silver is the one thing that works against shades, the dangerous spirits of the dead, and it can stop the withering their touch causes. Contact with them spoils the metal, so it must be maintained and replaced.",
   "class": "book",
   "sources": [
    {
@@ -10518,7 +10518,7 @@
   "title": "Who is writing these essays",
   "hint": "One essay on the star systems includes a personal remark about childhood. What does it tell you about the writer?",
   "nudge": "Find where the essayist mentions early years, then ask which scholar you have met comes from that land.",
-  "answer": "Khriss, the scholar from White Sand, writes the essays on each star system. So she has studied places far beyond the desert where you met her. What the pages say is one observer's view, which could be incomplete.",
+  "answer": "Khriss, the scholar from White Sand, writes the essays on each star system. So she has studied places far beyond the desert where you met her. What the pages say is one observer's view.",
   "class": "book",
   "sources": [
    {
@@ -10557,7 +10557,7 @@
   "kind": "place",
   "title": "The hardest realm to cross",
   "hint": "The essay on Elantris's star system warns travellers. What makes crossing its realm of minds so risky?",
-  "nudge": "Think about where the power of two broken gods ended up, and who must pass near it.",
+  "nudge": "Recall what happened to the gods who settled there, then read what the essay says travellers meet.",
   "answer": "Travel through the Cognitive Realm, the realm of minds, is extremely dangerous on Sel, the world of Elantris. The Dor, the trapped power of two dead gods, rages there without control. Worlds are not equally easy to reach, and here the death of gods has blocked the road.",
   "class": "book",
   "sources": [
@@ -10638,8 +10638,8 @@
   "kind": "open",
   "title": "A gateway where no god lives",
   "hint": "The essay on Sixth of the Dusk's system says one thing is absent. Which feature of the first planet makes that strange?",
-  "nudge": "Set what the writer says about gods in this system beside the pool on the island.",
-  "answer": "No Shard (piece of the old god) lives in the Drominad system, yet its first planet has a pool joining the physical world to the Cognitive Realm, the realm of minds. Such doorways usually form where divine power gathers, so something here remains unexplained.",
+  "nudge": "Set what the writer says about gods in this system beside what you saw on the island.",
+  "answer": "No Shard (piece of the old god) lives in the Drominad system, yet its first planet has a pool joining the physical world to the Cognitive Realm, the realm of minds. Such doorways usually form where divine power gathers, so this gateway is a puzzle.",
   "class": "book",
   "sources": [
    {
@@ -10721,7 +10721,7 @@
   "title": "The old world is not empty",
   "hint": "The essay on Roshar's system revisits the burned world humans once fled. What does it report about that place today?",
   "nudge": "Read closely what the writer reports about the burned world closest to the sun.",
-  "answer": "Ashyn, the world that humans ruined and fled before settling Roshar, still has people on it, said to live in floating cities. The disaster did not finish that planet. A whole branch of humanity lives next door, and the Roshar books barely touch on it.",
+  "answer": "Ashyn, the world that humans ruined and fled before settling Roshar, still has people on it, said to live in floating cities. The disaster did not finish that planet. A whole branch of humanity lives next door.",
   "class": "book",
   "sources": [
    {
@@ -10836,7 +10836,7 @@
   "title": "A weapon recipe kept silent",
   "hint": "Zahel gives Kaladin advice, then adds a few words about himself. What might be behind them?",
   "nudge": "Read past the advice on choosing. Set the swordmaster's last remark beside what you know of his earlier life.",
-  "answer": "Some dangerous magic is buried on purpose. Zahel appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, to stop the making of more swords like Nightblood, a talking black blade. Zahel's wish to have picked the choice that let him sleep may look back on this. A traveller can carry dangerous knowledge between worlds.",
+  "answer": "Some dangerous magic is buried on purpose. Zahel appears to be Vasher of Warbreaker, who killed Shashara, a fellow scholar, to stop the making of more swords like Nightblood, a talking black blade. Zahel tells Kaladin he wishes he had made the choice that would let him sleep, which may look back on this. A traveller can carry dangerous knowledge between worlds.",
   "sources": [
    {
     "url": "https://stormlightarchive.fandom.com/wiki/Words_of_Radiance:_Chapter_81",
@@ -11045,8 +11045,8 @@
   "kind": "magic",
   "title": "A warning from the other side",
   "hint": "In chapter twenty-seven, Vin turns away from an informant on a sudden bad feeling. A later book shows where it came from.",
-  "nudge": "Find the same street scene from another point of view in Secret History. Someone there is desperate for Vin to leave.",
-  "answer": "Vin's unease about the beggar, who is the wanderer Hoid, was not just instinct. Kelsier, dead but lingering in the Cognitive Realm (the realm of minds), recognised Hoid and strained to make Vin leave. In time he found that Vin could sense him. So the dead can sometimes nudge the living, and a gut feeling in these books may have an author.",
+  "nudge": "Find the same street scene told from another point of view in Secret History, and watch who else is there.",
+  "answer": "Vin's unease about the beggar, who is the wanderer Hoid, was not just instinct. Kelsier, dead but lingering in the Cognitive Realm (the realm of minds), recognised Hoid and strained to make Vin leave. In time he found that Vin could sense him. So the dead can sometimes nudge the living, and a gut feeling here may have an author.",
   "class": "book",
   "sources": [
    {
@@ -11130,8 +11130,8 @@
   "kind": "magic",
   "title": "Scripture that stores a spell",
   "hint": "Note the exact wording of the sayings the priestess Amaal holds so dear.",
-  "nudge": "Keep hold of what Amaal quotes from the Prophet, and compare it with what is needed to work the great sword.",
-  "answer": "A religion's sayings can carry working magic. The mandata, holy sayings of the Prophet, double as the command words for the sword that binds a giant demon. A Command is a spoken order that magic obeys. So old scripture on any world is worth a close listen, even when it sounds like plain moral advice.",
+  "nudge": "Keep hold of what Amaal quotes from the Prophet, and watch for those words turning up where you would not expect scripture.",
+  "answer": "A religion's sayings can carry working magic. The mandata, holy sayings of the Prophet, double as the command words for the sword that binds a giant demon. A Command is a spoken order that magic obeys.",
   "class": "book",
   "sources": [
    {
@@ -11178,7 +11178,7 @@
   "title": "A god who waits for consent",
   "hint": "Miles calls on an unfamiliar power. Consider what this world's own god might do about Miles, and why that does not happen.",
   "nudge": "Miles carries pierced metal. Think about what Sazed would have to be willing to do to someone, and what Sazed believes.",
-  "answer": "The author says Harmony, this world's god, will not take direct control of people unless they have given themselves to Harmony, as most kandra (a shapeshifting people) have by now. Even then Harmony usually only nudges. So a god's own beliefs can limit it. The author also flags Trell, the name Miles calls: a god from the old religions Sazed described.",
+  "answer": "The author says Harmony, this world's god, will not take direct control of people unless they have given themselves to Harmony, as most kandra (a shapeshifting people) have by now. Even then Harmony usually only nudges. So a god's own beliefs can limit it.",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-fifteen",
@@ -11215,7 +11215,7 @@
   "title": "Not every visit is a mission",
   "hint": "A shabby guest chats with the newlyweds. What would bring someone like that to a wedding?",
   "nudge": "Before the trouble starts, see who is talking with the bride and groom. Remember other beggars who were more than they seemed.",
-  "answer": "The author has said that the scruffy guest is Hoid, a wanderer between worlds, who came only for the wedding and was not much interested in what was happening on that world. How deeply Hoid gets involved depends on how interested Hoid is. So spotting this wanderer does not always mean something huge is under way: sometimes it is just a social call.",
+  "answer": "The author has said that the scruffy guest is Hoid, a wanderer between worlds, who came only for the wedding and was not much interested in what was happening on that world. Hoid's involvement goes only as deep as Hoid's interest. So spotting this wanderer does not always mean something huge is under way: sometimes it is just a social call.",
   "sources": [
    {
     "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
@@ -11256,7 +11256,7 @@
   "title": "A god left an instruction book",
   "hint": "The city did not have to invent everything. Where did some of its knowledge come from?",
   "nudge": "Watch Waxillium switch on the electric lights, and later think about the Path. What older writing comes up both times?",
-  "answer": "People of the city draw on the Words of Founding, writings left by Sazed, who became the god Harmony. They give hints about science, such as electricity, and describe hundreds of religions. So someone holding godly power did more than remake the land: Sazed chose what knowledge to pass down. On any world, ask what a god decided to hand down, or leave out.",
+  "answer": "People of the city draw on the Words of Founding, writings left by Sazed, who became the god Harmony. They give hints about science, such as electricity, and describe hundreds of religions. So someone holding godly power did more than remake the land: Sazed chose what knowledge to pass down.",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Words_of_Founding",
@@ -11296,7 +11296,7 @@
   "title": "Mend the magic, mend the people",
   "hint": "As the night ends, watch closely what happens to old cuts and to someone who cannot rise.",
   "nudge": "Look at Matisse's cheek and at Dashe, at the moment the light returns around the city.",
-  "answer": "When the magic of Elantris is restored, old wounds close at once. Dashe, left in endless pain with a sword through the chest, rises healed. So damage to a magic was damage to the people bound to it, and repairing it repaired them. What looks like a permanent curse in these books may be a fault that can be fixed.",
+  "answer": "When the magic of Elantris is restored, old wounds close at once. Dashe, left in endless pain with a sword through the chest, rises healed. So damage to a magic was damage to the people bound to it, and repairing it repaired them. What looked like a permanent curse was a fault that could be fixed.",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/the-hope-of-elantris/",
@@ -11330,7 +11330,7 @@
   "subject": "e0451",
   "kind": "magic",
   "title": "A seon can serve again",
-  "hint": "After Ashe's tale, Raoden recalls rewarding a father. Think about who was free to be given, and why.",
+  "hint": "After Ashe's tale, Raoden recalls rewarding a father. Ask how that gift came to be available to give.",
   "nudge": "Look at the two companions handed to Dashe, and what had happened to the people they served before.",
   "answer": "A seon, a thinking ball of light bound to a person, can outlive that person. When Elantris was restored, seons whose masters had died got their wits back and had no one to serve, so Raoden gave two of them to Dashe. So this bond need not end with one life: repair the magic, and a broken companion can find someone new.",
   "sources": [
@@ -11368,7 +11368,7 @@
   "title": "Talking can wake a mind",
   "hint": "A pigeon in an alley is only pretending to eat. Keep an eye on it through the visits that follow.",
   "nudge": "Follow the talk about names, and what the researcher notices about the bird's shape and colours.",
-  "answer": "A demon here is magical power in the shape of a pigeon. The more Tyvneri talks with it, the more it acts like a person with its own wishes, and it accepts a name. So living power can seem to grow a self through contact with people. That is worth remembering wherever magic seems to think.",
+  "answer": "A demon here is magical power in the shape of a pigeon. The more Tyvneri talks with it, the more it acts like a person with its own wishes, and it accepts a name. So living power can seem to grow a self through contact with people.",
   "sources": [
    {
     "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
@@ -11402,7 +11402,7 @@
   "kind": "person",
   "title": "The storyteller has an apprentice",
   "hint": "Listen to what Wit says on leaving, after the tale in the chasm. Someone is nearer to Kaladin than Kaladin knows.",
-  "nudge": "Wit asks for somebody to be looked after. Which bridgeman knows about other lands and once had an unusual teacher?",
+  "nudge": "Wit asks for somebody to be looked after. Think over what Kaladin's own men have said about their pasts.",
   "answer": "Before leaving, Wit asks Kaladin to look after an apprentice, meaning Sigzil of Bridge Four. Sigzil trained with Wit as a Worldsinger, a traveller who carries tales and customs from one people to another. So the wandering storyteller does not only tell stories: Wit passes the craft on, and a pupil of this odd figure can be hiding in plain sight.",
   "sources": [
    {
@@ -11480,7 +11480,7 @@
   "title": "A metal that can stop a Shardblade",
   "hint": "Hardly anything stops a Shardblade. In Dawnshard, catch the exception that someone mentions.",
   "nudge": "The exception is a material Roshar mostly gets by changing other things into it. Note the condition about thickness.",
-  "answer": "Aluminum can stop a Shardblade, a magic sword that cuts through stone and souls, if the piece is thick enough. On Roshar it is rare, got mainly by Soulcasting, the art of changing one material into another, though some comes through trade. A metal that can stand against magic is worth tracking wherever powers clash, on this world or any other.",
+  "answer": "Aluminum can stop a Shardblade, a magic sword that cuts through stone and souls, if the piece is thick enough. On Roshar it is rare, got mainly by Soulcasting, the art of changing one material into another, though some comes through trade.",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Aluminium",
@@ -11520,7 +11520,7 @@
   "title": "The gods agreed to stay apart",
   "hint": "Read the headings in the second part of Oathbringer as letters. What does the first writer say others agreed to?",
   "nudge": "The writer complains about neighbours who did not do as they had said. What had they said?",
-  "answer": "A letter in the Oathbringer headings says the Shards, pieces of godhood, agreed not to interfere with one another, and that few have held to this. The same writer warns that no good comes of two Shards settling in one place. So a god reaching into another's world is worth noticing, and so is any world that holds two.",
+  "answer": "A letter in the Oathbringer headings says the Shards, pieces of godhood, agreed not to interfere with one another, and that few have held to this. The same writer warns that no good comes of two Shards settling in one place.",
   "sources": [
    {
     "url": "https://coppermind.net/wiki/Oathbringer/Epigraphs",
@@ -11559,7 +11559,7 @@
   "title": "A kingdom on one demon's blood",
   "hint": "Early on, the story stops to explain the water December walks beside. What is it really?",
   "nudge": "Follow the aside about the rivers, and what the priests say lies far upstream.",
-  "answer": "The three great rivers of Mountaincrest, December's kingdom, are the blood of a single demon, a huge magical creature. Priests say a prophet pinned it with a sword centuries ago. Towns live along this blood, so whatever happens to that one captive reaches everyone downstream.",
+  "answer": "The three great rivers of Mountaincrest, December's kingdom, are the blood of a single demon, a huge magical creature. Priests say a prophet pinned it with a sword centuries ago. Towns live along this blood, so a whole kingdom depends on a single creature.",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/the-fires-of-december",
@@ -11628,7 +11628,7 @@
   "title": "A power that broke itself",
   "hint": "Early on, something shines through the darkness over the city, and the narrator admits to being unsure why.",
   "nudge": "In the first chapter, read the aside about the shroud and the star. Who does the narrator say did something close by?",
-  "answer": "The narrator says Virtuosity Splintered herself close to here, and suspects that is why the star's light gets through. To Splinter is to break a Shard, one of the pieces of an original god, into smaller parts. So a Shard can shatter itself, and the results can linger over a world.",
+  "answer": "The narrator says that Virtuosity, a Shard (a piece of an original god), Splintered herself close to here, and suspects that is why the star's light gets through. To Splinter is to break a Shard into smaller parts. So a Shard can shatter itself, and the results can linger over a world.",
   "class": "book",
   "sources": [
    {
@@ -11664,7 +11664,7 @@
   "title": "Elantrian magic on a spore sea",
   "hint": "Inside the tower at the end of Tress, look at what is drawn on the floor and what the cabin boy draws.",
   "nudge": "Compare the symbols in the final confrontation with the written magic of another book. What did the wager promise the winner?",
-  "answer": "Aons, the written magic of Elantris, mark the floor in the Sorceress's tower, and Hoid draws them to shield Tress. Hoid wins the power of an Elantrian, one of the magic users of that book, by winning a wager with the Sorceress. So a magic tied to one land can be carried and passed on far from home.",
+  "answer": "Aons, the written magic of Elantris, mark the floor in the Sorceress's tower, and Hoid draws them to shield Tress. Hoid gains the power of an Elantrian, one of the magic users of that book, by winning a wager with the Sorceress. So a magic tied to one land can be carried and passed on far from home.",
   "class": "book",
   "sources": [
    {
@@ -11749,7 +11749,7 @@
   "title": "Machines that run on captives",
   "hint": "Down in a pit, beside a pillar set with gems, a scholar explains to her ward what makes such devices work at all.",
   "nudge": "Read the talk between Jasnah and Shallan by the jewelled column. What has to be inside the gem, and what is done to it?",
-  "answer": "Fabrials, the magical devices of Roshar, work by trapping a spren (a living idea) in a gem and stimulating it to act. So much of the useful technology here depends on captured beings. That is worth weighing wherever a machine seems to do magic by itself.",
+  "answer": "Fabrials, the magical devices of Roshar, work by trapping a spren (a living idea) in a gem and stimulating it to act. So much of the useful technology here depends on captured beings.",
   "class": "book",
   "sources": [
    {
@@ -11789,7 +11789,7 @@
   "kind": "magic",
   "title": "One prisoner, a whole people dimmed",
   "hint": "In a memory from years ago, a young scholar hears an old account of what happened when one great enemy was taken.",
-  "nudge": "Follow Venli's past. Which of the Unmade was handing out forms, and what did the singers lose when that one was captured?",
+  "nudge": "Follow Venli's past. Which of the Unmade is the account about, and what followed for the singers?",
   "answer": "Ba-Ado-Mishram, one of the Unmade (ancient great spren), was Connected, tied in spirit, to all the singers and gave them powerful forms. When humans captured Mishram, the singers lost part of themselves. So a spiritual tie can reach a whole people, and cutting it can damage them for generations.",
   "class": "book",
   "sources": [
@@ -11909,7 +11909,7 @@
   "title": "Gatekeepers still following old orders",
   "hint": "In the final battle, escape depends on persuading two beings whose answer has nothing to do with whether there is enough fuel.",
   "nudge": "Watch Shallan at the platform on the Shadesmar side. Who runs the gate, why do they refuse, and whose order are they obeying?",
-  "answer": "This Oathgate, part of an old network of magical gates, is run by two spren (living ideas). They could move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, ordered them not to. So these gates reach further than city to city, and old divine orders still bind.",
+  "answer": "The Oathgate used in that escape, part of an old network of magical gates, is run by two spren (living ideas). They could move people to and from Shadesmar, the realm of thought, but refuse because Honor, a god now dead, ordered them not to. So these gates reach further than city to city, and old divine orders still bind.",
   "class": "book",
   "sources": [
    {
@@ -11990,7 +11990,7 @@
   "title": "A familiar traveller plays on deck",
   "hint": "Not every figure in the art is just scenery. Watch who supplies the music, especially near the end.",
   "nudge": "On the ship bound for Darkside, study the hooded player with the stringed instrument, then search earlier pictures for the same figure.",
-  "answer": "The hooded musician on the ship to Darkside, the other half of this planet, is Hoid, the storyteller who also appears on Roshar. He can be spotted in the background earlier too. So this desert world is on his travels, and in these books it pays to study the bystanders.",
+  "answer": "The hooded musician on the ship to Darkside, the other half of this planet, is widely taken to be Hoid, the storyteller who also appears on Roshar. The figure can be spotted in the background earlier too. If so, this desert world is on Hoid's travels.",
   "sources": [
    {
     "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
@@ -12023,7 +12023,7 @@
   "kind": "magic",
   "title": "A god's servant copies living things",
   "hint": "In a vision, Dalinar fights in the dark with whatever is at hand. Look hard at what he is fighting.",
-  "nudge": "In the chapter Starfalls, notice how strange the bodies of the attackers are and what leaves their wounds. Someone made them.",
+  "nudge": "In the chapter Starfalls, notice how strange the bodies of the attackers are and what leaves their wounds.",
   "answer": "The black creatures in the vision are Midnight Essence. Oathbringer shows their source: Re-Shephir, the Midnight Mother, one of the Unmade (ancient great spren tied to the god Odium). Her creatures copy people and beasts, a clumsy attempt to understand humanity. So a being of pure magic can study people by making solid, deadly imitations.",
   "sources": [
    {
@@ -12154,7 +12154,7 @@
   "title": "Power that waits for harm",
   "hint": "In a chapter where Zane opens up to Vin, listen for how an Allomancer's gift first wakes.",
   "nudge": "A word from the first book returns here. Think about how Kelsier came into his powers.",
-  "answer": "Someone can be born able to use Allomancy, the magic of swallowed metals, and never know it. The gift usually wakes only after terrible strain, such as a savage beating or a brush with death. This is called Snapping. It shows that harm can open a person to power, a pattern to watch for in other magics.",
+  "answer": "Someone can be born able to use Allomancy, the magic of swallowed metals, and never know it. The gift usually wakes only after terrible strain, such as a savage beating or a brush with death. This is called Snapping. It shows that harm can open a person to power.",
   "class": "book",
   "sources": [
    {
@@ -12198,9 +12198,9 @@
   "subject": "e0301",
   "kind": "magic",
   "title": "Stored power resists a Push",
-  "hint": "Before questioning a prisoner, Wax judges the metal bands on the man's arms. How can he tell?",
-  "nudge": "Wax uses his power on the bands. Consider how they would behave if something were stored inside them.",
-  "answer": "Wax can tell that a prisoner's bracers are not metalminds, metal that stores a personal quality for later. If they were, he would have more trouble Pushing on them, which means shoving on metal with magic. So power held inside an object helps it resist outside magic. That is a useful rule whenever two powers meet.",
+  "hint": "Before questioning a prisoner, Wax decides something about the metal bands on the man's arms. How can he tell?",
+  "nudge": "Notice which of his own powers Wax turns on the bands, and how easily it works.",
+  "answer": "Wax can tell that a prisoner's bracers are not metalminds, metal that stores a personal quality for later. If they were, he would have more trouble Pushing on them, which means shoving on metal with magic. So power held inside an object helps it resist outside magic.",
   "class": "book",
   "sources": [
    {
@@ -12243,7 +12243,7 @@
   "title": "A mind held in by metal",
   "hint": "MeLaan has a plan for stopping the killer. Why would taking out one small thing be enough?",
   "nudge": "Think about what kandra were before they could think, and what was done to change that.",
-  "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. With both gone it falls back into a mistwraith, a mindless creature. So Hemalurgy, the craft of moving power with spikes, can supply selfhood itself. On this world metal can create a thinking being, and taking it away can end one.",
+  "answer": "A kandra, one of the shapeshifting people, owes its mind to a pair of small metal spikes called a Blessing. The killer uses only one at a time, so pulling that one would turn the killer back into a mistwraith, a mindless creature. So Hemalurgy, the craft of moving power with spikes, can supply selfhood itself. On this world metal can create a thinking being, and taking it away can end one.",
   "class": "book",
   "sources": [
    {
@@ -12286,7 +12286,7 @@
   "kind": "magic",
   "title": "Strain can stretch a gift",
   "hint": "Count the ribbons Kenton controls at the start, then again late in the story. What happened in between?",
-  "nudge": "Look at what Kenton can do each time he recovers from using far more water than is safe.",
+  "nudge": "Follow the times Kenton pushes himself hardest, and what his body goes through afterward.",
   "answer": "Overmastery means pushing sand mastery, the control of sand with the mind, until the body runs dangerously dry. It can burn the gift out. Yet Kenton comes back from it able to control more ribbons of sand than before. So the limit of a magic is not always fixed: the strain that can destroy a power can also enlarge it.",
   "class": "book",
   "sources": [
@@ -12322,7 +12322,7 @@
   "title": "Sand answers a Darksider",
   "hint": "Aboard the departing ship in the closing pages, a test is run early. Who takes it?",
   "nudge": "Khriss means to study something once home. Watch the handful of sand, and what her people have always assumed.",
-  "answer": "A common belief says that people from Darkside, the dim half of this planet, cannot master sand. Then Baon, a Darksider, takes the test and gets an unusually strong response. So the gift is not limited to one people. What a world believes about who can use its magic may simply be wrong.",
+  "answer": "A common belief says that people from Darkside, the dim half of this planet, cannot master sand. Then Baon, a Darksider, takes the test and gets an unusually strong response. So the gift is not limited to one people. What people here believed about who can use this magic was wrong.",
   "class": "book",
   "sources": [
    {

@@ -1,0 +1,283 @@
+[
+ {
+  "id": "f0002",
+  "keep": true,
+  "set": {
+   "answer": "Stormlight is power stored in gems. A trained person can draw it in, bend how things fall or stick, and even heal. It leaks away quickly, so more is always needed. Here magic runs on a fuel you can hold and spend."
+  }
+ },
+ {
+  "id": "f0005",
+  "keep": true,
+  "set": {
+   "answer": "A dying person speaks of a few who once ruled, out of sixteen, until a broken one took over. The passage gives the numbers no explanation. They are an oddly exact detail.",
+   "subject": "e871"
+  }
+ },
+ {
+  "id": "f0027",
+  "keep": true,
+  "set": {
+   "answer": "The master storyteller is named Hoid, the same name three foreigners were chasing in another book. A name that turns up in two unconnected worlds, with a teller of stories who knows history, is a curious thread."
+  }
+ },
+ {
+  "id": "f0030",
+  "keep": true,
+  "set": {
+   "answer": "Vasher is one of the Five Scholars, the ancient experts who discovered much of what Breath can do. He has lived for centuries under changing names. In this book, a single person can be far older and more important than they appear."
+  }
+ },
+ {
+  "id": "f0104",
+  "keep": true,
+  "set": {
+   "answer": "Magic can reshape the person who wields it. Long use of a Soulcaster, a device that changes one material into another, slowly turns its user into the things it makes. Kaza is sailing to Aimia, once the source of knowledge about these devices, in search of help."
+  }
+ },
+ {
+  "id": "f0111",
+  "keep": true,
+  "set": {
+   "answer": "Shadesmar, the realm of thought, has ships, ports and spren who live and trade there. Spren are living ideas. Travelers can cross Shadesmar to reach far places. That makes it a road between distant points."
+  }
+ },
+ {
+  "id": "f0116",
+  "keep": true,
+  "set": {
+   "answer": "Wit bonds a Cryptic that had been about to bond King Elhokar. A Cryptic is a spren (living idea) made of patterns. The bond makes Wit a Lightweaver, a kind of Radiant (magical knight) who creates illusions. So the jester, who seems to be far more than that, now holds Roshar's magic."
+  }
+ },
+ {
+  "id": "f0121",
+  "keep": true,
+  "set": {
+   "answer": "The fuel for magic need not be collected from outside. Lift turns food into Stormlight inside her own body, while others must draw that power from gems. Her gift is rare, perhaps unique. So some people can break a rule that seemed fixed."
+  }
+ },
+ {
+  "id": "f0122",
+  "keep": true,
+  "set": {
+   "answer": "Arclo is one of the Sleepless: a single mind made of many small creatures, shaped to look like a man. He says others like him exist and once knew the Radiants, Roshar's oath-bound knights. So old, hidden beings are watching events, and they can disguise what they are."
+  }
+ },
+ {
+  "id": "f0142",
+  "keep": true,
+  "set": {
+   "hint": "In Rhythm of War, Mraize lets Shallan see the long game of the Ghostbloods. What do they want that they cannot do?"
+  }
+ },
+ {
+  "id": "f0143",
+  "keep": true,
+  "set": {
+   "answer": "A black sand can measure the strength of magical power. It turns white near Stormlight, the power stored in gems, and changes faster when the power is stronger."
+  }
+ },
+ {
+  "id": "f0146",
+  "keep": true,
+  "set": {
+   "answer": "Stormlight and Voidlight, glowing powers from two rival gods, can be blended to fill one gem. The trick is to sing the rhythms of Honor and Odium in harmony. Those two are Shards, pieces of godhood. So the Lights of rival gods can be joined, not only set against each other."
+  }
+ },
+ {
+  "id": "f0153",
+  "keep": true,
+  "set": {
+   "answer": "Ishar has been dragging spren into the physical world, where they grow bodies and die. Ishar is a Herald, one of the ancient champions of the Almighty, Roshar's God. Spren are living ideas that normally have no flesh here. So the border between thought and matter can be forced."
+  }
+ },
+ {
+  "id": "f0154",
+  "keep": true,
+  "set": {
+   "answer": "Odium agrees to a contest of champions and says he cannot break his word. Odium is a Shard, a piece of godhood, and a Shard is bound by the agreements it makes. So careful wording can limit a being that no army could."
+  }
+ },
+ {
+  "id": "f0155",
+  "keep": true,
+  "set": {
+   "answer": "The Sibling, the great spren of the tower city Urithiru, is the child of Honor and Cultivation. A spren is a living idea, and Honor and Cultivation are Shards, pieces of godhood. So two Shards can work together to make a new being."
+  }
+ },
+ {
+  "id": "f0180",
+  "keep": true,
+  "set": {
+   "answer": "Gavilar, the old king, keeps a scholar who comes from another world. So a visitor from elsewhere was helping a king experiment with strange powers before the war even began."
+  }
+ },
+ {
+  "id": "f0182",
+  "keep": true,
+  "set": {
+   "answer": "Felt, a soldier and scout from Dalinar's camp, is a spy for the Ghostbloods, a secret society. He is the same Felt who served in the Mistborn trilogy, so he has crossed between worlds. So the Ghostbloods had quietly placed someone from elsewhere inside a household that matters."
+  }
+ },
+ {
+  "id": "f0183",
+  "keep": true,
+  "set": {
+   "answer": "Beyond the physical world and Shadesmar, the realm of thought, lies the Spiritual Realm. It is the deepest layer of reality. There the past can be witnessed, and it is easy to become lost."
+  }
+ },
+ {
+  "id": "f0184",
+  "keep": true,
+  "set": {
+   "answer": "Most of the other Shards are paying Roshar no attention. Shards are the great divine powers spread across the cosmere, the universe of these books. Cultivation shows them to the new holder of Odium, and some are still hurt from old fights with that power."
+  }
+ },
+ {
+  "id": "f0186",
+  "keep": true,
+  "set": {
+   "answer": "Koravellium Avast, who holds Cultivation, is a dragon who came from another world. Cultivation is a Shard, one of the pieces of divine power. So a dragon can be a person, and can become a god. That changes how to picture the gods here."
+  }
+ },
+ {
+  "id": "f0189",
+  "keep": true,
+  "set": {
+   "answer": "Hoid and Rysn each hold a Dawnshard, and the two pull toward each other when brought close. A Dawnshard is one of four primal Commands, very basic orders that helped create all things and were later used to break apart the god Adonalsium. These two nearly join, which is meant never to happen."
+  }
+ },
+ {
+  "id": "f0191",
+  "keep": true,
+  "set": {
+   "answer": "Rayse, who holds Odium, tells Honor that he has eliminated Ambition. Odium and Ambition are both Shards, pieces of an original godlike power. So Odium's attacks on other gods began before the wars on Roshar."
+  }
+ },
+ {
+  "id": "f0196",
+  "keep": true,
+  "set": {
+   "answer": "Roshar, the world of The Stormlight Archive, is now wrapped in a slowness bubble. Time passes far more slowly inside than outside, like a vastly larger version of the time bubbles in the Mistborn books. Many years may pass elsewhere while few pass on Roshar."
+  }
+ },
+ {
+  "id": "f0200",
+  "keep": true,
+  "set": {
+   "answer": "Tyvneri, an old historian who turns up in Jasnah's short story, comes from a world called Relam and has visited many others. So some people cross between worlds as scholars, studying how others live."
+  }
+ },
+ {
+  "id": "f0237",
+  "keep": true,
+  "set": {
+   "answer": "People at the heart of a religion can be alive and want no part of it. Baxil's mysterious employer is Shalash, one of the ten immortal Heralds, who destroys images of herself wherever she finds them. So holy art may show real, long-lived people who would tell the story very differently."
+  }
+ },
+ {
+  "id": "f0238",
+  "keep": true,
+  "set": {
+   "answer": "Cultivation, one of Roshar's gods, took Dalinar's memories of his wife. Dalinar had gone to the Old Magic, an ancient power people visit to ask for a boon, and Cultivation dealt with him personally. So a god of growth has quietly had a hand in shaping Dalinar."
+  }
+ },
+ {
+  "id": "f0242",
+  "keep": true,
+  "set": {
+   "answer": "The Thrill comes from Nergaoul, one of the Unmade. The Unmade are ancient, powerful spren (living ideas) that serve the god Odium. So the battle joy that a whole nation honors is an outside influence: here a god can work through people's emotions."
+  }
+ },
+ {
+  "id": "f0247",
+  "keep": true,
+  "set": {
+   "answer": "Zahel grumbles that having to repeat himself makes him eat the wrong flower, a saying that sounds unlike anything from Roshar, the world of this story. Zahel appears to be Vasher, a swordsman from the world of the novel Warbreaker. So an odd figure of speech can be the mark of a traveller from another world."
+  }
+ },
+ {
+  "id": "f0251",
+  "keep": true,
+  "set": {
+   "answer": "Wit almost surely swallows metal in that cup. Metal is the fuel of Allomancy, the magic of the Mistborn books, where swallowed metals grant powers such as nudging emotions. So Hoid, as Wit is also known, seems to carry an ability from another world and quietly use it on Roshar."
+  }
+ },
+ {
+  "id": "f0523",
+  "keep": true,
+  "set": {
+   "answer": "The royal family of Idris have the Royal Locks, hair that changes color with their mood unless they control it. It is a small magic carried in the blood, in a kingdom that distrusts magic."
+  }
+ },
+ {
+  "id": "f0524",
+  "keep": true,
+  "set": {
+   "answer": "Whoever supplies what a magic uses up can hold real power. Awakening, which works with Breath (life force), also drains away color. The Tears of Edgli, flowers that give cheap rich dyes, bring Hallandren wealth and a ready stock of color. Raw materials for magic can shape trade and politics."
+  }
+ },
+ {
+  "id": "f0700",
+  "keep": true,
+  "set": {
+   "answer": "Aluminum can stop a Shardblade, a magic sword that cuts through stone and souls, if the piece is thick enough. On Roshar it is rare, got mainly by Soulcasting, the art of changing one material into another, though some comes through trade."
+  }
+ },
+ {
+  "id": "f0701",
+  "keep": true,
+  "set": {
+   "answer": "A letter in the Oathbringer headings says the Shards, pieces of godhood, agreed not to interfere with one another, and that few have held to this. The same writer warns that no good comes of two Shards settling in one place."
+  }
+ },
+ {
+  "id": "f0803",
+  "keep": true,
+  "set": {
+   "answer": "Fabrials, the magical devices of Roshar, work by trapping a spren (a living idea) in a gem and stimulating it to act. So much of the useful technology here depends on captured beings."
+  }
+ },
+ {
+  "id": "t0102",
+  "keep": true,
+  "set": {
+   "answer": "The sword teacher Zahel and the guard captain Azure both seem to come from Warbreaker. In that book, one taught the other. Now both have turned up on Roshar."
+  }
+ },
+ {
+  "id": "t0103",
+  "keep": true,
+  "set": {
+   "title": "More than one reply"
+  }
+ },
+ {
+  "id": "t0301",
+  "keep": true,
+  "set": {
+   "answer": "Stormlight, the power stored in gems, is breathed in, while metal is swallowed. Both give a limited supply of power that runs out. So these two worlds share a logic of fuel, user and rules, even where the effects look nothing alike."
+  }
+ },
+ {
+  "id": "t0544",
+  "keep": true,
+  "set": {
+   "answer": "Hoid appears as a storyteller in one city and apparently as a coachman in another, on different worlds. In both places an ordinary job puts Hoid next to people who matter."
+  }
+ },
+ {
+  "id": "e09",
+  "keep": true,
+  "set": {
+   "names": [
+    {
+     "gate": {
+      "w01": "28"
+     },
+     "text": "Powers on a larger scale"
+    }
+   ]
+  }
+ }
+]

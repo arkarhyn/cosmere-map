@@ -2976,12 +2976,6 @@
    "names": [
     {
      "gate": {
-      "w01": "11"
-     },
-     "text": "An unexplained count"
-    },
-    {
-     "gate": {
       "w01": "28"
      },
      "text": "Powers on a larger scale"
@@ -5393,6 +5387,18 @@
       "w02": "85"
      },
      "text": "Gaps in foresight"
+    }
+   ]
+  },
+  {
+   "id": "e871",
+   "section": "s02",
+   "names": [
+    {
+     "gate": {
+      "w01": "11"
+     },
+     "text": "An unexplained count"
     }
    ]
   }

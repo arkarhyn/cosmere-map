@@ -1,0 +1,245 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0671",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://theoryland.com/intvmain.php?i=1120",
+   "note": "Author statements: Vasher had been to Roshar before making Nightblood; the imitation of a Shardblade with another magic system was intentional."
+  },
+  {
+   "id": "f0243",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://www.dalinar.com/the-unmade-explained-all-nine/",
+   "note": "Moelach confirmed as the source of the Death Rattles. Placement within Oathbringer rests on the guide and on a search excerpt; the exact passage was not seen."
+  },
+  {
+   "id": "f0586",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-ten",
+   "note": "Chapter 6 says the burden once carried gave the Torment; chapter 10 ties the Dawnshard to Wit and Nomad and shows the hunt. The fully explicit account comes later in the book, so this relies on an easy inference by a reader who finished Dawnshard."
+  },
+  {
+   "id": "f0013",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://en.wikipedia.org/wiki/Words_of_Radiance",
+   "note": "Prologue: first encounter with Shadesmar; the spren figure and six-year offset also seen in search excerpts."
+  },
+  {
+   "id": "f0188",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt",
+   "url": "https://storiluna.com/books/e82684db-6b49-4f9a-8d31-9a3dee9864b3/chapters/7d1ddbca-708e-468b-af23-fca9f16bd82e",
+   "note": "Search excerpt of the interlude: Long Trail, this is the fourth land, rejoining the One, leaving now."
+  },
+  {
+   "id": "f0631",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://storytellingdb.com/sel-cosmere/",
+   "note": "Danger of Sel's Cognitive Realm and the Dor as cause confirmed by this guide and by an author statement on Theoryland. The wording of the Arcanum Unbounded essay itself was not seen."
+  },
+  {
+   "id": "f0006",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt",
+   "url": "https://stormlightarchive.fandom.com/wiki/The_Way_of_Kings:_Epigraphs",
+   "note": "Search excerpt: chapters 12 to 28 form a letter to an old friend about Rayse, who holds the most frightening Shard."
+  },
+  {
+   "id": "f0670",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://thewertzone.blogspot.com/2014/03/a-rough-guide-to-sandersons-cosmere.html",
+   "note": "This page identifies Thinker as Demoux; an author statement on Theoryland (query demoux) names Demoux as one of the three travellers but does not itself map the nickname."
+  },
+  {
+   "id": "f0809",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://parapith.weebly.com/book-summaries/oathbringer",
+   "note": "Summary: the two Oathgate spren say Honor ordered no travel to or from Shadesmar."
+  },
+  {
+   "id": "f0567",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+   "note": "Chapter 32: the spiritweb reading finds a wound suggesting excised memories. The general statement that memory is part of the soul is implied there, not quoted."
+  },
+  {
+   "id": "f0012",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://readingseconds.com/the-way-of-kings-chapter-summary/",
+   "note": "The Almighty says he is dead and that Odium killed him."
+  },
+  {
+   "id": "f0522",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://storytellingdb.com/taldain/",
+   "note": "Sun recharges black sand to white; tidal locking seen on a Goodreads review page of White Sand."
+  },
+  {
+   "id": "f0682",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://storytellingdb.com/preservation-ruin-harmony/",
+   "note": "Readers hold the Discord theory. A Lost Metal review (storeysofstories.com) reports references to Discord in that book."
+  },
+  {
+   "id": "f0104",
+   "claim": true,
+   "too_early": false,
+   "support": "excerpt",
+   "url": "https://reactormag.com/oathbringer-reread-interlude-four-kaza/",
+   "note": "Search excerpt: the device slowly turns its user to smoke, and Aimians were the source of Soulcasters. Summary on parapith confirms the interlude."
+  },
+  {
+   "id": "f0641",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://dragonsteelnexus.com/pages/a-demon-ethnography",
+   "note": "Disc the size of a palm, sand, stylus, leaving the world, at least two people."
+  },
+  {
+   "id": "f0116",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://www.dalinar.com/who-is-hoid-wit-cosmere-explained/",
+   "note": "Epilogue: bonds Design, the Cryptic about to bond Elhokar, becoming a Lightweaver."
+  },
+  {
+   "id": "f0191",
+   "claim": null,
+   "too_early": false,
+   "support": "page",
+   "url": "https://www.whathappened.fyi/books/wind-and-truth",
+   "note": "Chapter 104 is listed as the flashback where Rayse kills Ambition. Could not confirm that Rayse TELLS Honor this (the answer's wording), so claim left null. Check that sentence against the text."
+  },
+  {
+   "id": "f0232",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+   "note": "Rhythm of War summary ties the anti-Light reaction to the experiments on Gavilar's strange sphere and shows anti-Voidlight killing permanently. Identification of the prologue sphere is by implication in the summary."
+  },
+  {
+   "id": "f0026",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://www.brandonsanderson.com/blogs/blog/warbreaker-chapter-three",
+   "note": "Chapter 3 text: Returned need a Breath each week or die; the donor becomes a Drab."
+  },
+  {
+   "id": "f0547",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://mattbramer.com/content/thoughts/2023-9-7-bookreview-tress-of-the-emerald-sea-brandonsanderson.html",
+   "note": "Chapter 42: Sazed released Ulaam's kind. Ulaam as kandra is also on Wikipedia."
+  },
+  {
+   "id": "f0517",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://parapith.weebly.com/book-summaries/white-sand",
+   "note": "Chapter 10: assassin greased in terken oil negates the sand; terken carapace origin given in chapter 8."
+  },
+  {
+   "id": "f0545",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://parapith.weebly.com/book-summaries/tress-of-the-emerald-sea",
+   "note": "Chapter 31: Luhel bond, water exchanged, Midnight Essence controlled; how true aethers are supposed to work."
+  },
+  {
+   "id": "f0582",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://www.brandonsanderson.com/blogs/blog/the-sunlit-man-chapter-six",
+   "note": "Chapter 6: breathes in Investiture from an energy core, drains it, heals; after-effect of an old burden."
+  },
+  {
+   "id": "f0345",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+   "note": "Khriss: sixteen shards, sixteen people killed Adonalsium."
+  },
+  {
+   "id": "f0569",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://parapith.weebly.com/book-summaries/yumi-and-the-nightmare-painter",
+   "note": "Chapter 30: viewer shows first contact with the four-armed Sho Del."
+  },
+  {
+   "id": "f0806",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://www.goodreads.com/notes/68320219-the-sunlit-man/170041832-makayla-brewer?page=1",
+   "note": "Breath Equivalent Units appear early in the book; definition on goral.net.pl."
+  },
+  {
+   "id": "f0150",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://parapith.weebly.com/book-summaries/rhythm-of-war",
+   "note": "Epilogue: Odium destroys memories held in Breaths."
+  },
+  {
+   "id": "f0324",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://booksofbrilliance.com/2026/11/24/the-well-of-ascension-recap/",
+   "note": "Epilogue: the copy differs from the steel inscription. The author annotation for the epilogue confirms an imprisoned being hijacked the prophecies."
+  },
+  {
+   "id": "f0305",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+   "note": "Chapter 19 informant named Hoid."
+  },
+  {
+   "id": "f0731",
+   "claim": true,
+   "too_early": false,
+   "support": "page",
+   "url": "https://www.theoryland.com/intvsresults.php?kwt=%27hoid%27",
+   "note": "Author (Oct 2015): in Alloy the visit was only for a wedding, not much interest. The guest appears in chapter 4 (publisher excerpt on hachette.co.uk)."
+  }
+ ]
+}
