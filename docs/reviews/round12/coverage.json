@@ -1,0 +1,205 @@
+{
+ "reviewer": "sonnet",
+ "items": [
+  {
+   "id": "f0739",
+   "ok": true,
+   "reason": "teaches that Wit's tales can carry things from other worlds, a traveller clue"
+  },
+  {
+   "id": "f0319",
+   "ok": true,
+   "reason": "teaches a shared weakness in spike-made beings that a Shard can also use"
+  },
+  {
+   "id": "f0522",
+   "ok": true,
+   "reason": "teaches how Taldain's magic is resupplied by its sun and why the planet's rotation matters"
+  },
+  {
+   "id": "f0451",
+   "ok": true,
+   "reason": "places a person from one book inside another, a traveller link"
+  },
+  {
+   "id": "f0018",
+   "ok": true,
+   "reason": "teaches that bonded spren become weapons, bearing on what the old Blades were"
+  },
+  {
+   "id": "f0587",
+   "ok": true,
+   "reason": "teaches that Investiture from people can be harvested and used as fuel"
+  },
+  {
+   "id": "f0385",
+   "ok": true,
+   "reason": "teaches limits on a Shard holder's sight and action"
+  },
+  {
+   "id": "f0313",
+   "ok": true,
+   "reason": "teaches the origin of Mistborn powers in a Shard's solid power"
+  },
+  {
+   "id": "f0643",
+   "ok": true,
+   "reason": "teaches that the shared universe and its connecting realm are known in-world"
+  },
+  {
+   "id": "f0580",
+   "ok": true,
+   "reason": "links charged sunlight on two worlds, a cross-book magic pattern"
+  },
+  {
+   "id": "f0632",
+   "ok": true,
+   "reason": "teaches how Scadrial's creation differs from most Shard-settled worlds"
+  },
+  {
+   "id": "f0384",
+   "ok": true,
+   "reason": "teaches that the same spike craft serves as a Shard's line to a person"
+  },
+  {
+   "id": "f0196",
+   "ok": true,
+   "reason": "teaches a change to Roshar's time that bears on how later books line up"
+  },
+  {
+   "id": "f0690",
+   "ok": true,
+   "reason": "ties Warbreaker history to Zahel's advice and shows magic knowledge being suppressed"
+  },
+  {
+   "id": "f0001",
+   "ok": true,
+   "reason": "teaches Roshar's founding history around the Oathpact and how legend distorts it"
+  },
+  {
+   "id": "f0189",
+   "ok": true,
+   "reason": "teaches that Dawnshards attract each other and names a second holder"
+  },
+  {
+   "id": "f0247",
+   "ok": true,
+   "reason": "teaches that Connection can grant language on more than one world"
+  },
+  {
+   "id": "f0183",
+   "ok": true,
+   "reason": "adds that the Spiritual Realm can be entered and holds power and the past, beyond naming the three realms"
+  },
+  {
+   "id": "f0701",
+   "ok": true,
+   "reason": "teaches the Shards' agreement not to interfere and the risk of two settling together"
+  },
+  {
+   "id": "f0026",
+   "ok": true,
+   "reason": "teaches how Returned godhood is sustained by Breath"
+  },
+  {
+   "id": "f0307",
+   "ok": true,
+   "reason": "teaches that the mists can fuel Allomancy in place of metal"
+  },
+  {
+   "id": "f0390",
+   "ok": true,
+   "reason": "teaches that Hemalurgy outlives Ruin and can still make new kinds of beings"
+  },
+  {
+   "id": "f0254",
+   "ok": true,
+   "reason": "teaches that a Shard can groom the future holder of a rival Shard"
+  },
+  {
+   "id": "f0343",
+   "ok": true,
+   "reason": "teaches what happens to souls after death and that some can linger"
+  },
+  {
+   "id": "f0350",
+   "ok": true,
+   "reason": "teaches that a Shard's nature constrains its holder"
+  },
+  {
+   "id": "f0860",
+   "ok": true,
+   "reason": "teaches the source of Midnight Essence and how an Unmade makes physical copies"
+  },
+  {
+   "id": "f0820",
+   "ok": true,
+   "reason": "teaches that a demon's body shapes that world's geography, beyond the pinning told elsewhere"
+  },
+  {
+   "id": "f0730",
+   "ok": true,
+   "reason": "teaches the author's account of how and why Harmony limits direct control"
+  },
+  {
+   "id": "f0609",
+   "ok": true,
+   "reason": "teaches that a local legend records real ancient travel between worlds"
+  },
+  {
+   "id": "f0540",
+   "ok": true,
+   "reason": "teaches the nature of the spore seas and what controls them"
+  },
+  {
+   "id": "f0583",
+   "ok": true,
+   "reason": "teaches that cultures and possibly shades move between worlds"
+  },
+  {
+   "id": "f0238",
+   "ok": true,
+   "reason": "teaches that a Shard can directly alter a mortal's memories"
+  },
+  {
+   "id": "f0681",
+   "ok": true,
+   "reason": "theory linking an island's god to Autonomy and its avatars across books"
+  },
+  {
+   "id": "f0810",
+   "ok": true,
+   "reason": "theory linking a dragon across two books"
+  },
+  {
+   "id": "f0605",
+   "ok": true,
+   "reason": "teaches the emberdark as unmapped routes between planets where navigators matter"
+  },
+  {
+   "id": "f0470",
+   "ok": true,
+   "reason": "shows an Elantris religion present in The Emperor's Soul, placing the two on one world"
+  },
+  {
+   "id": "f0500",
+   "ok": true,
+   "reason": "teaches that the narrator is a traveller telling the tale to an audience elsewhere"
+  },
+  {
+   "id": "f0510",
+   "ok": true,
+   "reason": "teaches Hoid's search for a Shard and a link to dragon-ruled worlds"
+  },
+  {
+   "id": "f0765",
+   "ok": true,
+   "reason": "teaches the order of events between Stormlight and the later Mistborn books"
+  },
+  {
+   "id": "f0682",
+   "ok": true,
+   "reason": "theory about Harmony's two powers turning into Discord"
+  }
+ ]
+}

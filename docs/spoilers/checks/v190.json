@@ -1,0 +1,114 @@
+[
+ {
+  "id": "r0437",
+  "keep": true,
+  "set": {
+   "text": "Marsh's supply of atium, the rare metal that kept Marsh alive, had nearly run out. Then atium dust turned up in Wax's laboratory, made when harmonium was split, and it meant Marsh could survive."
+  }
+ },
+ {
+  "id": "r0100",
+  "keep": true,
+  "set": {
+   "text": "Nale, a Herald still at work in the present, had been hunting new Radiants to prevent the return he feared. Faced with the Everstorm, he finally saw that those killings had failed."
+  }
+ },
+ {
+  "id": "r0183",
+  "keep": true,
+  "set": {
+   "text": "Rayse, the one the letter warns about, once told Honor that he had already eliminated Ambition, another Shard. The writer's fear was well founded."
+  }
+ },
+ {
+  "id": "r0184",
+  "keep": true,
+  "set": {
+   "text": "Dalinar's final gamble was meant to leave the other Shards, the great divine powers, no way to ignore the danger that had grown on Roshar."
+  }
+ },
+ {
+  "id": "f0169",
+  "keep": true,
+  "set": {
+   "answer": "Dawnshards are four primal Commands, orders so basic that they helped create all things. They were also used to undo Adonalsium, the original godlike power that became the Shards (pieces of godhood). So something exists that can harm even a god, which is why the one under Akinah was guarded and why others might hunt it."
+  }
+ },
+ {
+  "id": "f0248",
+  "keep": true,
+  "set": {
+   "answer": "The ardent, a member of Roshar's religious order, wanted to draw the bridge crew and appears to be Nazh, whose signed notes turn up on this book's art pages. Nazh comes from Threnody, the world of Shadows for Silence, where the dead linger as shades. So a visitor from that world seems to have been quietly at work in Roshar's war camps."
+  }
+ },
+ {
+  "id": "f0317",
+  "keep": true,
+  "set": {
+   "answer": "The kandra, shape-taking creatures then bound to human masters by an agreement called the Contract, also kept a hidden hoard of atium. This rare metal is the solid body of the destructive power called Ruin. So while seeming only to serve, the kandra kept part of Ruin's power out of Ruin's reach."
+  }
+ },
+ {
+  "id": "f0349",
+  "keep": true,
+  "set": {
+   "answer": "The Ire, a group of outsiders, held an orb that could supply Connection, a spiritual tie, to a god's power. With it, someone who lacks that tie can take the power up. Kelsier stole the orb and used it to take up the power of Preservation, one of this world's two divine powers. So who may hold a god's power depends on ties that can be engineered."
+  }
+ },
+ {
+  "id": "f0572",
+  "keep": true,
+  "set": {
+   "answer": "A painter could paint a nightmare, one of the dark creatures that stalked the city, as the person it used to be. The creature then took back that human shape, though not flesh and blood. The closer the likeness, the more power the painter had. So on this world, painting was a real way of working magic."
+  }
+ },
+ {
+  "id": "f0613",
+  "keep": true,
+  "set": {
+   "title": "Gifts meant as bait"
+  }
+ },
+ {
+  "id": "f0810",
+  "keep": true,
+  "set": {
+   "answer": "Xisis, the dragon who owned the starship Dynamic, shares a name with the dragon under the Crimson Sea in Tress, who trades favors for servants. Both deal in bound service. If they are the same dragon, its dealings have stretched beyond one world, as far as a ship that sails the realm of thought."
+  }
+ },
+ {
+  "id": "f0332",
+  "keep": true,
+  "set": {
+   "answer": "Allomancy, the art of burning swallowed metals, gives out more than the user puts in. The extra comes from Preservation, one of this world's two divine powers. So anyone burning metal is drawing on divine strength, not only their own."
+  }
+ },
+ {
+  "id": "f0333",
+  "keep": true,
+  "set": {
+   "answer": "Hemalurgy, which moves abilities between people using metal spikes, belongs to Ruin, the divine power of destruction. It grants great gifts but always loses something along the way, so each use breaks things down a little. So a magic art can carry the character of the power behind it."
+  }
+ },
+ {
+  "id": "f0334",
+  "keep": true,
+  "set": {
+   "answer": "Among the three metal arts, Feruchemy, the art of the Terris people, is the balanced one. It stores a personal quality in metal and gives back only what was put in. Allomancy, which burns swallowed metals, gives more than the user puts in. Hemalurgy, which moves powers with metal spikes, loses some. Gain, loss and balance mirror this world's two divine powers and the middle ground between them."
+  }
+ },
+ {
+  "id": "f0338",
+  "keep": true,
+  "set": {
+   "answer": "A trace of Preservation's own soul is what gives people awareness. Preservation and Ruin, the two divine powers of this world, both had a hand in making mankind. So a piece of divine power lives in ordinary people, which helps explain why some of them can use power at all."
+  }
+ },
+ {
+  "id": "f0339",
+  "keep": true,
+  "set": {
+   "answer": "Exactly sixteen in a hundred people fell sick from the mists, matching the sixteen metals used in metal magic. The figure was a deliberate sign left by Preservation, one of this world's two divine powers, in a form that its rival Ruin could not alter. So one god can leave people a message that a rival god cannot rewrite."
+  }
+ }
+]

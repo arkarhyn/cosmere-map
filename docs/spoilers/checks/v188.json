@@ -1,0 +1,10 @@
+[
+ {"id":"r0437","keep":true,"set":{"status":"Atium found, enough to survive","text":"Marsh's supply of atium, a rare metal that keeps Marsh alive, had nearly run out. Then atium dust is found in Wax's laboratory, made when harmonium was split, and it means Marsh can survive.","second":{"ok":true,"claim":true,"gate":true,"url":"https://coppermind.net/wiki/Summary:The_Lost_Metal","only":true}}},
+ {"id":"r0100","keep":true,"set":{"text":"Nale, a Herald still at work in the present, had been hunting new Radiants to prevent the return he feared. In the Everstorm he sees that his killings failed to stop it."}},
+ {"id":"r0182","keep":true,"set":{"status":"Took in part of Tanavast","text":"Part of the soul and memories of Tanavast, who once held Honor, one of the great pieces of divine power, passed into the Stormfather after the power turned away from Tanavast."}},
+ {"id":"r0183","keep":true,"set":{"text":"Rayse, the one the letter warns about, once told Honor of having already eliminated Ambition, another Shard. The writer's fear was well founded."}},
+ {"id":"r0184","keep":true,"set":{"status":"Meant to force their notice","text":"Dalinar's final gamble is meant to leave the other Shards, the great divine powers, no way to ignore the danger that has grown on Roshar."}},
+ {"id":"r0330","keep":true,"set":{"text":"The Ire are Elantrians, magic users from the city of Elantris. So people made powerful by one world's magic came to work far from home, with their eyes on another world's god."}},
+ {"id":"r0433","keep":true,"set":{"text":"Harmony, as Sazed is now called, was hampered by another Shard (piece of godhood) that worked to blind him. His two powers, Ruin and Preservation, also struggle against each other inside him."}},
+ {"id":"r0434","keep":true,"set":{"status":"Autonomy's army, meant for invasion","text":"Autonomy, one of the godly powers, had an army of men of gold and red from beyond this world and planned to invade with it."}}
+]
