@@ -1,0 +1,39 @@
+[
+ {
+  "id": "f0250",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.17thshard.com/forums/topic/56204-zahel-playing-a-game/"
+   }
+  }
+ },
+ {
+  "id": "f0736",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
+    "only": true
+   }
+  }
+ },
+ {
+  "id": "f0767",
+  "keep": true,
+  "set": {
+   "second": {
+    "ok": true,
+    "claim": true,
+    "gate": true,
+    "url": "https://www.dalinar.com/best-wit-and-hoid-quotes/"
+   }
+  }
+ }
+]

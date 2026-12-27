@@ -3946,7 +3946,7 @@
   "title": "A visitor from the haunted forests",
   "hint": "Rock shoos an ardent away from the bridge crew's barracks. Give that visitor a second look. The place is approximate.",
   "nudge": "The visitor wanted to draw the bridge crew. Look through the art in this book, and check who signed the remarks on it.",
-  "answer": "The loitering ardent, a member of Roshar's religious order, appears to be Nazh, whose signed notes turn up on the art. Nazh comes from Threnody, the world of Shadows for Silence, where the dead linger as shades. So someone from that dangerous frontier world is working quietly inside Roshar's war camps.",
+  "answer": "The loitering ardent, a member of Roshar's religious order, appears to be Nazh, whose signed notes turn up on this book's art pages. Nazh comes from Threnody, the world of Shadows for Silence, where the dead linger as shades. So someone from that dangerous frontier world is working quietly inside Roshar's war camps.",
   "revisions": [],
   "sources": [
    {
@@ -4067,7 +4067,7 @@
    "ok": true,
    "claim": true,
    "gate": true,
-   "url": "https://reactormag.com/words-of-radiance-reread-chapter-44/"
+   "url": "https://www.17thshard.com/forums/topic/56204-zahel-playing-a-game/"
   },
   "x": 484
  },
@@ -4185,7 +4185,7 @@
   "title": "A god plans a successor",
   "hint": "Near the end of Words of Radiance, a heading quotes the Diagram and asks a question. Where did its author get such a mind?",
   "nudge": "Follow the author of the plan into Rhythm of War. Someone far greater than a king has been shaping what that mind can do.",
-  "answer": "Taravangian wrote the Diagram, with its puzzle over an unnamed wanderer, on a day of brilliance that came from the Old Magic. Cultivation, a Shard (piece of godhood), had been shaping Taravangian to take up the power of Odium, a rival Shard. So a god can prepare, years ahead, who will hold another god's power.",
+  "answer": "Taravangian wrote the Diagram, a plan with a puzzle over an unnamed wanderer, on a day of brilliance that came from the Old Magic, an ancient power that grants boons. Cultivation, a Shard (piece of godhood), had been shaping Taravangian to take up the power of Odium, a rival Shard. So a god can prepare, years ahead, who will hold another god's power.",
   "revisions": [],
   "sources": [
    {
@@ -5411,7 +5411,7 @@
   "title": "Not every soul leaves at once",
   "hint": "In the opening chapters of Secret History, watch the other people who arrive after dying, and where they go.",
   "nudge": "Notice how Kelsier differs from those around, and what Kelsier is told about why.",
-  "answer": "A strong enough will lets Kelsier linger after death instead of moving on. The dead normally pass through an in-between place before going to the Beyond, the unknown that follows, but Kelsier holds on. So death on this world has a waiting room, and not everyone moves on.",
+  "answer": "The dead normally pass through an in-between place on their way to the Beyond, the unknown that follows. A strong enough will lets Kelsier linger there instead. So death on this world has a waiting room, and a determined soul can delay leaving it.",
   "class": "book",
   "sources": [
    {
@@ -5613,7 +5613,7 @@
   "title": "Building with the spirits of things",
   "hint": "As Kelsier sneaks up to the Ire fortress, notice what its walls are made of. The place is approximate.",
   "nudge": "These are not ordinary stones, and Kelsier cannot pass through them. Look at what runs through the walls, and what grows inside.",
-  "answer": "People can build in the Cognitive Realm, the side of reality shaped by thought. The fortress of a group called the Ire has walls made from the spirits of stones, laced with power. Its guards doubt that a Threnodite, someone from a place called Threnody, could reach them. So the realm of thought holds strongholds, not just open country.",
+  "answer": "People can build in the Cognitive Realm, the side of reality shaped by thought. A group called the Ire has a fortress there, with walls made from the spirits of stones and laced with power, which Kelsier cannot pass through. So in that realm the spirits of things can serve as building material.",
   "class": "book",
   "sources": [
    {
@@ -5835,7 +5835,7 @@
   "subject": "e0300",
   "kind": "person",
   "title": "A god-emperor had a past",
-  "hint": "In The Eleventh Metal, Kelsier hears of a weapon against the Lord Ruler. Think what that metal finally revealed. The place is approximate.",
+  "hint": "In The Eleventh Metal, Kelsier hears of a metal said to defeat the Lord Ruler. What does it actually do? The place is approximate.",
   "nudge": "Follow the metal into The Final Empire. When Vin burns it facing the emperor, what sort of man appears?",
   "answer": "The legendary metal that Kelsier seeks does not simply strike a ruler down. It shows a person's past. Burned before the Lord Ruler, worshipped as a god, it reveals an ordinary man from the Terris people. So even a living god here has a mortal history, and magic can uncover it.",
   "class": "book",
@@ -5884,7 +5884,7 @@
   "title": "A traveller's strange coin",
   "hint": "On the way into a party, a beggar throws something back to Wax. Look closely at it.",
   "nudge": "Wax gives money to a man in the bushes. Examine what the man returns: the writing on it, and the face.",
-  "answer": "A beggar, taken to be Hoid, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So a small handover can carry a clue to something beyond Wax's experience.",
+  "answer": "A beggar, taken to be the wandering traveller Hoid, throws Wax a coin as change. It is unlike any coin Wax knows, with unfamiliar writing and a face with a spike through one eye. So a traveller from elsewhere can slip an object that Wax cannot place into local hands.",
   "class": "book",
   "sources": [
    {
@@ -6526,7 +6526,7 @@
   "subject": "e0414",
   "kind": "magic",
   "title": "A magic older than this world",
-  "hint": "A newcomer explains what a companion carries. Listen to how far back its story goes.",
+  "hint": "When Moonlight explains how TwinSoul grows solid shapes, listen to how far back that power goes.",
   "nudge": "When Moonlight introduces what lets TwinSoul grow solid shapes, note what is said about its age.",
   "answer": "TwinSoul is an aetherbound, a partner to a bud of a living thing called an aether, which lets TwinSoul grow solid objects. Aethers are ancient beings that existed before this world was made. So this magic is older than the world itself.",
   "class": "book",
@@ -6677,7 +6677,7 @@
   "subject": "e0411",
   "kind": "person",
   "title": "A soul tied to its world",
-  "hint": "Kelsier now runs a group with agents far from home. Ask why the leader does not simply travel there in person.",
+  "hint": "The Ghostbloods' leader relies on agents far from home. Ask why that leader does not simply go in person.",
   "nudge": "Think about what Kelsier is after dying and staying on, and what that means for leaving the planet.",
   "answer": "Kelsier lives on as a Cognitive Shadow, a mind that lingers after death. Such a soul is tied to this planet and cannot simply leave for other worlds, even while leading the Ghostbloods, who reach across many. So lingering after death can have a price: a world may hold its ghosts close.",
   "class": "book",
@@ -9399,7 +9399,7 @@
   "title": "A skill worth wanting",
   "hint": "Far from any mapped route lies a flat black plain. What would someone need in order to cross it?",
   "nudge": "Find the name for the empty regions beyond the mapped routes, and ask how anyone steers there.",
-  "answer": "Knowing how to steer through unmapped places is something other powers need. The emberdark is the name, borrowed from the people of Roshar, for the unexplored parts of Shadesmar, the realm of thought. It offers roads between planets but no landmarks.",
+  "answer": "The emberdark, a name borrowed from the people of Roshar, is the unexplored part of Shadesmar, the realm of thought. It offers roads between planets but no landmarks. So whoever can steer through such unmapped places has a skill that others need.",
   "class": "book",
   "sources": [
    {
@@ -11450,7 +11450,7 @@
   "title": "A story told as medicine",
   "hint": "The girl and the wall come up twice in Oathbringer. How is Shallan faring the second time?",
   "nudge": "Think about why that tale is chosen then, who tells it, and what the teller brings to it besides words.",
-  "answer": "Shallan first tells this Rosharan folk tale. Later, when Shallan is splitting into different selves and needs to hear it, Wit, also called Hoid, tells it back with his own storytelling magic. So a traveller from outside can use a local story and magic to help a Radiant, one of Roshar’s oath-bound magic users.",
+  "answer": "Shallan first tells the Rosharan folk tale of the girl and the wall. Later, when Shallan is splitting into different selves and needs to hear it, Wit, also called Hoid, tells it back with his own storytelling magic. So a traveller from outside can use a local story and magic to help a Radiant, one of Roshar's oath-bound magic users.",
   "class": "book",
   "sources": [
    {
@@ -11615,7 +11615,7 @@
   "title": "A god who refuses worship",
   "hint": "Wax puts in an earring and sits down to pray. Notice what this faith does without, and what its god forbids.",
   "nudge": "Compare the talk about religion at the bargaining table with how Wax later spends fifteen quiet minutes.",
-  "answer": "Pathians, who follow the Path of the god Harmony, are not to worship that god. They hold no set ceremonies; doing good is the worship, with a short time of thought, wearing an earring. So the holder of divine power can shape a faith around how people act and use their own conscience.",
+  "answer": "Pathians, who follow the Path of the god Harmony, are told not to worship that god. They hold no set ceremonies: doing good counts as devotion, along with a short time of thought while wearing an earring. So the holder of divine power can shape a faith around how people act and use their own conscience.",
   "sources": [
    {
     "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/",
@@ -11656,7 +11656,7 @@
   "title": "Broken companions can be mended",
   "hint": "After the fighting, Raoden speaks of gifts to Dashe. Listen to where those gifts came from.",
   "nudge": "Dashe is given two seons. Ask what state they were in before the city was restored, and why they had nobody to serve.",
-  "answer": "A seon, a thinking ball of light bound to one person, goes mad when the Shaod, the change into an Elantrian, strikes that person while the city’s magic is broken. Restoring the city gives seons back their wits. Even those whose masters have died can then serve someone new, so damaged living magic can mend.",
+  "answer": "A seon, a thinking ball of light bound to one person, goes mad when the Shaod, the change into an Elantrian, strikes that person while the city's magic is broken. Restoring the city gives seons back their wits. Even those whose masters have died can then serve someone new, like the two given to Dashe. So damaged living magic can mend.",
   "sources": [
    {
     "url": "https://www.brandonsanderson.com/blogs/blog/the-hope-of-elantris",
