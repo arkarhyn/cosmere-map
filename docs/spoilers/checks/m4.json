@@ -1,0 +1,545 @@
+[
+ {
+  "id": "f0410",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2021/04/the-bands-of-mourning-by-brandon-sanderson/",
+  "set": {
+   "status": "Distracted by something coming"
+  }
+ },
+ {
+  "id": "f0411",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/112679-hoid-in-the-bands-of-mourning/"
+ },
+ {
+  "id": "f0412",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Khriss"
+ },
+ {
+  "id": "f0413",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+  "only": true
+ },
+ {
+  "id": "f0414",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+  "only": true
+ },
+ {
+  "id": "f0415",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+  "only": true,
+  "set": {
+   "answer": "A civilization of masked people lives far to the south. When Harmony remade the world, their lands froze, until a figure with a spike through one eye taught them to use metalminds and survive. This world is far larger than the northern Basin, with its own history.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "southern",
+      "southerners",
+      "south"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "mask",
+      "masks",
+      "masked"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "froze",
+      "frozen",
+      "cold",
+      "ice"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "sovereign"
+     ]
+    },
+    {
+     "w": 1,
+     "any": [
+      "allik"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0416",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+  "only": true,
+  "set": {
+   "answer": "Allik's people speak of Herr and Frue, a sibling pair of spouses, their own version of Ruin and Preservation: the two god-powers behind this world. Cultures that never met remember the same powers in different shapes, so local religion may be an echo of real Shards."
+  }
+ },
+ {
+  "id": "f0417",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/mistborn-era-2-everything-you-need-to-know-before-reading-the-last-metal/"
+ },
+ {
+  "id": "f0418",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+  "only": true
+ },
+ {
+  "id": "f0419",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/52616-bands-spoilers-the-red-haze/",
+  "set": {
+   "answer": "Harmony has been holding off an outside threat, a red haze around this world that even Harmony does not fully understand. A god of two Shards is on the defensive, so another great power is reaching in from beyond the planet. Gods in this universe act against each other's worlds."
+  }
+ },
+ {
+  "id": "f0420",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+  "only": true
+ },
+ {
+  "id": "f0421",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning"
+ },
+ {
+  "id": "f0422",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/The_Bands_of_Mourning",
+  "only": true,
+  "set": {
+   "answer": "A red-eyed immortal serving Trell, the god the Set follows, tells Edwarn the Set is no longer needed and that Edwarn will serve in another realm, then kills them both. Trell commands its own immortals and discards allies. A foreign power is now moving openly against this world."
+  }
+ },
+ {
+  "id": "f0430",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+  "only": true
+ },
+ {
+  "id": "f0431",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+  "only": true,
+  "set": {
+   "answer": "Harmony sends MeLaan, a kandra (shapeshifter), on a mission off this world, the first of her kind to go, through Shadesmar, the realm of thought. A god can send agents to other worlds. Travel between planets is a real, planned thing, not just rumor."
+  }
+ },
+ {
+  "id": "f0432",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapters-twelve-and-thirteen/",
+  "set": {
+   "answer": "Trellium is a God Metal: the solid form of a Shard's power, with a reading beyond the top of the scale in red. Each great power can leave its own metal behind. Finding one that is foreign to this world is physical proof another god is at work here."
+  }
+ },
+ {
+  "id": "f0433",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Harmonium"
+ },
+ {
+  "id": "f0434",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+  "set": {
+   "answer": "Trell is Autonomy, another Shard of Adonalsium: one of the pieces of the original god. It acts through avatars, faces or chosen vessels with some independence, and wants this world. So a Shard from elsewhere can invade another's world, and old local gods may be its masks."
+  }
+ },
+ {
+  "id": "f0435",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+  "only": true,
+  "set": {
+   "answer": "Moonlight shows a red Ghostblood tattoo and says she is from a different planet. So the Ghostbloods, a secret society, have members from other worlds working here, and they have been sizing up Marasi. The struggle over this planet draws in outsiders."
+  }
+ },
+ {
+  "id": "f0436",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+  "only": true,
+  "set": {
+   "answer": "VenDell suggests Harmony may be hiding a decline, with a dark shadow of Harmony showing itself. Holding two opposed Shards, Ruin and Preservation, does not simply make a god twice as strong. The two can strain against each other, leaving this world's protector weaker than it looks.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "harmony",
+      "sazed"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "decline",
+      "weakening",
+      "weaker",
+      "failing"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "shadow",
+      "dark figure"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "ruin",
+      "preservation"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0437",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+  "only": true,
+  "set": {
+   "answer": "Wayne is eating chouta, a flatbread wrap that comes from Herdaz on Roshar, the world of The Stormlight Archive. It is now sold here. Ordinary things, even recipes, travel between worlds, so ordinary people must be crossing with them."
+  }
+ },
+ {
+  "id": "f0438",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+  "only": true,
+  "set": {
+   "answer": "A Ghostblood is translating a letter written in Thaylen, a language of Roshar. The society here is in regular written contact with people on another planet. The same organisation spans both series, sharing news, orders and interests across worlds."
+  }
+ },
+ {
+  "id": "f0439",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/112842-lost-metal-full-book-reactions-cosmere-edition/"
+ },
+ {
+  "id": "f0440",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+  "set": {
+   "answer": "The Ghostbloods in this world are led by Kelsier, the Survivor, still active centuries after dying. A woman uses a companion being to show his likeness from far away. A dead hero worshipped as a religious figure now runs a secret society that deals with many worlds."
+  }
+ },
+ {
+  "id": "f0441",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Wan_ShaiLu",
+  "set": {
+   "answer": "Moonlight carries soulstamps: carved seals that rewrite an object's history so it becomes something else, such as a wall with a door. This is Forging, the art from The Emperor's Soul. Magic from another story's world works here, far from home.",
+   "keys": [
+    {
+     "w": 3,
+     "any": [
+      "soulstamp",
+      "soul stamp",
+      "stamps"
+     ]
+    },
+    {
+     "w": 3,
+     "any": [
+      "forging",
+      "forger"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "emperor's soul"
+     ]
+    },
+    {
+     "w": 2,
+     "any": [
+      "moonlight"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "f0442",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Wan_ShaiLu"
+ },
+ {
+  "id": "f0443",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+ },
+ {
+  "id": "f0444",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+ },
+ {
+  "id": "f0445",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-lost-metal",
+  "only": true,
+  "set": {
+   "answer": "A letter reaches MeLaan in Shadesmar through the Silverlight Mercantile, carried by an Invested being (one filled with magical power). There is a working postal service between planets, run from within the realm of thought."
+  }
+ },
+ {
+  "id": "r0410",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-bands-of-mourning"
+ },
+ {
+  "id": "r0411",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://stormlightarchive.fandom.com/wiki/Khriss",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w27": "end",
+    "w21": "12",
+    "w35": "end"
+   }
+  }
+ },
+ {
+  "id": "r0412",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://reactormag.com/read-the-lost-metal-by-brandon-sanderson-chapters-twelve-and-thirteen/"
+ },
+ {
+  "id": "r0420",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+  "only": true
+ },
+ {
+  "id": "r0430",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Survivor_of_Hathsin",
+  "set": {
+   "text": "The Ghostbloods in this world also speak with their leader through a companion being of this kind. The same beings carry messages on more than one world.",
+   "status": "Also in use in Elendel"
+  }
+ },
+ {
+  "id": "r0431",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Lord_of_Scars",
+  "set": {
+   "text": "Kelsier, the Survivor, leads the Ghostbloods here. That makes Kelsier the master called Thaidakar: a man from another world, who died long ago, directs agents on Roshar."
+  }
+ },
+ {
+  "id": "r0432",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+  "only": true,
+  "set": {
+   "text": "In Elendel, Ghostblood agents carry jars of liquid Investiture, including purified Dor from the world of Elantris. Moving power between worlds can be done for at least some kinds."
+  }
+ },
+ {
+  "id": "r0433",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+  "only": true,
+  "set": {
+   "text": "In the Mistborn books, Harmony is blinded by another Shard and may be growing weaker as Ruin and Preservation pull apart. The friend who writes letters has troubles at home."
+  }
+ },
+ {
+  "id": "r0434",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+  "set": {
+   "text": "The men of red and gold are an army that Autonomy, a Shard (a piece of godhood) from beyond this world, is ready to send against it."
+  }
+ },
+ {
+  "id": "r0435",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal",
+  "set": {
+   "text": "Harmony says Trell is Autonomy, another Shard of Adonalsium (a piece of the original god), acting on this world through a chosen avatar."
+  }
+ },
+ {
+  "id": "r0436",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+  "only": true,
+  "set": {
+   "text": "Tests show the unknown metal, trellium, is a God Metal: a Shard's power in solid form, from a god foreign to this world."
+  }
+ },
+ {
+  "id": "r0437",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Lost_Metal",
+  "only": true
+ },
+ {
+  "id": "t0330",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/God_Metal",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w23": "19",
+    "w01": "end",
+    "w06": "97"
+   }
+  }
+ },
+ {
+  "id": "t0331",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.17thshard.com/forums/topic/112842-lost-metal-full-book-reactions-cosmere-edition/"
+ },
+ {
+  "id": "t0332",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+ },
+ {
+  "id": "t0333",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Southern_Scadrian",
+  "set": {
+   "answer": "The masked woman among the Ghostbloods on Roshar dresses like the masked southerners. Their mask custom is the clue: the ways of one planet's far south have reached another."
+  }
+ },
+ {
+  "id": "t0334",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+  "only": true,
+  "set": {
+   "answer": "Connection, the tie to places and people, is what holds Stormlight to Roshar. Metalminds in the Mistborn books can store that very quality. One world's metal magic handles the thing that blocks another world's export."
+  }
+ },
+ {
+  "id": "t0335",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/",
+  "set": {
+   "hint": "One takes the wheel, another holds an audience. Compare how they introduce themselves."
+  }
+ }
+]

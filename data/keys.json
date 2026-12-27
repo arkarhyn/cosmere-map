@@ -6587,7 +6587,6 @@
   {
    "w": 3,
    "any": [
-    "malwish",
     "southern",
     "southerners",
     "south"
@@ -7038,8 +7037,7 @@
    "w": 2,
    "any": [
     "ruin",
-    "preservation",
-    "discord"
+    "preservation"
    ]
   }
  ],
@@ -7177,7 +7175,6 @@
   {
    "w": 2,
    "any": [
-    "sel",
     "emperor's soul"
    ]
   },

@@ -894,6 +894,7 @@
    "series": "Mistborn",
    "kind": "novel",
    "chapters": [
+    "prologue",
     "1",
     "2",
     "3",
@@ -1615,7 +1616,7 @@
    "gate": {
     "w14": "end",
     "w16": "end",
-    "w21": "20"
+    "w21": "21"
    },
    "system": "y20",
    "works": [
@@ -1627,7 +1628,7 @@
      "gate": {
       "w14": "end",
       "w16": "end",
-      "w21": "20"
+      "w21": "21"
      },
      "text": "Lands to the south"
     }
@@ -2056,7 +2057,7 @@
       "w16": "end",
       "w23": "20"
      },
-     "text": "The Ghostbloods on Scadrial"
+     "text": "The Ghostbloods in Elendel"
     },
     {
      "gate": {
@@ -2075,6 +2076,12 @@
     {
      "gate": {
       "w07": "5"
+     },
+     "text": "Aluminum"
+    },
+    {
+     "gate": {
+      "w18": "end"
      },
      "text": "Aluminum"
     }
@@ -2285,6 +2292,13 @@
     },
     {
      "gate": {
+      "w16": "end",
+      "w18": "3"
+     },
+     "text": "Harmony"
+    },
+    {
+     "gate": {
       "w01": "end",
       "w05": "57",
       "w16": "end",
@@ -2296,9 +2310,33 @@
      "gate": {
       "w14": "end",
       "w16": "end",
+      "w18": "3"
+     },
+     "text": "Harmony"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w20": "7"
+     },
+     "text": "Harmony"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
       "w21": "3"
      },
-     "text": "Harmony, god of Scadrial"
+     "text": "Harmony"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
+      "w23": "5"
+     },
+     "text": "Harmony"
     }
    ]
   },
@@ -2712,6 +2750,14 @@
      "gate": {
       "w14": "end",
       "w16": "end",
+      "w21": "end"
+     },
+     "text": "Trell"
+    },
+    {
+     "gate": {
+      "w14": "end",
+      "w16": "end",
       "w23": "19"
      },
      "text": "Trell, who is Autonomy"
@@ -2724,7 +2770,7 @@
    "names": [
     {
      "gate": {
-      "w18": "prologue"
+      "w18": "1"
      },
      "text": "Twinborn"
     }
@@ -2996,7 +3042,7 @@
       "w02": "end",
       "w23": "32"
      },
-     "text": "Traces of Roshar on Scadrial"
+     "text": "Traces of Roshar far from home"
     },
     {
      "gate": {
@@ -3005,7 +3051,7 @@
       "w01": "end",
       "w23": "39"
      },
-     "text": "Traces of Roshar on Scadrial"
+     "text": "Traces of Roshar far from home"
     }
    ]
   },
@@ -3026,7 +3072,8 @@
       "w14": "end",
       "w16": "end",
       "w27": "end",
-      "w21": "12"
+      "w21": "12",
+      "w35": "end"
      },
      "text": "Khriss"
     }

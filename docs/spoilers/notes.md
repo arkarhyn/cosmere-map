@@ -168,3 +168,33 @@ Points for the second-agent check, by id.
 - f0315: the alloy may first be tried near ch 2; annotation used is ch 5 (approx).
 - f0312: kandra reveal chapter not pinned, gated at end of w14.
 - All w15 facts require w14 end.
+
+## Check m1 (w14, w15)
+- Tour line 29 (w15 ch 58 conversation) -> f0322: NOT confirmed. Ch 58 as sourced holds the release at the Well, not clearly a conversation. The known Cosmere conversation in w15 is with the Terris refugee spokesman (Hoid), which an annotation title places at ch 56. Tie kept; needs a text check.
+- f0308: compounding is only explained after ch 38 (annotations point to the epilogue); gate moved to epilogue.
+- f0313: summary excerpt puts the first sighting at ch 3, annotation says "second chapter"; "at" set to 3 approx, gate left at 8.
+- f0315: ch 5 burns the alloy without learning its use; found at ch 8.
+- f0317: the kandra religion rests on the author annotation only.
+- f0325, f0316, f0310, f0302: removed wording that used later knowledge.
+- r0300: how far the later power made the old faith is called unclear by the wiki; text softened.
+
+## Second check, batch m4
+- "Scadrial": the books name it only in end matter before Secret History, so m4 text and keys no longer use it unless the gate has w22 or w35. e100, e0149, e0416 names changed to match.
+- e100 naming gap settled: "Harmony" entries for Mistborn-only readers at w18 ch 3, w20 ch 7, w21 ch 3, w23 ch 5.
+- e0373 got a "Trell" name at w21 end; p27 and its name moved to w21 ch 21.
+- f0249 (batch s4, not edited): says the masked Ghostblood comes from that planet. A search of coppermind excerpts says born in Silverlight, with southern Scadrian ancestry. It also uses "Scadrial" without a w22 or w35 gate. t0333 was reworded; f0249 needs its owner.
+- r0411 and the name in e0417 now also need w35 end: the book does not name the dancer.
+- BoM chapters for f0413 to f0417 rest on the writer's coppermind summary only.
+- t0335 hint rewritten: the old one gave away that the name was the link.
+
+## Batch m3, second check
+- The names m3 had added to e100 and e0150 were gone from data (most likely a later re-merge of an older full name list). Restored through drafts/m3fix.json; e0374 name moved to w18 ch 1 there too.
+- drafts/m3.json still holds the unchecked text: do not re-merge it.
+- Chapter numbers confirmed from publisher extracts for w18 ch 1 to 4 only; w18/w20 chapter lists unchanged.
+- f0372, f0374, f0382, f0389 marked only (no second source for the decisive detail).
+
+## Batch m2, second-agent check (2026-12-27)
+- f0344 moved to the end of w22: the clue stays at 2-1, but the visitor is only recognisable under that name later.
+- w16 has a prologue; added (m2fix). The extra trailing-space name on e11 was removed (merge.mjs compares text and gate, so it was not needed).
+- f0346 home world of the assistant: supported by wiki-level sources; I could not confirm the novella states it. Left at end of w22.
+- Subjects e0302 and e0305 get their names only at the end of w16, so m2 facts under them show unnamed before that. Not changed (not m2 subjects).

@@ -988,7 +988,7 @@
    "w18": "end"
   },
   "title": "One plain metal, two magics",
-  "hint": "Two very different worlds pay close attention to the same ordinary-looking material.",
+  "hint": "Something humble in one discovery deserves a second look beside the other.",
   "answer": "Aluminum defeats Allomancy on one world and disturbs fabrials (spren-powered devices) on another. The same metal interfering with both suggests a rule that holds across the Cosmere.",
   "class": "book",
   "sources": [
@@ -1002,7 +1002,13 @@
     "via": "fetched",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Aluminum"
+  }
  },
  {
   "id": "t0321",
@@ -1016,7 +1022,7 @@
    "w20": "7"
   },
   "title": "Spikes that open a mind",
-  "hint": "Something driven into a body changes what can reach, or be seen by, its owner.",
+  "hint": "Set a keepsake beside what happened to a man's face.",
   "answer": "Wax's earring lets a god into his thoughts; spikes on Roshar give a man a new kind of sight. Piercing the body with the right material touches the spiritual side of a person on both worlds.",
   "class": "book",
   "sources": [
@@ -1030,7 +1036,13 @@
     "via": "search",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Wax's_earring"
+  }
  },
  {
   "id": "t0322",
@@ -1044,7 +1056,7 @@
    "w20": "7"
   },
   "title": "Why one writer moves slowly",
-  "hint": "A letter read far away sounds different once you have heard its likely author in person.",
+  "hint": "After this carriage ride, one old letter is worth reading again.",
   "answer": "The same Sazed appears to write across worlds and to ask Wax for help. Holding two opposed Shards pulls toward caution, which affects how much aid he can offer anywhere.",
   "class": "book",
   "sources": [
@@ -1053,7 +1065,13 @@
     "via": "search",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three"
+  }
  },
  {
   "id": "t0323",
@@ -1082,7 +1100,13 @@
     "via": "fetched",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+  }
  },
  {
   "id": "t0324",
@@ -1096,7 +1120,7 @@
    "w20": "7"
   },
   "title": "Storyteller, then coachman",
-  "hint": "Two humble jobs in two series are filled under one name.",
+  "hint": "A tale told in one city and a ride given in another are worth setting side by side.",
   "answer": "Hoid appears as a storyteller in one city and a coachman in another, on different worlds. He takes ordinary roles that put him next to people who matter.",
   "class": "book",
   "sources": [
@@ -1105,7 +1129,13 @@
     "via": "fetched",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self"
+  }
  },
  {
   "id": "t0310",
@@ -1136,7 +1166,13 @@
     "via": "search",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2"
+  }
  },
  {
   "id": "t0311",
@@ -1172,7 +1208,13 @@
     "via": "search",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+  }
  },
  {
   "id": "t0312",
@@ -1204,7 +1246,13 @@
     "via": "search",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=4"
+  }
  },
  {
   "id": "t0313",
@@ -1243,7 +1291,13 @@
     "via": "search",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Nazrilof"
+  }
  },
  {
   "id": "t0314",
@@ -1280,7 +1334,13 @@
     "via": "search",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History"
+  }
  },
  {
   "id": "t0330",
@@ -1289,7 +1349,7 @@
   "gate": {
    "w14": "end",
    "w16": "end",
-   "w23": "13",
+   "w23": "19",
    "w01": "end",
    "w06": "97"
   },
@@ -1308,7 +1368,13 @@
     "via": "search",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/God_Metal"
+  }
  },
  {
   "id": "t0331",
@@ -1336,7 +1402,13 @@
     "via": "search",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://www.17thshard.com/forums/topic/112842-lost-metal-full-book-reactions-cosmere-edition/"
+  }
  },
  {
   "id": "t0332",
@@ -1364,7 +1436,13 @@
     "via": "fetched",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Lost_Metal"
+  }
  },
  {
   "id": "t0333",
@@ -1379,7 +1457,7 @@
   },
   "title": "Where that mask comes from",
   "hint": "A custom of dress on one world, explained on another.",
-  "answer": "The masked woman among the Ghostbloods on Roshar dresses like these southern Scadrians. Their mask custom is the clue: people from the far south of one planet are working on another.",
+  "answer": "The masked woman among the Ghostbloods on Roshar dresses like the masked southerners. Their mask custom is the clue: the ways of one planet's far south have reached another.",
   "class": "book",
   "sources": [
    {
@@ -1392,7 +1470,13 @@
     "via": "search",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Southern_Scadrian"
+  }
  },
  {
   "id": "t0334",
@@ -1407,7 +1491,7 @@
   },
   "title": "The tie that keeps power home",
   "hint": "A spiritual quality one side stores and the other struggles against.",
-  "answer": "Connection, the tie to places and people, is what holds Stormlight to Roshar. Metalminds on Scadrial can store that very quality. One world's metal magic handles the thing that blocks another world's export.",
+  "answer": "Connection, the tie to places and people, is what holds Stormlight to Roshar. Metalminds in the Mistborn books can store that very quality. One world's metal magic handles the thing that blocks another world's export.",
   "class": "book",
   "sources": [
    {
@@ -1420,7 +1504,14 @@
     "via": "search",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Summary:The_Bands_of_Mourning",
+   "only": true
+  }
  },
  {
   "id": "t0335",
@@ -1434,7 +1525,7 @@
    "w03": "32"
   },
   "title": "The storyteller takes a job",
-  "hint": "A name from the reins, or rather the wheel, has been heard around a king.",
+  "hint": "One takes the wheel, another holds an audience. Compare how they introduce themselves.",
   "answer": "The driver shares a name with the master storyteller of Warbreaker. It is the same wanderer, taking whatever role puts him next to the people who matter on each world.",
   "class": "book",
   "sources": [
@@ -1448,7 +1539,13 @@
     "via": "fetched",
     "names_chapter": true
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+  }
  },
  {
   "id": "t0300",
@@ -1468,7 +1565,13 @@
     "via": "search",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+  }
  },
  {
   "id": "t0301",
@@ -1493,7 +1596,13 @@
     "via": "fetched",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://en.wikipedia.org/wiki/Mistborn"
+  }
  },
  {
   "id": "t0302",
@@ -1508,7 +1617,7 @@
   },
   "title": "Gods leave metal behind",
   "hint": "Compare a small bead with the point of a weapon.",
-  "answer": "Both are a god's power made solid: lerasium from Preservation, raysium from Odium. Shards, the pieces of a shattered god, can each take form as a metal, on any world where they act.",
+  "answer": "Both are a god's power made solid: lerasium from Preservation, raysium from Odium. Shards, the pieces of a shattered god, can take solid form as metals.",
   "class": "book",
   "sources": [
    {
@@ -1516,7 +1625,13 @@
     "via": "search",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Preservation"
+  }
  },
  {
   "id": "t0303",
@@ -1526,7 +1641,7 @@
    "w01": "end",
    "w08": "end",
    "w14": "end",
-   "w15": "57",
+   "w15": "58",
    "w16": "end"
   },
   "title": "Where a god pools",
@@ -1544,6 +1659,12 @@
     "via": "search",
     "names_chapter": false
    }
-  ]
+  ],
+  "second": {
+   "ok": true,
+   "claim": true,
+   "gate": true,
+   "url": "https://coppermind.net/wiki/Preservation"
+  }
  }
 ]

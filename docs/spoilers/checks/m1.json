@@ -1,0 +1,294 @@
+[
+ {
+  "id": "f0300",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Scadrial"
+ },
+ {
+  "id": "f0301",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
+ },
+ {
+  "id": "f0302",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Mistborn:_The_Final_Empire",
+  "set": {
+   "answer": "Sazed describes a dead religion that saw the stars as the thousand eyes of its god, Trell. It sounds like one more forgotten faith among hundreds. The name is worth remembering."
+  }
+ },
+ {
+  "id": "f0303",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Atium"
+ },
+ {
+  "id": "f0304",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Mist"
+ },
+ {
+  "id": "f0305",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "f0306",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Mist"
+ },
+ {
+  "id": "f0307",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire"
+ },
+ {
+  "id": "f0308",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire",
+  "set": {
+   "gate": {
+    "w14": "epilogue"
+   }
+  }
+ },
+ {
+  "id": "f0309",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn"
+ },
+ {
+  "id": "f0310",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Final_Empire",
+  "set": {
+   "answer": "The accepted list of Allomantic metals, the ones that grant powers when swallowed and burned, is incomplete. What people know has limits. In these books, a tidy chart of magic is best treated as a map with blank spaces."
+  }
+ },
+ {
+  "id": "f0311",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Mistborn:_The_Final_Empire"
+ },
+ {
+  "id": "f0312",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/OreSeur"
+ },
+ {
+  "id": "f0313",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Well_of_Ascension",
+  "set": {
+   "at": {
+    "work": "w15",
+    "ch": "3"
+   },
+   "approx": true
+  }
+ },
+ {
+  "id": "f0314",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
+ },
+ {
+  "id": "f0315",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Well_of_Ascension",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "8"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "8"
+   },
+   "approx": false
+  }
+ },
+ {
+  "id": "f0316",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension",
+  "set": {
+   "answer": "Koloss are huge, violent creatures that the empire used as soldiers and that even its ruler kept away from towns. With him gone, they are loose. Peoples this unlike humans are worth watching: ask where they come from."
+  }
+ },
+ {
+  "id": "f0317",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/annotation-mistborn-2-chapter-thirty-three/",
+  "only": true
+ },
+ {
+  "id": "f0318",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Well_of_Ascension"
+ },
+ {
+  "id": "f0319",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
+ },
+ {
+  "id": "f0320",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Zane_Venture"
+ },
+ {
+  "id": "f0321",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "58"
+   },
+   "at": {
+    "work": "w15",
+    "ch": "58"
+   }
+  }
+ },
+ {
+  "id": "f0322",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
+ },
+ {
+  "id": "f0323",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
+ },
+ {
+  "id": "f0324",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_The_Well_of_Ascension"
+ },
+ {
+  "id": "f0325",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Conventical_of_Seran",
+  "set": {
+   "answer": "Sazed explores the Conventical, where Inquisitors are made. The signs are grisly: metal spikes and traces of brutal deaths. What was done here is not burning or storing metal as his friends know it, so how these hunters get their powers is a question to keep."
+  }
+ },
+ {
+  "id": "f0326",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn"
+ },
+ {
+  "id": "t0300",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "t0301",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn"
+ },
+ {
+  "id": "t0302",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Preservation",
+  "set": {
+   "answer": "Both are a god's power made solid: lerasium from Preservation, raysium from Odium. Shards, the pieces of a shattered god, can take solid form as metals."
+  }
+ },
+ {
+  "id": "t0303",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Preservation",
+  "set": {
+   "gate": {
+    "w01": "end",
+    "w08": "end",
+    "w14": "end",
+    "w15": "58",
+    "w16": "end"
+   }
+  }
+ },
+ {
+  "id": "r0300",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Trell_(Trellism)",
+  "set": {
+   "text": "The name Trell turns out to be tied to Autonomy, one of the Shards (pieces of a shattered god). A power from outside this world stands behind a later worship of Trell; how much it shaped the old star faith is less clear."
+  }
+ },
+ {
+  "id": "r0301",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Preservation"
+ }
+]

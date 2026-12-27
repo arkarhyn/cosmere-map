@@ -1,0 +1,278 @@
+[
+ {
+  "id": "f0370",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.hachette.co.uk/extract/2011/11/07/the-alloy-of-law-chapter-one/",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w18": "1"
+   }
+  }
+ },
+ {
+  "id": "f0371",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.hachette.co.uk/extract/2011/11/09/the-alloy-of-law-chapter-three/"
+ },
+ {
+  "id": "r0370",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.theoryland.com/intvmain.php?i=708",
+  "set": {
+   "text": "Near the end, in the middle of the fight, Wax asks for help and Harmony answers him. The god will not take sides outright, since he must keep a balance, but he is willing to help and has already done a little."
+  }
+ },
+ {
+  "id": "f0372",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
+  "only": true
+ },
+ {
+  "id": "f0373",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+ },
+ {
+  "id": "f0374",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-ten",
+  "only": true,
+  "set": {
+   "nudge": "Around the time Wayne's old guilt comes out, listen for how he speaks of the divine."
+  }
+ },
+ {
+  "id": "f0375",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+ },
+ {
+  "id": "f0376",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+ },
+ {
+  "id": "f0377",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+ },
+ {
+  "id": "f0378",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/the-alloy-of-law"
+ },
+ {
+  "id": "f0379",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Men_of_gold_and_red"
+ },
+ {
+  "id": "f0380",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Miles_Dagouter",
+  "set": {
+   "answer": "Miles calls on Trell, a god from one of the old religions that Sazed studied. It should be long dead, yet someone is following it now. Who or what stands behind the name is a question that reaches beyond this book."
+  }
+ },
+ {
+  "id": "f0381",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.hachette.co.uk/extract/2011/11/10/the-alloy-of-law-chapter-four/",
+  "set": {
+   "gate": {
+    "w01": "I-1",
+    "w14": "end",
+    "w16": "end",
+    "w18": "4"
+   }
+  }
+ },
+ {
+  "id": "f0382",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/author_blog_posts/7216620-allomancer-jak-and-the-pits-of-eltania",
+  "only": true
+ },
+ {
+  "id": "f0383",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://brandon-sanderson.fandom.com/wiki/Allomancer_Jak_and_the_Pits_of_Eltania_(2014)",
+  "set": {
+   "nudge": "Look at what lies in the pool, and what joining his captors would involve for Jak.",
+   "answer": "The prize is a cache of iron spikes. The koloss use such spikes to make new koloss, and Jak is threatened with exactly that. This is Hemalurgy, the art of moving power or changing people with metal spikes. It did not die with the old empire."
+  }
+ },
+ {
+  "id": "f0384",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Wax's_earring",
+  "set": {
+   "at": {
+    "work": "w20",
+    "ch": "7"
+   }
+  }
+ },
+ {
+  "id": "f0385",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+ },
+ {
+  "id": "f0386",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self"
+ },
+ {
+  "id": "f0387",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+ },
+ {
+  "id": "f0388",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/shadows-of-self",
+  "set": {
+   "hint": "Deep underground, the way out is not as dark as a cave ought to be."
+  }
+ },
+ {
+  "id": "f0389",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://marloyonocruz.com/2026/11/28/book-notes-shadows-of-self-by-brandon-sanderson/",
+  "only": true,
+  "set": {
+   "at": {
+    "work": "w20",
+    "ch": "20"
+   }
+  }
+ },
+ {
+  "id": "f0390",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/"
+ },
+ {
+  "id": "f0391",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+ },
+ {
+  "id": "f0392",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+ },
+ {
+  "id": "f0393",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://recaptains.co.uk/2019/06/shadows-of-self-by-brandon-sanderson/",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w16": "end",
+    "w20": "7"
+   }
+  }
+ },
+ {
+  "id": "t0320",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Aluminum",
+  "set": {
+   "hint": "Something humble in one discovery deserves a second look beside the other."
+  }
+ },
+ {
+  "id": "t0321",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Wax's_earring",
+  "set": {
+   "hint": "Set a keepsake beside what happened to a man's face."
+  }
+ },
+ {
+  "id": "t0322",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.brandonsanderson.com/blogs/blog/annotation-the-alloy-of-law-chapter-three",
+  "set": {
+   "hint": "After this carriage ride, one old letter is worth reading again."
+  }
+ },
+ {
+  "id": "t0323",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/shadows-of-self"
+ },
+ {
+  "id": "t0324",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Shadows_of_Self",
+  "set": {
+   "hint": "A tale told in one city and a ride given in another are worth setting side by side."
+  }
+ }
+]

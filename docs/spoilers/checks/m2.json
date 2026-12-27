@@ -1,0 +1,242 @@
+[
+ {
+  "id": "f0330",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=4"
+ },
+ {
+  "id": "f0331",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://manatoastmedia.com/where-is-hoid-in-every-cosmere-book/"
+ },
+ {
+  "id": "f0332",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2",
+  "set": {
+   "hint": "A heading says one metal art hands back more than was put in. Where does the rest come from?",
+   "answer": "Allomancy (burning swallowed metals for powers) gives a person more than they put in. The extra comes from outside, from Preservation's own power. Magic here is a god lending its strength, a useful test for power on any world."
+  }
+ },
+ {
+  "id": "f0333",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-thirty-five/"
+ },
+ {
+  "id": "f0334",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:The_Hero_of_Ages"
+ },
+ {
+  "id": "f0335",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2",
+  "set": {
+   "nudge": "Check the heading of chapter thirty-nine. The writer senses something far larger than this one world.",
+   "answer": "The writer of the headings senses something broken from long ago, spread across the void, and after much study can offer only one name for it: Adonalsium. Nothing explains who or what it was. It hints at something older and larger behind the two powers of this world, and the name is worth listening for anywhere."
+  }
+ },
+ {
+  "id": "f0336",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+ },
+ {
+  "id": "f0337",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+ },
+ {
+  "id": "f0338",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+ },
+ {
+  "id": "f0339",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+ },
+ {
+  "id": "f0340",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=4"
+ },
+ {
+  "id": "f0341",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Ruin"
+ },
+ {
+  "id": "f0342",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.coppermind.net/wiki/Scadrial?oldid=7447"
+ },
+ {
+  "id": "f0343",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History"
+ },
+ {
+  "id": "f0344",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://brandon-sanderson.fandom.com/wiki/Mistborn:_Secret_History_(2016)",
+  "set": {
+   "gate": {
+    "w14": "end",
+    "w15": "end",
+    "w16": "end",
+    "w22": "end"
+   }
+  }
+ },
+ {
+  "id": "f0345",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Summary:Mistborn:_Secret_History"
+ },
+ {
+  "id": "f0346",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nazrilof"
+ },
+ {
+  "id": "f0347",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History"
+ },
+ {
+  "id": "f0348",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+  "only": true,
+  "set": {
+   "title": "Guards guess at the wrong intruder",
+   "answer": "Guards who may have glimpsed Kelsier wonder about a Threnodite, someone from the world Threnody, though it seems unlikely one could have travelled so far. The in-between realm links worlds, so people from one can turn up near another."
+  }
+ },
+ {
+  "id": "f0349",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/"
+ },
+ {
+  "id": "f0350",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://parapith.weebly.com/book-summaries/mistborn-secret-histories",
+  "only": true
+ },
+ {
+  "id": "f0351",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://bookishgoblin.com/mistborn-secret-history-review-and-recap/",
+  "only": true
+ },
+ {
+  "id": "f0352",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb"
+ },
+ {
+  "id": "f0353",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-seventy-one/"
+ },
+ {
+  "id": "r0330",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://wob.coppermind.net/adv_search/?tags=ire"
+ },
+ {
+  "id": "r0331",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://brandonsanderson.com/annotation-mistborn-3-chapter-twenty-seven/"
+ },
+ {
+  "id": "t0310",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=2"
+ },
+ {
+  "id": "t0311",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=3"
+ },
+ {
+  "id": "t0312",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://www.goodreads.com/notes/123224266-the-hero-of-ages/168137323-oper4thb?page=4"
+ },
+ {
+  "id": "t0313",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://coppermind.net/wiki/Nazrilof"
+ },
+ {
+  "id": "t0314",
+  "ok": true,
+  "claim": true,
+  "gate": true,
+  "url": "https://en.wikipedia.org/wiki/Mistborn:_Secret_History"
+ }
+]
