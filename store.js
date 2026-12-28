@@ -1,6 +1,6 @@
 // Keeps the reader's progress on this device, and packs it up to move elsewhere.
 import { emptyState } from './gate.js';
-const KEY = 'cosmere-map';
+export const KEY = 'cosmere-map';
 const obj = o => !!o && typeof o === 'object' && !Array.isArray(o), num = Number.isFinite, str = v => typeof v === 'string';
 const every = (o, id, ok) => obj(o) && Object.entries(o).every(([k, v]) => id.test(k) && obj(v) && ok(v));
 export function valid(s) {
@@ -11,6 +11,8 @@ export function valid(s) {
     Array.isArray(s.theories) && s.theories.every(t => obj(t) && str(t.text) && str(t.id) && num(t.x) && num(t.y)) &&
     (s.extras === undefined || typeof s.extras === 'boolean') && (s.view === undefined || (obj(s.view) && num(s.view.x) && num(s.view.y) && s.view.k > 0));
 }
+// One entry of one part, for progress that arrives from another device.
+export const fits = (part, id, v) => valid({ ...emptyState(), [part]: part === 'theories' ? [v] : { [id]: v } });
 export function load() { try { const s = JSON.parse(localStorage.getItem(KEY)); return valid(s) ? { ...emptyState(), ...s } : emptyState(); } catch { return emptyState(); } }
 export function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); return true; } catch { return false; } }
 // Holds only ids and the reader's own words, never anything the map knows.

@@ -2,7 +2,7 @@ import { createGate, emptyState } from './gate.js';
 import { match } from './matcher.js';
 import { chronicle, where } from './chronicle.js';
 import { createMap, OUTSIDE } from './map.js';
-import { load, pack, save, unpack } from './store.js';
+import { KEY, fits, load, pack, save, unpack } from './store.js';
 import { find } from './find.js';
 
 const $ = id => document.getElementById(id);
@@ -20,17 +20,42 @@ const gate = await (async () => {
   return createGate({ ...world, facts, threads, keys });
 })();
 
+// ---------- the same progress on every device (sync.js) ----------
+// The last change wins for each book, star, thread and theory. Only where two devices meet for the first time does the
+// further chapter win. Where the map was left is this device's own business.
+const chaptersOf = new Map(gate.view(emptyState()).works.map(w => [w.id, w.chapters]));
+const reach = (id, p) => p.s === 'finished' ? Infinity : (chaptersOf.get(id) || []).indexOf(p.ch);
+const { list, map: entries, object, value } = ProgressSync.shapes, part = (name, o) => entries({ ok: (v, id) => fits(name, id, v), ...o });
+const progress = ProgressSync.start({ app: 'cosmere', version: 1, versionOf: () => JSON.parse(localStorage.getItem(KEY))?.v,
+  keys: { [KEY]: object({
+    progress: part('progress', { known: ['s', 'ch'], combine: (n, o, { first, id }) => { const w = id.split('>').pop(); return first && reach(w, o) > reach(w, n) ? o : n; } }),
+    found: part('found', { time: f => f.t, known: ['how', 't', 'words', 'seen'], combine: (n, o) => n.seen || o.seen ? { ...n, seen: Math.max(n.seen || 0, o.seen || 0) } : n }),
+    threads: part('threads', { time: t => t.t }),
+    theories: list({ id: t => t.id, time: t => t.t || 0, ok: t => fits('theories', '', t) }),
+    extras: value({ start: false }),
+  }, { base: { v: 1 }, local: ['v', 'view'] }) },
+  changed() {
+    state = { ...load(), ...(state.view ? { view: state.view } : {}) }; view = gate.view(state); map.draw(view, state.theories); map.pick(card?.id ?? null); drawPanel();
+    if (welcome && Object.keys(state.progress).length) { welcome = false; $('books').hidden = true; map.fit(0); } else if (!$('books').hidden && !document.querySelector('.ps-reset, .ps-paste')) drawBooks();
+  } });
+// What a tap took away is a delete. Anything else that goes missing is not.
+function forget(was, next) {
+  for (const p of ['progress', 'found', 'threads']) for (const id in was[p]) if (!Object.hasOwn(next[p], id)) progress.forget(KEY, `${p}>${id}`);
+  for (const t of was.theories) if (!next.theories.some(x => x.id === t.id)) progress.forget(KEY, 'theories>' + t.id);
+}
+let welcome = false; // the first screen, shown because nothing was known yet
+
 let state = load(), view = gate.view(state), joinFrom = null, card = null, toastTimer = 0, lastLit = null;
 const map = createMap($('map'), { pick, camera: place, moved: c => { state = { ...state, view: c }; save(state); } });
 map.inset = () => {
-  const phone = !wide(), i = { l: 0, t: phone ? 66 : 60, r: 0, b: 76 };
+  const phone = !wide(), i = { l: 0, t: phone ? 66 : 60, r: 0, b: 76 + ($('sync-label').offsetHeight ? 48 : 0) };
   if (!$('chron').hidden && !phone) i.r = $('chron').offsetWidth;
   if (!$('card').hidden && (phone || !card?.id)) i.b = innerHeight - $('card').getBoundingClientRect().top + 6;
   return i;
 };
 const factOf = id => view.found.find(f => f.id === id), glowOf = id => view.glows.find(g => g.id === id);
 
-function commit(next, redraw = true) { state = next; if (!save(state)) toast('This browser is not letting the map save. Progress will be lost when you close it.'); view = gate.view(state); if (redraw) { map.draw(view, state.theories); map.pick(card?.id ?? null); drawPanel(); } }
+function commit(next, redraw = true) { forget(state, next); state = next; if (!save(state)) toast('This browser is not letting the map save. Progress will be lost when you close it.'); view = gate.view(state); if (redraw) { map.draw(view, state.theories); map.pick(card?.id ?? null); drawPanel(); } }
 
 // ---------- small messages ----------
 function line(text) { $('line').hidden = !text; $('line').textContent = text || ''; }
@@ -136,7 +161,7 @@ function keepTheory(text) {
 function openTheory(id, fresh = false) {
   const t = state.theories.find(x => x.id === id); if (!t) return;
   show({ id }, h('p', { class: 'tag' }, 'Your theory'), h('p', { class: 'mine big' }, t.text), fresh && h('p', {}, NOTHING),
-    h('div', { class: 'acts' }, h('button', { onclick: () => say2(t) }, 'Try it again'), h('button', { class: 'quiet', onclick: () => { const keep = state; close(); commit({ ...state, theories: state.theories.filter(x => x.id !== id) }); toast('Theory taken down.', 'Undo', () => commit({ ...state, theories: keep.theories })); } }, 'Take it down')));
+    h('div', { class: 'acts' }, h('button', { onclick: () => say2(t) }, 'Try it again'), h('button', { class: 'quiet', onclick: () => { const keep = state; close(); commit({ ...state, theories: state.theories.filter(x => x.id !== id) }); toast('Theory taken down.', 'Undo', () => commit({ ...state, theories: [...keep.theories, ...state.theories.filter(x => !keep.theories.some(k => k.id === x.id))] })); } }, 'Take it down')));
   look(t);
 }
 function say2(t) { const hits = match(gate.matchable(state), t.text); if (!hits.length) return toast('Nothing lit up. It stays as a theory.'); say(t.text); }
@@ -191,11 +216,11 @@ function drawFind() {
 }
 function drawSave() {
   const code = pack(state), say = h('p', { id: 'save-say', role: 'status' }), box = h('textarea', { id: 'load-text', rows: 4, 'aria-label': 'Paste a save here', placeholder: 'Paste a save here' });
-  const bring = text => { const next = unpack(text); if (!next) { say.textContent = BAD_SAVE; return; } const old = state; state = next; close(); commit(next); if (next.view) map.cam = next.view; else map.fit(); toast('Save loaded.', 'Undo', () => { commit(old); if (old.view) map.cam = old.view; }); };
-  return [h('p', {}, 'Your map is kept on this device only. Take a copy to keep it safe or to move it to another one.'),
+  const bring = text => { const next = unpack(text); if (!next) { say.textContent = BAD_SAVE; return; } const old = state, was = progress.copy(); state = next; close(); commit(next); progress.replaced(was); if (next.view) map.cam = next.view; else map.fit(); toast('Save loaded.', 'Undo', () => { const now = progress.copy(); state = old; commit(old); progress.replaced(now); if (old.view) map.cam = old.view; }); };
+  return [h('p', {}, progress.connected ? 'Your map is on your own PC and on every device you connected. A copy here is an extra one.' : 'Your map is kept on this device only. Take a copy to keep it safe or to move it to another one.'),
     h('div', { class: 'acts' }, h('button', { id: 'save-copy', onclick: async () => { try { await navigator.clipboard.writeText(code); say.textContent = 'Copied. Paste it on the other device.'; } catch { $('save-code').select(); say.textContent = 'Select the text below and copy it.'; } } }, 'Copy it'),
       h('button', { id: 'save-file', onclick: () => { const u = URL.createObjectURL(new Blob([code], { type: 'application/json' })), a = h('a', { href: u, download: 'cosmere-map-save.json' }); a.click(); setTimeout(() => URL.revokeObjectURL(u), 5000); } }, 'Save as a file')),
-    h('textarea', { id: 'save-code', readonly: true, rows: 3, 'aria-label': 'Your save' }, code), h('h2', { class: 'gap' }, 'Bring one in'), h('p', { class: 'dim' }, 'It replaces what is on this device. You can undo right after.'), box,
+    h('textarea', { id: 'save-code', readonly: true, rows: 3, 'aria-label': 'Your save' }, code), h('h2', { class: 'gap' }, 'Bring one in'), h('p', { class: 'dim' }, progress.connected ? 'It replaces your map on every connected device. A backup is kept on your PC first, and you can undo right after.' : 'It replaces what is on this device. You can undo right after.'), box,
     h('div', { class: 'acts' }, h('button', { id: 'load-go', onclick: () => bring(box.value) }, 'Load it'), h('label', { class: 'button' }, 'Load a file', h('input', { id: 'load-file', type: 'file', accept: '.json,application/json,text/plain', onchange: async e => { const f = e.target.files[0]; if (f) bring(await f.text()); } }))), say];
 }
 function showChronicle() { $('chron').hidden = false; drawPanel(); $('btn-chron').setAttribute('aria-expanded', 'true'); $('btn-chron').classList.remove('new'); document.body.classList.add('open'); if (!wide()) { $('card').hidden = true; card = null; map.pick(null); } place(); }
@@ -206,7 +231,7 @@ function flashEntry(id) { const n = $('chron').querySelector(`[data-id="${id}"]`
 const label = ch => where({ title: '', ch }).slice(2);
 let before = '';
 function openBooks() { close(); line(''); before = JSON.stringify(state.progress); drawBooks(); $('books').hidden = false; }
-function setWork(id, p) { const progress = { ...state.progress }; if (p) progress[id] = p; else delete progress[id]; commit({ ...state, progress }, false); drawBooks(id); }
+function setWork(id, p) { welcome = false; const progress = { ...state.progress }; if (p) progress[id] = p; else delete progress[id]; commit({ ...state, progress }, false); drawBooks(id); }
 function drawBooks(focusId) {
   const b = $('books'), series = [...new Set(view.works.map(w => w.series))], top = b.scrollTop; let sure = false;
   b.replaceChildren(h('div', { class: 'sheet' }, h('h1', {}, 'Which of these have you read?'), h('p', { class: 'dim' }, 'The map only ever shows what these books have already told you.'),
@@ -219,7 +244,8 @@ function drawBooks(focusId) {
     h('section', { id: 'extras' }, h('h2', {}, 'Outside the books'), h('p', {}, 'The author has said more in interviews, and readers have theories. None of that is in the books, and theories can be wrong. If you turn this on, those items are labelled, and they still wait for your reading.'),
       h('button', { 'aria-pressed': String(state.extras === true), 'data-act': 'extras', onclick: () => { commit({ ...state, extras: !state.extras }, false); drawBooks(); } }, state.extras ? 'On. Tap to hide them' : 'Off. Tap to show them')),
     h('div', { class: 'foot' }, h('button', { class: 'main', id: 'open-map', onclick: closeBooks }, 'Open the map'),
-      h('button', { class: 'quiet', onclick: e => { if (!sure) { sure = true; e.target.textContent = 'Really erase everything? Tap again.'; return; } localStorage.removeItem('cosmere-map'); location.reload(); } }, 'Start over'))));
+      h('button', { class: 'quiet', onclick: e => { if (progress.connected) { progress.resetControl($('sync-reset'), { lost: 'your whole map' }); $('sync-reset').scrollIntoView({ block: 'end' }); return; } if (!sure) { sure = true; e.target.textContent = 'Really erase everything? Tap again.'; return; } localStorage.removeItem('cosmere-map'); location.reload(); } }, 'Start over'), h('span', { 'data-progress-label': true }), h('div', { id: 'sync-connect' })), h('div', { id: 'sync-reset' })));
+  progress.connectControl($('sync-connect')); progress.paint();
   b.scrollTop = top; if (focusId) b.querySelector(`[data-work="${focusId}"] .book`)?.focus({ preventScroll: true });
 }
 function closeBooks() {
@@ -237,7 +263,7 @@ addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('books
 addEventListener('resize', () => { if (state.view) map.cam = state.view; place(); });
 
 map.draw(view, state.theories);
-if (!Object.keys(state.progress).length) { map.fit(0); openBooks(); } else { if (wide() && view.found.length) showChronicle(); if (state.view) map.cam = state.view; else map.fit(0); }
+if (!Object.keys(state.progress).length) { map.fit(0); openBooks(); welcome = true; } else { if (wide() && view.found.length) showChronicle(); if (state.view) map.cam = state.view; else map.fit(0); }
 document.documentElement.dataset.ready = '1';
 
 // ---------- offline copy and updates ----------
