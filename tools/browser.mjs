@@ -7,7 +7,8 @@ const EXE = [process.env.CHROME, 'C:/Program Files/Google/Chrome/Application/chr
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
 export async function launch() {
   const dir = mkdtempSync(join(tmpdir(), 'cosmere-')); 
-  const proc = spawn(EXE, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${dir}`, '--no-first-run', '--no-default-browser-check', '--hide-scrollbars', 'about:blank'], { stdio: 'ignore' });
+  // --do-not-de-elevate: from an elevated session the browser otherwise restarts itself, and kill() misses the real one
+  const proc = spawn(EXE, ['--headless=new', '--do-not-de-elevate', '--remote-debugging-port=0', `--user-data-dir=${dir}`, '--no-first-run', '--no-default-browser-check', '--hide-scrollbars', 'about:blank'], { stdio: 'ignore' });
   // The started process may hand over to another one and exit, so read the port from the profile folder.
   let url = ''; for (let i = 0; i < 200 && !url; i++) { await sleep(50); try { const [port, path] = readFileSync(join(dir, 'DevToolsActivePort'), 'utf8').trim().split('\n'); if (path) url = `ws://127.0.0.1:${port}${path}`; } catch {} }
   if (!url) { proc.kill(); throw new Error('browser did not start'); }
