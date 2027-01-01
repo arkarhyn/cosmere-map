@@ -3,6 +3,7 @@
 html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--ink); overscroll-behavior: none; }
 button, input { font: inherit; color: inherit; }
 button { min-height: 44px; min-width: 44px; padding: 8px 14px; border: 1px solid var(--edge); border-radius: 12px; background: #18203a; cursor: pointer; touch-action: manipulation; }
+input::placeholder, textarea::placeholder { color: #9aa6c8; }
 button:hover { background: #222d50; } button:active { transform: scale(.98); }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .main { background: var(--gold); border-color: var(--gold); color: #221703; font-weight: 650; } .main:hover { background: #ffe5ad; }
@@ -63,7 +64,8 @@ article { margin: 12px 0 18px; } .note { padding: 4px 10px; margin: 4px -10px; b
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px; margin-top: 8px; } .tile .early { display: block; margin-top: 4px; color: var(--dim, #9aa6c8); font-weight: 400; text-align: left; } .tile { border: 1px solid var(--edge); border-radius: 16px; background: #10172a; padding: 6px; }
 .book { display: flex; flex-direction: column; justify-content: center; width: 100%; min-height: 84px; text-align: left; background: none; border: 0; } .book b { font-size: 1.12rem; } .book span { color: var(--dim); } .finished { border-color: var(--gold); background: #2a2310; } .finished .book span { color: var(--gold); } .reading { border-color: var(--glow); }
 .step { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 0 6px 6px; } .step > span { flex: 1; min-width: 118px; text-align: center; } .step small { display: block; color: var(--dim); } .step button { padding: 4px 8px; }
-.foot { position: sticky; bottom: 0; display: flex; gap: 8px; padding: 12px 0; background: linear-gradient(transparent, #060913 30%); } .foot .main { flex: 1; min-height: 56px; }
+[data-progress-label] .ps-label { position: relative; } @media (pointer: fine) { [data-progress-label] .ps-label::after { content: ""; position: absolute; inset: -9px 0; } } .ps-paste input::placeholder { color: #9aa6c8; }
+.foot { position: sticky; bottom: 0; display: flex; gap: 8px; padding: 12px 0; background: linear-gradient(transparent, #060913 30%); } .foot .main { flex: 1 0 auto; min-height: 56px; } .foot { flex-wrap: wrap; }
 @media (min-width: 900px) { body.open #say { left: calc((100vw - 370px) / 2); width: min(640px, calc(100vw - 390px)); } body.open .line, body.open #toast, body.open #card.docked { left: calc((100vw - 370px) / 2); } }
 @media (max-width: 899px) { body.open #toast { top: calc(130px + env(safe-area-inset-top)); } #card { max-height: 52vh; } #chron { left: 0; width: auto; top: calc(64px + env(safe-area-inset-top)); bottom: calc(74px + env(safe-area-inset-bottom)); border: 1px solid var(--edge); border-radius: 16px; margin: 0 8px; } #bar { right: 8px; } #bar button { flex: 1; padding: 8px 6px; } #say button { padding: 0 14px; } }
 @media (prefers-reduced-motion: reduce) { .halo, .fresh { animation: none; } }

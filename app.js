@@ -16,7 +16,7 @@ const BAD_SAVE = 'That save could not be read. Nothing was changed.';
 const outside = o => OUTSIDE[o.cls] && h('p', { class: 'outside' }, OUTSIDE[o.cls][0].toUpperCase() + OUTSIDE[o.cls].slice(1));
 
 const gate = await (async () => {
-  const [world, facts, threads, keys] = await Promise.all(['world', 'facts', 'threads', 'keys'].map(n => fetch(`data/${n}.json`).then(r => r.json())));
+  const [world, facts, threads, keys] = await Promise.all(['world', 'facts', 'threads', 'keys'].map(n => fetch(`data/${n}.json`).then(r => r.json()))).catch(e => { $('line').textContent = 'The map could not be loaded. Reload to try again.'; $('line').hidden = false; throw e; });
   return createGate({ ...world, facts, threads, keys });
 })();
 
