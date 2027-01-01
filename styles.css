@@ -46,7 +46,7 @@ text.world { font-size: 18px; font-weight: 650; letter-spacing: .04em; } .sub { 
 .x { float: right; padding: 0; margin: -8px -8px 0 6px; background: none; border: 0; font-size: 1.5rem; color: var(--dim); }
 .tag { margin: 0 0 4px; font-size: .86rem; color: var(--gold); overflow-wrap: anywhere; } .hint { font-size: 1.12rem; } .nudge { border-left: 3px solid var(--glow); padding-left: 12px; }
 .mine { color: #ffc2d0; overflow-wrap: anywhere; } .mine.big { font-size: 1.12rem; } .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.link, .offer, .theory { display: block; width: 100%; text-align: left; margin-top: 8px; overflow-wrap: anywhere; } .link { color: var(--gold); } .loose { color: var(--glow); }
+.link, .offer, button.theory { display: block; width: 100%; text-align: left; margin-top: 8px; overflow-wrap: anywhere; } .link { color: var(--gold); } .loose { color: var(--glow); }
 .offer small { display: block; color: var(--dim); } .none { background: transparent; }
 .now { color: #bff0cf; } .was { color: var(--dim); font-size: .9rem; } .upd { margin-left: 8px; padding: 1px 8px; border-radius: 9px; background: #bff0cf; color: #06210f; font-size: .75rem; }
 #toast { position: fixed; z-index: 6; left: 50%; transform: translateX(-50%); top: calc(66px + env(safe-area-inset-top)); display: flex; align-items: center; gap: 10px; padding: 6px 8px 6px 18px; min-height: 48px; background: #26304f; border: 1px solid #46558a; border-radius: 26px; width: max-content; max-width: calc(100vw - 16px); } #toast button { border-radius: 20px; color: var(--gold); white-space: nowrap; }
